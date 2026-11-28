@@ -50,11 +50,13 @@ _US = {dt.date(2026, 11, 26): "Thanksgiving", dt.date(2026, 12, 25): "Christmas"
        dt.date(2027, 1, 1): "New Year's Day", dt.date(2027, 1, 18): "Martin Luther King Jr. Day",
        dt.date(2027, 2, 15): "Presidents' Day", dt.date(2027, 3, 26): "Good Friday", dt.date(2027, 5, 31): "Memorial Day",
        dt.date(2027, 6, 18): "Juneteenth (observed)", dt.date(2027, 7, 5): "Independence Day (observed)",
-       dt.date(2027, 9, 6): "Labor Day", dt.date(2027, 11, 25): "Thanksgiving"}
+       dt.date(2027, 9, 6): "Labor Day", dt.date(2027, 11, 25): "Thanksgiving", dt.date(2027, 12, 24): "Christmas (observed)"}
 # no ^GSPC / GC=F / SI=F bar on past Presidents' Days, Good Fridays, Memorial Days or Juneteenths; Juneteenth 2027 is a Saturday, observed Friday 18 Jun;
 # 4 Jul 2027 is a Sunday, observed Monday 5 Jul (no ^GSPC bar on any observed day since 2020; GC=F / SI=F only in 2025);
 # Labor Day, first Monday of September (no ^GSPC bar on any Labor Day 2000-2026; GC=F / SI=F only in 2006); Thanksgiving (no ^GSPC or
-# SI=F bar on any 2000-2025, GC=F only 2023; the Friday after trades to 13:00 ET: ^GSPC every year, GC=F / SI=F every year since 2007)
+# SI=F bar on any 2000-2025, GC=F only 2023; the Friday after trades to 13:00 ET: ^GSPC every year, GC=F / SI=F every year since 2007);
+# Christmas 2027 is a Saturday, observed Friday 24 Dec (no ^GSPC / GC=F / SI=F bar on Fri 24 Dec 2004, 2010 or 2021, the same calendar;
+# Thu 23 Dec and Fri 31 Dec traded; New Year's Day 2028, a Saturday, is not observed on Fri 31 Dec)
 CLOSED = {"spx": dict(_US),             # COMEX has no settlement on these days either (no GC=F / SI=F bar on past MLK and New Year days)
           "gold": dict(_US),
           "silver": dict(_US),
