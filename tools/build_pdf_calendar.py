@@ -449,7 +449,7 @@ table{{border-collapse:collapse;width:100%;background:var(--card)}} td{{border-t
 td.when{{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut);width:13em}}
 tr.bull summary{{color:var(--bull)}} tr.bear summary{{color:var(--bear)}} tr.mix summary{{color:var(--mix)}}
 summary{{cursor:pointer;font-weight:600}} dl{{margin:6px 0 0}} dt{{font-weight:600;color:var(--mut);margin-top:4px}} dd{{margin:0 0 0 0}}
-@media (max-width:700px){{td.when{{width:auto;white-space:normal}} td:nth-child(3),td:nth-child(4){{display:none}}}}
+@media (max-width:700px){{td.when{{width:auto;white-space:normal}} #t td:nth-child(3),#t td:nth-child(4){{display:none}}}}
 </style></head><body>
 <h1>FinAstro 2027 &mdash; New York calendar</h1>
 <p class="m">{html.escape(meta['disclaimer'])} Times: {html.escape(meta['time_zone'])}. {c['new_events_major_yearly']} events from the two reference PDFs, {c['existing_rows_carried']} existing calendar rows ({c['existing_rows_with_pdf_text']} carry PDF text). Moon-only conditions ({c['new_events_moon_layer']}) are in the separate Moon-layer files.</p>
