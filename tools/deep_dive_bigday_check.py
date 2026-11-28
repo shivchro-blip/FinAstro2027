@@ -11,6 +11,11 @@ Every event class whose big-day test passes its week's Benjamini-Hochberg correc
   * for the S&P 500, an out-of-sample test on 20 Nov 1928 - 19 Nov 2000 (spx_GSPC_daily_1928.csv), data the deep
     dives never used: the same event times and the same big-day definition;
   * the dates of the big days, so one episode cannot carry the result unseen.
+It also follows up any class whose direction result is nominal (p < 0.05) on three or more markets in the same direction
+and horizon in one week (none passes a week's correction for direction): markets move together, so three nominal results
+on one class are not three independent results. That horizon is re-tested on the S&P 500 for 20 Nov 1928 - 19 Nov 2000
+with the deep dive's own scoring (week_deep_dive.score_class: entry at the last close before the event, |move| < 0.5%
+flat, base = same-length moves in the same Nov-Nov year, two-sided p).
 Writes build/pdfref/deep_dive_bigday_check_ET.json (shown in the 2027 calendar's month updates).
 """
 from __future__ import annotations
@@ -110,6 +115,21 @@ def big_count(times, px, lo, hi):
     return dict(n=n, big=big, pct=round(big / n * 100) if n else None, p=round(binom_sf(big, n, 0.10), 4) if n else None, hits=hits)
 
 
+def dir_score(times, mk, h, lo, hi):
+    """The deep dive's direction test (week_deep_dive.score_class) for one market and horizon, inside [lo, hi): entry at
+    the last close before the event, |move| < 0.5% flat, base = same-length moves in the same Nov-Nov year, two-sided p.
+    score_class itself scores only 2000-2026 (backtest_market.aggregate's default window), hence this copy."""
+    import backtest_market as BM
+    import new_sources_test as T
+    n = int(h[1:])
+    rows = [(e, s_) for e in (T.ev(t, "Bullish", None, h=n) for t in times) if (s_ := mk.score(e))]
+    up = BM.aggregate(rows, mk, lo, hi)
+    dn = BM.aggregate([(dict(e, tone="Bearish"), s_) for e, s_ in rows], mk, lo, hi)
+    dec = up["worked"] + up["failed"]
+    p2 = min(1.0, 2 * min(up["p_value"] or 1, dn["p_value"] or 1)) if dec else None
+    return dict(n=up["n"], up=up["worked"], down=up["failed"], up_pct=up["hit_rate"], base=up["base_rate"], p2=round(p2, 4) if p2 is not None else None)
+
+
 def main():
     files = sorted(glob.glob(str(OUT / "deep_dive_202*_ET.json")))
     pairs, flagged = {}, {}
@@ -162,8 +182,45 @@ def main():
         else:
             r["verdict"] = ("Does not hold in both halves (" + "; ".join(f"{nm} {r[h]['big']} of {r[h]['n']}, p {r[h]['p']}" for h, nm in
                                                                          (("first_half", "2000–2013"), ("second_half", "2013–2026"))) + f"), and {glob_txt}")
+    # direction: a class nominal on three or more markets, same direction and horizon, in one week
+    multi = collections.defaultdict(lambda: dict(markets={}, weeks=set()))
+    for f in files:
+        dd = json.load(open(f))
+        lab2key = {c["label"]: k for k, c in dd["classes"].items()}
+        grp = collections.defaultdict(dict)
+        for x in dd["nominal"]:
+            grp[(x["label"], x["horizon"], "up" if x["up_pct"] > x["base"] else "down")][x["market"]] = x
+        for (label, h, d), mk in grp.items():
+            if len(mk) >= 3:
+                m = multi[(lab2key[label], label, h, d)]
+                m["markets"].update({k: dict(up=v["up"], down=v["down"], up_pct=v["up_pct"], base=v["base"], p=v["p2"], q=v.get("q")) for k, v in mk.items()})
+                m["weeks"].add(f"{dd['start']}..{dd['end']}")
+    res["direction"] = []
+    if multi:
+        import new_sources_test as T
+        old = T.Mkt("spx1928", "S&P 500 (1928-2000)", FILES["spx1928"][0], ZoneInfo("America/New_York"), dt.time(16), p0=O0, p1=O1 - dt.timedelta(days=1))
+        new = T.markets()["spx"]
+    for (key, label, h, d), m in multi.items():
+        t28 = times_for(key, dt.datetime(1928, 11, 1, tzinfo=UTC), dt.datetime(2000, 11, 25, tzinfo=UTC))
+        r = dict(label=label, key=key, horizon=h, direction=d, weeks=sorted(m["weeks"]), markets=m["markets"])
+        if t28 is None:
+            r["verdict"] = "class kind not covered by this follow-up"
+        else:
+            t26 = times_for(key, dt.datetime(2000, 11, 1, tzinfo=UTC), dt.datetime(2026, 11, 25, tzinfo=UTC))
+            chk = dir_score(t26, new, h, P0, P1)                  # must reproduce the deep dive's own S&P numbers
+            dd_ = m["markets"].get("spx")
+            r["reproduces_deep_dive"] = bool(dd_ and (chk["up"], chk["down"]) == (dd_["up"], dd_["down"]))
+            st = dir_score(t28, old, h, O0, O1)
+            r["out_of_sample_1928_2000"] = st
+            same = (st["up_pct"] or 0) > (st["base"] or 0) if d == "up" else (st["up_pct"] or 0) < (st["base"] or 0)
+            r["verdict"] = (f"Holds out of sample on the S&P 1928–2000 ({st['up']} up, {st['down']} down: {st['up_pct']}% vs {st['base']}%, p {st['p2']})"
+                            if st["p2"] is not None and st["p2"] < 0.05 and same else
+                            f"Does not hold out of sample on the S&P 1928–2000 ({st['up']} up, {st['down']} down: {st['up_pct']}% vs {st['base']}%, p {st['p2']})")
+        res["direction"].append(r)
     W.H0, W.H1 = dt.datetime(2000, 11, 1, tzinfo=UTC), dt.datetime(2026, 11, 25, tzinfo=UTC)
     (OUT / "deep_dive_bigday_check_ET.json").write_text(json.dumps(res, indent=1, default=str))
+    for r in res["direction"]:
+        print(f"direction: {r['label']} {r['horizon']} {r['direction']} on {sorted(r['markets'])}: {r['verdict']}")
     print(f"{len(keys)} distinct class-and-market big-day tests; {len(flagged)} passed a week's correction")
     for r in res["results"]:
         print(f"{r['label']} | {r['market']}: deep dive {r['deep_dive']['big']}/{r['deep_dive']['n']} (p {r['deep_dive']['p']}, week q {r['deep_dive']['q']}); "
