@@ -9,7 +9,9 @@ kind of call, judged the way the November review judged November (against chance
     Benjamini-Hochberg q over the 22 such tests); the clean label record (2013-2026);
   * gold / silver labels: the clean walk-forward label record (2013-2026);
   * the combined model (clean walk-forward), Model v1.0 (2000-2026), Solar return (its day calls since 1928, and the
-    record of each Solar return transit rule active in the month);
+    record of each Solar return transit rule active in the month); a rule Solar return states whose own S&P record since
+    1928 supports its claim (p < 0.05: 5-session move of each episode against the same years' rate, or big days for a
+    volatility claim) is listed on its own with some support, with the BH q over all of its stated rules;
   * Paap Kartari B116 (Mercury) and B117 (Jupiter), source rules from the 2026 document: their 2000-2026 records in
     both halves, and for B116 the case that applies (with or without a benefic aspect on Mercury, which B116 reads as
     "very volatile and both side movement"), tested on direction and on big days against each year's own rate;
@@ -99,6 +101,37 @@ def show_spans(sp):
         else:
             out.append([s_["sig"], s_["st"], s_["frm"], s_["to"]])
     return "; ".join(f"{a} {b} {rng(c, d)}".replace(" – ", " ", 1) if b in ("–", "") else f"{a} {b} {rng(c, d)}" for a, b, c, d in out) or "none"
+
+
+def bh_q(ps):
+    """Benjamini-Hochberg q-values, in the input order."""
+    m = len(ps)
+    order = sorted(range(m), key=lambda i: ps[i])
+    q, prev = [1.0] * m, 1.0
+    for rank in range(m, 0, -1):
+        i = order[rank - 1]
+        prev = min(prev, ps[i] * m / rank)
+        q[i] = prev
+    return q
+
+
+def sr_claims(atests):
+    """Each rule Solar return states (author_forecasts.py tests, named '<rule> – Solar return: <tone>') judged on its own claim
+    since 1928: bullish / bearish / unfavourable on the 5-session move of each episode against the same years' up rate,
+    volatility / disruption on big days; BH over all the stated rules."""
+    out = {}
+    for name, rec in atests.items():
+        if "– Solar return: " not in name or not rec:
+            continue
+        tone = name.split("– Solar return: ")[1]
+        if tone in ("bullish", "bearish", "unfavourable"):
+            p, right = rec["eps_p"], (rec["eps_up5"] > rec["eps_exp5"]) == (tone == "bullish")
+        else:
+            p, right = rec["p_big"], rec["big"] > rec["exp_big"]
+        out[name] = dict(tone=tone, p=p, ok=bool(p < 0.05 and right))
+    for (name, c), q in zip(list(out.items()), bh_q([c["p"] for c in out.values()])):
+        c["q"] = round(q, 4)
+    return out
 
 
 def poisson_sf(k, lam):
@@ -264,10 +297,15 @@ def outlook(key, ctx, now):
     # ---- the rest
     v1 = collections.Counter(x["v1"]["bias"] for x in days if "gold" in x["prob"])
     out["model_v1"] = dict(bias=dict(v1), record=t["model_v1"]["all"])
-    sr_rules = collections.Counter(r for x in days if "spx" in x["prob"] for r in x["author"]["rules"])
+    sr_dates = collections.defaultdict(list)
+    for x in days:
+        if "spx" in x["prob"]:
+            for r in x["author"]["rules"]:
+                sr_dates[r].append(x["date"])
     out["solar_return"] = dict(day_calls=dict(collections.Counter((x["sr_call"] or "–").split(":")[0] for x in days if "spx" in x["prob"])),
                                months=list(dict.fromkeys(x["sr_month"] for x in days if x.get("sr_month"))), record=t["solar_return"],
-                               rules=[dict(rule=rname, sessions=n, record=atests.get(rname)) for rname, n in sr_rules.items()])
+                               rules=[dict(rule=rname, sessions=len(ds), dates=ds, record=atests.get(rname)) for rname, ds in sr_dates.items()],
+                               claims=sr_claims(atests))
     dds = [json.load(open(f)) for f in sorted(glob.glob(str(OUT / f"deep_dive_{key}-*_ET.json")))]
     out["deep_dive"] = dict(weeks=len(dds), tests=sum(d["n_cells"] for d in dds), significant=sum(len(d["significant"]) for d in dds),
                             nominal=sum(len(d["nominal"]) for d in dds), big=sum(len(d["big_significant"]) for d in dds),
@@ -350,6 +388,19 @@ def verdicts(o, mname):
                               + "; ".join(x.replace("Solar month ", "") for x in srr["months"]) + (f"; transit rules: {rules}" if rules else ""),
                               worth=f"its generated day calls since 1928: bullish {srr['record']['bullish']['hit']}% vs {srr['record']['bullish']['exp']}%, "
                                     f"bearish {srr['record']['bearish']['hit']}% vs {srr['record']['bearish']['exp']}%: no edge", level="none"))
+            cl = srr.get("claims", {})
+            for r in srr["rules"]:                     # a stated Solar return rule active this month, judged on its own claim
+                c, rec = cl.get(r["rule"]), r.get("record")
+                if not (c and c["ok"] and rec):
+                    continue
+                nm = r["rule"].split(" – ")[0]
+                rec_txt = (f"up over 5 sessions {rec['eps_up5']}% vs {rec['eps_exp5']}% of {rec['eps']} episodes (p {c['p']})" if c["tone"] in ("bullish", "bearish", "unfavourable")
+                           else f"big days {rec['big']} vs {rec['exp_big']} expected (p {c['p']})")
+                items.append(dict(topic=f"… Solar return rule: {nm}", call=f"{c['tone'].capitalize()}, {r['sessions']} session{'s' if r['sessions'] != 1 else ''}: "
+                                  + ", ".join(rng(d_, d_) for d_ in r.get("dates", [])),
+                                  worth=f"Solar return's stated rule on the S&P since 1928: {rec_txt}; not significant once all {len(cl)} of its stated rules are counted "
+                                        f"(q {c['q']}). A source rule's record, not a walk-forward test",
+                                  level="some", why=f"Solar return's stated rule; since 1928 {rec_txt}, but not once all {len(cl)} of its stated rules are counted (q {c['q']})"))
         bg = m["big"]
         items.append(dict(topic="Big days", call=(", ".join(f"{f} on {len(ds)} days" for f, ds in bg["clean_active"].items()) or "no factor that passed the clean test is active")
                           + ("; in sample only: " + ", ".join(f"{f} ({n} days)" for f, n in bg["insample_active"].items()) if bg["insample_active"] else ""),
@@ -385,6 +436,8 @@ def headline(o, mname):
         if any(k in held for k in by):
             txt.append(f"When the table's rules are chosen on 2000–2013 only, {ps['held']} of {ps['n_tests']} rule-and-index tests held after 2013 "
                        f"({', '.join(held)} on both indices); about {round(ps['n_tests'] * 0.05, 1)} would by chance, so that is the best-supported table rule, not a proven one.")
+        if any(k.startswith("Solar return rule") for k in by):
+            txt.append("The Solar return rule is one the method states; its S&P record since 1928 supports it, but not once all of its stated rules are counted.")
         if any(k.startswith("Mercury in Paap Kartari") for k in by):
             txt.append("Mercury in Paap Kartari is a source rule; its record for this window's case (no benefic aspect) is bearish on the Sensex, but it is a 2000–2026 record, "
                        "not a walk-forward test.")

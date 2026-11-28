@@ -111,12 +111,12 @@ Known data problems:
 | `tools/jupiter_saturn_gold.py` | Jupiter–Saturn aspects in a 10° orb (degree-based; exact passes to the minute) for Nov 2026 – Dec 2030, verified against the user's list. Shows every past window since 1972 with gold's turns, classified by the nearest anchor (orb entry / exact / exit). Gives a plain bottom-or-top table, which also includes Jupiter and Saturn direct stations |
 | `tools/new_sources_test.py` | Backtest of the rules from the three new books (BS Iyer, Tajika Nilakanthi, Hayanaratna): BS 42.6 with eclipses, Moon north/south, Mercury reappearance, nakshatra and lord rules, Tajika monthly and annual charts → `new_sources_test_ET.html` |
 | `tools/new_sources_leftover.py` | The leftover new-source rules (B5, B6, B7, B9, B10, B11, B13, T4, T6, T10), Tajika five-dignity strength and ruler of the year, and the calendar layer read by `calendar_2026.py` → `new_sources_leftover_ET.{html,json}` |
-| `tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [aug] [sep] [--reuse-days]` | Every week of November and December 2026 and of January to September 2027 (December from the 2026 calendar, the others built with `forward_daybyday.build`; `--reuse-days` reuses the cached day data): every sky event as an event class backtested on 4 markets (next session, 5 sessions, big days; BH per week) with 4 automatic checks, plus each day's rules, labels, model, Solar return, Kartari, gold notes and new-source items → `deep_dive_*_ET.json`. November uses history to 31 Oct 2026 only, so no November event scores itself |
+| `tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [aug] [sep] [oct] [--reuse-days]` | Every week of November and December 2026 and of January to October 2027 (December from the 2026 calendar, the others built with `forward_daybyday.build`; `--reuse-days` reuses the cached day data): every sky event as an event class backtested on 4 markets (next session, 5 sessions, big days; BH per week) with 4 automatic checks, plus each day's rules, labels, model, Solar return, Kartari, gold notes and new-source items → `deep_dive_*_ET.json`. November uses history to 31 Oct 2026 only, so no November event scores itself |
 | `tools/november_review.py` | November 2026 review: every call of every layer scored against what the markets did (pass / fail at 0.5%, against chance for the same up/down mix; recount checked against `forward_daybyday.score`), where it failed (rules behind each label, spans, wrong calls, big days, deep-dive leans), and the tuning tests on the long records (clean walk-forward labels and model, label strengths, each table rule as a day call, big-day flags, volatility factors, 24 Sep – 27 Nov) → `november_review_2026-11_ET.json` with the recommendations the two calendars apply |
 | `tools/bigday_clean_test.py` | Clean walk-forward test of the big-day volatility factors: the published choice (q < 0.10, lift > 1 in both halves, p < 0.01 without the 2008–09 crash) made on 20 Nov 2000 – 19 Nov 2013 only for each market, over every factor of `big_move_analysis.py`, then scored 20 Nov 2013 – 31 Oct 2026 (year-stratified expected big days, without Feb–May 2020, leave one year out, each factor). Also: the S&P's picks on the Sensex, looser choices, and a check that the same choice on 2000–2026 reproduces the published robust sets → `bigday_clean_test_ET.json` (read by `november_review.py` and both calendars) |
-| `tools/month_outlook.py [2027-MM ...]` | A coming month after the November review (default: every 2027 month whose day data is built; January to September so far). Lists every kind of call — labels and the rules behind them, combined model, Model v1.0, Solar return and its transit rules, Paap Kartari B116/B117, big-day factors — with its best out-of-sample evidence. A table rule that the 2000–2013 choice picks is judged by its span record after 2013, with BH over the 22 tests. For B116 it tests the case that applies (with or without a benefic aspect) on direction and big days. Writes `<month>_<year>_outlook_ET.json`, and freezes the month's calls into `<month>_<year>_calls_ET.json`: rewritten until the day before the month starts (ET), never after. Replaced `january_2027_outlook.py` |
+| `tools/month_outlook.py [2027-MM ...]` | A coming month after the November review (default: every 2027 month whose day data is built; January to October so far). Lists every kind of call — labels and the rules behind them, combined model, Model v1.0, Solar return and its transit rules, Paap Kartari B116/B117, big-day factors — with its best out-of-sample evidence. A table rule that the 2000–2013 choice picks is judged by its span record after 2013, with BH over the 22 tests. For B116 it tests the case that applies (with or without a benefic aspect) on direction and big days. A rule Solar return states whose S&P record since 1928 supports its claim (p < 0.05; episode 5-session move against the same years' rate, or big days for a volatility claim) is listed on its own with some support, with the BH q over its 6 stated rules. Writes `<month>_<year>_outlook_ET.json`, and freezes the month's calls into `<month>_<year>_calls_ET.json`: rewritten until the day before the month starts (ET), never after. Replaced `january_2027_outlook.py` |
 | `tools/deep_dive_render.py` | Renders every 2027 monthly deep dive into `calendar_2027_NY_master.html` with a month index (called by `build_pdf_calendar.py`; `--html-only` re-renders from the JSON). Applies the November review's changes (Low labels as leans, model percentages uncoloured, Volatile labels marked by the clean big-day test). Each month opens with its update (`month_outlook.py`); a month whose big-day results passed a week's correction also shows the further check (`deep_dive_bigday_check_ET.json`) |
-| `tools/deep_dive_bigday_check.py` | Follow-up for every big-day result in the weekly deep dives that passes its week's BH correction (q < 0.10): the correction over every distinct class-and-market big-day test the deep dives ran (1,896 with September), an independent recount from raw prices, both halves (2000–2013, 2013–2026), and for the S&P the same test on 1928–2000 prices that the deep dives never used (BH over those tests) → `deep_dive_bigday_check_ET.json` (shown in the 2027 calendar) |
+| `tools/deep_dive_bigday_check.py` | Follow-up for every big-day result in the weekly deep dives that passes its week's BH correction (q < 0.10): the correction over every distinct class-and-market big-day test the deep dives ran (1,956 with October), an independent recount from raw prices, both halves (2000–2013, 2013–2026), and for the S&P the same test on 1928–2000 prices that the deep dives never used (BH over those tests) → `deep_dive_bigday_check_ET.json` (shown in the 2027 calendar) |
 | `tools/gold_tracker.py [--metal silver]` | Trackers: findings, rule status, best-rule dates, analysis log |
 | `tools/build_year.py YEAR` | Astronomy layer for any year; 2000–2024 are git-ignored and rebuilt on demand |
 | `tools/fetch_prices.py` | Downloads GC=F and SI=F (Yahoo; the host must be allowed) |
@@ -915,6 +915,53 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**Deep dive and update, October 2027 (28 Nov 2026)** (`tools/week_deep_dive.py oct`, `deep_dive_2027-10-*_ET.json`; `tools/month_outlook.py`, `october_2027_outlook_ET.json`, `october_2027_calls_ET.json`; 2027 calendar → "Deep dive: October 2027")
+
+- **Holidays:** none, so every market has 21 sessions.
+  - Gandhi Jayanti (2 Oct; the BSE was shut on every weekday 2 Oct since 2000) falls on a Saturday.
+  - US Columbus Day (11 Oct) is not a market holiday: ^GSPC has a bar on every one since 2000; GC=F and SI=F miss only 2016.
+  - Dussehra and Diwali are lunar-calendar holidays and are still not assumed.
+- **Deep dive.** Every week passes its 4 checks (20/20) and the 8 independent recounts match. Nothing passes the Benjamini–Hochberg correction, and no class changes the chance of a big day.
+
+| Week | Classes | Tests | Nominal |
+|---|---|---|---|
+| 1–7 Oct | 54 | 432 | 7 |
+| 8–14 Oct | 55 | 440 | 12 |
+| 15–21 Oct | 59 | 466 | 7 |
+| 22–28 Oct | 66 | 528 | 7 |
+| 29–31 Oct | 26 | 208 | 3 |
+| Month | | 2,074 | 36 (about 104 by chance) |
+
+  - **The same nominal results come back every month.** Of October's 32 distinct nominal results, 30 were already nominal in an earlier 2027 month. They are monthly Moon, tithi and yoga classes, re-tested on the same history each time; for example, the Moon entering Anuradha on the S&P (42% up vs 54%, p 0.0014) appears in August, September and October. They are one result each, not fresh evidence each month.
+  - The two new ones: Venus entering Libra (S&P next session, 12 of 13 up, p 0.005) and the Mars–Pluto sextile (Sensex next session, 12 of 14 up, p 0.04). Both are small samples among about 2,000 tests.
+- **Big-day follow-up rerun:** 1,956 distinct tests with October. August's three results keep their verdicts (q 0.46, 0.70, 0.70).
+- **Grading change in `month_outlook.py`:** a rule Solar return states is now graded on its own S&P record since 1928, as B116's stated case already was.
+  - Before, the Solar return item was always graded "no edge", because its generated day calls are at chance.
+  - Only Jupiter sextile Venus (within 2°, bullish) qualifies: episodes up over 5 sessions 63.6% vs 55.8% (198 episodes, p 0.027).
+  - It does not survive the correction over Solar return's 6 stated rules (q 0.16). Shown as some support, not proven.
+  - Months affected: June (28–29 Jun, S&P) and October (21–22 Oct, S&P). June's other call with some support (Three Saturdays, Sensex) is unchanged, and no frozen call changed.
+- **Update after the November review:** one call with some support, Solar return's Jupiter sextile Venus on 21–22 Oct (S&P, bullish). Everything else is a leaning.
+  - S&P and Sensex labels:
+    - Bullish Moderate 20–26 Oct (Moon–Rahu 6/8; not significant after 2013).
+    - Bearish Low 27–29 Oct (Venus–Uranus opposition; not picked on 2000–2013).
+    - No labels 1–19 Oct.
+  - Gold: Volatile Low 18 Oct (Full Moon, Mercury with the Sun, Sun in Libra with malefics) and Bullish Low 19–20 Oct. Model v1.0 is mostly mild bullish.
+  - Silver: Bullish Moderate 7–15 Oct and Bullish High 18–28 Oct (Mercury retrograde, Venus with the Sun, Mercury in Virgo, Saturn aspecting the Sun); out of sample the silver labels are at chance.
+  - Jupiter Paap Kartari (B117) ends 17 Oct.
+  - Solar return: bearish 7 sessions, bullish 1, no call 13. The solar month from 20 Oct (Taurus rising) reads Pressure.
+  - No factor that passed the clean big-day test is active.
+- **Main sky events:**
+  - Venus into Libra 3 Oct; Venus opposite Saturn 4 Oct.
+  - Mercury retrograde and Mars into Scorpio 7 Oct; Mercury combust 9 Oct.
+  - Full Moon (Pisces) 15 Oct; Neptune–Pluto sextile 16 Oct.
+  - Sun into Libra, Sun opposite Saturn and Pluto direct 17 Oct; Saturn back into Pisces 19 Oct.
+  - Venus–Jupiter sextile 23 Oct; Mercury rises 24 Oct; Venus into Scorpio 27 Oct.
+  - Mercury direct and Mars opposite Uranus 28 Oct; New Moon (Libra) 29 Oct.
+- **Frozen calls and checks:**
+  - October's calls are frozen (`october_2027_calls_ET.json`). They are rewritten until 30 Sep 2027 ET and never after.
+  - Every month's outlook was regenerated. Only June's verdicts changed, and every frozen file is unchanged apart from its timestamp.
+  - The 2026 calendar passes 29 of 29 checks. The 2027 calendar's 2,211 rows are byte-identical.
 
 **Deep dive and update, September 2027 (28 Nov 2026)** (`tools/week_deep_dive.py sep`, `deep_dive_2027-09-*_ET.json`; `tools/month_outlook.py 2027-09`, `september_2027_outlook_ET.json`, `september_2027_calls_ET.json`; 2027 calendar → "Deep dive: September 2027")
 

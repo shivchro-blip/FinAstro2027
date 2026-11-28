@@ -1033,6 +1033,29 @@
     "reports/calendar_2027_NY_master.html",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "pr": "79",
+   "topic": "Deep dive October 2027 week by week, double-checked; October update after the November review; calls frozen; Solar return's stated rules graded on their own records",
+   "analysis": "tools/week_deep_dive.py oct (no holidays: Gandhi Jayanti 2 Oct is a Saturday, Columbus Day markets open, both checked against past price files); 8 independent recounts; repeat check of nominal results against Jan-Sep; deep_dive_bigday_check.py rerun; month_outlook.py now lists a rule Solar return states on its own with some support when its S&P record since 1928 supports its claim (episode 5-session move against the same years' rate, or big days for a volatility claim), with BH over its 6 stated rules; every 2027 outlook regenerated.",
+   "result": "2,074 tests: 0 pass BH, 36 nominal (about 104 by chance), no big-day class; checks 20/20, recounts 8/8; 30 of October's 32 distinct nominal results had already been nominal in an earlier 2027 month (recurring Moon/tithi/yoga classes). Big-day follow-up 1,956 tests, August's verdicts unchanged. Solar return's Jupiter sextile Venus (within 2 deg, bullish): 63.6% vs 55.8% of 198 episodes up over 5 sessions (p 0.027; q 0.16 over its 6 stated rules) - some support, not proven; active 21-22 Oct (and 28-29 Jun, which gains it). October update: that is the only call with some support; labels, model, Model v1.0, B117 (ends 17 Oct) at chance or in sample only; no clean big-day factor. Frozen calls unchanged except timestamps; 2026 calendar 29/29; 2027 rows byte-identical.",
+   "files": [
+    "tools/week_deep_dive.py",
+    "tools/forward_daybyday.py",
+    "tools/month_outlook.py",
+    "build/pdfref/deep_dive_2027-10-01_to_2027-10-07_ET.json",
+    "build/pdfref/deep_dive_2027-10-08_to_2027-10-14_ET.json",
+    "build/pdfref/deep_dive_2027-10-15_to_2027-10-21_ET.json",
+    "build/pdfref/deep_dive_2027-10-22_to_2027-10-28_ET.json",
+    "build/pdfref/deep_dive_2027-10-29_to_2027-10-31_ET.json",
+    "build/pdfref/deep_dive_bigday_check_ET.json",
+    "build/pdfref/october_2027_outlook_ET.json",
+    "build/pdfref/october_2027_calls_ET.json",
+    "build/pdfref/june_2027_outlook_ET.json",
+    "reports/calendar_2027_NY_master.html",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

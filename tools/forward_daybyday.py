@@ -61,7 +61,9 @@ CLOSED = {"spx": dict(_US),             # COMEX has no settlement on these days 
                      dt.date(2027, 1, 26): "Republic Day", dt.date(2027, 3, 26): "Good Friday",
                      dt.date(2027, 4, 14): "Dr. Ambedkar Jayanti"}}   # fixed date; no ^BSESN bar on any weekday 14 Apr since 2015
 # BSE's 2027 list is not out yet: only holidays with certain dates are assumed (Republic Day; Good Friday, no ^BSESN bar on any of
-# the last six); lunar-calendar holidays such as Holi are not (their BSE dates shift by a day between calendars)
+# the last six); lunar-calendar holidays such as Holi are not (their BSE dates shift by a day between calendars). Independence Day
+# (15 Aug) and Gandhi Jayanti (2 Oct; no ^BSESN bar on any weekday 2 Oct since 2000) fall on a Sunday and a Saturday in 2027.
+# US Columbus Day (11 Oct 2027) is not a market holiday: ^GSPC has a bar on every one since 2000.
 EARLY = {dt.date(2026, 11, 27): "US early close (13:00 ET)", dt.date(2026, 12, 24): "US early close (13:00 ET)"}
 GOOD = ("Strongest", "Supported", "Consistent")
 USE_DASHA = False            # dashas parked (user, 24 Nov 2026): tested in dasha_transits.py / dasha_combinations.py, no S&P edge

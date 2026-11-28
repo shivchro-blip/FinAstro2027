@@ -1,5 +1,5 @@
 {
- "made": "2026-11-28 09:36 ET",
+ "made": "2026-11-28 13:53 ET",
  "month": "2027-06",
  "name": "June 2027",
  "start": "2027-06-01",
@@ -1335,6 +1335,12 @@
    {
     "rule": "Mars square Uranus (within 3\u00b0) \u2013 Solar return: volatility",
     "sessions": 4,
+    "dates": [
+     "2027-06-01",
+     "2027-06-02",
+     "2027-06-03",
+     "2027-06-04"
+    ],
     "record": {
      "rev": 41,
      "exp_rev": 35.1,
@@ -1359,6 +1365,10 @@
    {
     "rule": "Jupiter sextile Venus (within 2\u00b0) \u2013 Solar return: bullish",
     "sessions": 2,
+    "dates": [
+     "2027-06-28",
+     "2027-06-29"
+    ],
     "record": {
      "rev": 30,
      "exp_rev": 26.9,
@@ -1380,7 +1390,45 @@
      "eps_p": 0.0272
     }
    }
-  ]
+  ],
+  "claims": {
+   "Sun square Mars (within 3\u00b0) \u2013 Solar return: bearish": {
+    "tone": "bearish",
+    "p": 0.5355,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Sun square Mars with Mars-Ketu within 8\u00b0 \u2013 Solar return: bearish": {
+    "tone": "bearish",
+    "p": 0.4192,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Mars conjunct Ketu (within 5\u00b0) \u2013 Solar return: disruption": {
+    "tone": "disruption",
+    "p": 0.4589,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Jupiter sextile Venus (within 2\u00b0) \u2013 Solar return: bullish": {
+    "tone": "bullish",
+    "p": 0.0272,
+    "ok": true,
+    "q": 0.1632
+   },
+   "Mars square Uranus (within 3\u00b0) \u2013 Solar return: volatility": {
+    "tone": "volatility",
+    "p": 0.5702,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Mercury in Pisces, tropical \u2013 Solar return: unfavourable": {
+    "tone": "unfavourable",
+    "p": 0.3147,
+    "ok": false,
+    "q": 0.5702
+   }
+  }
  },
  "deep_dive": {
   "weeks": 5,
@@ -1392,7 +1440,7 @@
  },
  "frozen": {
   "path": "june_2027_calls_ET.json",
-  "frozen_at": "2026-11-28 09:36 ET",
+  "frozen_at": "2026-11-28 13:53 ET",
   "rewritten": true,
   "sessions": {
    "spx": 21,
@@ -1443,6 +1491,13 @@
      "level": "none"
     },
     {
+     "topic": "\u2026 Solar return rule: Jupiter sextile Venus (within 2\u00b0)",
+     "call": "Bullish, 2 sessions: 28 Jun, 29 Jun",
+     "worth": "Solar return's stated rule on the S&P since 1928: up over 5 sessions 63.6% vs 55.8% of 198 episodes (p 0.0272); not significant once all 6 of its stated rules are counted (q 0.1632). A source rule's record, not a walk-forward test",
+     "level": "some",
+     "why": "Solar return's stated rule; since 1928 up over 5 sessions 63.6% vs 55.8% of 198 episodes (p 0.0272), but not once all 6 of its stated rules are counted (q 0.1632)"
+    },
+    {
      "topic": "Big days",
      "call": "no factor that passed the clean test is active",
      "worth": "the clean factors are Venus retrograde (S&P, Sensex) and Jupiter\u2013Pluto 5/9 (S&P); the model's big-day chance is untested",
@@ -1450,8 +1505,8 @@
     }
    ],
    "edge": false,
-   "some": false,
-   "summary": "No June call has a tested edge on the S&P: the labels, the model and Paap Kartari are leanings."
+   "some": true,
+   "summary": "June's best-supported call on the S&P. Solar return rule: Jupiter sextile Venus (within 2\u00b0): Solar return's stated rule; since 1928 up over 5 sessions 63.6% vs 55.8% of 198 episodes (p 0.0272), but not once all 6 of its stated rules are counted (q 0.1632). Everything else is a leaning."
   },
   "sensex": {
    "items": [
@@ -1562,5 +1617,5 @@
    "summary": "No June call has a tested edge on silver: the labels and the model are leanings."
   }
  },
- "headline": "June calls with some support: Three Saturday in Shukla Paksh (Sensex). When the table's rules are chosen on 2000\u20132013 only, 2 of 22 rule-and-index tests held after 2013 (Three Saturday in Shukla Paksh on both indices); about 1.1 would by chance, so that is the best-supported table rule, not a proven one. Out of sample the table labels as a whole and the combined model score what chance gives; treat the rest as leanings."
+ "headline": "June calls with some support: Solar return rule: Jupiter sextile Venus (within 2\u00b0) (S&P); Three Saturday in Shukla Paksh (Sensex). When the table's rules are chosen on 2000\u20132013 only, 2 of 22 rule-and-index tests held after 2013 (Three Saturday in Shukla Paksh on both indices); about 1.1 would by chance, so that is the best-supported table rule, not a proven one. The Solar return rule is one the method states; its S&P record since 1928 supports it, but not once all of its stated rules are counted. Out of sample the table labels as a whole and the combined model score what chance gives; treat the rest as leanings."
 }
