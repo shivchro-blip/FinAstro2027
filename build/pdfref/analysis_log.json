@@ -989,6 +989,29 @@
     "PROJECT_KNOWLEDGE.md",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "pr": "77",
+   "topic": "Deep dive August 2027 week by week, double-checked; big-day results that passed a week's correction checked further; August update after the November review; calls frozen",
+   "analysis": "tools/week_deep_dive.py aug (no holidays: 15 Aug is a Sunday); 8 independent recounts; new tools/deep_dive_bigday_check.py: every big-day class that passes its week's BH is re-tested with the correction over all 1,792 distinct deep-dive big-day tests, an independent recount from raw prices, both halves (2000-2013, 2013-2026), and for the S&P on 1928-2000 prices the deep dives never used; tools/month_outlook.py 2027-08; 2027 calendar phone-layout fix (column hiding scoped to the main table).",
+   "result": "2,240 tests: 0 pass BH for direction, 40 nominal (about 112 by chance); checks 20/20, recounts 8/8. Three big-day classes passed the 29-31 Aug week's BH: Sun-Jupiter conjunction S&P 9/24 and Sensex 8/24, Moon-Jupiter conjunction silver 52/345. None passes the correction over all 1,792 tests (q 0.42-0.65); the S&P one fails out of sample (1928-2000: 10/66, 15%, p 0.12); the Sensex one is carried by 2000-2013 only (2013-2026 2/12, p 0.34); silver is above chance in both halves but has no earlier data: a lead, not a finding. Nothing added to the rules. August update: no call with a tested edge on any market; no clean big-day factor active. 2026 calendar 27/27 checks; 2027 rows byte-identical.",
+   "files": [
+    "tools/deep_dive_bigday_check.py",
+    "tools/deep_dive_render.py",
+    "tools/build_pdf_calendar.py",
+    "tools/refresh_all.py",
+    "build/pdfref/deep_dive_2027-08-01_to_2027-08-07_ET.json",
+    "build/pdfref/deep_dive_2027-08-08_to_2027-08-14_ET.json",
+    "build/pdfref/deep_dive_2027-08-15_to_2027-08-21_ET.json",
+    "build/pdfref/deep_dive_2027-08-22_to_2027-08-28_ET.json",
+    "build/pdfref/deep_dive_2027-08-29_to_2027-08-31_ET.json",
+    "build/pdfref/deep_dive_bigday_check_ET.json",
+    "build/pdfref/august_2027_outlook_ET.json",
+    "build/pdfref/august_2027_calls_ET.json",
+    "reports/calendar_2027_NY_master.html",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

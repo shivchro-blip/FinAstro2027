@@ -1,6 +1,6 @@
 """Deep dive for one week: every sky event backtested, every active rule with its record.
 
-    python tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [--reuse-days]   # default: every week of Nov and Dec 2026, Jan to Jul 2027
+    python tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [aug] [--reuse-days]   # default: every week of Nov and Dec 2026, Jan to Aug 2027
                                                                               # (November uses history to 31 Oct 2026 only)
 
 For each day of the week (December 2026 from the 2026 calendar JSON; January 2027 built with forward_daybyday.build and
@@ -655,7 +655,7 @@ def main():
 MONTHS_2027 = {"jan": (dt.date(2027, 1, 1), dt.date(2027, 1, 31)), "feb": (dt.date(2027, 2, 1), dt.date(2027, 2, 28)),
                "mar": (dt.date(2027, 3, 1), dt.date(2027, 3, 31)), "apr": (dt.date(2027, 4, 1), dt.date(2027, 4, 30)),
                "may": (dt.date(2027, 5, 1), dt.date(2027, 5, 31)), "jun": (dt.date(2027, 6, 1), dt.date(2027, 6, 30)),
-               "jul": (dt.date(2027, 7, 1), dt.date(2027, 7, 31))}
+               "jul": (dt.date(2027, 7, 1), dt.date(2027, 7, 31)), "aug": (dt.date(2027, 8, 1), dt.date(2027, 8, 31))}
 
 if __name__ == "__main__":
     main()

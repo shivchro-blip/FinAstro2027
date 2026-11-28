@@ -24,6 +24,7 @@ CSS = """<style>
 
 
 TUNE = dict(on=False, note="", vol_ok=None)
+BIGCHECK = []
 SHORTN = {"spx": "S&P", "sensex": "Sensex"}
 
 
@@ -148,9 +149,25 @@ def section(dds, title=None, anchor="dd2027", css=True, extra=""):
     mons = "".join(f"<li>{E(m['start'])}: navamsha 2nd-house rule {E(m['t8a'][0] or 'no call')}, 11th-house rule {E(m['t8b'][0] or 'no call')}; sahams "
                    + E(", ".join(f"{k} {v[0] or 'no call'}" for k, v in m["sahams"].items() if k != "Fortune")) + f"; Sun in house {m['sun_house']}</li>" for m in ctx.get("months", []))
     nav = "".join(f"<a href='#{anchor}-{d['start'][5:7]}{d['start'][8:]}'>{d['start'][8:]}–{d['end'][8:]} {mon:%b}</a>" for d in dds)
+    bc = pathlib.Path(BIGCHECK[0]) if BIGCHECK else None
+    bcj = json.load(open(bc)) if big and bc and bc.exists() else None   # big-day classes that passed a week's correction, checked further (tools/deep_dive_bigday_check.py)
+    weeks = {f"{d['start']}..{d['end']}" for d in dds}
+    rows = [r for r in bcj["results"] if weeks & set(r["weeks"]) and r.get("verdict")] if bcj else []
+    if not sig and not big:
+        summary = "The sky events of " + month + " carry no measurable direction or big-day signal."
+    elif rows and not sig:
+        gq = sum(r["global_q"] < 0.10 for r in rows)
+        oo = [r for r in rows if r.get("out_of_sample_1928_2000")]
+        fails = sum(not r["verdict"].startswith("Holds") for r in oo)
+        summary = ("Checked further below: "
+                   + (f"none passes the correction over all {bcj['distinct_tests']} deep-dive big-day tests" if not gq else f"{gq} pass(es) the correction over all {bcj['distinct_tests']} deep-dive big-day tests")
+                   + ("" if not oo else (", and the S&amp;P one " + ("fails" if fails else "holds") + " on S&amp;P prices from 1928–2000") if len(oo) == 1
+                      else f", and {fails} of the {len(oo)} S&amp;P ones fail on S&amp;P prices from 1928–2000") + ".")
+    else:
+        summary = f"{sig + big} result(s) pass: see the week tables."
     o = [CSS if css else "", f"<section class='dd27' id='{anchor}'><h2>{E(title)}: every sky event backtested</h2><p class='nav s'>Weeks: {nav}</p>",
          f"<div class='call'><b>{n} tests over {len(dds)} weeks: {sig} pass the Benjamini–Hochberg correction</b> (within each week), and {nom} have a nominal p &lt; 0.05, "
-         f"against about {round(n * 0.05)} expected by chance. Big days: {big} event classes pass. <b>" + ("The sky events of " + month + " carry no measurable direction or big-day signal." if not sig and not big else f"{sig + big} result(s) pass: see the week tables.") + "</b> "
+         f"against about {round(n * 0.05)} expected by chance. Big days: {big} event classes pass. <b>" + summary + "</b> "
          "Method: every event of each day (exact aspects, sign and nakshatra entries, stations, combustion and rising, eclipses, speed overtakes, the Sun's and Moon's apsides, tithi, yoga, Bhadra, lunations) is "
          "turned into its event class and scored on every occurrence from 20 Nov 2000 to 20 Nov 2026 on the S&amp;P 500, Sensex, gold and silver: next session and 5 sessions, "
          "two-sided, plus big days. The labels, the model and the rules with a supported record are built the same way as the December days of the 2026 calendar.<br>"
@@ -160,6 +177,16 @@ def section(dds, title=None, anchor="dd2027", css=True, extra=""):
          + (f"<b>How far to trust the labels and the model:</b> {E(TUNE['note'])}<br>" if TUNE["on"] else "") +
          f"<b>The year:</b> lord of the year 2026–27 {E(y.get('lord_of_year_us', '?'))} (US time) or {E(y.get('lord_of_year_india', '?'))} (Indian time), watch list only. "
          f"NYSE ruler of the year {E(y.get('ruler', '?'))}, strength {y.get('ruler_strength', '?')}, house {y.get('ruler_house', '?')}. Both test at chance.</div>"]
+    if rows:
+        MK = {"spx": "S&amp;P", "sensex": "Sensex", "gold": "gold", "silver": "silver"}
+        o.append("<div class='call'><b>Big-day results checked further</b> (tools/deep_dive_bigday_check.py):<ul class='s'>" + "".join(
+            f"<li><b>{E(r['label'])} ({MK[r['market']]})</b>: big day after {r['deep_dive']['big']} of {r['deep_dive']['n']} since 2000 "
+            f"({r['deep_dive']['pct']}% vs 10% normal); 2000–2013 {r['first_half']['pct']}%, 2013–2026 {r['second_half']['pct']}%"
+            + (f"; S&amp;P 1928–2000, data the deep dive never used: {r['out_of_sample_1928_2000']['big']} of {r['out_of_sample_1928_2000']['n']} "
+               f"({r['out_of_sample_1928_2000']['pct']}%, p {r['out_of_sample_1928_2000']['p']})" if r.get("out_of_sample_1928_2000") else "")
+            + f". <b>{E(r['verdict'])}.</b></li>" for r in rows)
+            + "</ul>Big day = a move in the session after the event larger than 90% of that year's sessions. Recounted from raw prices with separate code: "
+            + ("all match" if all(r.get("recount_matches") for r in rows) else "MISMATCH") + ".</div>")
     if extra:
         o.append(extra)
     if mons:
@@ -179,8 +206,10 @@ def section(dds, title=None, anchor="dd2027", css=True, extra=""):
                      + (f"<p class='s'>{E(d['sr_month'])}</p>" if d.get("sr_month") else "")
                      + (f"<p class='s'>Solar return forecasts: {E('; '.join(d['solar_return']['forecasts']))}</p>" if d["solar_return"].get("forecasts") else "")
                      + "</details>")
-    o.append("<p class='s'>⚑ = next-session p &lt; 0.05; coloured 5-session figure = p &lt; 0.05 (up or down). Nothing in this section passes the multiple-testing correction. "
-             "The model column is the combined model of the 2026 calendar (fitted to 23 Nov 2026); the labels are the published signal tables to the end of 2027."
+    o.append("<p class='s'>⚑ = next-session p &lt; 0.05; coloured 5-session figure = p &lt; 0.05 (up or down). "
+             + ("No direction result in this section passes the multiple-testing correction; the big-day results that pass a week's correction are checked further at the top of the section. "
+                if rows else "Nothing in this section passes the multiple-testing correction. ")
+             + "The model column is the combined model of the 2026 calendar (fitted to 23 Nov 2026); the labels are the published signal tables to the end of 2027."
              + (" Grey “(lean)” = a Low label." if TUNE["on"] else "") + "</p></section>")
     return "".join(o)
 
@@ -189,6 +218,7 @@ def all_months(pattern_dir):
     """Every 2027 month with deep dives, one section each (January keeps the anchor dd2027 that the 2026 calendar links to)."""
     import collections
     set_tuning(pattern_dir)
+    BIGCHECK[:] = [str(pathlib.Path(pattern_dir) / "deep_dive_bigday_check_ET.json")]
     by = collections.OrderedDict()
     for d in load(pathlib.Path(pattern_dir) / "deep_dive_2027-*_ET.json"):
         by.setdefault(d["start"][:7], []).append(d)
