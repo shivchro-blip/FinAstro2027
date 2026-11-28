@@ -1080,6 +1080,29 @@
     "reports/calendar_2027_NY_master.html",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "pr": "81",
+   "topic": "Deep dive December 2027 week by week, double-checked; December update after the November review; calls frozen; three-market direction follow-up; the year 2027 at a glance",
+   "analysis": "tools/week_deep_dive.py dec27 (Christmas observed Fri 24 Dec closed for S&P/gold/silver, checked on 2004/2010/2021; 31 Dec trades); 8 independent recounts plus the 9 new nominal classes; deep_dive_bigday_check.py extended: a class nominal on 3+ markets in the same direction in one week is re-tested on the S&P 1928-2000 with the deep dive's own scoring (dir_score, which reproduces the 2000-2026 count; score_class limits itself to 2000-2026); month_outlook.py 2027-12; year-at-a-glance table in the 2027 calendar.",
+   "result": "2,076 tests: 0 pass BH, 54 nominal (about 104 by chance), no big-day class; checks 20/20, recounts 8/8 and 9/9. Mars-Saturn square (22 Dec), up over 5 sessions on S&P 20/23, Sensex 21/26, silver 22/29 (week q 1.0): S&P 1928-2000 30 up / 33 down (48% vs 56%, p 0.20), does not hold. December update, some support: Three Saturdays Bearish High 3-9 Dec (S&P), clean big-day factor Jupiter-Pluto 5/9 all month (S&P), Mercury Paap Kartari B116 11 Dec - 7 Jan without benefic aspect (Sensex, p 0.03); rest at chance. Year 2027: 24,260 tests, 0 pass a week's correction for direction; 3 big-day classes (Aug) and 1 three-market class (Dec) fail the further checks; calls with some support come only from Three Saturdays, B116 (Sensex), Solar return Jupiter sextile Venus and Jupiter-Pluto 5/9, none proven. 2026 calendar 31/31; 2027 rows byte-identical.",
+   "files": [
+    "tools/week_deep_dive.py",
+    "tools/forward_daybyday.py",
+    "tools/deep_dive_bigday_check.py",
+    "tools/deep_dive_render.py",
+    "build/pdfref/deep_dive_2027-12-01_to_2027-12-07_ET.json",
+    "build/pdfref/deep_dive_2027-12-08_to_2027-12-14_ET.json",
+    "build/pdfref/deep_dive_2027-12-15_to_2027-12-21_ET.json",
+    "build/pdfref/deep_dive_2027-12-22_to_2027-12-28_ET.json",
+    "build/pdfref/deep_dive_2027-12-29_to_2027-12-31_ET.json",
+    "build/pdfref/deep_dive_bigday_check_ET.json",
+    "build/pdfref/december_2027_outlook_ET.json",
+    "build/pdfref/december_2027_calls_ET.json",
+    "reports/calendar_2027_NY_master.html",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

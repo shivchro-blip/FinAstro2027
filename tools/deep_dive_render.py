@@ -18,7 +18,7 @@ CSS = """<style>
 .dd27 .call{border-left:4px solid var(--mix);padding:6px 10px;margin:8px 0;background:var(--bg)}
 .dd27 table{border-collapse:collapse;width:100%;margin:6px 0}.dd27 th,.dd27 td{border:1px solid var(--line);padding:4px 6px;vertical-align:top;font-size:13px}
 .dd27 th{background:var(--bg);text-align:left}.dd27 .s{font-size:12px;color:var(--mut)}.dd27 .wrap{overflow-x:auto}
-.dd27 .up{color:var(--bull);font-weight:600}.dd27 .dn{color:var(--bear);font-weight:600}.dd27 .nav a{margin-right:10px}
+.dd27 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.dd27 .up{color:var(--bull);font-weight:600}.dd27 .dn{color:var(--bear);font-weight:600}.dd27 .nav a{margin-right:10px}
 .dd27 details{margin:4px 0}.dd27 summary{cursor:pointer}
 </style>"""
 
@@ -150,11 +150,15 @@ def section(dds, title=None, anchor="dd2027", css=True, extra=""):
                    + E(", ".join(f"{k} {v[0] or 'no call'}" for k, v in m["sahams"].items() if k != "Fortune")) + f"; Sun in house {m['sun_house']}</li>" for m in ctx.get("months", []))
     nav = "".join(f"<a href='#{anchor}-{d['start'][5:7]}{d['start'][8:]}'>{d['start'][8:]}–{d['end'][8:]} {mon:%b}</a>" for d in dds)
     bc = pathlib.Path(BIGCHECK[0]) if BIGCHECK else None
-    bcj = json.load(open(bc)) if big and bc and bc.exists() else None   # big-day classes that passed a week's correction, checked further (tools/deep_dive_bigday_check.py)
+    bcj = json.load(open(bc)) if bc and bc.exists() else None   # results checked further (tools/deep_dive_bigday_check.py)
     weeks = {f"{d['start']}..{d['end']}" for d in dds}
-    rows = [r for r in bcj["results"] if weeks & set(r["weeks"]) and r.get("verdict")] if bcj else []
+    rows = [r for r in bcj["results"] if weeks & set(r["weeks"]) and r.get("verdict")] if bcj and big else []
+    drows = [r for r in bcj.get("direction", []) if weeks & set(r["weeks"]) and r.get("verdict")] if bcj else []
     if not sig and not big:
-        summary = "The sky events of " + month + " carry no measurable direction or big-day signal."
+        summary = "The sky events of " + month + " carry no measurable direction or big-day signal." + (
+            f" {len(drows)} class{'es' if len(drows) > 1 else ''} nominal on three markets {'were' if len(drows) > 1 else 'was'} checked on older data below: "
+            + ("all hold" if all(r['verdict'].startswith('Holds') for r in drows) else "none holds" if not any(r['verdict'].startswith('Holds') for r in drows)
+               else "some hold") + "." if drows else "")
     elif rows and not sig:
         gq = sum(r["global_q"] < 0.10 for r in rows)
         oo = [r for r in rows if r.get("out_of_sample_1928_2000")]
@@ -190,6 +194,16 @@ def section(dds, title=None, anchor="dd2027", css=True, extra=""):
             + f". <b>{E(r['verdict'])}.</b></li>" for r in rows)
             + "</ul>Big day = a move in the session after the event larger than 90% of that year's sessions. Recounted from raw prices with separate code: "
             + ("all match" if all(r.get("recount_matches") for r in rows) else "MISMATCH") + ".</div>")
+    if drows:
+        MKN = {"spx": "S&amp;P", "sensex": "Sensex", "gold": "gold", "silver": "silver"}
+        o.append("<div class='call'><b>Direction results checked further</b> (tools/deep_dive_bigday_check.py; a class nominal on three or more markets "
+                 "in the same direction in one week):<ul class='s'>" + "".join(
+                     f"<li><b>{E(r['label'])}</b>, {'up' if r['direction'] == 'up' else 'down'} over {'the next session' if r['horizon'] == 'h1' else '5 sessions'}: "
+                     + "; ".join(f"{MKN[k]} {v['up']} up, {v['down']} down ({v['up_pct']}% vs {v['base']}%, p {v['p']})" for k, v in r["markets"].items())
+                     + f". None passes the week's correction (q {max((v.get('q') or 1) for v in r['markets'].values())}), and the markets move together, so these are not "
+                     f"independent results. <b>{E(r['verdict'])}.</b></li>" for r in drows)
+                 + "</ul>The 1928–2000 test uses the deep dive's own scoring" + (" and reproduces its 2000–2026 S&amp;P count" if all(r.get("reproduces_deep_dive") for r in drows) else "")
+                 + ".</div>")
     if extra:
         o.append(extra)
     if mons:
@@ -217,6 +231,51 @@ def section(dds, title=None, anchor="dd2027", css=True, extra=""):
     return "".join(o)
 
 
+def year_table(pattern_dir, by, anchors):
+    """The year at a glance: each month's deep dive and the calls its update gives some support (month_outlook.py)."""
+    SH = {"spx": "S&P", "sensex": "Sensex", "gold": "gold", "silver": "silver"}
+    rows, tot = [], [0, 0, 0, 0]
+    for k, dds in by.items():
+        n, nom = sum(d["n_cells"] for d in dds), sum(len(d["nominal"]) for d in dds)
+        sig, big = sum(len(d["significant"]) for d in dds), sum(len(d["big_significant"]) for d in dds)
+        tot = [tot[0] + n, tot[1] + nom, tot[2] + sig, tot[3] + big]
+        a = dt.date.fromisoformat(k + "-01")
+        f = pathlib.Path(pattern_dir) / f"{a:%B}".lower().__add__(f"_{a.year}_outlook_ET.json")
+        sup = {}
+        if f.exists():
+            oj = json.load(open(f))
+            for mk, v in oj["verdicts"].items():
+                for i in v["items"]:
+                    if i["level"] in ("edge", "some"):
+                        tp = i["topic"].lstrip("… ").replace(", 2026 document", "")
+                        if tp == "Big days":
+                            tp = "big-day factor " + ", ".join(oj["markets"][mk]["big"]["clean_active"])
+                        sup.setdefault(tp, []).append(SH[mk])
+        rows.append(f"<tr><td><a href='#{anchors[k]}'>{a:%b}</a></td><td class='n'>{n:,}</td><td class='n'>{nom} ({round(n * 0.05)})</td><td class='n'>{sig} / {big}</td>"
+                    f"<td class='s' style='min-width:16em'>{E('; '.join(t + ' (' + ' and '.join(m) + ')' for t, m in sup.items()) or 'none')}</td></tr>")
+    bc = pathlib.Path(BIGCHECK[0]) if BIGCHECK else None
+    note = ""
+    if bc and bc.exists():
+        bj = json.load(open(bc))
+        res = [r for r in bj["results"] if r.get("global_q") is not None]
+        if res:
+            ok = sum(r["global_q"] < 0.10 for r in res)
+            note = (f"{len(res)} big-day class{'es' if len(res) > 1 else ''} passed a week's correction; "
+                    + (f"none survives the correction over all {bj['distinct_tests']:,} deep-dive big-day tests" if not ok else
+                       f"{ok} survive{'s' if ok == 1 else ''} the correction over all {bj['distinct_tests']:,} deep-dive big-day tests") + ".")
+        dr = bj.get("direction", [])
+        if dr:
+            note += (f" {len(dr)} class{'es' if len(dr) > 1 else ''} nominal on three markets: "
+                     + ("none holds" if not any(r["verdict"].startswith("Holds") for r in dr) else "some hold") + " on S&amp;P prices from 1928–2000.")
+    return ("<div class='dd27'><h2>The year at a glance</h2><p class='s'>Each month's deep dive (every sky event since 2000 on four markets; nominal = p &lt; 0.05, "
+            "with the number 5% of the tests would give; the tests are two-sided on small samples, so fewer reach p &lt; 0.05 than that) and the calls its update "
+            "gives some support. Some support is not proof: none passes every correction.</p>"
+            "<div class='wrap'><table><thead><tr><th>Month</th><th>Tests</th><th>Nominal (chance)</th><th>Pass the week's correction: direction / big days</th>"
+            "<th>Calls with some support</th></tr></thead><tbody>" + "".join(rows)
+            + f"<tr><td><b>Year</b></td><td class='n'><b>{tot[0]:,}</b></td><td class='n'><b>{tot[1]} ({round(tot[0] * 0.05)})</b></td><td class='n'><b>{tot[2]} / {tot[3]}</b></td>"
+              f"<td class='s' style='min-width:16em'>{note}</td></tr></tbody></table></div></div>")
+
+
 def all_months(pattern_dir):
     """Every 2027 month with deep dives, one section each (January keeps the anchor dd2027 that the 2026 calendar links to)."""
     import collections
@@ -229,7 +288,7 @@ def all_months(pattern_dir):
         return ""
     anchors = {k: ("dd2027" if k == "2027-01" else f"dd{k.replace('-', '')}") for k in by}
     index = " · ".join(f"<a href='#{anchors[k]}'>{dt.date.fromisoformat(k + '-01'):%B %Y}</a>" for k in by)
-    out = [CSS, f"<p class='m'><b>Deep dives (every sky event backtested, week by week):</b> {index}</p>"]
+    out = [CSS, f"<p class='m'><b>Deep dives (every sky event backtested, week by week):</b> {index}</p>", year_table(pattern_dir, by, anchors)]
     for k, dds in by.items():
         out.append(section(dds, anchor=anchors[k], css=False, extra=month_update_html(pattern_dir, k)))
     return "".join(out)
