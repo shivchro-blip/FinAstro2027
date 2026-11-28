@@ -1056,6 +1056,30 @@
     "reports/calendar_2027_NY_master.html",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "pr": "80",
+   "topic": "Deep dive November 2027 week by week, double-checked; November update after the November review; calls frozen; year context per month fixed",
+   "analysis": "new_sources_leftover.calendar_layer now takes the year in force at the period start (lord of the year from the Chaitra new moon, NYSE ruler of the year from the annual return) and lists any change inside the period; week_deep_dive.py --context-only rewrote January-October; tools/week_deep_dive.py nov27 (Thanksgiving 25 Nov closed and 26 Nov early close for S&P/gold/silver, checked against past price files); 8 independent recounts plus the 3 new nominal classes; deep_dive_bigday_check.py rerun; month_outlook.py 2027-11 (big-day item now names the clean factor, its dates and its after-2013 record).",
+   "result": "Year context: lord of the year 2027-28 Mars (US and Indian time) from 6 Apr 2027; NYSE ruler of the year Mercury (9.21, house 9) from 21 May 2027; the months had shown the 2026-27 values. Deep dive: 1,985 tests, 0 pass BH, 36 nominal (about 99 by chance), no big-day class; checks 20/20, recounts 8/8 and 3/3; 31 of 34 distinct nominal results recurring. November update, some support: Three Saturdays in Shukla Paksha Bearish High 1-12 Nov (S&P p 0.014 q 0.30, Sensex p 0.049 q 0.54 after 2013); clean big-day factor Jupiter-Pluto 5/9 from 26 Nov (S&P; 33 vs 18.7 big days after 2013, x1.77, p 0.002; volatility, not direction). Everything else at chance or in sample only; Solar return bearish all month (at chance). 2026 calendar 30/30; 2027 rows byte-identical.",
+   "files": [
+    "tools/new_sources_leftover.py",
+    "tools/week_deep_dive.py",
+    "tools/forward_daybyday.py",
+    "tools/deep_dive_render.py",
+    "tools/month_outlook.py",
+    "build/pdfref/deep_dive_2027-11-01_to_2027-11-07_ET.json",
+    "build/pdfref/deep_dive_2027-11-08_to_2027-11-14_ET.json",
+    "build/pdfref/deep_dive_2027-11-15_to_2027-11-21_ET.json",
+    "build/pdfref/deep_dive_2027-11-22_to_2027-11-28_ET.json",
+    "build/pdfref/deep_dive_2027-11-29_to_2027-11-30_ET.json",
+    "build/pdfref/deep_dive_bigday_check_ET.json",
+    "build/pdfref/november_2027_outlook_ET.json",
+    "build/pdfref/november_2027_calls_ET.json",
+    "reports/calendar_2027_NY_master.html",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

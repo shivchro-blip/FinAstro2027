@@ -1,6 +1,6 @@
 """Deep dive for one week: every sky event backtested, every active rule with its record.
 
-    python tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [aug] [sep] [oct] [--reuse-days]   # default: every week of Nov and Dec 2026, Jan to Oct 2027
+    python tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [aug] [sep] [oct] [nov27] [--reuse-days | --context-only]   # default: every week of Nov and Dec 2026, Jan to Nov 2027
                                                                               # (November uses history to 31 Oct 2026 only)
 
 For each day of the week (December 2026 from the 2026 calendar JSON; January 2027 built with forward_daybyday.build and
@@ -593,6 +593,29 @@ def krec(k):
     return "; ".join(parts)
 
 
+def refresh_context(a, b, nsl):
+    """Recompute the year context (lord of the year, NYSE ruler of the year, and any change inside the month) of a built
+    2027 month and write it into its day cache and its deep-dive files."""
+    import gzip
+    cachef = OUT / "backtest" / f"days_{a}_to_{b}.json.gz"
+    if not cachef.exists():
+        print("no day data for", a, "– run the month first")
+        return
+    L = load_tool("new_sources_leftover")
+    lay = L.calendar_layer(dict(L.VERDICTS), dt.datetime.combine(a, dt.time(5), UTC), dt.datetime.combine(b + dt.timedelta(days=1), dt.time(5), UTC))
+    c = json.load(gzip.open(cachef, "rt", encoding="utf-8"))
+    c["context"]["year"] = lay["year"]
+    with gzip.open(cachef, "wt", encoding="utf-8") as fh:
+        json.dump(c, fh, default=str)
+    for f in sorted(OUT.glob(f"deep_dive_{a:%Y-%m}-*_ET.json")):
+        dd = json.load(open(f))
+        dd.setdefault("context", {})["year"] = lay["year"]
+        f.write_text(json.dumps(dd, indent=1, default=str))
+    y = lay["year"]
+    print(f"{a:%b %Y}: lord of the year {y['label']} {y['lord_of_year_us']} / {y['lord_of_year_india']}; ruler {y['ruler']} ({y['nyse_return'][:10]}); "
+          f"changes: {[(x['what'], x['frm'][:10]) for x in y['changes']]}")
+
+
 def add_notes(days):
     """Paap Kartari spans, the gold-Jupiter note and the gold turn-watch markers for each day."""
     kart = json.load(open(OUT / "kartari_test_ET.json"))
@@ -632,6 +655,11 @@ def main():
         return out
     cache = {}
     want = [w for w in sys.argv[1:] if not w.startswith("--")]
+    if "--context-only" in sys.argv:                         # refresh the year context of built 2027 months, without rerunning the tests
+        for tok, (a, b) in MONTHS_2027.items():
+            if not want or tok in want:
+                refresh_context(a, b, nsl)
+        return
     if not want or "dec" in want:                            # every week from 1 Dec to 31 Dec 2026, from the 2026 calendar
         for a, b in chunks(dt.date(2026, 12, 1), dt.date(2026, 12, 31)):
             week(a, b, cal["days"], nsl["calendar"]["items"], MK, cache)
@@ -656,7 +684,8 @@ MONTHS_2027 = {"jan": (dt.date(2027, 1, 1), dt.date(2027, 1, 31)), "feb": (dt.da
                "mar": (dt.date(2027, 3, 1), dt.date(2027, 3, 31)), "apr": (dt.date(2027, 4, 1), dt.date(2027, 4, 30)),
                "may": (dt.date(2027, 5, 1), dt.date(2027, 5, 31)), "jun": (dt.date(2027, 6, 1), dt.date(2027, 6, 30)),
                "jul": (dt.date(2027, 7, 1), dt.date(2027, 7, 31)), "aug": (dt.date(2027, 8, 1), dt.date(2027, 8, 31)),
-               "sep": (dt.date(2027, 9, 1), dt.date(2027, 9, 30)), "oct": (dt.date(2027, 10, 1), dt.date(2027, 10, 31))}
+               "sep": (dt.date(2027, 9, 1), dt.date(2027, 9, 30)), "oct": (dt.date(2027, 10, 1), dt.date(2027, 10, 31)),
+               "nov27": (dt.date(2027, 11, 1), dt.date(2027, 11, 30))}   # "nov" and "dec" are November and December 2026
 
 if __name__ == "__main__":
     main()
