@@ -1,6 +1,6 @@
 # Gold findings tracker
 
-Generated 28 Nov 2026 11:34 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
+Generated 28 Nov 2026 13:37 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
 
 ## Recent findings
 
@@ -104,6 +104,7 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, U2
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
+| 2026-11-28 | #78 | Deep dive September 2027 week by week, double-checked; September update after the November review; calls frozen | 1,982 tests: 0 pass BH, 34 nominal (about 99 by chance), no big-day class; checks 20/20, recounts 8/8. Big-day follow-up now 1,896 distinct tests; August's three results unchanged (q 0.44, 0.68, 0.68). September update: no call with a tested edge on any market; labels Bullish (Venus-Rahu, Moon-Rahu 6/8) on S&P/Sensex, gold bullish, silver Volatile Low 8-21 Sep (Mercury in Virgo, in sample only); Jupiter Paap Kartari all month (faded after 2013); Solar return bearish 12 sessions (at chance); no clean big-day factor active. 2026 calendar 28/28 checks; 2027 rows byte-identical. |
 | 2026-11-28 | #77 | Deep dive August 2027 week by week, double-checked; big-day results that passed a week's correction checked further; August update after the November review; calls frozen | 2,240 tests: 0 pass BH for direction, 40 nominal (about 112 by chance); checks 20/20, recounts 8/8. Three big-day classes passed the 29-31 Aug week's BH: Sun-Jupiter conjunction S&P 9/24 and Sensex 8/24, Moon-Jupiter conjunction silver 52/345. None passes the correction over all 1,792 tests (q 0.42-0.65); the S&P one fails out of sample (1928-2000: 10/66, 15%, p 0.12); the Sensex one is carried by 2000-2013 only (2013-2026 2/12, p 0.34); silver is above chance in both halves but has no earlier data: a lead, not a finding. Nothing added to the rules. August update: no call with a tested edge on any market; no clean big-day factor active. 2026 calendar 27/27 checks; 2027 rows byte-identical. |
 | 2026-11-28 | #76 | Global Predictions' 24-27 Nov volatility call scored (scheduled check) | Wrong: Tue -0.50%, Wed -0.25%, Fri +1.60%; no big day, no 1%+ reversal. A volatility call of this length is right by default about 15% of the time. The big move came the session before (Mon 23 Nov +4.73%). 30 Nov - 5 Dec and the overall scenario are scored on 5 Dec; 18% of the 23 Nov rally given back so far. |
 | 2026-11-28 | #75 | Solar return's forecast for the week of 23-27 Nov 2026 scored (scheduled check) | Pressure Mon-Wed, Friday recovery: by sign 3 of 4 days; by the 0.5% rule 1 right (Fri +1.60%, the Jupiter-Venus sextile day), 1 wrong (Mon +4.73%), Tue -0.499% and Wed -0.25% too small to count; Mon-Wed together +3.9%, so the pressure did not come. Solar month 19 Nov - 18 Dec still open (-0.4% to 27 Nov). |
