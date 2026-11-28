@@ -402,14 +402,28 @@ def calendar_layer(verdicts, a=None, b=None):
         if e > a and s < b:
             for tz, mk in ((ET, "US"), (IST, "India")):
                 add("span", max(s, a), min(e, b), f"Lord of the lunar month ({mk} time): {T.hindu_weekday(s, tz)}", "B8m")
-    ch = T.chaitra_starts(dt.datetime(2026, 2, 15, tzinfo=UTC), dt.datetime(2026, 4, 30, tzinfo=UTC))[0]
     nat = T.nyse_natal()
-    yr = T.annual_returns(nat, dt.datetime(2026, 1, 1, tzinfo=UTC), dt.datetime(2026, 12, 31, tzinfo=UTC))[0]
-    c = T.chart(yr, T.NYC)
-    r, role, stg, _ = ruler_of_year(c, nat, (nat["a"] + yr.year - 1792) % 12)
-    year = dict(lord_of_year_us=T.hindu_weekday(ch, ET), lord_of_year_india=T.hindu_weekday(ch, IST), chaitra=ch.date().isoformat(),
-                nyse_return=yr.astimezone(ET).strftime("%Y-%m-%d %H:%M ET"), ruler=r, ruler_role=role, ruler_strength=stg, ruler_house=T.house(c, r),
-                muntha_house=((nat["a"] + yr.year - 1792) % 12 - c["a"]) % 12 + 1)
+
+    def year_at(ch, yr):
+        c = T.chart(yr, T.NYC)
+        r, role, stg, _ = ruler_of_year(c, nat, (nat["a"] + yr.year - 1792) % 12)
+        return dict(label=f"{ch.year}–{(ch.year + 1) % 100:02d}", lord_of_year_us=T.hindu_weekday(ch, ET), lord_of_year_india=T.hindu_weekday(ch, IST),
+                    chaitra=ch.date().isoformat(), nyse_return=yr.astimezone(ET).strftime("%Y-%m-%d %H:%M ET"), ruler=r, ruler_role=role,
+                    ruler_strength=stg, ruler_house=T.house(c, r), muntha_house=((nat["a"] + yr.year - 1792) % 12 - c["a"]) % 12 + 1)
+    # the year in force at the start of the period: the lord of the year from the Chaitra new moon (the first new moon with the
+    # Sun in sidereal Pisces each year), the ruler of the year from the NYSE annual return; plus any new year starting inside it
+    chs = {}
+    for t in T.chaitra_starts(a - dt.timedelta(days=420), b):
+        chs.setdefault(t.year, t)
+    chs = sorted(chs.values())
+    yrs = T.annual_returns(nat, a - dt.timedelta(days=420), b)
+    ch0, yr0 = max(t for t in chs if t <= a), max(t for t in yrs if t <= a)
+    year = year_at(ch0, yr0)
+    year["changes"] = []
+    for kind, t in sorted([("lord of the year", t) for t in chs if a < t < b] + [("NYSE ruler of the year", t) for t in yrs if a < t < b], key=lambda z: z[1]):
+        ch_t = max(x for x in chs if x <= t)
+        yr_t = max(x for x in yrs if x <= t)
+        year["changes"].append(dict(year_at(ch_t, yr_t), what=kind, frm=t.astimezone(ET).strftime("%Y-%m-%d %H:%M ET")))
     mr = [t for t in T.monthly_returns(nat, a - dt.timedelta(days=31), b)]
     months = []
     for s in mr:

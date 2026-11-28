@@ -175,8 +175,11 @@ def section(dds, title=None, anchor="dd2027", css=True, extra=""):
          "frequencies, one result per week recounted from raw prices with separate code, every sky event classified).<br>"
          f"<b>Holidays:</b> {E(hol)}. The BSE has not yet published its 2027 holiday list; only holidays with certain dates are assumed (lunar-calendar ones such as Holi are not).<br>"
          + (f"<b>How far to trust the labels and the model:</b> {E(TUNE['note'])}<br>" if TUNE["on"] else "") +
-         f"<b>The year:</b> lord of the year 2026–27 {E(y.get('lord_of_year_us', '?'))} (US time) or {E(y.get('lord_of_year_india', '?'))} (Indian time), watch list only. "
-         f"NYSE ruler of the year {E(y.get('ruler', '?'))}, strength {y.get('ruler_strength', '?')}, house {y.get('ruler_house', '?')}. Both test at chance.</div>"]
+         f"<b>The year:</b> lord of the year {E(y.get('label', '2026–27'))} {E(y.get('lord_of_year_us', '?'))} (US time) or {E(y.get('lord_of_year_india', '?'))} (Indian time; Chaitra new moon {E(y.get('chaitra', '?'))}), watch list only. "
+         f"NYSE ruler of the year {E(y.get('ruler', '?'))}, strength {y.get('ruler_strength', '?')}, house {y.get('ruler_house', '?')} (annual chart {E(y.get('nyse_return', '?')[:10])})."
+         + "".join(f" From {dt.datetime.fromisoformat(c_['frm'][:16]):%d %b}: " + (f"lord of the year {E(c_['label'])} {E(c_['lord_of_year_us'])} (US time) or {E(c_['lord_of_year_india'])} (Indian time)."
+                   if c_["what"] == "lord of the year" else f"NYSE ruler of the year {E(c_['ruler'])}, strength {c_['ruler_strength']}, house {c_['ruler_house']} (annual chart {E(c_['nyse_return'][:10])}).")
+                   for c_ in y.get("changes", [])) + " Both test at chance.</div>"]
     if rows:
         MK = {"spx": "S&amp;P", "sensex": "Sensex", "gold": "gold", "silver": "silver"}
         o.append("<div class='call'><b>Big-day results checked further</b> (tools/deep_dive_bigday_check.py):<ul class='s'>" + "".join(
