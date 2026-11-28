@@ -105,7 +105,7 @@ def main():
         if s == ["tools/backtest_market.py"] and not (ROOT / "build/pdfref/backtest/market_events_2000-2026.json.gz").exists():
             run(["tools/market_events.py"])
         run(s)
-    run(["-m", "pytest", "-q", "tests/test_pdfref.py", "tests/test_shadbala.py"])
+    run(["-m", "pytest", "-q", "tests/"])                  # every test file, the script harnesses (tests/conftest.py) and the audit regressions
     run(["tools/publish_reports.py"])
     print("all steps done")
 

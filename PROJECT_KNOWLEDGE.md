@@ -119,10 +119,12 @@ Known data problems:
 | `tools/deep_dive_bigday_check.py` | Follow-up for every big-day result in the weekly deep dives that passes its week's BH correction (q < 0.10): the correction over every distinct class-and-market big-day test the deep dives ran (2,032 with December), an independent recount from raw prices, both halves (2000–2013, 2013–2026), and for the S&P the same test on 1928–2000 prices that the deep dives never used (BH over those tests). Also any class whose direction result is nominal on three or more markets in the same direction in one week: that horizon re-tested on the S&P 1928–2000 with the deep dive's own scoring (`dir_score`, which first reproduces the deep dive's 2000–2026 count; `score_class` itself scores only 2000–2026) → `deep_dive_bigday_check_ET.json` (shown in the 2027 calendar) |
 | `tools/gold_tracker.py [--metal silver]` | Trackers: findings, rule status, best-rule dates, analysis log |
 | `tools/build_year.py YEAR` | Astronomy layer for any year; 2000–2024 are git-ignored and rebuilt on demand |
-| `tools/fetch_prices.py` | Downloads GC=F and SI=F (Yahoo; the host must be allowed) |
+| `tools/fetch_prices.py` | Downloads GC=F, SI=F, ^GSPC (from 1928 and 1999), ^BSESN and ^IXIC daily bars (Yahoo; the host must be allowed). Leaves out a bar dated today before the session's final time (16:30 ET, 16:00 IST, 18:00 ET for COMEX) and bars without a close (listed on stderr); refuses a download that would shorten a file's history (`FORCE=1` overrides); writes atomically |
 | `tools/refresh_all.py [--prices]` | Rebuilds everything in order, runs the tests, re-publishes `reports/` |
-| `tools/publish_reports.py` | Copies the two kept calendars (2026 to year end, 2027 NY master) and the calendar .ics files into `reports/`; removes any other HTML there |
+| `tools/publish_reports.py` | Copies the two kept calendars by their exact names (`calendar_2026-11-24_to_2026-12-31_ET.html`, `calendar_2027_NY_master.html`) and the .ics into `reports/`, and removes any other HTML there; if either build is missing it stops without replacing or deleting anything |
 | `tests/test_pdfref.py`, `tests/test_shadbala.py` | PDF-rule checks; Shadbala vs B.V. Raman's worked example |
+| `tests/conftest.py`, `tests/test_script_harnesses.py` | `test_rule_layer.py` and `test_2027_astronomy.py` are script harnesses (`python tests/<file>.py`); pytest skips collecting them and runs them as scripts instead (299 and 151 checks) |
+| `tests/test_audit_calendar_2026.py` | Regression tests from the QA audit of the 2026 calendar (`build/pdfref/QA_AUDIT_calendar_2026-11-24_to_2026-12-31.md`): one per fixed defect plus the page invariants (ET+10:30, ids and links, days and markets, holidays vs price files, published copy) |
 
 ## 5. Outputs (`build/pdfref/`; since 27 Nov 2026 only the two calendars are kept as HTML, in `reports/`; the other pages below are rebuilt locally by their tools but git-ignored)
 
@@ -915,6 +917,23 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**QA audit of the 2026 calendar (28 Nov 2026)** (`build/pdfref/QA_AUDIT_calendar_2026-11-24_to_2026-12-31.md`; `tests/test_audit_calendar_2026.py`)
+
+- **Verdict:** ready for production, with conditions. No Critical or High issue is open after the fixes. The page reproduces exactly from its inputs, its astronomy matches an independent ephemeris, its holidays match the price data, it has no browser errors, and `pytest -q tests/` passes 70 tests (including 450 harness checks).
+- **Fixed (each with a regression test):**
+  - **Price downloads:** a truncated download could overwrite a long history (High). An intraday bar could be stored as a close. Bars without a close were dropped silently; the Sensex has no 27 Nov 2026 bar, a trading day.
+  - **Publishing:** the "last file by name" selection could publish another range's page and delete the full one.
+  - **Freezing:** a month's calls could be frozen first after the month began.
+  - **Change times:** 387 of 1,629 times come from a 10-minute grid and run 0.1–10 minutes late (mean 4.9) without any mark. They are now marked "≈" with a note.
+  - **Page checks:** the rule-record check was hard-coded to pass. The holiday check's detail was a fixed string.
+  - **Tests:** `pytest tests/` reported 50 errors from the two script harnesses, and the refresh ran only 2 of 7 test files.
+  - **Page text and edge cases:** the header misstated the price date. An unusual URL fragment broke the page script. A reversed or out-of-window date range crashed. The document check hard-coded the year. The naming scan matched substrings.
+- **Not applied (they change outputs other parts depend on):**
+  - interpolating the grid times (R-1);
+  - narrowing the catalogue grid (R-2: 88% of the 54 s build);
+  - checking fetched bars against exchange calendars (R-3);
+  - widening the page's date window (R-4).
 
 **Deep dive and update, December 2027, and the year 2027 at a glance (28 Nov 2026)** (`tools/week_deep_dive.py dec27`, `deep_dive_2027-12-*_ET.json`; `tools/deep_dive_bigday_check.py`; `tools/month_outlook.py 2027-12`, `december_2027_outlook_ET.json`, `december_2027_calls_ET.json`; 2027 calendar → "The year at a glance" and "Deep dive: December 2027")
 

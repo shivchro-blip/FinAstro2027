@@ -125,8 +125,9 @@ def month_update_html(out_dir, key):
     return (f"<div class='call'><b>Update ({E(o['made'][:10])}): {E(o['name'])} after the November review.</b> {E(o['headline'])} "
             "The week tables below are unchanged and read as leanings. "
             f"The sky-event deep dive: {dd['tests']} tests, {dd['significant']} pass the correction. "
-            f"{E(o['name'].split()[0])}'s calls were frozen on {E(fr['frozen_at'])} ({E(fr['path'])}) so the month can be scored afterwards exactly as November 2026 was.</div>"
-            "<div class='wrap'><table><thead><tr><th>Market</th><th>What the month's calls say</th><th>What they are worth</th></tr></thead><tbody>"
+            + (f"{E(o['name'].split()[0])}'s calls were not frozen before the month began, so the month has no frozen record to score.</div>" if fr.get("missing") or not fr.get("frozen_at") else
+               f"{E(o['name'].split()[0])}'s calls were frozen on {E(fr['frozen_at'])} ({E(fr['path'])}) so the month can be scored afterwards exactly as November 2026 was.</div>")
+            + "<div class='wrap'><table><thead><tr><th>Market</th><th>What the month's calls say</th><th>What they are worth</th></tr></thead><tbody>"
             + "".join(rows) + "</tbody></table></div><p class='s'>Green topic = some support (a clean test or a source rule's stated case); none is proven.</p>")
 
 

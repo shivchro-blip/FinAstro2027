@@ -1,7 +1,7 @@
 {
  "start": "2026-11-24",
  "end": "2026-12-31",
- "generated": "28 Nov 2026 14:42 ET",
+ "generated": "28 Nov 2026 18:21 ET",
  "checks": [
   {
    "name": "Deep dive: every week's double checks pass (event times, counts, independent recount, coverage)",
@@ -146,7 +146,7 @@
   {
    "name": "Every active rule shown with its record (or marked as having none)",
    "ok": true,
-   "detail": "5486 rule-days; 1594 have no scored record and are labelled so"
+   "detail": "5486 rule-days; 1594 have no scored record and 1594 are labelled so on the page"
   },
   {
    "name": "Naming: \u201cSolar return\u201d, never \u201cauthor\u201d",

@@ -23,4 +23,4 @@ Read `PROJECT_KNOWLEDGE.md` first. It holds the sources, conventions, user decis
 ## Commands
 
     python tools/refresh_all.py [--prices]                       # rebuild everything and run the tests
-    python -m pytest -q tests/test_pdfref.py tests/test_shadbala.py
+    python -m pytest -q tests/                                    # all tests: unit, page regressions, the two script harnesses

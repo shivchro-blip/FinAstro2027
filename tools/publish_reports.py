@@ -18,11 +18,15 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DEST = ROOT / "reports"
 B = ROOT / "build" / "pdfref"
 ICS = ["calendar_2027_NY_master.ics"]
+PAGES = ["calendar_2026-11-24_to_2026-12-31_ET.html", "calendar_2027_NY_master.html"]   # the two kept pages, by name
 
 
 def main():
     DEST.mkdir(exist_ok=True)
-    keep = sorted(B.glob("calendar_2026-*_ET.html"))[-1:] + [B / "calendar_2027_NY_master.html"] + [B / f for f in ICS]
+    missing = [f for f in PAGES if not (B / f).exists()]
+    if missing:                                    # never replace or delete a published page because its build is missing
+        raise SystemExit(f"not published: {', '.join(missing)} missing in {B}; run tools/calendar_2026.py and tools/build_pdf_calendar.py --html-only")
+    keep = [B / f for f in PAGES] + [B / f for f in ICS]
     for p in keep:
         if p.exists():
             shutil.copy2(p, DEST / p.name)

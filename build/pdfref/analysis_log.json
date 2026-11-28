@@ -1103,6 +1103,26 @@
     "reports/calendar_2027_NY_master.html",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "pr": "82",
+   "topic": "QA audit of the 2026 calendar (calendar_2026-11-24_to_2026-12-31_ET) and its pipeline; defects fixed with regression tests",
+   "analysis": "Baseline tests and the page's 31 checks; pyflakes and ruff (bug and security rules); HTML/JSON validation (ids, links, ET->IST, weekdays, probabilities, closed days); Chromium at 1280/390 px light and dark (errors, overflow, hidden cells, theme, URL fragments); price-file quality and cross-file agreement; holidays vs price data; independent Swiss Ephemeris recomputation of sign changes and 138 exact aspects; logic edge cases reproduced in temporary folders (publish, freeze, date range, year boundary); escaping trace, unsafe calls, secrets; cProfile; rebuild determinism. Fixes in calendar_2026.py, publish_reports.py, month_outlook.py, deep_dive_render.py, fetch_prices.py, refresh_all.py; tests/conftest.py, test_script_harnesses.py, test_audit_calendar_2026.py.",
+   "result": "Fixed: unguarded price-file overwrite (High); intraday bar stored as close; silent drop of null closes (Sensex 27 Nov 2026 missing); publish could replace the full page with another range's; a month could be frozen after it began; 387 grid-based change times shown as exact (0.1-10 min late, mean 4.9) now marked; a hard-coded passing check; pytest tests/ 50 errors and a refresh running 2 of 7 test files; header price date; URL-fragment script error; date-range crashes; fixed-string holiday detail; hard-coded year; substring naming scan. Verified: 1,629/1,629 ET->IST, 20/20 sign changes within 0.03 min, 799/801 rule times on exact events, holidays match price data, no browser errors, all outside text escaped, deterministic rebuild. pytest tests/: 70 passed. Not applied: grid-time interpolation, catalogue grid narrowing (88% of a 54 s build), exchange-calendar validation of fetched bars. Verdict: ready for production with conditions.",
+   "files": [
+    "build/pdfref/QA_AUDIT_calendar_2026-11-24_to_2026-12-31.md",
+    "tools/calendar_2026.py",
+    "tools/publish_reports.py",
+    "tools/month_outlook.py",
+    "tools/deep_dive_render.py",
+    "tools/fetch_prices.py",
+    "tools/refresh_all.py",
+    "tests/conftest.py",
+    "tests/test_script_harnesses.py",
+    "tests/test_audit_calendar_2026.py",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

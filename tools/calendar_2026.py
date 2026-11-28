@@ -100,6 +100,30 @@ def model_cls(v, b):
 
 
 # ------------------------------------------------------------------ data
+def prices_to():
+    """Date of the last close in each market's price file (tools/model_check_60d.PRICE): the scored results use them."""
+    import csv
+    from model_check_60d import PRICE
+    out = {}
+    for mk, f in PRICE.items():
+        with open(OUT / "backtest" / f, newline="") as fh:
+            last = None
+            for r in csv.DictReader(fh):
+                last = r["date"]
+        out[mk] = dt.date.fromisoformat(last)
+    return out
+
+
+def price_note(fit_end, last):
+    """The header's data statement: the model's fit end and the last close the scored results use, per market when they differ."""
+    if not last:
+        return f"model fitted to the {fit_end:%d %b %Y} close" if fit_end else "prices as in build/pdfref/backtest"
+    top = max(last.values())
+    odd = [f"{SHORT[k]} {v.day} {v:%b}" for k, v in last.items() if v != top]
+    return ((f"model fitted to the {fit_end.day} {fit_end:%b %Y} close; " if fit_end else "")
+            + f"scored results use prices to the {top.day} {top:%b %Y} close" + (f" ({', '.join(odd)})" if odd else ""))
+
+
 def gather(a, b):
     FD = load(ROOT / "tools" / "forward_daybyday.py", "fd_cal")
     SRG = load(ROOT / "tools" / "solar_return_generate.py", "srg_cal")
@@ -136,6 +160,7 @@ def gather(a, b):
         if f.exists():
             sr["frozen_months"].append((m, json.load(open(f))))
     set_tuning(sr["nov"])
+    sr["fit_end"], sr["prices_to"] = FD.FIT_END, prices_to()
     sr["doc"] = doc_rows(json.load(open(OUT / "doc_dec2026_check_ET.json")), res)
     sr["kartari"] = [dict(key=r["key"], title=r["title"], tone=r["tone"], basis=r["basis"], record=r["record"],
                           spans=[(dt.datetime.fromisoformat(u["frm_iso"]), dt.datetime.fromisoformat(u["to_iso"]), u["pair"]) for u in r["upcoming"]])
@@ -162,6 +187,25 @@ def sensex_explainer(track):
 
 
 # ------------------------------------------------------------------ verification
+def holiday_detail(days):
+    """Closed days and early closes in the range, from the day records (US = S&P 500, gold and silver)."""
+    def fmt(xs):
+        return ", ".join(f"{dt.date.fromisoformat(x['date']).day} {dt.date.fromisoformat(x['date']):%b}" for x in xs) or "none"
+    us = [x for x in days if any(m in x["closed"] for m in ("spx", "gold", "silver"))]
+    ind = [x for x in days if "sensex" in x["closed"]]
+    early = [x for x in days if x.get("early")]
+    return f"US: {fmt(us)} closed; Sensex: {fmt(ind)} closed; early US closes {fmt(early)}"
+
+
+def rule_record_check(days, page_html):
+    """Every active rule shown with its record, or labelled as having none: the rendered "no scored record" cells
+    must equal the rule-days without a scored record."""
+    norec = sum(1 for x in days for r in x["rules"] if not any(r["record"].values()))
+    cells = page_html.count("<td class='s'>no scored record</td>")
+    return dict(name="Every active rule shown with its record (or marked as having none)", ok=cells == norec,
+                detail=f"{sum(len(x['rules']) for x in days)} rule-days; {norec} have no scored record and {cells} are labelled so on the page")
+
+
 def verify(res, sr, a, b):
     checks = []
 
@@ -206,7 +250,7 @@ def verify(res, sr, a, b):
             should = d.weekday() < 5 and mk not in x["closed"]
             if should != (mk in x["prob"]):
                 bad.append(f"{d} {mk}")
-    add("Market days and holidays consistent", not bad, "; ".join(bad) or "US: 26 Nov, 25 Dec closed; Sensex: 24 Nov, 25 Dec closed; early US closes 27 Nov, 24 Dec")
+    add("Market days and holidays consistent", not bad, "; ".join(bad) or holiday_detail(days))
     rng = [v for x in days for pr in x["prob"].values() for t in ("up1", "up5", "big") for v in (pr["all"][t],) if not (0 < v < 100)]
     far = [f"{x['date']} {mk} {t}" for x in days for mk, pr in x["prob"].items() for t in ("up1", "up5") if abs(pr["all"][t] - pr["base"][t]) > 15]
     add("Probabilities valid and near their base rates", not rng and not far, f"{sum(len(x['prob']) for x in days)} market-days; none outside 0–100% or more than 15 points from base")
@@ -265,14 +309,12 @@ def verify(res, sr, a, b):
             + (f"; off: {', '.join(off)}" if off else ""))
         v = sr["doc"]["validation"]
         add("Bhadra tone rule reproduces the document's 2026 Bhadra table", v["agree"] == v["matched"] and v["matched"] > 0, f"{v['agree']} of {v['matched']} rows")
-    norec = sum(1 for x in days for r in x["rules"] if not any(r["record"].values()))
-    add("Every active rule shown with its record (or marked as having none)", True, f"{sum(len(x['rules']) for x in days)} rule-days; {norec} have no scored record and are labelled so")
     return checks
 
 
 def scan_text(page_html):
     low = page_html.lower()
-    return dict(author="author" not in low.replace("author_forecasts", ""), dasha_blocks="dasha chain" not in low and "pratyantar" not in low)
+    return dict(author=not re.search(r"\bauthors?\b", low.replace("author_forecasts", "")), dasha_blocks="dasha chain" not in low and "pratyantar" not in low)
 
 
 DOC_RULES = {"Uttra Falguni Nakshtra": ("b071_moon_in_uttara_phalguni", None), "Bhadra": ("sub_bhadra", "bhadra"),
@@ -304,10 +346,18 @@ def _ist(day_s, t_s):
     return dt.datetime.strptime(f"{day_s} {t_s}", "%Y-%m-%d %H:%M").replace(tzinfo=ZoneInfo("Asia/Kolkata"))
 
 
-def _parse_ours(x):
+def _parse_ours(x, ref=None):
+    """Our IST time ('13 Dec 05:01') as a datetime; the year is the one that puts it nearest the row's date `ref`
+    (a 1 Jan time for a 31 Dec row is the next year)."""
     if not x or not isinstance(x, dict):
         return None
-    return dt.datetime.strptime("2026 " + x["ist"], "%Y %d %b %H:%M").replace(tzinfo=ZoneInfo("Asia/Kolkata"))
+    ref = ref or dt.date(2026, 12, 1)
+    best = None
+    for y in (ref.year - 1, ref.year, ref.year + 1):
+        t = dt.datetime.strptime(f"{y} " + x["ist"], "%Y %d %b %H:%M").replace(tzinfo=ZoneInfo("Asia/Kolkata"))
+        if best is None or abs((t.date() - ref).days) < abs((best.date() - ref).days):
+            best = t
+    return best
 
 
 def doc_rows(j, res):
@@ -324,13 +374,14 @@ def doc_rows(j, res):
         ours = j["timings"].get(key)
         diffs = []
         if ours:
-            pairs = [(_ist(p["start"], p["start_time"]), _parse_ours(ours[0]) if len(ours) > 0 else None)]
+            ref = dt.date.fromisoformat(p["start"]) if re.match(r"\d{4}-\d\d-\d\d", p["start"] or "") else None
+            pairs = [(_ist(p["start"], p["start_time"]), _parse_ours(ours[0], ref) if len(ours) > 0 else None)]
             end_day = p["end"] if p["end"] and re.match(r"\d{4}-\d\d-\d\d", p["end"]) else p["start"]
-            pairs.append((_ist(end_day, p["end_time"]), _parse_ours(ours[1]) if len(ours) > 1 else None))
+            pairs.append((_ist(end_day, p["end_time"]), _parse_ours(ours[1], dt.date.fromisoformat(end_day) if re.match(r"\d{4}-\d\d-\d\d", end_day or "") else ref)
+                          if len(ours) > 1 else None))
             for a, b in pairs:
                 if a and b:
                     diffs.append(round((b - a).total_seconds() / 60))
-        tone = None
         rec = {}
         if src == "cb" and rid in cb:
             for mk in ("spx", "sensex"):
@@ -359,7 +410,6 @@ def doc_rows(j, res):
 def doc_html(doc):
     rows = doc["rows"]
     timed = [r for r in rows if r["diffs"]]
-    worst = max((abs(x) for r in timed for x in r["diffs"]), key=lambda v: v, default=0)
     big = [r for r in timed if any(abs(x) > 5 for x in r["diffs"])]
     o = ["<h2 id='doc'>Check against the 2026 document: December (pp.292–293)</h2>",
          "<div class='callout'><ul>"
@@ -530,8 +580,9 @@ function setAll(open){document.querySelectorAll('details.day,details.sub').forEa
 function theme(){const r=document.documentElement;const cur=r.getAttribute('data-theme');const dark=matchMedia('(prefers-color-scheme: dark)').matches;
 r.setAttribute('data-theme',(cur?cur==='dark':dark)?'light':'dark')}
 function filt(v){v=v.toLowerCase();document.querySelectorAll('details.day').forEach(d=>{d.style.display=!v||d.textContent.toLowerCase().includes(v)?'':'none'})}
-if(location.hash){const el=document.querySelector(location.hash);if(el&&el.tagName==='DETAILS')el.open=true}
-document.querySelectorAll('a[href^="#d"]').forEach(a=>a.addEventListener('click',()=>{const el=document.querySelector(a.getAttribute('href'));if(el)el.open=true}))
+function byHash(h){try{return document.getElementById(decodeURIComponent(h.replace(/^#/,'')))}catch(e){return null}}
+if(location.hash){const el=byHash(location.hash);if(el&&el.tagName==='DETAILS')el.open=true}
+document.querySelectorAll('a[href^="#d"]').forEach(a=>a.addEventListener('click',()=>{const el=byHash(a.getAttribute('href'));if(el)el.open=true}))
 """
 
 
@@ -608,7 +659,7 @@ def page(res, sr, track, checks, a, b, generated):
              "<span style='flex:1'></span><button onclick='theme()'>Light / dark</button></nav></div><main>")
     o.append(f"<h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
              f"<p class='mut'>S&amp;P 500, BSE Sensex, gold and silver. Dates and times US Eastern (IST also shown for changes). Sidereal Lahiri, mean node, whole-sign drishti; "
-             f"Solar return uses tropical signs, as its method does. Built {generated} from prices to the 23 Nov 2026 close. Market prices and astrology only.</p>")
+             f"Solar return uses tropical signs, as its method does. Built {generated}; {price_note(sr.get('fit_end'), sr.get('prices_to', {}))}. Market prices and astrology only.</p>")
     nrules = sum(len(x["rules"]) for x in days)
     o.append("<div class='stats'>" + "".join(f"<div class='stat'><b>{v}</b>{E(k)}</div>" for k, v in (
         ("days", len(days)), ("S&P sessions", nbusy["spx"]), ("Sensex sessions", nbusy["sensex"]), ("gold / silver sessions", nbusy["gold"]),
@@ -812,6 +863,17 @@ def page(res, sr, track, checks, a, b, generated):
     return "".join(o)
 
 
+GRID_NOTE = ("≈ = found on a 10-minute grid (exact degree aspects, pada changes, whole-sign aspects beginning or ending): the moment falls in the "
+             "10 minutes before the time shown. Every other time is computed to the minute.")
+
+
+def change_row(c):
+    """One row of a day's planetary changes; a time found on the 10-minute grid (exact is False) is marked ≈."""
+    ap = "≈" if c.get("exact") is False else ""
+    return (f"<tr><td class='n'>{ap}{E(c['et'].split(' ', 3)[3])}</td><td class='s'>{ap}{E(c['ist'].split(' ', 3)[3])}</td><td>{E(c['kind'])}</td>"
+            f"<td>{E(c['text'])}</td><td class='s'>{E(c['pos'])}</td></tr>")
+
+
 def day_html(x, sr, res):
     d = dt.date.fromisoformat(x["date"])
     pan = x["panchang"]
@@ -906,10 +968,10 @@ def day_html(x, sr, res):
     o.append(f"<details class='sub'><summary>Sky at 12:00 ET and panchang</summary><p class='s'>{E(pan['weekday'])} (day lord {E(pan['day_lord'])}) · tithi {E(tithi_txt(pan['tithi']))} · "
              f"Moon in {E(pan['moon_nakshatra'])} · yoga {E(YOGA_NAMES[pan['yoga'] - 1])} · together: {E(grp) or '–'}</p><div class='wrap'><table><thead><tr><th>Body</th><th>Sidereal position</th>"
              f"<th>Nakshatra-pada</th><th>R</th><th>Dignity</th><th class='n'>°/day</th></tr></thead><tbody>{rows}</tbody></table></div></details>")
-    ch = "".join(f"<tr><td class='n'>{E(c['et'].split(' ', 3)[3])}</td><td class='s'>{E(c['ist'].split(' ', 3)[3])}</td><td>{E(c['kind'])}</td><td>{E(c['text'])}</td><td class='s'>{E(c['pos'])}</td></tr>"
-                 for c in x["changes"])
+    ch = "".join(change_row(c) for c in x["changes"])
+    approx = any(c.get("exact") is False for c in x["changes"])
     o.append(f"<details class='sub'><summary>Every planetary change today ({len(x['changes'])})</summary><div class='wrap'><table><thead><tr><th>ET</th><th>IST</th><th>Kind</th>"
-             f"<th>Change</th><th>Detail</th></tr></thead><tbody>{ch}</tbody></table></div></details>")
+             f"<th>Change</th><th>Detail</th></tr></thead><tbody>{ch}</tbody></table></div>" + (f"<p class='s'>{GRID_NOTE}</p>" if approx else "") + "</details>")
     # rules
     for setname, label in (("general", "Market rules (S&P and Sensex)"), ("gold", "Gold rules"), ("silver", "Silver rules")):
         rs = [r for r in x["rules"] if r["set"] == setname]
@@ -1491,13 +1553,30 @@ def trust_html(track, sx, review=None):
     return "".join(o)
 
 
+LAST_DAY = dt.date(2027, 1, 31)        # the Solar return months gather() computes end in February 2027
+
+
+def parse_range(argv):
+    """START and END from the command line (default 24 Nov - 31 Dec 2026), checked before the build."""
+    try:
+        a = dt.date.fromisoformat(argv[1]) if len(argv) > 1 else dt.date(2026, 11, 24)
+        b = dt.date.fromisoformat(argv[2]) if len(argv) > 2 else dt.date(2026, 12, 31)
+    except ValueError as ex:
+        raise SystemExit(f"dates must be YYYY-MM-DD: {ex}") from None
+    if b < a:
+        raise SystemExit(f"END {b} is before START {a}")
+    if b > LAST_DAY:
+        raise SystemExit(f"END {b} is after {LAST_DAY}: the Solar return months this page computes end in February 2027")
+    return a, b
+
+
 def main():
-    a = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date(2026, 11, 24)
-    b = dt.date.fromisoformat(sys.argv[2]) if len(sys.argv) > 2 else dt.date(2026, 12, 31)
+    a, b = parse_range(sys.argv)
     res, sr, track, FD = gather(a, b)
     checks = verify(res, sr, a, b)
     generated = dt.datetime.now(ET).strftime("%d %b %Y %H:%M ET")
     html_ = page(res, sr, track, checks, a, b, generated)
+    checks.append(rule_record_check(res["days"], html_))
     sc = scan_text(html_)
     checks.append(dict(name="Naming: “Solar return”, never “author”", ok=sc["author"], detail="whole page scanned"))
     checks.append(dict(name="Dashas parked: no dasha blocks", ok=sc["dasha_blocks"], detail="whole page scanned"))
