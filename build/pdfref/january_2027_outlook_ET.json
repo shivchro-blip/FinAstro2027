@@ -1,5 +1,5 @@
 {
- "made": "2026-11-28 09:36 ET",
+ "made": "2026-11-28 13:53 ET",
  "month": "2027-01",
  "name": "January 2027",
  "start": "2027-01-01",
@@ -2151,6 +2151,22 @@
    {
     "rule": "Mars retrograde",
     "sessions": 14,
+    "dates": [
+     "2027-01-11",
+     "2027-01-12",
+     "2027-01-13",
+     "2027-01-14",
+     "2027-01-15",
+     "2027-01-19",
+     "2027-01-20",
+     "2027-01-21",
+     "2027-01-22",
+     "2027-01-25",
+     "2027-01-26",
+     "2027-01-27",
+     "2027-01-28",
+     "2027-01-29"
+    ],
     "record": {
      "rev": 102,
      "exp_rev": 108.4,
@@ -2172,7 +2188,45 @@
      "eps_p": 0.2279
     }
    }
-  ]
+  ],
+  "claims": {
+   "Sun square Mars (within 3\u00b0) \u2013 Solar return: bearish": {
+    "tone": "bearish",
+    "p": 0.5355,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Sun square Mars with Mars-Ketu within 8\u00b0 \u2013 Solar return: bearish": {
+    "tone": "bearish",
+    "p": 0.4192,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Mars conjunct Ketu (within 5\u00b0) \u2013 Solar return: disruption": {
+    "tone": "disruption",
+    "p": 0.4589,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Jupiter sextile Venus (within 2\u00b0) \u2013 Solar return: bullish": {
+    "tone": "bullish",
+    "p": 0.0272,
+    "ok": true,
+    "q": 0.1632
+   },
+   "Mars square Uranus (within 3\u00b0) \u2013 Solar return: volatility": {
+    "tone": "volatility",
+    "p": 0.5702,
+    "ok": false,
+    "q": 0.5702
+   },
+   "Mercury in Pisces, tropical \u2013 Solar return: unfavourable": {
+    "tone": "unfavourable",
+    "p": 0.3147,
+    "ok": false,
+    "q": 0.5702
+   }
+  }
  },
  "deep_dive": {
   "weeks": 5,
@@ -2184,7 +2238,7 @@
  },
  "frozen": {
   "path": "january_2027_calls_ET.json",
-  "frozen_at": "2026-11-28 09:36 ET",
+  "frozen_at": "2026-11-28 13:53 ET",
   "rewritten": true,
   "sessions": {
    "spx": 19,
