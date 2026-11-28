@@ -1012,6 +1012,27 @@
     "reports/calendar_2027_NY_master.html",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-28",
+   "pr": "78",
+   "topic": "Deep dive September 2027 week by week, double-checked; September update after the November review; calls frozen",
+   "analysis": "tools/week_deep_dive.py sep (Labor Day 6 Sep added to forward_daybyday: no ^GSPC bar on any Labor Day 2000-2026, GC=F/SI=F only 2006); 8 independent recounts (the recount now covers fast-motion and overtake classes and reports any it cannot recount); tools/deep_dive_bigday_check.py rerun with September; tools/month_outlook.py 2027-09.",
+   "result": "1,982 tests: 0 pass BH, 34 nominal (about 99 by chance), no big-day class; checks 20/20, recounts 8/8. Big-day follow-up now 1,896 distinct tests; August's three results unchanged (q 0.44, 0.68, 0.68). September update: no call with a tested edge on any market; labels Bullish (Venus-Rahu, Moon-Rahu 6/8) on S&P/Sensex, gold bullish, silver Volatile Low 8-21 Sep (Mercury in Virgo, in sample only); Jupiter Paap Kartari all month (faded after 2013); Solar return bearish 12 sessions (at chance); no clean big-day factor active. 2026 calendar 28/28 checks; 2027 rows byte-identical.",
+   "files": [
+    "tools/week_deep_dive.py",
+    "tools/forward_daybyday.py",
+    "build/pdfref/deep_dive_2027-09-01_to_2027-09-07_ET.json",
+    "build/pdfref/deep_dive_2027-09-08_to_2027-09-14_ET.json",
+    "build/pdfref/deep_dive_2027-09-15_to_2027-09-21_ET.json",
+    "build/pdfref/deep_dive_2027-09-22_to_2027-09-28_ET.json",
+    "build/pdfref/deep_dive_2027-09-29_to_2027-09-30_ET.json",
+    "build/pdfref/deep_dive_bigday_check_ET.json",
+    "build/pdfref/september_2027_outlook_ET.json",
+    "build/pdfref/september_2027_calls_ET.json",
+    "reports/calendar_2027_NY_master.html",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

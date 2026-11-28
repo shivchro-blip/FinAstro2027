@@ -1,9 +1,9 @@
 {
- "made": "2026-11-28 16:30 UTC",
- "distinct_tests": 1792,
+ "made": "2026-11-28 18:35 UTC",
+ "distinct_tests": 1896,
  "expected_at_or_below": {
-  "0.001": 1.79,
-  "0.0005": 0.9
+  "0.001": 1.9,
+  "0.0005": 0.95
  },
  "results": [
   {
@@ -22,7 +22,7 @@
     "p": 0.0003,
     "q": 0.036
    },
-   "global_q": 0.4181,
+   "global_q": 0.4424,
    "recount": {
     "n": 24,
     "big": 9,
@@ -85,7 +85,7 @@
     ],
     "q": 0.1199
    },
-   "verdict": "Does not hold out of sample on the S&P 1928\u20132000; the correction over all 1792 deep-dive big-day tests gives q 0.4181"
+   "verdict": "Does not hold out of sample on the S&P 1928\u20132000; the correction over all 1896 deep-dive big-day tests gives q 0.4424"
   },
   {
    "label": "Sun\u2013Jupiter exact conjunction",
@@ -103,7 +103,7 @@
     "p": 0.0017,
     "q": 0.076
    },
-   "global_q": 0.6451,
+   "global_q": 0.6826,
    "recount": {
     "n": 24,
     "big": 8,
@@ -145,7 +145,7 @@
      "2022-03-07 -2.74%"
     ]
    },
-   "verdict": "Does not hold in both halves (2000\u20132013 6 of 12, p 0.0005; 2013\u20132026 2 of 12, p 0.341), and the correction over all 1792 deep-dive big-day tests gives q 0.6451"
+   "verdict": "Does not hold in both halves (2000\u20132013 6 of 12, p 0.0005; 2013\u20132026 2 of 12, p 0.341), and the correction over all 1896 deep-dive big-day tests gives q 0.6826"
   },
   {
    "label": "Moon\u2013Jupiter exact conjunction",
@@ -163,7 +163,7 @@
     "p": 0.0019,
     "q": 0.076
    },
-   "global_q": 0.6451,
+   "global_q": 0.6826,
    "recount": {
     "n": 345,
     "big": 52,
@@ -293,7 +293,7 @@
      "2026-03-26 -6.48%"
     ]
    },
-   "verdict": "More big days in both halves (p < 0.05 in each), but this market has no prices before 2000 to test it on, and the correction over all 1792 deep-dive big-day tests gives q 0.6451: a lead, not a finding"
+   "verdict": "More big days in both halves (p < 0.05 in each), but this market has no prices before 2000 to test it on, and the correction over all 1896 deep-dive big-day tests gives q 0.6826: a lead, not a finding"
   }
  ]
 }
