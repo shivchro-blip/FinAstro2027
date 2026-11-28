@@ -19,7 +19,7 @@ kind of call, judged the way the November review judged November (against chance
   * the month's deep dive (every sky event backtested).
 It also freezes the month's calls (the day records the November scorer reads) into <month>_<year>_calls_ET.json. The
 file is rewritten on every run until the day before the month starts (US Eastern) and never after, so the month can be
-scored afterwards exactly as November was.
+scored afterwards exactly as November 2026 was.
 Writes build/pdfref/<month>_<year>_outlook_ET.json (shown in the 2027 calendar's deep dives; January also in the 2026 calendar).
 """
 from __future__ import annotations
@@ -250,7 +250,13 @@ def outlook(key, ctx, now):
             for f in x["vol"].get(mk, []) or []:
                 if f not in vol_ok.get(mk, []):
                     insample[f] += 1
-        m["big"] = dict(clean_active=clean_days, insample_active=dict(insample), clean_test=bc[mk]["verdict"], model_big="untested (November review)")
+        each = {}
+        for e in bc[mk].get("each", []):                   # each clean factor's own record after 2013 (tools/bigday_clean_test.py)
+            for f in clean_days:
+                if f.split(" (")[0].replace("–", "-") in e["factor"].replace("–", "-"):
+                    each[f] = dict(big=e["big"], exp=e["exp"], lift=e["lift"], p=e["p"], days=e["days"])
+        m["big"] = dict(clean_active=clean_days, clean_record=each, threshold=bc[mk].get("threshold"), insample_active=dict(insample),
+                        clean_test=bc[mk]["verdict"], model_big="untested (November review)")
         out["markets"][mk] = m
 
     # ---- Paap Kartari windows in the month (records on the S&P and Sensex)
@@ -402,10 +408,15 @@ def verdicts(o, mname):
                                         f"(q {c['q']}). A source rule's record, not a walk-forward test",
                                   level="some", why=f"Solar return's stated rule; since 1928 {rec_txt}, but not once all {len(cl)} of its stated rules are counted (q {c['q']})"))
         bg = m["big"]
-        items.append(dict(topic="Big days", call=(", ".join(f"{f} on {len(ds)} days" for f, ds in bg["clean_active"].items()) or "no factor that passed the clean test is active")
+        items.append(dict(topic="Big days", call=(", ".join(f"{f}, {rng(ds[0], ds[-1])}" for f, ds in bg["clean_active"].items()) or "no factor that passed the clean test is active")
                           + ("; in sample only: " + ", ".join(f"{f} ({n} days)" for f, n in bg["insample_active"].items()) if bg["insample_active"] else ""),
                           worth="the clean factors are Venus retrograde (S&P, Sensex) and Jupiter–Pluto 5/9 (S&P); the model's big-day chance is untested",
-                          level="some" if bg["clean_active"] else "none"))
+                          level="some" if bg["clean_active"] else "none",
+                          why=("; ".join(f"{f} ({rng(ds[0], ds[-1])}) kept marking more big days after 2013 when the factors were chosen on 2000–2013 only"
+                                         + (f": {bg['clean_record'][f]['big']} big days vs {bg['clean_record'][f]['exp']} expected (×{bg['clean_record'][f]['lift']}, "
+                                            f"p {bg['clean_record'][f]['p']})" if bg.get("clean_record", {}).get(f) else "")
+                                         for f, ds in bg["clean_active"].items())
+                               + f". A big day is a move of {bg.get('threshold') or 2}% or more either way; it says nothing about direction") if bg["clean_active"] else None))
         best = [i for i in items if i["level"] in ("edge", "some")]
         if best:
             body = "; ".join(f"{i['topic'].lstrip('… ')}: {i['why']}" for i in best if i.get("why"))
@@ -431,11 +442,16 @@ def headline(o, mname):
         for mk in some:
             for i in v[mk]["items"]:
                 if i["level"] in ("edge", "some"):
-                    by.setdefault(i["topic"].lstrip("… ").replace(", 2026 document", ""), []).append(SHORT[mk])
+                    tp = i["topic"].lstrip("… ").replace(", 2026 document", "")
+                    if tp == "Big days":
+                        tp = "big-day factor " + ", ".join(f"{f} from {rng(ds[0], ds[0])}" for f, ds in o["markets"][mk]["big"]["clean_active"].items())
+                    by.setdefault(tp, []).append(SHORT[mk])
         txt.append(f"{mname} calls with some support: " + "; ".join(f"{k} ({' and '.join(m)})" for k, m in by.items()) + ".")
         if any(k in held for k in by):
             txt.append(f"When the table's rules are chosen on 2000–2013 only, {ps['held']} of {ps['n_tests']} rule-and-index tests held after 2013 "
                        f"({', '.join(held)} on both indices); about {round(ps['n_tests'] * 0.05, 1)} would by chance, so that is the best-supported table rule, not a proven one.")
+        if any(k.startswith("big-day factor") for k in by):
+            txt.append("A big-day factor marks more moves of 2% or more either way, not a direction.")
         if any(k.startswith("Solar return rule") for k in by):
             txt.append("The Solar return rule is one the method states; its S&P record since 1928 supports it, but not once all of its stated rules are counted.")
         if any(k.startswith("Mercury in Paap Kartari") for k in by):
