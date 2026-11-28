@@ -182,9 +182,14 @@ def freeze(days, now, key):
     """The month's calls as the calendars show them now; never rewritten once the month has begun (US Eastern)."""
     a, b, stem, mname = month(key)
     _, frozen = stem_paths(key)
-    if frozen.exists() and now.date() >= a:
-        j = json.load(open(frozen))
-        return dict(path=frozen.name, frozen_at=j["frozen_at"], rewritten=False, sessions=j["sessions"])
+    if now.date() >= a:
+        if frozen.exists():
+            j = json.load(open(frozen))
+            return dict(path=frozen.name, frozen_at=j["frozen_at"], rewritten=False, sessions=j["sessions"])
+        # the month has begun and nothing was frozen before it: writing now would create a record after the fact
+        print(f"WARNING: {frozen.name} was not frozen before {a} and is not created now (the month has begun)")
+        return dict(path=frozen.name, frozen_at=None, rewritten=False, missing=True,
+                    sessions={mk: sum(1 for x in days if mk in x["prob"]) for mk in MKS})
     slim = []
     for x in days:
         y = {k: x.get(k) for k in KEEP}
