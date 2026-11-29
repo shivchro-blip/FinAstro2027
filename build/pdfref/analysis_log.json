@@ -1222,6 +1222,18 @@
     "build/pdfref/yoga_sun_moon_ET.json",
     "PROJECT_KNOWLEDGE.md"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "88",
+   "topic": "November 2026: planetary positions on the days the same yoga succeeded on one market and failed on the other",
+   "analysis": "November yoga calls at each market's sunrise (S&P New York, Sensex Mumbai); for yogas called on both markets, sidereal positions of Sun-Ketu (sign, degree, nakshatra-pada, retrograde, combust by the project's thresholds), tithi and paksha, prior 5-session trend; differences between the two days.",
+   "result": "Split pairs: Shukla (S&P right 2 Nov, Sensex wrong 3 Nov), Vyaghata (S&P right 18 Nov, Sensex wrong 19 Nov), Shiva (S&P wrong 24 Nov, Sensex right 25 Nov). All planets but the Moon within 0.7 deg between the paired days; the Moon moved 7-8 deg and changed nakshatra each time. The splits follow the markets' opposite November trends (Sensex up 14/18 sessions, S&P down 12/19), not the sky; three pairs support no rule.",
+   "files": [
+    "tools/yoga_november_positions.py",
+    "build/pdfref/yoga_november_positions_ET.json",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }

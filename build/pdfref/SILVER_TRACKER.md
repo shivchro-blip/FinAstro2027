@@ -1,6 +1,6 @@
 # Silver findings tracker
 
-Generated 29 Nov 2026 14:04 EST by `tools/gold_tracker.py --metal silver` (`--refresh` re-runs both backtests). HTML version: `SILVER_TRACKER.html`.
+Generated 29 Nov 2026 14:15 EST by `tools/gold_tracker.py --metal silver` (`--refresh` re-runs both backtests). HTML version: `SILVER_TRACKER.html`.
 
 ## Recent findings
 
@@ -111,6 +111,7 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
+| 2026-11-29 | #88 | November 2026: planetary positions on the days the same yoga succeeded on one market and failed on the other | Split pairs: Shukla (S&P right 2 Nov, Sensex wrong 3 Nov), Vyaghata (S&P right 18 Nov, Sensex wrong 19 Nov), Shiva (S&P wrong 24 Nov, Sensex right 25 Nov). All planets but the Moon within 0.7 deg between the paired days; the Moon moved 7-8 deg and changed nakshatra each time. The splits follow the markets' opposite November trends (Sensex up 14/18 sessions, S&P down 12/19), not the sky; three pairs support no rule. |
 | 2026-11-29 | #88 | Sun sign and Moon phase at sunrise on successful vs failed FinAstrology11 yoga calls (S&P, Sensex 2000-2026) | Overall 48.9% vs 48.9%. Sun sign: Aquarius 59% (p 0.01), Cancer 41% (p 0.04), lowest q 0.15; yoga x sign lowest q 0.31, walk-forward 53.4% vs 45.7% (p 0.19, n 73). Quarters: nothing (q 0.21). Bearish yogas better in Shukla than Krishna paksha in all four market-half cells (7.4 pts, p 0.007), but markets fall more in Shukla paksha on all days (~3 pts); beyond that: +3.1 (p 0.12) vs -1.9 (p 0.32), difference p 0.065; walk-forward yoga x paksha 54.3% vs 52.0% (p 0.54). No reliable Sun or Moon condition; nothing added to the rules. |
 | 2026-11-29 | #87 | Nithya yogas on the stock markets only (S&P, Sensex): which fail, consistency across markets and halves, walk-forward, Shukla; plus whether any yoga always failed on gold | No yoga always failed (gold: Siddhi closest, below chance everywhere, p 0.28). Markets: no claimed yoga below chance in all four cells; 7 of 27 yogas consistent (chance 3.4, p 0.044): up Dhruva, Harshana, Vaidhriti; down Ayushman, Shubha, Brahma, Shukla. Shukla pooled 51.1% vs 45.6% (p 0.08), right in 10/26 and 11/26 years. Walk-forward: Sensex 53.2% vs 50.0% (p 0.04), S&P 50.2% vs 49.4% (p 0.60). Weak leads only; nothing added to the rules. |
 | 2026-11-29 | #86 | Nitya Yoga Research Engine (independent subproject nitya_yoga/) and its first validated runs on gold (FinAstrology11 classification) | Astronomy: 4,626 transitions, all independently verified (max 19.2 s), 14/14 published times within 64 s. Spot XAUUSD unreachable (Dukascopy/stooq refused; Yahoo has none): GC=F used as a labelled proxy. All eight yogas, COMEX: daily next settlement 48.8% of 850 (chance 49.3%; train 48.7, validation 51.2, test 46.6); hourly test 46-48% at every horizon (chance ~49%); permutation p 0.6-0.8; no test survives BH (lowest q 0.86 of 3,872/2,072); no significant regime; beats no comparison model; no net profit after assumed costs. The 65-74% claim is not reproduced on gold. Full suite 170 passed. |

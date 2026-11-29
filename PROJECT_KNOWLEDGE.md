@@ -108,6 +108,7 @@ Known data problems:
 | `tools/yoga_claim.py` | The FinAstrology11 yoga claim (an X post, 28 Nov 2026: Shiva, Saubhagya, Priti bullish; Shukla, Siddhi, Dhriti, Atiganda, Vyaghata bearish; "accuracy 65 to 74%"), an outside forecast. The day's yoga is the one at local sunrise (New York for the S&P, Mumbai for the Sensex), with the open, most of the session and (S&P) the Indian almanac's yoga as checks. Scores November 2026 day by day, the long records (2000–2026 both markets, halves, S&P 1928–2000, each yoga with BH, random 3+5 lists, months and rolling 12-month stretches, the last 12 months against the 25 years before, fit-one-year-trade-the-next, walk-forward) and the forward calls from 30 Nov 2026. Writes `yoga_claim_ET.json`; shown in the 2026 calendar (section and each day's card) |
 | `tools/yoga_market_consistency.py` | Which yogas fail on the stock markets (S&P, Sensex) and whether any failure or success is consistent across both markets and both halves of 2000–2026; walk-forward check; Shukla in detail. Writes `yoga_market_consistency_ET.json` |
 | `tools/yoga_sun_moon.py` | Sun sign and Moon phase (paksha, quarter, tithi) at sunrise on the successful vs failed FinAstrology11 yoga calls (S&P, Sensex 2000–2026): pooled and per-yoga tables with BH, walk-forward, consistency across markets and halves, and the general paksha effect on all sessions. Writes `yoga_sun_moon_ET.json` |
+| `tools/yoga_november_positions.py` | November 2026: for each yoga called on both the S&P and the Sensex, the planetary positions at each market's sunrise (sign, degree, nakshatra-pada, retrograde, combust, tithi) and what changed between the success and the failure day. Writes `yoga_november_positions_ET.json` |
 | `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
 | `tools/solar_return_engine.py` | Solar return in four models: A tropical and B sidereal monthly degree returns, C/D annual return ÷ 12. Natal: NYSE 10:10 LMT, with alternative birth times as sensitivity. Placidus and whole-sign houses, mean and true node. Applies an orb-weighted aspect rubric (the user's 24 Nov spec), tests it on the S&P 1928–2026 against an always-bullish baseline, verifies the given 2027 timestamps and casts charts to Dec 2027 |
 | `tools/gold_jupiter_crash.py` | The user's gold-crash note (Jupiter–Saturn trine/aspect/conjunction, Jupiter with a node or Pluto, Jupiter hemmed, malefic Vedha on Jupiter). Checks each claimed year from its peak to the low within 12 months, measures how common each condition is on monthly gold since 1972 (`backtest/gold_monthly_1833.csv`, datasets/gold-prices), and lists active spans to end-2027 |
@@ -923,6 +924,17 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**November 2026: the same yoga right on one market and wrong on the other - the sky on both days (29 Nov 2026)** (`tools/yoga_november_positions.py`)
+
+- **Split pairs:** three yogas split between the markets.
+  - Shukla (bearish): S&P 2 Nov right, Sensex 3 Nov wrong.
+  - Vyaghata (bearish): S&P 18 Nov right, Sensex 19 Nov wrong.
+  - Shiva (bullish): S&P 24 Nov wrong, Sensex 25 Nov right.
+- **Same result on both:** Saubhagya right, Atiganda wrong, Dhriti right (under 0.5%).
+- **The sky on the two days:** the S&P and Sensex readings of one yoga are 10–24 hours apart, so every planet except the Moon is within 0.7°. The Moon moved 7–8°, changing nakshatra in all three split pairs (Ashlesha→Magha, Shatabhisha→Purva Bhadrapada, Krittika→Rohini). Mercury (retrograde, combust early in the month) and Venus (retrograde to mid-month) were the same on both days.
+- **What explains the splits:** the markets went opposite ways. The Sensex rose on 14 of 18 November sessions; the S&P fell on 12 of 19. Bearish calls succeeded on the S&P and failed on the Sensex.
+- **Verdict:** three pairs cannot support a Moon-nakshatra rule, and the long-run tests found no Sun or Moon condition that separates successes from failures.
 
 **Sun sign and Moon phase on successful vs failed yoga calls (29 Nov 2026)** (`tools/yoga_sun_moon.py`, `yoga_sun_moon_ET.json`)
 
