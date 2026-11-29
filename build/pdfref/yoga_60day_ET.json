@@ -1,0 +1,346 @@
+{
+ "last_60_days": {
+  "window": [
+   "2026-09-30",
+   "2026-11-27"
+  ],
+  "markets": {
+   "spx": {
+    "lists": {
+     "recent-fit list": [
+      [
+       "Shiva",
+       "Shula",
+       "Vishkambha"
+      ],
+      [
+       "Indra",
+       "Shobhana",
+       "Shukla",
+       "Siddhi",
+       "Vyatipata"
+      ]
+     ],
+     "history-fit list": [
+      [
+       "Dhruva",
+       "Harshana",
+       "Sukarma"
+      ],
+      [
+       "Priti",
+       "Sadhya",
+       "Shubha",
+       "Shukla",
+       "Vishkambha"
+      ]
+     ]
+    },
+    "scores": {
+     "claimed list": {
+      "n": 5,
+      "right": 2,
+      "hit": 40.0,
+      "chance": 49.6,
+      "edge": -9.6,
+      "p": 1.0,
+      "windows_above_chance": null
+     },
+     "recent-fit list": {
+      "n": 7,
+      "right": 2,
+      "hit": 28.6,
+      "chance": 48.4,
+      "edge": -19.9,
+      "p": 0.4545,
+      "windows_above_chance": null
+     },
+     "history-fit list": {
+      "n": 6,
+      "right": 1,
+      "hit": 16.7,
+      "chance": 50.0,
+      "edge": -33.3,
+      "p": 0.2182,
+      "windows_above_chance": null
+     },
+     "bearish in Shukla": {
+      "n": 1,
+      "right": 0,
+      "hit": 0.0,
+      "chance": 47.8,
+      "edge": -47.8,
+      "p": 1.0,
+      "windows_above_chance": null
+     },
+     "trend": {
+      "n": 23,
+      "right": 12,
+      "hit": 52.2,
+      "chance": 49.5,
+      "edge": 2.6,
+      "p": 0.8373,
+      "windows_above_chance": null
+     },
+     "claimed + trend": {
+      "n": 4,
+      "right": 1,
+      "hit": 25.0,
+      "chance": 48.9,
+      "edge": -23.9,
+      "p": 0.625,
+      "windows_above_chance": null
+     },
+     "always up": {
+      "n": 23,
+      "right": 12,
+      "hit": 52.2,
+      "chance": 52.2,
+      "edge": -0.0,
+      "p": 1.0,
+      "windows_above_chance": null
+     }
+    }
+   },
+   "sensex": {
+    "lists": {
+     "recent-fit list": [
+      [
+       "Brahma",
+       "Priti",
+       "Vaidhriti"
+      ],
+      [
+       "Dhriti",
+       "Parigha",
+       "Siddhi",
+       "Vajra",
+       "Vyaghata"
+      ]
+     ],
+     "history-fit list": [
+      [
+       "Dhruva",
+       "Vaidhriti",
+       "Variyana"
+      ],
+      [
+       "Brahma",
+       "Sadhya",
+       "Shubha",
+       "Shukla",
+       "Vajra"
+      ]
+     ]
+    },
+    "scores": {
+     "claimed list": {
+      "n": 10,
+      "right": 7,
+      "hit": 70.0,
+      "chance": 46.7,
+      "edge": 23.3,
+      "p": 0.1772,
+      "windows_above_chance": null
+     },
+     "recent-fit list": {
+      "n": 9,
+      "right": 5,
+      "hit": 55.6,
+      "chance": 44.4,
+      "edge": 11.1,
+      "p": 0.4995,
+      "windows_above_chance": null
+     },
+     "history-fit list": {
+      "n": 11,
+      "right": 4,
+      "hit": 36.4,
+      "chance": 42.4,
+      "edge": -6.1,
+      "p": 0.7572,
+      "windows_above_chance": null
+     },
+     "bearish in Shukla": {
+      "n": 3,
+      "right": 1,
+      "hit": 33.3,
+      "chance": 33.3,
+      "edge": 0.0,
+      "p": 1.0,
+      "windows_above_chance": null
+     },
+     "trend": {
+      "n": 27,
+      "right": 15,
+      "hit": 55.6,
+      "chance": 48.1,
+      "edge": 7.4,
+      "p": 0.4226,
+      "windows_above_chance": null
+     },
+     "claimed + trend": {
+      "n": 4,
+      "right": 4,
+      "hit": 100.0,
+      "chance": 41.7,
+      "edge": 58.3,
+      "p": 0.0247,
+      "windows_above_chance": null
+     },
+     "always up": {
+      "n": 27,
+      "right": 18,
+      "hit": 66.7,
+      "chance": 66.7,
+      "edge": 0.0,
+      "p": 1.0,
+      "windows_above_chance": null
+     }
+    }
+   }
+  }
+ },
+ "rolling": {
+  "step_days": 60,
+  "start": "2001-11-20",
+  "markets": {
+   "spx": {
+    "windows": 152,
+    "scores": {
+     "claimed list": {
+      "n": 929,
+      "right": 454,
+      "hit": 48.9,
+      "chance": 48.8,
+      "edge": 0.0,
+      "p": 1.0,
+      "windows_above_chance": "66 of 152"
+     },
+     "recent-fit list": {
+      "n": 967,
+      "right": 457,
+      "hit": 47.3,
+      "chance": 48.8,
+      "edge": -1.5,
+      "p": 0.3394,
+      "windows_above_chance": "68 of 150"
+     },
+     "history-fit list": {
+      "n": 983,
+      "right": 492,
+      "hit": 50.1,
+      "chance": 48.7,
+      "edge": 1.4,
+      "p": 0.377,
+      "windows_above_chance": "77 of 152"
+     },
+     "bearish in Shukla": {
+      "n": 289,
+      "right": 148,
+      "hit": 51.2,
+      "chance": 45.2,
+      "edge": 6.0,
+      "p": 0.0403,
+      "windows_above_chance": "74 of 138"
+     },
+     "trend": {
+      "n": 3223,
+      "right": 1617,
+      "hit": 50.2,
+      "chance": 54.2,
+      "edge": -4.1,
+      "p": 0.0,
+      "windows_above_chance": "39 of 152"
+     },
+     "claimed + trend": {
+      "n": 452,
+      "right": 218,
+      "hit": 48.2,
+      "chance": 53.1,
+      "edge": -4.8,
+      "p": 0.0386,
+      "windows_above_chance": "64 of 142"
+     },
+     "always up": {
+      "n": 3223,
+      "right": 1763,
+      "hit": 54.7,
+      "chance": 54.7,
+      "edge": 0.0,
+      "p": 1.0,
+      "windows_above_chance": "57 of 152"
+     }
+    }
+   },
+   "sensex": {
+    "windows": 152,
+    "scores": {
+     "claimed list": {
+      "n": 1062,
+      "right": 523,
+      "hit": 49.2,
+      "chance": 48.8,
+      "edge": 0.5,
+      "p": 0.7755,
+      "windows_above_chance": "73 of 152"
+     },
+     "recent-fit list": {
+      "n": 1033,
+      "right": 502,
+      "hit": 48.6,
+      "chance": 48.3,
+      "edge": 0.3,
+      "p": 0.8722,
+      "windows_above_chance": "65 of 151"
+     },
+     "history-fit list": {
+      "n": 1049,
+      "right": 512,
+      "hit": 48.8,
+      "chance": 48.9,
+      "edge": -0.1,
+      "p": 0.9746,
+      "windows_above_chance": "70 of 152"
+     },
+     "bearish in Shukla": {
+      "n": 319,
+      "right": 154,
+      "hit": 48.3,
+      "chance": 45.4,
+      "edge": 2.9,
+      "p": 0.2977,
+      "windows_above_chance": "69 of 140"
+     },
+     "trend": {
+      "n": 3565,
+      "right": 1893,
+      "hit": 53.1,
+      "chance": 55.5,
+      "edge": -2.4,
+      "p": 0.0035,
+      "windows_above_chance": "49 of 152"
+     },
+     "claimed + trend": {
+      "n": 521,
+      "right": 264,
+      "hit": 50.7,
+      "chance": 54.2,
+      "edge": -3.5,
+      "p": 0.1045,
+      "windows_above_chance": "66 of 149"
+     },
+     "always up": {
+      "n": 3565,
+      "right": 1959,
+      "hit": 55.0,
+      "chance": 55.0,
+      "edge": -0.0,
+      "p": 1.0,
+      "windows_above_chance": "65 of 152"
+     }
+    }
+   }
+  }
+ }
+}

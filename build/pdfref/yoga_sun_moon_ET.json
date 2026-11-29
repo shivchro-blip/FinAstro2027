@@ -1,0 +1,1926 @@
+{
+ "window": [
+  "2000-11-20",
+  "2026-10-31"
+ ],
+ "calls": 2107,
+ "overall": {
+  "n": 2107,
+  "success": 1030,
+  "failure": 1077,
+  "hit": 48.9,
+  "chance": 48.9,
+  "edge": -0.0,
+  "p": 0.9797428762275558
+ },
+ "by_success": {
+  "success": {
+   "sign": {
+    "Scorpio": 81,
+    "Sagittarius": 81,
+    "Capricorn": 79,
+    "Aquarius": 105,
+    "Pisces": 97,
+    "Aries": 92,
+    "Taurus": 92,
+    "Cancer": 71,
+    "Leo": 90,
+    "Virgo": 84,
+    "Libra": 83,
+    "Gemini": 75
+   },
+   "paksha": {
+    "Krishna": 501,
+    "Shukla": 529
+   },
+   "quarter": {
+    "waning 180-270": 255,
+    "waning 270-360": 246,
+    "waxing 90-180": 280,
+    "waxing 0-90": 249
+   }
+  },
+  "failure": {
+   "sign": {
+    "Scorpio": 91,
+    "Sagittarius": 72,
+    "Capricorn": 105,
+    "Aquarius": 73,
+    "Pisces": 104,
+    "Aries": 82,
+    "Taurus": 77,
+    "Gemini": 108,
+    "Cancer": 104,
+    "Leo": 76,
+    "Virgo": 101,
+    "Libra": 84
+   },
+   "paksha": {
+    "Shukla": 506,
+    "Krishna": 571
+   },
+   "quarter": {
+    "waxing 0-90": 261,
+    "waxing 90-180": 245,
+    "waning 270-360": 287,
+    "waning 180-270": 284
+   }
+  }
+ },
+ "pooled": {
+  "sign": {
+   "family": "Sun sign (12)",
+   "rows": [
+    {
+     "cell": "Aquarius",
+     "n": 178,
+     "success": 105,
+     "failure": 73,
+     "hit": 59.0,
+     "chance": 49.6,
+     "edge": 9.4,
+     "p": 0.012392077011031968,
+     "q": 0.14870492413238362
+    },
+    {
+     "cell": "Aries",
+     "n": 174,
+     "success": 92,
+     "failure": 82,
+     "hit": 52.9,
+     "chance": 48.7,
+     "edge": 4.2,
+     "p": 0.2834998541603072,
+     "q": 0.38487482753571406
+    },
+    {
+     "cell": "Cancer",
+     "n": 175,
+     "success": 71,
+     "failure": 104,
+     "hit": 40.6,
+     "chance": 48.4,
+     "edge": -7.8,
+     "p": 0.03917943449166024,
+     "q": 0.20690397415609982
+    },
+    {
+     "cell": "Capricorn",
+     "n": 184,
+     "success": 79,
+     "failure": 105,
+     "hit": 42.9,
+     "chance": 48.8,
+     "edge": -5.8,
+     "p": 0.11739187144246355,
+     "q": 0.35217561432739064
+    },
+    {
+     "cell": "Gemini",
+     "n": 183,
+     "success": 75,
+     "failure": 108,
+     "hit": 41.0,
+     "chance": 48.3,
+     "edge": -7.3,
+     "p": 0.051725993539024955,
+     "q": 0.20690397415609982
+    },
+    {
+     "cell": "Leo",
+     "n": 166,
+     "success": 90,
+     "failure": 76,
+     "hit": 54.2,
+     "chance": 49.3,
+     "edge": 5.0,
+     "p": 0.20962808608092676,
+     "q": 0.38487482753571406
+    },
+    {
+     "cell": "Libra",
+     "n": 167,
+     "success": 83,
+     "failure": 84,
+     "hit": 49.7,
+     "chance": 49.0,
+     "edge": 0.7,
+     "p": 0.8759654060044864,
+     "q": 0.955598624732167
+    },
+    {
+     "cell": "Pisces",
+     "n": 201,
+     "success": 97,
+     "failure": 104,
+     "hit": 48.3,
+     "chance": 48.4,
+     "edge": -0.2,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Sagittarius",
+     "n": 153,
+     "success": 81,
+     "failure": 72,
+     "hit": 52.9,
+     "chance": 48.4,
+     "edge": 4.6,
+     "p": 0.28865612065178553,
+     "q": 0.38487482753571406
+    },
+    {
+     "cell": "Scorpio",
+     "n": 172,
+     "success": 81,
+     "failure": 91,
+     "hit": 47.1,
+     "chance": 49.0,
+     "edge": -2.0,
+     "p": 0.6443102260895965,
+     "q": 0.7731722713075159
+    },
+    {
+     "cell": "Taurus",
+     "n": 169,
+     "success": 92,
+     "failure": 77,
+     "hit": 54.4,
+     "chance": 49.6,
+     "edge": 4.8,
+     "p": 0.21411216878669403,
+     "q": 0.38487482753571406
+    },
+    {
+     "cell": "Virgo",
+     "n": 185,
+     "success": 84,
+     "failure": 101,
+     "hit": 45.4,
+     "chance": 49.5,
+     "edge": -4.1,
+     "p": 0.2665871469550957,
+     "q": 0.38487482753571406
+    }
+   ]
+  },
+  "paksha": {
+   "family": "paksha (2)",
+   "rows": [
+    {
+     "cell": "Krishna",
+     "n": 1072,
+     "success": 501,
+     "failure": 571,
+     "hit": 46.7,
+     "chance": 49.0,
+     "edge": -2.2,
+     "p": 0.14700198854985047,
+     "q": 0.1485550103791954
+    },
+    {
+     "cell": "Shukla",
+     "n": 1035,
+     "success": 529,
+     "failure": 506,
+     "hit": 51.1,
+     "chance": 48.9,
+     "edge": 2.2,
+     "p": 0.1485550103791954,
+     "q": 0.1485550103791954
+    }
+   ]
+  },
+  "quarter": {
+   "family": "Moon quarter (4)",
+   "rows": [
+    {
+     "cell": "waning 180-270",
+     "n": 539,
+     "success": 255,
+     "failure": 284,
+     "hit": 47.3,
+     "chance": 49.0,
+     "edge": -1.7,
+     "p": 0.43379278089053264,
+     "q": 0.5783903745207102
+    },
+    {
+     "cell": "waning 270-360",
+     "n": 533,
+     "success": 246,
+     "failure": 287,
+     "hit": 46.2,
+     "chance": 48.9,
+     "edge": -2.8,
+     "p": 0.20455862688999665,
+     "q": 0.4091172537799933
+    },
+    {
+     "cell": "waxing 0-90",
+     "n": 510,
+     "success": 249,
+     "failure": 261,
+     "hit": 48.8,
+     "chance": 48.6,
+     "edge": 0.2,
+     "p": 0.9643275721144168,
+     "q": 0.9643275721144168
+    },
+    {
+     "cell": "waxing 90-180",
+     "n": 525,
+     "success": 280,
+     "failure": 245,
+     "hit": 53.3,
+     "chance": 49.1,
+     "edge": 4.2,
+     "p": 0.05220840749681912,
+     "q": 0.20883362998727648
+    }
+   ]
+  }
+ },
+ "per_yoga": {
+  "paksha": {
+   "family": "yoga x paksha (16)",
+   "rows": [
+    {
+     "cell": "Atiganda | Krishna",
+     "n": 138,
+     "success": 52,
+     "failure": 86,
+     "hit": 37.7,
+     "chance": 44.8,
+     "edge": -7.1,
+     "p": 0.10152780135242576,
+     "q": 0.4031082385910031
+    },
+    {
+     "cell": "Atiganda | Shukla",
+     "n": 134,
+     "success": 69,
+     "failure": 65,
+     "hit": 51.5,
+     "chance": 45.7,
+     "edge": 5.8,
+     "p": 0.19069517463130536,
+     "q": 0.508520465683481
+    },
+    {
+     "cell": "Dhriti | Krishna",
+     "n": 131,
+     "success": 48,
+     "failure": 83,
+     "hit": 36.6,
+     "chance": 45.2,
+     "edge": -8.6,
+     "p": 0.05195487117037949,
+     "q": 0.4031082385910031
+    },
+    {
+     "cell": "Dhriti | Shukla",
+     "n": 134,
+     "success": 74,
+     "failure": 60,
+     "hit": 55.2,
+     "chance": 45.8,
+     "edge": 9.4,
+     "p": 0.029160248357856265,
+     "q": 0.4031082385910031
+    },
+    {
+     "cell": "Priti | Krishna",
+     "n": 133,
+     "success": 70,
+     "failure": 63,
+     "hit": 52.6,
+     "chance": 54.9,
+     "edge": -2.3,
+     "p": 0.6002286953896099,
+     "q": 0.7476768521341168
+    },
+    {
+     "cell": "Priti | Shukla",
+     "n": 144,
+     "success": 72,
+     "failure": 72,
+     "hit": 50.0,
+     "chance": 54.7,
+     "edge": -4.7,
+     "p": 0.27376544929532876,
+     "q": 0.5392621434076348
+    },
+    {
+     "cell": "Saubhagya | Krishna",
+     "n": 134,
+     "success": 71,
+     "failure": 63,
+     "hit": 53.0,
+     "chance": 54.5,
+     "edge": -1.5,
+     "p": 0.7279672431599232,
+     "q": 0.7764983927039181
+    },
+    {
+     "cell": "Saubhagya | Shukla",
+     "n": 124,
+     "success": 76,
+     "failure": 48,
+     "hit": 61.3,
+     "chance": 54.1,
+     "edge": 7.2,
+     "p": 0.12303530761882701,
+     "q": 0.4031082385910031
+    },
+    {
+     "cell": "Shiva | Krishna",
+     "n": 139,
+     "success": 79,
+     "failure": 60,
+     "hit": 56.8,
+     "chance": 54.5,
+     "edge": 2.4,
+     "p": 0.6074874423589699,
+     "q": 0.7476768521341168
+    },
+    {
+     "cell": "Shiva | Shukla",
+     "n": 123,
+     "success": 62,
+     "failure": 61,
+     "hit": 50.4,
+     "chance": 54.8,
+     "edge": -4.4,
+     "p": 0.36227565873985146,
+     "q": 0.5392621434076348
+    },
+    {
+     "cell": "Shukla | Krishna",
+     "n": 136,
+     "success": 68,
+     "failure": 68,
+     "hit": 50.0,
+     "chance": 45.8,
+     "edge": 4.2,
+     "p": 0.3413547269420192,
+     "q": 0.5392621434076348
+    },
+    {
+     "cell": "Shukla | Shukla",
+     "n": 126,
+     "success": 66,
+     "failure": 60,
+     "hit": 52.4,
+     "chance": 45.4,
+     "edge": 7.0,
+     "p": 0.12597132455968846,
+     "q": 0.4031082385910031
+    },
+    {
+     "cell": "Siddhi | Krishna",
+     "n": 129,
+     "success": 60,
+     "failure": 69,
+     "hit": 46.5,
+     "chance": 46.6,
+     "edge": -0.0,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Shukla",
+     "n": 127,
+     "success": 52,
+     "failure": 75,
+     "hit": 40.9,
+     "chance": 45.0,
+     "edge": -4.0,
+     "p": 0.3707427235927489,
+     "q": 0.5392621434076348
+    },
+    {
+     "cell": "Vyaghata | Krishna",
+     "n": 132,
+     "success": 53,
+     "failure": 79,
+     "hit": 40.2,
+     "chance": 45.1,
+     "edge": -5.0,
+     "p": 0.2541097476143962,
+     "q": 0.5392621434076348
+    },
+    {
+     "cell": "Vyaghata | Shukla",
+     "n": 123,
+     "success": 58,
+     "failure": 65,
+     "hit": 47.2,
+     "chance": 45.3,
+     "edge": 1.9,
+     "p": 0.715514140778367,
+     "q": 0.7764983927039181
+    }
+   ]
+  },
+  "sign": {
+   "family": "yoga x Sun sign (96)",
+   "rows": [
+    {
+     "cell": "Atiganda | Aquarius",
+     "n": 24,
+     "success": 12,
+     "failure": 12,
+     "hit": 50.0,
+     "chance": 46.6,
+     "edge": 3.4,
+     "p": 0.8377901365478919,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Aries",
+     "n": 25,
+     "success": 14,
+     "failure": 11,
+     "hit": 56.0,
+     "chance": 46.2,
+     "edge": 9.8,
+     "p": 0.41961546676476275,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Cancer",
+     "n": 18,
+     "success": 8,
+     "failure": 10,
+     "hit": 44.4,
+     "chance": 42.9,
+     "edge": 1.6,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Capricorn",
+     "n": 24,
+     "success": 8,
+     "failure": 16,
+     "hit": 33.3,
+     "chance": 44.5,
+     "edge": -11.2,
+     "p": 0.3070874334643419,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Gemini",
+     "n": 27,
+     "success": 6,
+     "failure": 21,
+     "hit": 22.2,
+     "chance": 45.3,
+     "edge": -23.0,
+     "p": 0.018360206184793688,
+     "q": 0.4223926681636775
+    },
+    {
+     "cell": "Atiganda | Leo",
+     "n": 22,
+     "success": 11,
+     "failure": 11,
+     "hit": 50.0,
+     "chance": 45.1,
+     "edge": 4.9,
+     "p": 0.6705359147807823,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Libra",
+     "n": 21,
+     "success": 11,
+     "failure": 10,
+     "hit": 52.4,
+     "chance": 44.4,
+     "edge": 8.0,
+     "p": 0.5124710623532542,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Pisces",
+     "n": 25,
+     "success": 16,
+     "failure": 9,
+     "hit": 64.0,
+     "chance": 45.3,
+     "edge": 18.7,
+     "p": 0.06860218735033843,
+     "q": 0.8228386532355089
+    },
+    {
+     "cell": "Atiganda | Sagittarius",
+     "n": 24,
+     "success": 10,
+     "failure": 14,
+     "hit": 41.7,
+     "chance": 45.1,
+     "edge": -3.5,
+     "p": 0.837997293874037,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Scorpio",
+     "n": 21,
+     "success": 10,
+     "failure": 11,
+     "hit": 47.6,
+     "chance": 44.3,
+     "edge": 3.3,
+     "p": 0.8267779976566084,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Taurus",
+     "n": 19,
+     "success": 6,
+     "failure": 13,
+     "hit": 31.6,
+     "chance": 44.8,
+     "edge": -13.2,
+     "p": 0.35300995698524174,
+     "q": 1.0
+    },
+    {
+     "cell": "Atiganda | Virgo",
+     "n": 22,
+     "success": 9,
+     "failure": 13,
+     "hit": 40.9,
+     "chance": 47.8,
+     "edge": -6.9,
+     "p": 0.5294935541944353,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Aquarius",
+     "n": 20,
+     "success": 9,
+     "failure": 11,
+     "hit": 45.0,
+     "chance": 45.8,
+     "edge": -0.8,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Aries",
+     "n": 20,
+     "success": 11,
+     "failure": 9,
+     "hit": 55.0,
+     "chance": 45.3,
+     "edge": 9.7,
+     "p": 0.498629860900219,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Cancer",
+     "n": 20,
+     "success": 7,
+     "failure": 13,
+     "hit": 35.0,
+     "chance": 45.2,
+     "edge": -10.2,
+     "p": 0.49855421298536967,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Capricorn",
+     "n": 27,
+     "success": 11,
+     "failure": 16,
+     "hit": 40.7,
+     "chance": 44.0,
+     "edge": -3.3,
+     "p": 0.846181816369769,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Gemini",
+     "n": 26,
+     "success": 7,
+     "failure": 19,
+     "hit": 26.9,
+     "chance": 45.0,
+     "edge": -18.1,
+     "p": 0.07467793906912183,
+     "q": 0.8228386532355089
+    },
+    {
+     "cell": "Dhriti | Leo",
+     "n": 18,
+     "success": 6,
+     "failure": 12,
+     "hit": 33.3,
+     "chance": 46.8,
+     "edge": -13.4,
+     "p": 0.3434165376687568,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Libra",
+     "n": 21,
+     "success": 12,
+     "failure": 9,
+     "hit": 57.1,
+     "chance": 44.1,
+     "edge": 13.0,
+     "p": 0.2700312252962333,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Pisces",
+     "n": 31,
+     "success": 17,
+     "failure": 14,
+     "hit": 54.8,
+     "chance": 45.9,
+     "edge": 8.9,
+     "p": 0.3660798263357631,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Sagittarius",
+     "n": 22,
+     "success": 12,
+     "failure": 10,
+     "hit": 54.5,
+     "chance": 45.3,
+     "edge": 9.3,
+     "p": 0.39686515219376534,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Scorpio",
+     "n": 17,
+     "success": 6,
+     "failure": 11,
+     "hit": 35.3,
+     "chance": 45.4,
+     "edge": -10.1,
+     "p": 0.46984179096290196,
+     "q": 1.0
+    },
+    {
+     "cell": "Dhriti | Taurus",
+     "n": 19,
+     "success": 12,
+     "failure": 7,
+     "hit": 63.2,
+     "chance": 47.0,
+     "edge": 16.1,
+     "p": 0.17172786773074572,
+     "q": 0.9464265271613225
+    },
+    {
+     "cell": "Dhriti | Virgo",
+     "n": 24,
+     "success": 12,
+     "failure": 12,
+     "hit": 50.0,
+     "chance": 46.8,
+     "edge": 3.2,
+     "p": 0.8379007262315583,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Aquarius",
+     "n": 23,
+     "success": 13,
+     "failure": 10,
+     "hit": 56.5,
+     "chance": 56.2,
+     "edge": 0.4,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Aries",
+     "n": 20,
+     "success": 11,
+     "failure": 9,
+     "hit": 55.0,
+     "chance": 55.3,
+     "edge": -0.3,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Cancer",
+     "n": 23,
+     "success": 12,
+     "failure": 11,
+     "hit": 52.2,
+     "chance": 53.9,
+     "edge": -1.8,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Capricorn",
+     "n": 24,
+     "success": 12,
+     "failure": 12,
+     "hit": 50.0,
+     "chance": 55.8,
+     "edge": -5.8,
+     "p": 0.6801096558332089,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Gemini",
+     "n": 20,
+     "success": 8,
+     "failure": 12,
+     "hit": 40.0,
+     "chance": 56.3,
+     "edge": -16.3,
+     "p": 0.17470599935236075,
+     "q": 0.9464265271613225
+    },
+    {
+     "cell": "Priti | Leo",
+     "n": 23,
+     "success": 16,
+     "failure": 7,
+     "hit": 69.6,
+     "chance": 54.4,
+     "edge": 15.1,
+     "p": 0.20411066011334375,
+     "q": 0.97973116854405
+    },
+    {
+     "cell": "Priti | Libra",
+     "n": 27,
+     "success": 14,
+     "failure": 13,
+     "hit": 51.9,
+     "chance": 56.0,
+     "edge": -4.1,
+     "p": 0.6986327156247455,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Pisces",
+     "n": 24,
+     "success": 7,
+     "failure": 17,
+     "hit": 29.2,
+     "chance": 53.4,
+     "edge": -24.2,
+     "p": 0.02199961813352487,
+     "q": 0.4223926681636775
+    },
+    {
+     "cell": "Priti | Sagittarius",
+     "n": 17,
+     "success": 13,
+     "failure": 4,
+     "hit": 76.5,
+     "chance": 54.7,
+     "edge": 21.8,
+     "p": 0.08693522851561646,
+     "q": 0.8345781937499179
+    },
+    {
+     "cell": "Priti | Scorpio",
+     "n": 21,
+     "success": 9,
+     "failure": 12,
+     "hit": 42.9,
+     "chance": 54.0,
+     "edge": -11.1,
+     "p": 0.37984234753041907,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Taurus",
+     "n": 28,
+     "success": 15,
+     "failure": 13,
+     "hit": 53.6,
+     "chance": 53.8,
+     "edge": -0.2,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Priti | Virgo",
+     "n": 27,
+     "success": 12,
+     "failure": 15,
+     "hit": 44.4,
+     "chance": 53.8,
+     "edge": -9.4,
+     "p": 0.33890722689184843,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Aquarius",
+     "n": 25,
+     "success": 18,
+     "failure": 7,
+     "hit": 72.0,
+     "chance": 55.4,
+     "edge": 16.6,
+     "p": 0.1075762647113738,
+     "q": 0.933266977993564
+    },
+    {
+     "cell": "Saubhagya | Aries",
+     "n": 19,
+     "success": 11,
+     "failure": 8,
+     "hit": 57.9,
+     "chance": 53.2,
+     "edge": 4.7,
+     "p": 0.8183062915578854,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Cancer",
+     "n": 21,
+     "success": 9,
+     "failure": 12,
+     "hit": 42.9,
+     "chance": 55.4,
+     "edge": -12.5,
+     "p": 0.27501149994987445,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Capricorn",
+     "n": 20,
+     "success": 11,
+     "failure": 9,
+     "hit": 55.0,
+     "chance": 54.7,
+     "edge": 0.3,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Gemini",
+     "n": 26,
+     "success": 15,
+     "failure": 11,
+     "hit": 57.7,
+     "chance": 53.1,
+     "edge": 4.6,
+     "p": 0.6956947907944939,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Leo",
+     "n": 23,
+     "success": 15,
+     "failure": 8,
+     "hit": 65.2,
+     "chance": 54.7,
+     "edge": 10.5,
+     "p": 0.3996529949336715,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Libra",
+     "n": 15,
+     "success": 7,
+     "failure": 8,
+     "hit": 46.7,
+     "chance": 52.4,
+     "edge": -5.7,
+     "p": 0.7965704449379274,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Pisces",
+     "n": 23,
+     "success": 13,
+     "failure": 10,
+     "hit": 56.5,
+     "chance": 54.8,
+     "edge": 1.8,
+     "p": 0.9999999999999998,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Sagittarius",
+     "n": 18,
+     "success": 10,
+     "failure": 8,
+     "hit": 55.6,
+     "chance": 54.1,
+     "edge": 1.5,
+     "p": 0.9999999999999999,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Scorpio",
+     "n": 24,
+     "success": 13,
+     "failure": 11,
+     "hit": 54.2,
+     "chance": 54.0,
+     "edge": 0.2,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Taurus",
+     "n": 23,
+     "success": 14,
+     "failure": 9,
+     "hit": 60.9,
+     "chance": 56.0,
+     "edge": 4.9,
+     "p": 0.678825518655777,
+     "q": 1.0
+    },
+    {
+     "cell": "Saubhagya | Virgo",
+     "n": 21,
+     "success": 11,
+     "failure": 10,
+     "hit": 52.4,
+     "chance": 53.2,
+     "edge": -0.9,
+     "p": 0.9999999999999999,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Aquarius",
+     "n": 22,
+     "success": 11,
+     "failure": 11,
+     "hit": 50.0,
+     "chance": 54.1,
+     "edge": -4.1,
+     "p": 0.8300544549802409,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Aries",
+     "n": 23,
+     "success": 11,
+     "failure": 12,
+     "hit": 47.8,
+     "chance": 55.5,
+     "edge": -7.6,
+     "p": 0.5287037004396303,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Cancer",
+     "n": 22,
+     "success": 5,
+     "failure": 17,
+     "hit": 22.7,
+     "chance": 53.2,
+     "edge": -30.4,
+     "p": 0.0045755082259081,
+     "q": 0.30773171889990475
+    },
+    {
+     "cell": "Shiva | Capricorn",
+     "n": 25,
+     "success": 14,
+     "failure": 11,
+     "hit": 56.0,
+     "chance": 55.8,
+     "edge": 0.2,
+     "p": 0.9999999999999998,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Gemini",
+     "n": 19,
+     "success": 10,
+     "failure": 9,
+     "hit": 52.6,
+     "chance": 53.5,
+     "edge": -0.9,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Leo",
+     "n": 21,
+     "success": 14,
+     "failure": 7,
+     "hit": 66.7,
+     "chance": 55.0,
+     "edge": 11.7,
+     "p": 0.3773157663631169,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Libra",
+     "n": 23,
+     "success": 14,
+     "failure": 9,
+     "hit": 60.9,
+     "chance": 54.8,
+     "edge": 6.1,
+     "p": 0.6746141892169211,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Pisces",
+     "n": 21,
+     "success": 11,
+     "failure": 10,
+     "hit": 52.4,
+     "chance": 53.9,
+     "edge": -1.5,
+     "p": 0.9999999999999996,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Sagittarius",
+     "n": 15,
+     "success": 11,
+     "failure": 4,
+     "hit": 73.3,
+     "chance": 53.9,
+     "edge": 19.4,
+     "p": 0.19234789599015178,
+     "q": 0.9718630534239248
+    },
+    {
+     "cell": "Shiva | Scorpio",
+     "n": 21,
+     "success": 13,
+     "failure": 8,
+     "hit": 61.9,
+     "chance": 55.5,
+     "edge": 6.4,
+     "p": 0.6611472756912432,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Taurus",
+     "n": 22,
+     "success": 14,
+     "failure": 8,
+     "hit": 63.6,
+     "chance": 55.3,
+     "edge": 8.4,
+     "p": 0.5205800892141454,
+     "q": 1.0
+    },
+    {
+     "cell": "Shiva | Virgo",
+     "n": 28,
+     "success": 13,
+     "failure": 15,
+     "hit": 46.4,
+     "chance": 54.5,
+     "edge": -8.1,
+     "p": 0.4466345069985197,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Aquarius",
+     "n": 20,
+     "success": 15,
+     "failure": 5,
+     "hit": 75.0,
+     "chance": 44.5,
+     "edge": 30.5,
+     "p": 0.006411077477081349,
+     "q": 0.30773171889990475
+    },
+    {
+     "cell": "Shukla | Aries",
+     "n": 26,
+     "success": 14,
+     "failure": 12,
+     "hit": 53.8,
+     "chance": 45.0,
+     "edge": 8.9,
+     "p": 0.42955596647415933,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Cancer",
+     "n": 28,
+     "success": 14,
+     "failure": 14,
+     "hit": 50.0,
+     "chance": 43.6,
+     "edge": 6.4,
+     "p": 0.5674114680482052,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Capricorn",
+     "n": 18,
+     "success": 7,
+     "failure": 11,
+     "hit": 38.9,
+     "chance": 47.8,
+     "edge": -8.9,
+     "p": 0.48596366691422643,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Gemini",
+     "n": 20,
+     "success": 10,
+     "failure": 10,
+     "hit": 50.0,
+     "chance": 46.5,
+     "edge": 3.5,
+     "p": 0.8226650762260783,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Leo",
+     "n": 19,
+     "success": 12,
+     "failure": 7,
+     "hit": 63.2,
+     "chance": 46.6,
+     "edge": 16.6,
+     "p": 0.16920461571560347,
+     "q": 0.9464265271613225
+    },
+    {
+     "cell": "Shukla | Libra",
+     "n": 18,
+     "success": 4,
+     "failure": 14,
+     "hit": 22.2,
+     "chance": 47.3,
+     "edge": -25.1,
+     "p": 0.0343478766175468,
+     "q": 0.5495660258807488
+    },
+    {
+     "cell": "Shukla | Pisces",
+     "n": 28,
+     "success": 15,
+     "failure": 13,
+     "hit": 53.6,
+     "chance": 45.9,
+     "edge": 7.6,
+     "p": 0.44971134341135266,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Sagittarius",
+     "n": 18,
+     "success": 6,
+     "failure": 12,
+     "hit": 33.3,
+     "chance": 44.8,
+     "edge": -11.5,
+     "p": 0.3525063655707645,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Scorpio",
+     "n": 27,
+     "success": 15,
+     "failure": 12,
+     "hit": 55.6,
+     "chance": 47.9,
+     "edge": 7.7,
+     "p": 0.4445120413129208,
+     "q": 1.0
+    },
+    {
+     "cell": "Shukla | Taurus",
+     "n": 18,
+     "success": 11,
+     "failure": 7,
+     "hit": 61.1,
+     "chance": 43.6,
+     "edge": 17.5,
+     "p": 0.15421669298359417,
+     "q": 0.9464265271613225
+    },
+    {
+     "cell": "Shukla | Virgo",
+     "n": 22,
+     "success": 11,
+     "failure": 11,
+     "hit": 50.0,
+     "chance": 44.2,
+     "edge": 5.8,
+     "p": 0.667814373185724,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Aquarius",
+     "n": 16,
+     "success": 7,
+     "failure": 9,
+     "hit": 43.8,
+     "chance": 46.5,
+     "edge": -2.8,
+     "p": 0.9999999999999999,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Aries",
+     "n": 20,
+     "success": 9,
+     "failure": 11,
+     "hit": 45.0,
+     "chance": 43.5,
+     "edge": 1.5,
+     "p": 0.9999999999999999,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Cancer",
+     "n": 23,
+     "success": 10,
+     "failure": 13,
+     "hit": 43.5,
+     "chance": 46.5,
+     "edge": -3.0,
+     "p": 0.8356937667431348,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Capricorn",
+     "n": 23,
+     "success": 9,
+     "failure": 14,
+     "hit": 39.1,
+     "chance": 45.2,
+     "edge": -6.1,
+     "p": 0.6746598678293162,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Gemini",
+     "n": 20,
+     "success": 5,
+     "failure": 15,
+     "hit": 25.0,
+     "chance": 42.9,
+     "edge": -17.9,
+     "p": 0.1166583722491955,
+     "q": 0.933266977993564
+    },
+    {
+     "cell": "Siddhi | Leo",
+     "n": 19,
+     "success": 9,
+     "failure": 10,
+     "hit": 47.4,
+     "chance": 45.1,
+     "edge": 2.3,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Libra",
+     "n": 21,
+     "success": 11,
+     "failure": 10,
+     "hit": 52.4,
+     "chance": 47.5,
+     "edge": 4.9,
+     "p": 0.666835057206915,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Pisces",
+     "n": 28,
+     "success": 13,
+     "failure": 15,
+     "hit": 46.4,
+     "chance": 46.6,
+     "edge": -0.2,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Sagittarius",
+     "n": 22,
+     "success": 11,
+     "failure": 11,
+     "hit": 50.0,
+     "chance": 46.0,
+     "edge": 4.0,
+     "p": 0.8301450458081103,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Scorpio",
+     "n": 21,
+     "success": 7,
+     "failure": 14,
+     "hit": 33.3,
+     "chance": 45.2,
+     "edge": -11.9,
+     "p": 0.3773931614670691,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Taurus",
+     "n": 22,
+     "success": 11,
+     "failure": 11,
+     "hit": 50.0,
+     "chance": 47.3,
+     "edge": 2.7,
+     "p": 0.8325978899879939,
+     "q": 1.0
+    },
+    {
+     "cell": "Siddhi | Virgo",
+     "n": 21,
+     "success": 10,
+     "failure": 11,
+     "hit": 47.6,
+     "chance": 46.7,
+     "edge": 0.9,
+     "p": 0.9999999999999999,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Aquarius",
+     "n": 28,
+     "success": 20,
+     "failure": 8,
+     "hit": 71.4,
+     "chance": 46.3,
+     "edge": 25.1,
+     "p": 0.011809535533584874,
+     "q": 0.37790513707471596
+    },
+    {
+     "cell": "Vyaghata | Aries",
+     "n": 21,
+     "success": 11,
+     "failure": 10,
+     "hit": 52.4,
+     "chance": 46.4,
+     "edge": 6.0,
+     "p": 0.6614083881867997,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Cancer",
+     "n": 20,
+     "success": 6,
+     "failure": 14,
+     "hit": 30.0,
+     "chance": 46.2,
+     "edge": -16.2,
+     "p": 0.17745497384274797,
+     "q": 0.9464265271613225
+    },
+    {
+     "cell": "Vyaghata | Capricorn",
+     "n": 23,
+     "success": 7,
+     "failure": 16,
+     "hit": 30.4,
+     "chance": 43.0,
+     "edge": -12.6,
+     "p": 0.290737623237,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Gemini",
+     "n": 25,
+     "success": 14,
+     "failure": 11,
+     "hit": 56.0,
+     "chance": 45.1,
+     "edge": 10.9,
+     "p": 0.31451623323620215,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Leo",
+     "n": 21,
+     "success": 7,
+     "failure": 14,
+     "hit": 33.3,
+     "chance": 44.6,
+     "edge": -11.2,
+     "p": 0.379355613751222,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Libra",
+     "n": 21,
+     "success": 10,
+     "failure": 11,
+     "hit": 47.6,
+     "chance": 44.2,
+     "edge": 3.4,
+     "p": 0.8266060543776648,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Pisces",
+     "n": 21,
+     "success": 5,
+     "failure": 16,
+     "hit": 23.8,
+     "chance": 43.6,
+     "edge": -19.8,
+     "p": 0.07714112374082896,
+     "q": 0.8228386532355089
+    },
+    {
+     "cell": "Vyaghata | Sagittarius",
+     "n": 17,
+     "success": 8,
+     "failure": 9,
+     "hit": 47.1,
+     "chance": 46.7,
+     "edge": 0.4,
+     "p": 1.0,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Scorpio",
+     "n": 20,
+     "success": 8,
+     "failure": 12,
+     "hit": 40.0,
+     "chance": 44.8,
+     "edge": -4.8,
+     "p": 0.8218907561965181,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Taurus",
+     "n": 18,
+     "success": 9,
+     "failure": 9,
+     "hit": 50.0,
+     "chance": 44.8,
+     "edge": 5.2,
+     "p": 0.8121938544975036,
+     "q": 1.0
+    },
+    {
+     "cell": "Vyaghata | Virgo",
+     "n": 20,
+     "success": 6,
+     "failure": 14,
+     "hit": 30.0,
+     "chance": 46.8,
+     "edge": -16.8,
+     "p": 0.17433779643218528,
+     "q": 0.9464265271613225
+    }
+   ]
+  }
+ },
+ "walk_forward": {
+  "yoga_paksha": {
+   "cells_chosen": 3,
+   "kept_as_success": 2,
+   "inverted_failures": 1,
+   "n": 175,
+   "hit": 54.3,
+   "chance": 52.0,
+   "p": 0.5416436733679211
+  },
+  "yoga_sign": {
+   "cells_chosen": 7,
+   "kept_as_success": 5,
+   "inverted_failures": 2,
+   "n": 73,
+   "hit": 53.4,
+   "chance": 45.7,
+   "p": 0.19408866358961718
+  },
+  "yoga_quarter": {
+   "cells_chosen": 10,
+   "kept_as_success": 5,
+   "inverted_failures": 5,
+   "n": 286,
+   "hit": 50.0,
+   "chance": 49.8,
+   "p": 0.9523730918425084
+  }
+ },
+ "paksha_consistency": {
+  "spx 2000-2013 all eight": {
+   "shukla_paksha": [
+    53.0,
+    49.4,
+    268
+   ],
+   "krishna_paksha": [
+    43.4,
+    49.1,
+    265
+   ],
+   "shukla_better": true
+  },
+  "spx 2000-2013 bearish": {
+   "shukla_paksha": [
+    52.4,
+    47.6,
+    168
+   ],
+   "krishna_paksha": [
+    40.8,
+    47.2,
+    169
+   ],
+   "shukla_better": true
+  },
+  "spx 2000-2013 bullish": {
+   "shukla_paksha": [
+    54.0,
+    52.5,
+    100
+   ],
+   "krishna_paksha": [
+    47.9,
+    52.3,
+    96
+   ],
+   "shukla_better": true
+  },
+  "spx 2013-2026 all eight": {
+   "shukla_paksha": [
+    51.3,
+    48.9,
+    230
+   ],
+   "krishna_paksha": [
+    47.3,
+    48.6,
+    220
+   ],
+   "shukla_better": true
+  },
+  "spx 2013-2026 bearish": {
+   "shukla_paksha": [
+    49.6,
+    43.5,
+    137
+   ],
+   "krishna_paksha": [
+    40.8,
+    43.3,
+    130
+   ],
+   "shukla_better": true
+  },
+  "spx 2013-2026 bullish": {
+   "shukla_paksha": [
+    53.8,
+    56.8,
+    93
+   ],
+   "krishna_paksha": [
+    56.7,
+    56.3,
+    90
+   ],
+   "shukla_better": false
+  },
+  "sensex 2000-2013 all eight": {
+   "shukla_paksha": [
+    49.8,
+    48.9,
+    317
+   ],
+   "krishna_paksha": [
+    48.1,
+    49.3,
+    335
+   ],
+   "shukla_better": true
+  },
+  "sensex 2000-2013 bearish": {
+   "shukla_paksha": [
+    45.7,
+    45.9,
+    197
+   ],
+   "krishna_paksha": [
+    45.2,
+    46.2,
+    210
+   ],
+   "shukla_better": true
+  },
+  "sensex 2000-2013 bullish": {
+   "shukla_paksha": [
+    56.7,
+    53.9,
+    120
+   ],
+   "krishna_paksha": [
+    52.8,
+    54.4,
+    125
+   ],
+   "shukla_better": true
+  },
+  "sensex 2013-2026 all eight": {
+   "shukla_paksha": [
+    50.5,
+    48.1,
+    220
+   ],
+   "krishna_paksha": [
+    48.0,
+    48.7,
+    252
+   ],
+   "shukla_better": true
+  },
+  "sensex 2013-2026 bearish": {
+   "shukla_paksha": [
+    51.4,
+    44.2,
+    142
+   ],
+   "krishna_paksha": [
+    40.8,
+    44.5,
+    157
+   ],
+   "shukla_better": true
+  },
+  "sensex 2013-2026 bullish": {
+   "shukla_paksha": [
+    48.7,
+    55.4,
+    78
+   ],
+   "krishna_paksha": [
+    60.0,
+    55.6,
+    95
+   ],
+   "shukla_better": false
+  }
+ },
+ "paksha_difference": {
+  "all eight": {
+   "edge_shukla": 2.2,
+   "edge_krishna": -2.2,
+   "difference": 4.5,
+   "p_two_sided": 0.03865011327168388
+  },
+  "bearish": {
+   "edge_shukla": 4.1,
+   "edge_krishna": -3.3,
+   "difference": 7.4,
+   "p_two_sided": 0.006807037030991801
+  },
+  "bullish": {
+   "edge_shukla": -0.8,
+   "edge_krishna": -0.4,
+   "difference": -0.4,
+   "p_two_sided": 0.9140949095403449
+  }
+ },
+ "paksha_all_sessions": {
+  "spx 2000-2013 Shukla": {
+   "down_share_all_days": [
+    48.8,
+    47.4,
+    911,
+    0.38642238000767387
+   ],
+   "down_share_non_call_days": [
+    48.4,
+    47.4,
+    643
+   ]
+  },
+  "spx 2000-2013 Krishna": {
+   "down_share_all_days": [
+    46.1,
+    47.6,
+    906,
+    0.403672255783805
+   ],
+   "down_share_non_call_days": [
+    46.6,
+    47.6,
+    641
+   ]
+  },
+  "spx 2013-2026 Shukla": {
+   "down_share_all_days": [
+    45.0,
+    43.3,
+    798,
+    0.3321671714743556
+   ],
+   "down_share_non_call_days": [
+    43.7,
+    43.2,
+    568
+   ]
+  },
+  "spx 2013-2026 Krishna": {
+   "down_share_all_days": [
+    41.8,
+    43.5,
+    790,
+    0.32992365844650084
+   ],
+   "down_share_non_call_days": [
+    41.8,
+    43.5,
+    570
+   ]
+  },
+  "spx all Shukla": {
+   "down_share_all_days": [
+    47.0,
+    45.5,
+    1709,
+    0.19535519643791055
+   ],
+   "down_share_non_call_days": [
+    46.2,
+    45.4,
+    1211
+   ]
+  },
+  "spx all Krishna": {
+   "down_share_all_days": [
+    44.1,
+    45.7,
+    1696,
+    0.19386098176271047
+   ],
+   "down_share_non_call_days": [
+    44.3,
+    45.7,
+    1211
+   ]
+  },
+  "sensex 2000-2013 Shukla": {
+   "down_share_all_days": [
+    46.5,
+    45.9,
+    1042,
+    0.7069030814307964
+   ],
+   "down_share_non_call_days": [
+    47.3,
+    45.9,
+    725
+   ]
+  },
+  "sensex 2000-2013 Krishna": {
+   "down_share_all_days": [
+    45.2,
+    45.8,
+    1095,
+    0.7136674321471008
+   ],
+   "down_share_non_call_days": [
+    44.9,
+    45.7,
+    760
+   ]
+  },
+  "sensex 2013-2026 Shukla": {
+   "down_share_all_days": [
+    47.1,
+    44.4,
+    780,
+    0.1383697656078337
+   ],
+   "down_share_non_call_days": [
+    45.4,
+    44.4,
+    560
+   ]
+  },
+  "sensex 2013-2026 Krishna": {
+   "down_share_all_days": [
+    42.0,
+    44.5,
+    835,
+    0.15212788146962097
+   ],
+   "down_share_non_call_days": [
+    42.7,
+    44.5,
+    583
+   ]
+  },
+  "sensex all Shukla": {
+   "down_share_all_days": [
+    46.8,
+    45.3,
+    1822,
+    0.20109538580135988
+   ],
+   "down_share_non_call_days": [
+    46.5,
+    45.3,
+    1285
+   ]
+  },
+  "sensex all Krishna": {
+   "down_share_all_days": [
+    43.8,
+    45.2,
+    1930,
+    0.21411771515661765
+   ],
+   "down_share_non_call_days": [
+    43.9,
+    45.2,
+    1343
+   ]
+  }
+ },
+ "bearish_beyond_paksha": {
+  "by_paksha": {
+   "Shukla": {
+    "n": 644,
+    "hit": 49.5,
+    "baseline_same_paksha": 46.4,
+    "excess": 3.1,
+    "p": 0.11874586424819918
+   },
+   "Krishna": {
+    "n": 666,
+    "hit": 42.2,
+    "baseline_same_paksha": 44.1,
+    "excess": -1.9,
+    "p": 0.3224963539719931
+   }
+  },
+  "difference": 5.0,
+  "p_two_sided": 0.06540790294911224
+ },
+ "nominal_p05": {
+  "sign": 2,
+  "yoga_paksha": 1,
+  "yoga_sign": 6
+ },
+ "lowest_q": {
+  "sign": 0.14870492413238362,
+  "paksha": 0.1485550103791954,
+  "quarter": 0.20883362998727648,
+  "yoga_paksha": 0.4031082385910031,
+  "yoga_sign": 0.30773171889990475
+ }
+}

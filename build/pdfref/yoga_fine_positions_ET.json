@@ -1,0 +1,729 @@
+{
+ "calls": 2107,
+ "discovery_cells": 621,
+ "criteria": {
+  "min_calls": 12,
+  "min_edge_points": 10.0,
+  "max_p": 0.1
+ },
+ "differences_found": 42,
+ "luck": {
+  "shuffles": 200,
+  "mean": 40.9,
+  "p95": 51.04999999999998,
+  "share_at_least_real": 0.48
+ },
+ "later": {
+  "tested": 41,
+  "kept_direction": 20,
+  "binomial_p": 0.9999999999999921,
+  "pooled": {
+   "n": 685,
+   "hit": 50.7,
+   "chance": 51.0,
+   "p": 0.8771
+  }
+ },
+ "by_yoga": {
+  "Atiganda": {
+   "found": 7,
+   "kept": 2
+  },
+  "Dhriti": {
+   "found": 4,
+   "kept": 2
+  },
+  "Priti": {
+   "found": 7,
+   "kept": 2
+  },
+  "Saubhagya": {
+   "found": 5,
+   "kept": 5
+  },
+  "Shiva": {
+   "found": 6,
+   "kept": 3
+  },
+  "Shukla": {
+   "found": 3,
+   "kept": 3
+  },
+  "Siddhi": {
+   "found": 3,
+   "kept": 0
+  },
+  "Vyaghata": {
+   "found": 7,
+   "kept": 3
+  }
+ },
+ "differences": [
+  {
+   "yoga": "Saubhagya",
+   "detail": "weekday",
+   "value": "Fri",
+   "n": 29,
+   "success": 24,
+   "edge": 30.2,
+   "p": 0.0011,
+   "later": {
+    "n": 24,
+    "success": 16,
+    "edge": 9.3,
+    "p": 0.4123,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Saubhagya",
+   "detail": "Mercury sign",
+   "value": "Capricorn",
+   "n": 14,
+   "success": 12,
+   "edge": 33.6,
+   "p": 0.0134,
+   "later": {
+    "n": 9,
+    "success": 5,
+    "edge": 1.3,
+    "p": 1.0,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Siddhi",
+   "detail": "Moon sign",
+   "value": "Pisces",
+   "n": 14,
+   "success": 2,
+   "edge": -32.6,
+   "p": 0.0146,
+   "later": {
+    "n": 9,
+    "success": 7,
+    "edge": 35.4,
+    "p": 0.0413,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Siddhi",
+   "detail": "Sun sign",
+   "value": "Scorpio",
+   "n": 14,
+   "success": 2,
+   "edge": -32.6,
+   "p": 0.0146,
+   "later": {
+    "n": 7,
+    "success": 5,
+    "edge": 29.4,
+    "p": 0.138,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Priti",
+   "detail": "Venus sign",
+   "value": "Pisces",
+   "n": 18,
+   "success": 4,
+   "edge": -30.7,
+   "p": 0.0149,
+   "later": {
+    "n": 16,
+    "success": 9,
+    "edge": -1.0,
+    "p": 1.0,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Atiganda",
+   "detail": "Venus sign",
+   "value": "Virgo",
+   "n": 12,
+   "success": 10,
+   "edge": 36.4,
+   "p": 0.0164,
+   "later": {
+    "n": 12,
+    "success": 3,
+    "edge": -19.9,
+    "p": 0.2445,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Vyaghata",
+   "detail": "Venus retrograde",
+   "value": "yes",
+   "n": 15,
+   "success": 2,
+   "edge": -31.8,
+   "p": 0.0165,
+   "later": {
+    "n": 15,
+    "success": 8,
+    "edge": 10.1,
+    "p": 0.4447,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Priti",
+   "detail": "Jupiter sign",
+   "value": "Taurus",
+   "n": 16,
+   "success": 4,
+   "edge": -29.3,
+   "p": 0.0223,
+   "later": {
+    "n": 8,
+    "success": 5,
+    "edge": 3.1,
+    "p": 1.0,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Atiganda",
+   "detail": "Sun sign",
+   "value": "Gemini",
+   "n": 17,
+   "success": 3,
+   "edge": -27.7,
+   "p": 0.0257,
+   "later": {
+    "n": 10,
+    "success": 3,
+    "edge": -15.1,
+    "p": 0.5238,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Dhriti",
+   "detail": "paksha",
+   "value": "Shukla",
+   "n": 75,
+   "success": 45,
+   "edge": 12.7,
+   "p": 0.0272,
+   "later": {
+    "n": 59,
+    "success": 29,
+    "edge": 5.3,
+    "p": 0.4314,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Shiva",
+   "detail": "Jupiter sign",
+   "value": "Capricorn",
+   "n": 14,
+   "success": 12,
+   "edge": 29.4,
+   "p": 0.0302,
+   "later": {
+    "n": 9,
+    "success": 7,
+    "edge": 17.2,
+    "p": 0.4974,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Dhriti",
+   "detail": "Sun sign",
+   "value": "Pisces",
+   "n": 18,
+   "success": 13,
+   "edge": 25.4,
+   "p": 0.0331,
+   "later": {
+    "n": 13,
+    "success": 4,
+    "edge": -14.0,
+    "p": 0.4055,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Atiganda",
+   "detail": "Jupiter sign",
+   "value": "Gemini",
+   "n": 18,
+   "success": 4,
+   "edge": -25.2,
+   "p": 0.0331,
+   "later": {
+    "n": 14,
+    "success": 8,
+    "edge": 12.6,
+    "p": 0.4208,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Priti",
+   "detail": "Sun sign",
+   "value": "Gemini",
+   "n": 12,
+   "success": 3,
+   "edge": -31.6,
+   "p": 0.0376,
+   "later": {
+    "n": 8,
+    "success": 5,
+    "edge": 6.6,
+    "p": 1.0,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Saubhagya",
+   "detail": "Jupiter sign",
+   "value": "Cancer",
+   "n": 12,
+   "success": 10,
+   "edge": 32.0,
+   "p": 0.0381,
+   "later": {
+    "n": 16,
+    "success": 11,
+    "edge": 13.2,
+    "p": 0.3238,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Atiganda",
+   "detail": "Mercury sign",
+   "value": "Capricorn",
+   "n": 12,
+   "success": 2,
+   "edge": -30.9,
+   "p": 0.0397,
+   "later": {
+    "n": 10,
+    "success": 5,
+    "edge": 5.5,
+    "p": 0.7584,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Vyaghata",
+   "detail": "Saturn combust",
+   "value": "yes",
+   "n": 12,
+   "success": 2,
+   "edge": -30.8,
+   "p": 0.0401,
+   "later": {
+    "n": 6,
+    "success": 2,
+    "edge": -6.7,
+    "p": 1.0,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Dhriti",
+   "detail": "Saturn combust",
+   "value": "yes",
+   "n": 16,
+   "success": 3,
+   "edge": -27.3,
+   "p": 0.0403,
+   "later": {
+    "n": 7,
+    "success": 2,
+    "edge": -14.7,
+    "p": 0.7052,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Atiganda",
+   "detail": "Moon sign",
+   "value": "Pisces",
+   "n": 12,
+   "success": 2,
+   "edge": -30.2,
+   "p": 0.0416,
+   "later": {
+    "n": 7,
+    "success": 4,
+    "edge": 13.2,
+    "p": 0.7052,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Shiva",
+   "detail": "Venus sign",
+   "value": "Pisces",
+   "n": 20,
+   "success": 6,
+   "edge": -22.9,
+   "p": 0.044,
+   "later": {
+    "n": 15,
+    "success": 11,
+    "edge": 16.3,
+    "p": 0.2936,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Dhriti",
+   "detail": "Mercury retrograde",
+   "value": "yes",
+   "n": 27,
+   "success": 18,
+   "edge": 19.6,
+   "p": 0.0508,
+   "later": {
+    "n": 29,
+    "success": 11,
+    "edge": -5.6,
+    "p": 0.5783,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Vyaghata",
+   "detail": "Jupiter sign",
+   "value": "Taurus",
+   "n": 17,
+   "success": 4,
+   "edge": -24.0,
+   "p": 0.0526,
+   "later": {
+    "n": 6,
+    "success": 2,
+    "edge": -10.0,
+    "p": 0.7028,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Shukla",
+   "detail": "Venus sign",
+   "value": "Libra",
+   "n": 14,
+   "success": 3,
+   "edge": -26.9,
+   "p": 0.058,
+   "later": {
+    "n": 10,
+    "success": 3,
+    "edge": -14.8,
+    "p": 0.525,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Priti",
+   "detail": "Sun sign",
+   "value": "Leo",
+   "n": 14,
+   "success": 11,
+   "edge": 26.4,
+   "p": 0.0587,
+   "later": {
+    "n": 9,
+    "success": 5,
+    "edge": -2.4,
+    "p": 1.0,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Vyaghata",
+   "detail": "Mercury combust",
+   "value": "yes",
+   "n": 56,
+   "success": 19,
+   "edge": -12.6,
+   "p": 0.06,
+   "later": {
+    "n": 38,
+    "success": 23,
+    "edge": 16.1,
+    "p": 0.0495,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Atiganda",
+   "detail": "Sun sign",
+   "value": "Pisces",
+   "n": 15,
+   "success": 11,
+   "edge": 26.6,
+   "p": 0.0637,
+   "later": {
+    "n": 10,
+    "success": 5,
+    "edge": 6.8,
+    "p": 0.7533,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Priti",
+   "detail": "Sun sign",
+   "value": "Pisces",
+   "n": 15,
+   "success": 4,
+   "edge": -26.3,
+   "p": 0.0645,
+   "later": {
+    "n": 9,
+    "success": 3,
+    "edge": -20.7,
+    "p": 0.3149,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Shiva",
+   "detail": "weekday",
+   "value": "Wed",
+   "n": 31,
+   "success": 22,
+   "edge": 16.5,
+   "p": 0.0705,
+   "later": {
+    "n": 22,
+    "success": 11,
+    "edge": -6.1,
+    "p": 0.6671,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Priti",
+   "detail": "Mercury sign",
+   "value": "Pisces",
+   "n": 12,
+   "success": 3,
+   "edge": -28.4,
+   "p": 0.0761,
+   "later": {
+    "n": 11,
+    "success": 7,
+    "edge": 6.3,
+    "p": 0.7671,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Shiva",
+   "detail": "Sun sign",
+   "value": "Scorpio",
+   "n": 12,
+   "success": 10,
+   "edge": 27.8,
+   "p": 0.0764,
+   "later": {
+    "n": 9,
+    "success": 3,
+    "edge": -22.2,
+    "p": 0.1972,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Priti",
+   "detail": "Sun sign",
+   "value": "Scorpio",
+   "n": 12,
+   "success": 3,
+   "edge": -28.3,
+   "p": 0.077,
+   "later": {
+    "n": 9,
+    "success": 6,
+    "edge": 11.8,
+    "p": 0.5243,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Shukla",
+   "detail": "Sun sign",
+   "value": "Aquarius",
+   "n": 12,
+   "success": 9,
+   "edge": 28.1,
+   "p": 0.0772,
+   "later": {
+    "n": 8,
+    "success": 6,
+    "edge": 33.9,
+    "p": 0.0699,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Siddhi",
+   "detail": "Mars combust",
+   "value": "yes",
+   "n": 16,
+   "success": 4,
+   "edge": -22.7,
+   "p": 0.0789,
+   "later": {
+    "n": 13,
+    "success": 6,
+    "edge": 3.3,
+    "p": 1.0,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Shiva",
+   "detail": "Mercury retrograde",
+   "value": "yes",
+   "n": 27,
+   "success": 10,
+   "edge": -17.5,
+   "p": 0.08,
+   "later": {
+    "n": 25,
+    "success": 11,
+    "edge": -12.5,
+    "p": 0.2263,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Shiva",
+   "detail": "Sun sign",
+   "value": "Cancer",
+   "n": 12,
+   "success": 3,
+   "edge": -26.8,
+   "p": 0.0812,
+   "later": {
+    "n": 10,
+    "success": 2,
+    "edge": -34.8,
+    "p": 0.0497,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Atiganda",
+   "detail": "yoga third",
+   "value": "late",
+   "n": 48,
+   "success": 28,
+   "edge": 12.6,
+   "p": 0.0817,
+   "later": {
+    "n": 41,
+    "success": 17,
+    "edge": -2.6,
+    "p": 0.7546,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Vyaghata",
+   "detail": "Saturn sign",
+   "value": "Virgo",
+   "n": 21,
+   "success": 6,
+   "edge": -19.1,
+   "p": 0.0838,
+   "later": null
+  },
+  {
+   "yoga": "Vyaghata",
+   "detail": "weekday",
+   "value": "Fri",
+   "n": 28,
+   "success": 8,
+   "edge": -17.5,
+   "p": 0.0842,
+   "later": {
+    "n": 17,
+    "success": 7,
+    "edge": -3.4,
+    "p": 0.8123,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Saubhagya",
+   "detail": "Mars retrograde",
+   "value": "yes",
+   "n": 12,
+   "success": 9,
+   "edge": 25.5,
+   "p": 0.0883,
+   "later": {
+    "n": 10,
+    "success": 6,
+    "edge": 4.3,
+    "p": 1.0,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Shukla",
+   "detail": "Jupiter sign",
+   "value": "Leo",
+   "n": 13,
+   "success": 9,
+   "edge": 25.5,
+   "p": 0.0896,
+   "later": {
+    "n": 9,
+    "success": 6,
+    "edge": 18.8,
+    "p": 0.3261,
+    "same_direction": true
+   }
+  },
+  {
+   "yoga": "Vyaghata",
+   "detail": "paksha",
+   "value": "Krishna",
+   "n": 70,
+   "success": 25,
+   "edge": -10.7,
+   "p": 0.0904,
+   "later": {
+    "n": 62,
+    "success": 28,
+    "edge": 1.5,
+    "p": 0.7988,
+    "same_direction": false
+   }
+  },
+  {
+   "yoga": "Saubhagya",
+   "detail": "paksha",
+   "value": "Shukla",
+   "n": 70,
+   "success": 44,
+   "edge": 10.1,
+   "p": 0.0929,
+   "later": {
+    "n": 54,
+    "success": 32,
+    "edge": 3.5,
+    "p": 0.6804,
+    "same_direction": true
+   }
+  }
+ ]
+}
