@@ -61,6 +61,7 @@ STEPS = [
     ["tools/nyse_charts.py"],
     ["tools/author_forecasts.py"],
     ["tools/global_predictions.py"],
+    ["tools/yoga_claim.py"],                           # FinAstrology11 yoga claim (outside forecast): November, long records, forward calls (read by the 2026 calendar)
     ["tools/solar_return_generate.py"],
     ["tools/solar_return_engine.py"],
     ["tools/dasha_transits.py"],

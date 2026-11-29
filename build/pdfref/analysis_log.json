@@ -1144,6 +1144,23 @@
     "reports/calendar_2027_NY_master.ics",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "84",
+   "topic": "FinAstrology11 yoga claim (X post, 28 Nov 2026): Shiva/Saubhagya/Priti bullish, Shukla/Siddhi/Dhriti/Atiganda/Vyaghata bearish, 'accuracy 65 to 74%' (Nifty); checked on the S&P 500 (NYSE) and the Sensex as an outside forecast",
+   "analysis": "Yoga at local sunrise (Mumbai for the Sensex, New York for the S&P; checks: at the open, most of the session, Indian almanac's yoga on the S&P); close against previous close, every call and the 0.5% rule; chance from the same Nov-Nov year (November: the month); November 2026 day by day; 20 Nov 2000 - 31 Oct 2026 both markets, halves, S&P 1928-2000, bullish/bearish lists alone, Sensex session only, each yoga (BH over 16), 20,000 random 3+5 lists, months at 65%, rolling 12-month stretches with a Monte Carlo, last 12 months vs the 25 years before, best list fitted on one year and traded the next (25 times), walk-forward 2000-2013 -> 2013-2026; all 32,194 sunrise yogas recomputed directly with Swiss Ephemeris; forward calls from 30 Nov 2026.",
+   "result": "November: S&P 4 of 6 calls right (chance 54%), 2 of 3 with the 0.5% rule; Sensex 3 of 6 (chance 41%), 1 of 4; too few to tell. Long run at chance: S&P 48.5% (chance 49.0%), Sensex 48.9% (49.2%), S&P 1928-2000 49.7% (49.3%); same in both halves and every reading; no yoga passes BH (lowest q 0.99); 57% / 44% of random lists do as well. The 65-74% reproduces only on the Sensex over the last 12 months (70.7%, 73.2% at the open; best 12-month stretch in 26 years; top 0.04% of random lists) after 48.0% in the 25 years before, and not on the S&P (53.4%): the pattern of a list fitted to the last year (best list fitted on one year: 67-83% that year, 48.6% the next, never 65%). Outside forecast: scored, not a rule; forward calls tracked in the 2026 calendar. 2 of 32,194 recomputed yogas differ, both within a second of sunrise.",
+   "files": [
+    "tools/yoga_claim.py",
+    "build/pdfref/yoga_claim_ET.json",
+    "tools/calendar_2026.py",
+    "tools/refresh_all.py",
+    "tests/test_yoga_claim.py",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html",
+    "PROJECT_KNOWLEDGE.md",
+    "CLAUDE.md"
+   ]
   }
  ]
 }

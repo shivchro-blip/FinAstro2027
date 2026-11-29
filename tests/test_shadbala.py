@@ -7,10 +7,19 @@ import datetime as dt
 import pathlib
 import sys
 
+import pytest
 import swisseph as swe
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
 from finastro.pdfref import shadbala as S  # noqa: E402
+
+
+@pytest.fixture(autouse=True, scope="module")
+def _restore_ayanamsha():
+    """build_chart sets Swiss Ephemeris' sidereal mode globally (Raman for the book's chart); later test files in the same
+    process compute with the project's Lahiri, so it is put back when this module ends."""
+    yield
+    swe.set_sid_mode(swe.SIDM_LAHIRI)
 
 IST = dt.timezone(dt.timedelta(hours=5.5))
 P = S.PLANETS
