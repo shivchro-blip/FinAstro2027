@@ -1161,6 +1161,22 @@
     "PROJECT_KNOWLEDGE.md",
     "CLAUDE.md"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "85",
+   "topic": "November 2026 with all our day-call methods and the FinAstrology11 yoga claim added (what-if, user request); the claim stays outside the rules",
+   "analysis": "The 17 day-call methods the calendar scores (forward_daybyday layers less the every-day lean, as the November review pools them; recount equals the review's 110/224 S&P and 37/51 Sensex), same day close vs previous close, S&P and Sensex to 27 Nov; the claim added as one more pooled method, as one more vote in a single call a day, and as a combined-model layer fitted like the others (shrunk state rates, log likelihood ratios on 2000 - Oct 2026, walk-forward Brier 2000-2012 -> 2013-Oct 2026 for 'kept'); chance from November's up share; every call and the 0.5% rule.",
+   "result": "Pooled: 53.5% (147/275, chance 53.4%) -> 53.7% with the claim (154/287, chance 53.2%); S&P 49.1% -> 49.6%, Sensex 72.5% -> 70.2%. One call a day: 60.0% (21/35) -> 62.5% (20/32), the claim turning three calls into no call (S&P 2 and 9 Nov, Sensex 3 Nov). Combined model: 54.2% (13/24) -> 50.0% (11/22). The fitted layer lowers the chance of a rise on the claim's bullish days (S&P -2.4 points: they rose 50.7% vs 53.7%; Sensex -0.7); kept by a hair on the S&P (Brier 0.24829 -> 0.24823), not on the Sensex. Nothing differs from chance (all p > 0.4): the claim adds nothing measurable.",
+   "files": [
+    "tools/yoga_claim.py",
+    "build/pdfref/yoga_claim_ET.json",
+    "tools/calendar_2026.py",
+    "tools/refresh_all.py",
+    "tests/test_yoga_claim.py",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29 07:54 ET",
+ "generated": "2026-11-29 08:11 ET",
  "claim": {
   "source": "FinAstrology11",
   "handle": "@FinAstrology11",
@@ -3196,6 +3196,593 @@
    }
   }
  },
+ "all_methods": {
+  "layers": [
+   "Calendar-layer verdicts (net)",
+   "Combined probability, all layers",
+   "Combined probability, kept layers",
+   "Mars-Jupiter-node lead (bearish)",
+   "Model v1.0 (Ch.41 + Shadbala)",
+   "NYSE Chandra bala",
+   "NYSE Tara bala",
+   "NYSE gochara",
+   "Signal table",
+   "Solar return: Jupiter sextile Venus (bullish)",
+   "Solar return: Sun square Mars (bearish)",
+   "Solar return: day-by-day forecasts",
+   "Solar return: month view (bearish)",
+   "Supported catalogue rules (net bullish - bearish)",
+   "USA Chandra bala",
+   "USA Tara bala",
+   "USA gochara"
+  ],
+  "last": "2026-11-27",
+  "markets": {
+   "spx": {
+    "up_share": {
+     "all": 36.8,
+     "rule": 45.5
+    },
+    "pooled": {
+     "without": {
+      "all": {
+       "n": 224,
+       "right": 110,
+       "hit": 49.1,
+       "chance": 48.6,
+       "edge": 0.5,
+       "p": 0.89,
+       "up_calls": 124,
+       "down_calls": 100
+      },
+      "rule": {
+       "n": 130,
+       "right": 65,
+       "hit": 50.0,
+       "chance": 49.9,
+       "edge": 0.1,
+       "p": 1.0,
+       "up_calls": 66,
+       "down_calls": 64
+      }
+     },
+     "with_yoga": {
+      "all": {
+       "n": 230,
+       "right": 114,
+       "hit": 49.6,
+       "chance": 48.7,
+       "edge": 0.8,
+       "p": 0.8376,
+       "up_calls": 126,
+       "down_calls": 104
+      },
+      "rule": {
+       "n": 133,
+       "right": 67,
+       "hit": 50.4,
+       "chance": 50.0,
+       "edge": 0.4,
+       "p": 0.9309,
+       "up_calls": 67,
+       "down_calls": 66
+      }
+     }
+    },
+    "vote": {
+     "without": {
+      "all": {
+       "n": 18,
+       "right": 8,
+       "hit": 44.4,
+       "chance": 45.6,
+       "edge": -1.2,
+       "p": 1.0,
+       "up_calls": 12,
+       "down_calls": 6
+      },
+      "rule": {
+       "n": 10,
+       "right": 5,
+       "hit": 50.0,
+       "chance": 50.0,
+       "edge": 0.0,
+       "p": 1.0,
+       "up_calls": 5,
+       "down_calls": 5
+      }
+     },
+     "with_yoga": {
+      "all": {
+       "n": 16,
+       "right": 8,
+       "hit": 50.0,
+       "chance": 45.1,
+       "edge": 4.9,
+       "p": 0.7966,
+       "up_calls": 11,
+       "down_calls": 5
+      },
+      "rule": {
+       "n": 8,
+       "right": 5,
+       "hit": 62.5,
+       "chance": 50.0,
+       "edge": 12.5,
+       "p": 0.7253,
+       "up_calls": 4,
+       "down_calls": 4
+      }
+     },
+     "changed": [
+      {
+       "date": "2026-11-02",
+       "net": 1,
+       "methods": 11,
+       "yoga": "Bearish",
+       "move": -0.51,
+       "before": "Bullish",
+       "after": "no call"
+      },
+      {
+       "date": "2026-11-09",
+       "net": -1,
+       "methods": 9,
+       "yoga": "Bullish",
+       "move": 2.35,
+       "before": "Bearish",
+       "after": "no call"
+      }
+     ]
+    },
+    "model": {
+     "without": {
+      "all": {
+       "n": 15,
+       "right": 6,
+       "hit": 40.0,
+       "chance": 36.8,
+       "edge": 3.2,
+       "p": 0.7941,
+       "up_calls": 15,
+       "down_calls": 0
+      },
+      "rule": {
+       "n": 8,
+       "right": 4,
+       "hit": 50.0,
+       "chance": 45.5,
+       "edge": 4.5,
+       "p": 1.0,
+       "up_calls": 8,
+       "down_calls": 0
+      }
+     },
+     "with_yoga": {
+      "all": {
+       "n": 14,
+       "right": 5,
+       "hit": 35.7,
+       "chance": 36.8,
+       "edge": -1.1,
+       "p": 1.0,
+       "up_calls": 14,
+       "down_calls": 0
+      },
+      "rule": {
+       "n": 7,
+       "right": 3,
+       "hit": 42.9,
+       "chance": 45.5,
+       "edge": -2.6,
+       "p": 1.0,
+       "up_calls": 7,
+       "down_calls": 0
+      }
+     },
+     "changed": [
+      {
+       "date": "2026-11-02",
+       "p": 56.1,
+       "p_yoga": 55.4,
+       "base": 53.7,
+       "yoga": "Bearish",
+       "move": -0.51,
+       "before": "Bullish",
+       "after": "no call"
+      },
+      {
+       "date": "2026-11-11",
+       "p": 55.8,
+       "p_yoga": 55.1,
+       "base": 53.7,
+       "yoga": "Bearish",
+       "move": 1.31,
+       "before": "Bullish",
+       "after": "no call"
+      },
+      {
+       "date": "2026-11-19",
+       "p": 55.4,
+       "p_yoga": 56.1,
+       "base": 53.7,
+       "yoga": "no call",
+       "move": -2.02,
+       "before": "no call",
+       "after": "Bullish"
+      }
+     ],
+     "layer": {
+      "fitted": "2000-01-03 to 2026-10-30",
+      "base": 53.7,
+      "states": {
+       "Bullish": {
+        "sessions": 754,
+        "up": 50.7,
+        "llr": -0.095,
+        "shift": -2.37
+       },
+       "Bearish": {
+        "sessions": 1245,
+        "up": 52.9,
+        "llr": -0.028,
+        "shift": -0.7
+       },
+       "no call": {
+        "sessions": 4749,
+        "up": 54.3,
+        "llr": 0.0266,
+        "shift": 0.66
+       }
+      },
+      "brier": {
+       "base": 0.24829,
+       "with_yoga": 0.24823
+      },
+      "kept": true
+     }
+    },
+    "check": {
+     "ok": true,
+     "detail": "pooled same-day calls without the claim 110/224; the November review's 110/224"
+    }
+   },
+   "sensex": {
+    "up_share": {
+     "all": 77.8,
+     "rule": 76.9
+    },
+    "pooled": {
+     "without": {
+      "all": {
+       "n": 51,
+       "right": 37,
+       "hit": 72.5,
+       "chance": 74.5,
+       "edge": -2.0,
+       "p": 0.7367,
+       "up_calls": 48,
+       "down_calls": 3
+      },
+      "rule": {
+       "n": 34,
+       "right": 25,
+       "hit": 73.5,
+       "chance": 73.8,
+       "edge": -0.2,
+       "p": 1.0,
+       "up_calls": 32,
+       "down_calls": 2
+      }
+     },
+     "with_yoga": {
+      "all": {
+       "n": 57,
+       "right": 40,
+       "hit": 70.2,
+       "chance": 71.0,
+       "edge": -0.8,
+       "p": 0.8739,
+       "up_calls": 50,
+       "down_calls": 7
+      },
+      "rule": {
+       "n": 38,
+       "right": 26,
+       "hit": 68.4,
+       "chance": 69.8,
+       "edge": -1.4,
+       "p": 0.8476,
+       "up_calls": 33,
+       "down_calls": 5
+      }
+     }
+    },
+    "vote": {
+     "without": {
+      "all": {
+       "n": 17,
+       "right": 13,
+       "hit": 76.5,
+       "chance": 77.8,
+       "edge": -1.3,
+       "p": 1.0,
+       "up_calls": 17,
+       "down_calls": 0
+      },
+      "rule": {
+       "n": 13,
+       "right": 10,
+       "hit": 76.9,
+       "chance": 76.9,
+       "edge": 0.0,
+       "p": 1.0,
+       "up_calls": 13,
+       "down_calls": 0
+      }
+     },
+     "with_yoga": {
+      "all": {
+       "n": 16,
+       "right": 12,
+       "hit": 75.0,
+       "chance": 77.8,
+       "edge": -2.8,
+       "p": 0.7658,
+       "up_calls": 16,
+       "down_calls": 0
+      },
+      "rule": {
+       "n": 12,
+       "right": 9,
+       "hit": 75.0,
+       "chance": 76.9,
+       "edge": -1.9,
+       "p": 1.0,
+       "up_calls": 12,
+       "down_calls": 0
+      }
+     },
+     "changed": [
+      {
+       "date": "2026-11-03",
+       "net": 1,
+       "methods": 1,
+       "yoga": "Bearish",
+       "move": 1.62,
+       "before": "Bullish",
+       "after": "no call"
+      }
+     ]
+    },
+    "model": {
+     "without": {
+      "all": {
+       "n": 9,
+       "right": 7,
+       "hit": 77.8,
+       "chance": 77.8,
+       "edge": 0.0,
+       "p": 1.0,
+       "up_calls": 9,
+       "down_calls": 0
+      },
+      "rule": {
+       "n": 5,
+       "right": 4,
+       "hit": 80.0,
+       "chance": 76.9,
+       "edge": 3.1,
+       "p": 1.0,
+       "up_calls": 5,
+       "down_calls": 0
+      }
+     },
+     "with_yoga": {
+      "all": {
+       "n": 8,
+       "right": 6,
+       "hit": 75.0,
+       "chance": 77.8,
+       "edge": -2.8,
+       "p": 1.0,
+       "up_calls": 8,
+       "down_calls": 0
+      },
+      "rule": {
+       "n": 5,
+       "right": 4,
+       "hit": 80.0,
+       "chance": 76.9,
+       "edge": 3.1,
+       "p": 1.0,
+       "up_calls": 5,
+       "down_calls": 0
+      }
+     },
+     "changed": [
+      {
+       "date": "2026-11-09",
+       "p": 55.6,
+       "p_yoga": 54.9,
+       "base": 53.3,
+       "yoga": "Bullish",
+       "move": 0.1,
+       "before": "Bullish",
+       "after": "no call"
+      }
+     ],
+     "layer": {
+      "fitted": "2000-01-03 to 2026-10-30",
+      "base": 53.3,
+      "states": {
+       "Bullish": {
+        "sessions": 729,
+        "up": 52.4,
+        "llr": -0.0282,
+        "shift": -0.7
+       },
+       "Bearish": {
+        "sessions": 1225,
+        "up": 53.1,
+        "llr": -0.0081,
+        "shift": -0.2
+       },
+       "no call": {
+        "sessions": 4660,
+        "up": 53.5,
+        "llr": 0.0078,
+        "shift": 0.19
+       }
+      },
+      "brier": {
+       "base": 0.24909,
+       "with_yoga": 0.24922
+      },
+      "kept": false
+     }
+    },
+    "check": {
+     "ok": true,
+     "detail": "pooled same-day calls without the claim 37/51; the November review's 37/51"
+    }
+   }
+  },
+  "both": {
+   "pool": {
+    "all": {
+     "n": 275,
+     "right": 147,
+     "hit": 53.5,
+     "chance": 53.4,
+     "edge": 0.1,
+     "p": 1.0,
+     "up_calls": 172,
+     "down_calls": 103
+    },
+    "rule": {
+     "n": 164,
+     "right": 90,
+     "hit": 54.9,
+     "chance": 54.9,
+     "edge": 0.0,
+     "p": 1.0,
+     "up_calls": 98,
+     "down_calls": 66
+    }
+   },
+   "pool_y": {
+    "all": {
+     "n": 287,
+     "right": 154,
+     "hit": 53.7,
+     "chance": 53.2,
+     "edge": 0.5,
+     "p": 0.9,
+     "up_calls": 176,
+     "down_calls": 111
+    },
+    "rule": {
+     "n": 171,
+     "right": 93,
+     "hit": 54.4,
+     "chance": 54.4,
+     "edge": 0.0,
+     "p": 1.0,
+     "up_calls": 100,
+     "down_calls": 71
+    }
+   },
+   "vote": {
+    "all": {
+     "n": 35,
+     "right": 21,
+     "hit": 60.0,
+     "chance": 61.2,
+     "edge": -1.2,
+     "p": 0.8536,
+     "up_calls": 29,
+     "down_calls": 6
+    },
+    "rule": {
+     "n": 23,
+     "right": 15,
+     "hit": 65.2,
+     "chance": 65.2,
+     "edge": 0.0,
+     "p": 1.0,
+     "up_calls": 18,
+     "down_calls": 5
+    }
+   },
+   "vote_y": {
+    "all": {
+     "n": 32,
+     "right": 20,
+     "hit": 62.5,
+     "chance": 61.4,
+     "edge": 1.1,
+     "p": 1.0,
+     "up_calls": 27,
+     "down_calls": 5
+    },
+    "rule": {
+     "n": 20,
+     "right": 14,
+     "hit": 70.0,
+     "chance": 66.2,
+     "edge": 3.8,
+     "p": 0.8083,
+     "up_calls": 16,
+     "down_calls": 4
+    }
+   },
+   "model": {
+    "all": {
+     "n": 24,
+     "right": 13,
+     "hit": 54.2,
+     "chance": 52.2,
+     "edge": 2.0,
+     "p": 1.0,
+     "up_calls": 24,
+     "down_calls": 0
+    },
+    "rule": {
+     "n": 13,
+     "right": 8,
+     "hit": 61.5,
+     "chance": 57.6,
+     "edge": 4.0,
+     "p": 1.0,
+     "up_calls": 13,
+     "down_calls": 0
+    }
+   },
+   "model_y": {
+    "all": {
+     "n": 22,
+     "right": 11,
+     "hit": 50.0,
+     "chance": 51.7,
+     "edge": -1.7,
+     "p": 1.0,
+     "up_calls": 22,
+     "down_calls": 0
+    },
+    "rule": {
+     "n": 12,
+     "right": 7,
+     "hit": 58.3,
+     "chance": 58.6,
+     "edge": -0.2,
+     "p": 1.0,
+     "up_calls": 12,
+     "down_calls": 0
+    }
+   }
+  }
+ },
  "forward": {
   "start": "2026-11-30",
   "calls": [
@@ -4996,6 +5583,7 @@
   "November 2026 (sessions to 27 Nov; yoga at sunrise): S&P right on 4 of 6 calls (67%; chance 54%), Sensex 3 of 6 (50%; chance 41%). Counting only moves of 0.5% or more: S&P 2 of 3, Sensex 1 of 4. A month gives too few calls to separate skill from luck (p 0.68 and 0.63): over 26 years, 24% (S&P) and 25% (Sensex) of months would reach 65% by chance alone (a median of 6 calls a month).",
   "Long run (20 Nov 2000 \u2013 31 Oct 2026): S&P right 48.5% of 1,928 calls (chance 49.0%), Sensex 48.9% of 1,883 (chance 49.2%); with the 0.5% rule 48.7% vs 49.0% and 49.0% vs 48.8%. No edge, and nothing near 65\u201374%. The same holds on the S&P 1928\u20132000 (49.7% vs 49.3%), in both halves, with the yoga at the open or for most of the session, and with the Indian almanac's yoga on the S&P. No single yoga passes the correction (lowest q 0.9897), and the claimed list does no better than random lists of 3 bullish and 5 bearish yogas (57% and 44% of them do as well).",
   "Where 65\u201374% comes from: on the Sensex the list was right 70.7% over the last 12 months (Nov 2025 \u2013 Oct 2026; 73.2% with the yoga at the open), the best 12-month stretch in 26 years and higher than 99.96% of random lists of 3 bullish and 5 bearish yogas on the same days. In the 25 years before, the same list was right 48.0% (chance 49.1%), and the S&P showed nothing even in the last 12 months (53.4%, chance 49.5%). That is how a list fitted to the last year looks: picking the best 3 bullish and 5 bearish yogas on any one year gave 67\u201383% that year on the Sensex and 48.6% the year after (25 tries, never 65% in a following year); on the S&P 67\u201379% and 49.3%.",
+  "With all our methods (a what-if for November): the 17 day-call methods pooled were right 53.5% (147/275; chance 53.4%), and 53.7% with the yoga claim added (154/287; chance 53.2%). As one call a day the vote went from 60.0% to 62.5% (the claim turned 3 calls into no call); in the combined model, where a yoga layer is fitted like the others, from 54.2% to 50.0%. The layer moves the chance of a rise by -2.4 points (S&P) and -0.7 (Sensex) on the claim's bullish days: those days rose less often than usual. None of it differs from chance.",
   "Forward record: calls from 30 Nov 2026 (the first session after the post) are listed and will be scored as prices arrive; none scored yet.",
   "Status: an outside forecast, checked and scored; not added to the rules."
  ]
