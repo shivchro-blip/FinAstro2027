@@ -107,6 +107,7 @@ Known data problems:
 | `tools/global_predictions.py` | Global Predictions, an outside forecast of the US market for 24 Nov – 5 Dec 2026. Keeps the calls (FORECASTS), checks the astronomy, scores the calls against the S&P (volatility windows against the trailing default rate), and tests the same configurations since 1928 (big days, sharp reversals, direction) through `author_forecasts.tests(conds)` |
 | `tools/yoga_claim.py` | The FinAstrology11 yoga claim (an X post, 28 Nov 2026: Shiva, Saubhagya, Priti bullish; Shukla, Siddhi, Dhriti, Atiganda, Vyaghata bearish; "accuracy 65 to 74%"), an outside forecast. The day's yoga is the one at local sunrise (New York for the S&P, Mumbai for the Sensex), with the open, most of the session and (S&P) the Indian almanac's yoga as checks. Scores November 2026 day by day, the long records (2000–2026 both markets, halves, S&P 1928–2000, each yoga with BH, random 3+5 lists, months and rolling 12-month stretches, the last 12 months against the 25 years before, fit-one-year-trade-the-next, walk-forward) and the forward calls from 30 Nov 2026. Writes `yoga_claim_ET.json`; shown in the 2026 calendar (section and each day's card) |
 | `tools/yoga_market_consistency.py` | Which yogas fail on the stock markets (S&P, Sensex) and whether any failure or success is consistent across both markets and both halves of 2000–2026; walk-forward check; Shukla in detail. Writes `yoga_market_consistency_ET.json` |
+| `tools/yoga_sun_moon.py` | Sun sign and Moon phase (paksha, quarter, tithi) at sunrise on the successful vs failed FinAstrology11 yoga calls (S&P, Sensex 2000–2026): pooled and per-yoga tables with BH, walk-forward, consistency across markets and halves, and the general paksha effect on all sessions. Writes `yoga_sun_moon_ET.json` |
 | `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
 | `tools/solar_return_engine.py` | Solar return in four models: A tropical and B sidereal monthly degree returns, C/D annual return ÷ 12. Natal: NYSE 10:10 LMT, with alternative birth times as sensitivity. Placidus and whole-sign houses, mean and true node. Applies an orb-weighted aspect rubric (the user's 24 Nov spec), tests it on the S&P 1928–2026 against an always-bullish baseline, verifies the given 2027 timestamps and casts charts to Dec 2027 |
 | `tools/gold_jupiter_crash.py` | The user's gold-crash note (Jupiter–Saturn trine/aspect/conjunction, Jupiter with a node or Pluto, Jupiter hemmed, malefic Vedha on Jupiter). Checks each claimed year from its peak to the low within 12 months, measures how common each condition is on monthly gold since 1972 (`backtest/gold_monthly_1833.csv`, datasets/gold-prices), and lists active spans to end-2027 |
@@ -922,6 +923,21 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**Sun sign and Moon phase on successful vs failed yoga calls (29 Nov 2026)** (`tools/yoga_sun_moon.py`, `yoga_sun_moon_ET.json`)
+
+- **The data:** 2,107 calls by the eight yogas on the S&P and Sensex (moves of 0.5% or more), 48.9% right against 48.9% chance.
+- **For one yoga, the Sun's sign fixes the Moon's phase** within a narrow band, because yoga ≈ (2 × Sun + elongation) / 13°20′. The two conditions are therefore not independent.
+- **Sun sign:** two of 12 signs are nominal: Aquarius 59% vs 50% (p 0.01), Cancer 41% vs 48% (p 0.04). The lowest q is 0.15.
+  - Per yoga × sign (96 cells): six nominal (about five expected by chance); lowest q 0.31.
+  - Walk-forward: 53.4% vs 45.7% (p 0.19, n 73).
+- **Moon quarter:** nothing; waxing 90–180° gives 53.3% (p 0.05), q 0.21.
+- **Paksha:**
+  - Bearish yogas were right more often in Shukla paksha than in Krishna paksha, in all four cells (two markets × two halves): 7.4 points, p 0.007 nominal.
+  - The markets themselves fall more often in Shukla paksha on all days (about 3 points, all four cells).
+  - Against ordinary days of the same paksha, bearish yogas are +3.1 points in Shukla (p 0.12) and −1.9 in Krishna (p 0.32); the difference has p 0.065.
+  - Walk-forward (yoga × paksha chosen on 2000–2013): 54.3% vs 52.0% (p 0.54).
+- **Verdict:** no Sun or Moon condition separates successes from failures reliably. The one consistent pattern is mostly a general lunar effect (markets weaker in Shukla paksha). It is not a yoga effect and too small to use.
 
 **Yogas on the stock markets only: which fail, and is anything consistent? (29 Nov 2026)** (`tools/yoga_market_consistency.py`, `yoga_market_consistency_ET.json`)
 

@@ -1210,6 +1210,18 @@
     "build/pdfref/yoga_market_consistency_ET.json",
     "PROJECT_KNOWLEDGE.md"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "88",
+   "topic": "Sun sign and Moon phase at sunrise on successful vs failed FinAstrology11 yoga calls (S&P, Sensex 2000-2026)",
+   "analysis": "2,107 calls (0.5%+ moves); Sun sidereal sign, paksha, Moon quarter, tithi at sunrise; success vs chance by sign, paksha, quarter (pooled) and yoga x paksha / yoga x sign with BH; walk-forward (cells chosen 2000-2013, failures inverted, scored 2013-2026); paksha consistency by market and half; general paksha effect on all sessions; bearish-yoga excess over non-call days of the same paksha.",
+   "result": "Overall 48.9% vs 48.9%. Sun sign: Aquarius 59% (p 0.01), Cancer 41% (p 0.04), lowest q 0.15; yoga x sign lowest q 0.31, walk-forward 53.4% vs 45.7% (p 0.19, n 73). Quarters: nothing (q 0.21). Bearish yogas better in Shukla than Krishna paksha in all four market-half cells (7.4 pts, p 0.007), but markets fall more in Shukla paksha on all days (~3 pts); beyond that: +3.1 (p 0.12) vs -1.9 (p 0.32), difference p 0.065; walk-forward yoga x paksha 54.3% vs 52.0% (p 0.54). No reliable Sun or Moon condition; nothing added to the rules.",
+   "files": [
+    "tools/yoga_sun_moon.py",
+    "build/pdfref/yoga_sun_moon_ET.json",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }
