@@ -1,6 +1,6 @@
 """Deep dive for one week: every sky event backtested, every active rule with its record.
 
-    python tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [aug] [sep] [oct] [nov27] [dec27] [--reuse-days | --context-only]   # default: every week of Nov and Dec 2026 and of 2027
+    python tools/week_deep_dive.py [nov] [dec] [jan] [feb] [mar] [apr] [may] [jun] [jul] [aug] [sep] [oct] [nov27] [dec27] [--reuse-days | --context-only | --notes-only]   # default: every week of Nov and Dec 2026 and of 2027
                                                                               # (November uses history to 31 Oct 2026 only)
 
 For each day of the week (December 2026 from the 2026 calendar JSON; January 2027 built with forward_daybyday.build and
@@ -616,6 +616,30 @@ def refresh_context(a, b, nsl):
           f"changes: {[(x['what'], x['frm'][:10]) for x in y['changes']]}")
 
 
+def refresh_notes(a, b):
+    """Recompute the day notes (add_notes: Paap Kartari windows, gold-Jupiter notes, gold turn-watch markers) of a
+    built month and write them into its day cache and its deep-dive files."""
+    import gzip
+    cachef = OUT / "backtest" / f"days_{a}_to_{b}.json.gz"
+    if not cachef.exists():
+        print("no day data for", a, "– run the month first")
+        return
+    c = json.load(gzip.open(cachef, "rt", encoding="utf-8"))
+    add_notes(c["days"])
+    with gzip.open(cachef, "wt", encoding="utf-8") as fh:
+        json.dump(c, fh, default=str)
+    notes = {x["date"]: x["notes"] for x in c["days"]}
+    changed = 0
+    for f in sorted(OUT.glob(f"deep_dive_{a:%Y-%m}-*_ET.json")):
+        dd = json.load(open(f))
+        for d in dd["days"]:
+            new = notes.get(d["date"], [])
+            changed += d.get("notes", []) != new
+            d["notes"] = new
+        f.write_text(json.dumps(dd, indent=1, default=str))
+    print(f"{a:%b %Y}: notes refreshed, {changed} day(s) changed")
+
+
 def add_notes(days):
     """Paap Kartari spans, the gold-Jupiter note and the gold turn-watch markers for each day."""
     kart = json.load(open(OUT / "kartari_test_ET.json"))
@@ -659,6 +683,12 @@ def main():
         for tok, (a, b) in MONTHS_2027.items():
             if not want or tok in want:
                 refresh_context(a, b, nsl)
+        return
+    if "--notes-only" in sys.argv:                           # refresh the day notes (Paap Kartari, gold notes) of built months, without rerunning the tests
+        months = dict(MONTHS_2027, nov=(dt.date(2026, 11, 1), dt.date(2026, 11, 30)))
+        for tok, (a, b) in months.items():
+            if not want or tok in want:
+                refresh_notes(a, b)
         return
     if not want or "dec" in want:                            # every week from 1 Dec to 31 Dec 2026, from the 2026 calendar
         for a, b in chunks(dt.date(2026, 12, 1), dt.date(2026, 12, 31)):

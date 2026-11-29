@@ -4,6 +4,7 @@ January and February 2027 in calendar_2027_NY_master.html. Self-contained: scope
 from __future__ import annotations
 
 import datetime as dt
+from zoneinfo import ZoneInfo
 import glob
 import html
 import json
@@ -23,6 +24,7 @@ CSS = """<style>
 </style>"""
 
 
+IST = ZoneInfo("Asia/Kolkata")
 TUNE = dict(on=False, note="", vol_ok=None)
 BIGCHECK = []
 SHORTN = {"spx": "S&P", "sensex": "Sensex"}
@@ -64,16 +66,32 @@ def _cell(st):
             f"<br>big day {bg['pct']}% (10% normal)</td>")
 
 
+GRID_KINDS = ("exact degree aspect",)          # found on tools/sky_changes.py's 10-minute grid: the moment is up to 10 minutes earlier
+CIVIL_KINDS = ("combustion",)                  # dated by the Indian civil day (the astronomy layer's combustion and rising)
+EVENT_NOTE = ("≈ = found on a 10-minute grid: the moment falls in the 10 minutes before the time shown. Combustion and rising are "
+              "dated by the Indian civil day, not to the minute.")
+
+
+def event_when(e):
+    """The ET / IST cell of a day's sky event: grid times marked ≈, civil-date events shown as the IST date."""
+    if e["kind"] in CIVIL_KINDS and e.get("utc"):
+        d = dt.datetime.fromisoformat(e["utc"]).astimezone(IST).date()
+        return f"{d.day} {d:%b} (IST civil date)"
+    ap = "≈" if e["kind"] in GRID_KINDS else ""
+    return f"{ap}{E(e['et'])}<br>{ap}{E(e['ist'])}"
+
+
 def day_events(dd, day):
     if not day["events"]:
         return "<p class='s'>No sky events today.</p>"
     rows = []
     for e in day["events"]:
         c = dd["classes"][e["key"]]
-        rows.append(f"<tr><td class='s'>{E(e['et'])}<br>{E(e['ist'])}</td><td>{E(c['label'])}<div class='s'>{c['n_hist']} times since 2000</div></td>"
+        rows.append(f"<tr><td class='s'>{event_when(e)}</td><td>{E(c['label'])}<div class='s'>{c['n_hist']} times since 2000</div></td>"
                     + "".join(_cell(c["stats"][k]) for k, _, _ in MKS) + "</tr>")
+    note = any(e["kind"] in GRID_KINDS + CIVIL_KINDS for e in day["events"])
     return ("<div class='wrap'><table><thead><tr><th>ET / IST</th><th>Event</th>" + "".join(f"<th>{n}</th>" for _, _, n in MKS)
-            + f"</tr></thead><tbody>{''.join(rows)}</tbody></table></div>")
+            + f"</tr></thead><tbody>{''.join(rows)}</tbody></table></div>" + (f"<p class='s'>{EVENT_NOTE}</p>" if note else ""))
 
 
 def day_row(day):
@@ -253,7 +271,7 @@ def year_table(pattern_dir, by, anchors):
                             tp = "big-day factor " + ", ".join(oj["markets"][mk]["big"]["clean_active"])
                         sup.setdefault(tp, []).append(SH[mk])
         rows.append(f"<tr><td><a href='#{anchors[k]}'>{a:%b}</a></td><td class='n'>{n:,}</td><td class='n'>{nom} ({round(n * 0.05)})</td><td class='n'>{sig} / {big}</td>"
-                    f"<td class='s' style='min-width:16em'>{E('; '.join(t + ' (' + ' and '.join(m) + ')' for t, m in sup.items()) or 'none')}</td></tr>")
+                    f"<td class='s' style='min-width:16em'>{E('; '.join(t + ' (' + ' and '.join(dict.fromkeys(m)) + ')' for t, m in sup.items()) or 'none')}</td></tr>")
     bc = pathlib.Path(BIGCHECK[0]) if BIGCHECK else None
     note = ""
     if bc and bc.exists():
