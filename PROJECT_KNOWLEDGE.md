@@ -106,6 +106,7 @@ Known data problems:
 | `tools/doc_dec2026_check.py` | The 2026 document's December table checked: printed IST times against our ephemeris, presence in our calendar, and 2000–2026 S&P/Sensex records. It also tests the stated directions the calendar layer had not scored: Bhadra by the document's sec-142 tone rule, Moon–Mercury same D9, Rahu/Ketu nakshatra on Thursday, apogee/perigee, Mercury in Mula, Vargottam Mars, Mars ahead of Jupiter. Shown in the 2026 calendar |
 | `tools/global_predictions.py` | Global Predictions, an outside forecast of the US market for 24 Nov – 5 Dec 2026. Keeps the calls (FORECASTS), checks the astronomy, scores the calls against the S&P (volatility windows against the trailing default rate), and tests the same configurations since 1928 (big days, sharp reversals, direction) through `author_forecasts.tests(conds)` |
 | `tools/yoga_claim.py` | The FinAstrology11 yoga claim (an X post, 28 Nov 2026: Shiva, Saubhagya, Priti bullish; Shukla, Siddhi, Dhriti, Atiganda, Vyaghata bearish; "accuracy 65 to 74%"), an outside forecast. The day's yoga is the one at local sunrise (New York for the S&P, Mumbai for the Sensex), with the open, most of the session and (S&P) the Indian almanac's yoga as checks. Scores November 2026 day by day, the long records (2000–2026 both markets, halves, S&P 1928–2000, each yoga with BH, random 3+5 lists, months and rolling 12-month stretches, the last 12 months against the 25 years before, fit-one-year-trade-the-next, walk-forward) and the forward calls from 30 Nov 2026. Writes `yoga_claim_ET.json`; shown in the 2026 calendar (section and each day's card) |
+| `tools/yoga_market_consistency.py` | Which yogas fail on the stock markets (S&P, Sensex) and whether any failure or success is consistent across both markets and both halves of 2000–2026; walk-forward check; Shukla in detail. Writes `yoga_market_consistency_ET.json` |
 | `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
 | `tools/solar_return_engine.py` | Solar return in four models: A tropical and B sidereal monthly degree returns, C/D annual return ÷ 12. Natal: NYSE 10:10 LMT, with alternative birth times as sensitivity. Placidus and whole-sign houses, mean and true node. Applies an orb-weighted aspect rubric (the user's 24 Nov spec), tests it on the S&P 1928–2026 against an always-bullish baseline, verifies the given 2027 timestamps and casts charts to Dec 2027 |
 | `tools/gold_jupiter_crash.py` | The user's gold-crash note (Jupiter–Saturn trine/aspect/conjunction, Jupiter with a node or Pluto, Jupiter hemmed, malefic Vedha on Jupiter). Checks each claimed year from its peak to the low within 12 months, measures how common each condition is on monthly gold since 1972 (`backtest/gold_monthly_1833.csv`, datasets/gold-prices), and lists active spans to end-2027 |
@@ -921,6 +922,26 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**Yogas on the stock markets only: which fail, and is anything consistent? (29 Nov 2026)** (`tools/yoga_market_consistency.py`, `yoga_market_consistency_ET.json`)
+
+- **The question:** the user suggested the yogas might work on stock markets but not on precious metals. This was tested on the S&P and Sensex, 2000–2026, with the yoga at sunrise.
+- **Gold first:** no yoga always failed. Siddhi came closest: below chance in every period and on all three markets, but p 0.28 on gold.
+- **Claimed yogas that fail everywhere:** none. No claimed yoga is below chance in both halves (2000–2013 and 2013–2026) on both markets.
+  - Siddhi and Atiganda (bearish) fail in three of four cells; Priti, Saubhagya and Shiva (bullish) flip between halves.
+- **Consistent yogas (same sign in all four cells):** 7 of 27, where chance expects 3.4 (p 0.044, borderline).
+  - Market up: Dhruva, Harshana, Vaidhriti.
+  - Market down: Ayushman, Shubha, Brahma and **Shukla**, the only claimed yoga that never flipped.
+- **Shukla in detail:**
+  - Both markets pooled: 51.1% vs 45.6% chance on moves of 0.5% or more (p 0.08).
+  - Right in more than half its years only 10 of 26 (S&P) and 11 of 26 (Sensex).
+  - The best reading, the yoga for most of the session on the S&P, gives p 0.04 nominal.
+  - Not significant after correction.
+- **Walk-forward (directions fixed on 2000–2013 where both markets agree, scored on 2013–2026):**
+  - Sensex: 53.2% vs 50.0% (p 0.04).
+  - S&P: 50.2% vs 49.4% (p 0.60).
+  - A weak, one-market lead, not a rule.
+- **Status:** outside forecast; nothing added to the rules. Inverting the "failed" yogas has no basis, because none fails consistently.
 
 **Nitya Yoga Research Engine and its first runs (29 Nov 2026)** (`nitya_yoga/`; `nitya_yoga/documentation/RESEARCH_REPORT.md`; `reports/nitya_yoga_dashboard.html`; `tests/test_nitya_yoga_*.py`)
 

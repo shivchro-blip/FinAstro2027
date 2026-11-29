@@ -1198,6 +1198,18 @@
     "PROJECT_KNOWLEDGE.md",
     ".gitignore"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "87",
+   "topic": "Nithya yogas on the stock markets only (S&P, Sensex): which fail, consistency across markets and halves, walk-forward, Shukla; plus whether any yoga always failed on gold",
+   "analysis": "S&P and Sensex 2000-11-20 to 2026-10-31, yoga at sunrise, same-year chance; eight claimed yogas by half and year; all 27 yogas' up edge in 4 cells (2 markets x 2 halves) with a binomial test of the consistent count; walk-forward (direction fixed on 2000-2013 where both markets agree, scored 2013-2026); Shukla by reading and year. Gold: per-yoga records from the Nitya Yoga Research Engine runs.",
+   "result": "No yoga always failed (gold: Siddhi closest, below chance everywhere, p 0.28). Markets: no claimed yoga below chance in all four cells; 7 of 27 yogas consistent (chance 3.4, p 0.044): up Dhruva, Harshana, Vaidhriti; down Ayushman, Shubha, Brahma, Shukla. Shukla pooled 51.1% vs 45.6% (p 0.08), right in 10/26 and 11/26 years. Walk-forward: Sensex 53.2% vs 50.0% (p 0.04), S&P 50.2% vs 49.4% (p 0.60). Weak leads only; nothing added to the rules.",
+   "files": [
+    "tools/yoga_market_consistency.py",
+    "build/pdfref/yoga_market_consistency_ET.json",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }
