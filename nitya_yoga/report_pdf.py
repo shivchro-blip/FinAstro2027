@@ -73,7 +73,7 @@ def build(results: dict, path, stamp: str):
     v = results["astronomy_validation"]
     para(f"Astronomical validation: {v['status']}. " + str(v["summary"]))
     para("8. Accuracy statistics (threshold 0, all periods)", H)
-    rows = [["Session", "Horizon", "Group", "n", "Correct", "Accuracy %", "Wilson 95%", "Chance %", "p (>50%)", "p vs chance", "BH q"]]
+    rows = [["Session", "Horizon", "Group", "Obs.", "Correct", "Accuracy %", "Wilson 95%", "Chance %", "p (>50%)", "p vs chance", "BH q"]]
     for r in results["accuracy"]:
         if r["split"] == "all" and r["threshold_pct"] == 0 and r["group"] != "NEUTRAL" and r["horizon"] in ("H1", "H4", "H24", "T24", "FULL", "NEXT"):
             rows.append([r["session"].split("_")[0], r["horizon"], r["group"], r["observations"], r.get("correct"), _p(r.get("accuracy_pct"), 4),
@@ -95,7 +95,7 @@ def build(results: dict, path, stamp: str):
                          _p(t["permutation_circular_shift"]["p_one_sided"]), _p(t["hac_mean_directional_return"].get("p_two_sided")), _p(t.get("p_bh")), _p(t.get("p_holm"))])
     table(rows)
     para("11. Out-of-sample results (final test period)", H)
-    rows = [["Session", "Horizon", "Group", "n", "Accuracy %", "Chance %", "p (>50%)", "p vs chance"]]
+    rows = [["Session", "Horizon", "Group", "Obs.", "Accuracy %", "Chance %", "p (>50%)", "p vs chance"]]
     for r in results["accuracy"]:
         if r["split"] == "test" and r["threshold_pct"] == 0 and r["group"] in ("ALL8", "BULLISH", "BEARISH") and r["horizon"] in ("H1", "H24", "T24", "NEXT"):
             rows.append([r["session"].split("_")[0], r["horizon"], r["group"], r["observations"], _p(r.get("accuracy_pct"), 4), _p(r.get("chance_same_mix_pct"), 4),

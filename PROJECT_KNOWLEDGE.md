@@ -106,6 +106,7 @@ Known data problems:
 | `tools/doc_dec2026_check.py` | The 2026 document's December table checked: printed IST times against our ephemeris, presence in our calendar, and 2000–2026 S&P/Sensex records. It also tests the stated directions the calendar layer had not scored: Bhadra by the document's sec-142 tone rule, Moon–Mercury same D9, Rahu/Ketu nakshatra on Thursday, apogee/perigee, Mercury in Mula, Vargottam Mars, Mars ahead of Jupiter. Shown in the 2026 calendar |
 | `tools/global_predictions.py` | Global Predictions, an outside forecast of the US market for 24 Nov – 5 Dec 2026. Keeps the calls (FORECASTS), checks the astronomy, scores the calls against the S&P (volatility windows against the trailing default rate), and tests the same configurations since 1928 (big days, sharp reversals, direction) through `author_forecasts.tests(conds)` |
 | `tools/yoga_claim.py` | The FinAstrology11 yoga claim (an X post, 28 Nov 2026: Shiva, Saubhagya, Priti bullish; Shukla, Siddhi, Dhriti, Atiganda, Vyaghata bearish; "accuracy 65 to 74%"), an outside forecast. The day's yoga is the one at local sunrise (New York for the S&P, Mumbai for the Sensex), with the open, most of the session and (S&P) the Indian almanac's yoga as checks. Scores November 2026 day by day, the long records (2000–2026 both markets, halves, S&P 1928–2000, each yoga with BH, random 3+5 lists, months and rolling 12-month stretches, the last 12 months against the 25 years before, fit-one-year-trade-the-next, walk-forward) and the forward calls from 30 Nov 2026. Writes `yoga_claim_ET.json`; shown in the 2026 calendar (section and each day's card) |
+| `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
 | `tools/solar_return_engine.py` | Solar return in four models: A tropical and B sidereal monthly degree returns, C/D annual return ÷ 12. Natal: NYSE 10:10 LMT, with alternative birth times as sensitivity. Placidus and whole-sign houses, mean and true node. Applies an orb-weighted aspect rubric (the user's 24 Nov spec), tests it on the S&P 1928–2026 against an always-bullish baseline, verifies the given 2027 timestamps and casts charts to Dec 2027 |
 | `tools/gold_jupiter_crash.py` | The user's gold-crash note (Jupiter–Saturn trine/aspect/conjunction, Jupiter with a node or Pluto, Jupiter hemmed, malefic Vedha on Jupiter). Checks each claimed year from its peak to the low within 12 months, measures how common each condition is on monthly gold since 1972 (`backtest/gold_monthly_1833.csv`, datasets/gold-prices), and lists active spans to end-2027 |
 | `tools/gold_turns.py` | Gold's major peaks and bottoms (15% zigzag; monthly 1972–1999, daily 2000–2026): sidereal degrees of every body at each turn, station proximity, Jupiter–Saturn angle, Jupiter afflictions and Vedha. Tests which features recur at bottoms and peaks against all weeks, and gives watch windows for the current fall |
@@ -920,6 +921,26 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**Nitya Yoga Research Engine and its first runs (29 Nov 2026)** (`nitya_yoga/`; `nitya_yoga/documentation/RESEARCH_REPORT.md`; `reports/nitya_yoga_dashboard.html`; `tests/test_nitya_yoga_*.py`)
+
+- **What:** the user asked for an institutional-grade research engine testing the FinAstrology11 classification on gold (XAUUSD). It was built as an isolated subproject.
+- **Architecture:** no web server or database exists in the parent, so the engine uses a SQLite store, a validated service layer, a CLI and a static dashboard; see `ARCHITECTURE.md`.
+- **Astronomy:**
+  - 4,626 transitions 2015–2026, solved to < 0.01 s.
+  - All independently re-solved with astropy/ERFA and a Lahiri rebuilt from its definition: maximum difference 19 s.
+  - The 2026 document's 14 printed boundaries match within 64 s.
+- **Data:**
+  - Spot XAUUSD (Dukascopy, stooq, histdata) was unreachable from this environment, and Yahoo has no spot gold.
+  - The runs use GC=F futures as a labelled proxy: daily COMEX settlements (timed at 13:30 ET, by comparison with hourly prices) for 2015–2026, and Yahoo hourly bars for Jul 2024 – Nov 2026.
+- **Results (all eight yogas, COMEX session):**
+  - Daily, next settlement: 48.8% of 850 calls (chance 49.3%). Training 48.7%, validation 51.2%, test 46.6%.
+  - Hourly, test period: 46–48% at every horizon (chance about 49%).
+  - Permutation p 0.6–0.8; no test of 3,872 (daily) or 2,072 (hourly) survives BH (lowest q 0.86).
+  - No regime is significant, and the yogas beat none of the comparison models.
+  - After assumed costs there is no profit on the full record.
+  - **The 65–74% claim is not reproduced on gold.**
+- **Tests:** 64 engine tests; the full suite is 170 passed.
 
 **FinAstrology11 yoga claim, checked (29 Nov 2026)** (`tools/yoga_claim.py`, `yoga_claim_ET.json`; 2026 calendar → "Yoga claim" and each day's card; `tests/test_yoga_claim.py`)
 
