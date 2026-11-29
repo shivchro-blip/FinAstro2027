@@ -89,7 +89,7 @@ def main():
                   f"prior 5 sessions {c['trend5']:+.2f}%; Moon {c['positions']['Moon']['nakshatra']}, tithi {c['moon']['tithi']} {c['moon']['paksha']}")
         for bd, d in p["difference"].items():
             flag = (" SIGN CHANGE" if d["sign_changed"] else "") + (" nakshatra change" if d["nakshatra_changed"] else "")
-            ra, rb = a["positions"][bd], b["positions"][bd]
+            ra = a["positions"][bd]
             extra = ("R" if ra["retro"] and bd not in ("Rahu", "Ketu") else "") + (" comb" if ra["combust"] else "")
             print(f"    {bd:<8} {d['spx']:<20} {d['sensex']:<20} moved {d['moved_deg']:+7.2f}° {extra}{flag}")
     print(f"\nwrote {OUT.relative_to(ROOT)}")
