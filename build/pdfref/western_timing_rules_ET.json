@@ -1,0 +1,685 @@
+{
+ "window": [
+  "2000-11-20",
+  "2026-10-31"
+ ],
+ "markets": {
+  "spx": {
+   "1a New Moon -> up over next 5 sessions": {
+    "all": {
+     "n": 253,
+     "right": 145,
+     "hit": 57.3,
+     "chance": 58.9,
+     "p": 0.6046
+    },
+    "first": {
+     "n": 140,
+     "right": 78,
+     "hit": 55.7,
+     "chance": 56.4,
+     "p": 0.863
+    },
+    "second": {
+     "n": 113,
+     "right": 67,
+     "hit": 59.3,
+     "chance": 61.9,
+     "p": 0.5586
+    }
+   },
+   "1b Full Moon -> down over next 5 sessions": {
+    "all": {
+     "n": 271,
+     "right": 118,
+     "hit": 43.5,
+     "chance": 41.0,
+     "p": 0.4149
+    },
+    "first": {
+     "n": 141,
+     "right": 69,
+     "hit": 48.9,
+     "chance": 44.0,
+     "p": 0.229
+    },
+    "second": {
+     "n": 130,
+     "right": 49,
+     "hit": 37.7,
+     "chance": 37.8,
+     "p": 1.0
+    }
+   },
+   "1b Full Moon window (+-2 days) volatility": {
+    "all": {
+     "event": 0.999,
+     "other": 1.0,
+     "sessions": 1086,
+     "p": 0.9644743344781811
+    },
+    "first": {
+     "event": 1.001,
+     "other": 1.0,
+     "sessions": 540,
+     "p": 0.9688702509677714
+    },
+    "second": {
+     "event": 0.997,
+     "other": 1.001,
+     "sessions": 546,
+     "p": 0.920121035202091
+    },
+    "big_day_rate": [
+     8.0,
+     7.3
+    ]
+   },
+   "1c Void-of-course Moon (most of the session) volatility": {
+    "all": {
+     "event": 0.958,
+     "other": 1.007,
+     "sessions": 976,
+     "p": 0.16324224337126766
+    },
+    "first": {
+     "event": 0.986,
+     "other": 1.003,
+     "sessions": 508,
+     "p": 0.7420527705533233
+    },
+    "second": {
+     "event": 0.927,
+     "other": 1.012,
+     "sessions": 468,
+     "p": 0.09423683675156584
+    },
+    "big_day_rate": [
+     6.6,
+     7.6
+    ]
+   },
+   "2 Mercury retrograde volatility": {
+    "all": {
+     "event": 1.058,
+     "other": 0.986,
+     "sessions": 1241,
+     "p": 0.12438840249097446
+    },
+    "first": {
+     "event": 1.029,
+     "other": 0.993,
+     "sessions": 625,
+     "p": 0.6074270084158105
+    },
+    "second": {
+     "event": 1.087,
+     "other": 0.98,
+     "sessions": 616,
+     "p": 0.0786446366816611
+    },
+    "big_day_rate": [
+     7.4,
+     7.4
+    ]
+   },
+   "2 Mercury station (+-3 days) volatility": {
+    "all": {
+     "event": 1.058,
+     "other": 0.992,
+     "sessions": 787,
+     "p": 0.22522728451123564
+    },
+    "first": {
+     "event": 1.003,
+     "other": 1.0,
+     "sessions": 397,
+     "p": 0.9475178092140999
+    },
+    "second": {
+     "event": 1.113,
+     "other": 0.985,
+     "sessions": 390,
+     "p": 0.16632893590758063
+    },
+    "big_day_rate": [
+     7.4,
+     7.4
+    ]
+   },
+   "2 Mercury retrograde sharp reversals (1%+ either way)": {
+    "event_pct": 6.69,
+    "other_pct": 5.41,
+    "diff": {
+     "event": 0.067,
+     "other": 0.054,
+     "sessions": 1241,
+     "p": 0.2235338240687797
+    }
+   },
+   "3 Mars hard aspect to Saturn or Uranus (2 deg) volatility": {
+    "all": {
+     "event": 0.911,
+     "other": 1.008,
+     "sessions": 564,
+     "p": 0.07323451907669395
+    },
+    "first": {
+     "event": 1.022,
+     "other": 0.998,
+     "sessions": 277,
+     "p": 0.7805013741595276
+    },
+    "second": {
+     "event": 0.803,
+     "other": 1.019,
+     "sessions": 287,
+     "p": 0.00030786784528642427
+    },
+    "big_day_rate": [
+     6.2,
+     7.6
+    ]
+   },
+   "3 Mars hard aspect to any planet (2 deg) volatility": {
+    "all": {
+     "event": 0.973,
+     "other": 1.012,
+     "sessions": 2039,
+     "p": 0.1947386483601476
+    },
+    "first": {
+     "event": 1.011,
+     "other": 0.995,
+     "sessions": 1022,
+     "p": 0.7279589246960653
+    },
+    "second": {
+     "event": 0.936,
+     "other": 1.029,
+     "sessions": 1017,
+     "p": 0.018729051247372685
+    },
+    "big_day_rate": [
+     8.0,
+     7.2
+    ]
+   },
+   "4 stations / ingresses -> swing high or low within +-2 sessions": {
+    "Mercury station": {
+     "events": 163,
+     "with_pivot_pct": 47.2,
+     "base_pct": 54.0,
+     "p": 0.0843
+    },
+    "Venus station": {
+     "events": 33,
+     "with_pivot_pct": 63.6,
+     "base_pct": 54.0,
+     "p": 0.2982
+    },
+    "Mars station": {
+     "events": 24,
+     "with_pivot_pct": 75.0,
+     "base_pct": 54.0,
+     "p": 0.0417
+    },
+    "Mercury ingress": {
+     "events": 382,
+     "with_pivot_pct": 54.2,
+     "base_pct": 54.0,
+     "p": 0.9591
+    },
+    "Venus ingress": {
+     "events": 327,
+     "with_pivot_pct": 54.4,
+     "base_pct": 54.0,
+     "p": 0.9117
+    },
+    "Mars ingress": {
+     "events": 174,
+     "with_pivot_pct": 53.4,
+     "base_pct": 54.0,
+     "p": 0.8795
+    }
+   },
+   "5 yoga calls filtered by the rules": {
+    "none": {
+     "n": 983,
+     "hit": 48.7,
+     "chance": 49.0,
+     "p": 0.8721
+    },
+    "not Mercury retrograde": {
+     "n": 803,
+     "hit": 48.8,
+     "chance": 48.9,
+     "p": 0.9716
+    },
+    "no Mars hard aspect": {
+     "n": 667,
+     "hit": 48.0,
+     "chance": 48.9,
+     "p": 0.6389
+    },
+    "not void-of-course": {
+     "n": 836,
+     "hit": 48.1,
+     "chance": 49.2,
+     "p": 0.5071
+    },
+    "calm (no Mercury Rx, Mars hard, VOC)": {
+     "n": 466,
+     "hit": 48.5,
+     "chance": 49.0,
+     "p": 0.8154
+    },
+    "bullish yogas within 2 days of New Moon": {
+     "n": 65,
+     "hit": 55.4,
+     "chance": 54.8,
+     "p": 1.0
+    }
+   }
+  },
+  "sensex": {
+   "1a New Moon -> up over next 5 sessions": {
+    "all": {
+     "n": 279,
+     "right": 165,
+     "hit": 59.1,
+     "chance": 57.8,
+     "p": 0.6663
+    },
+    "first": {
+     "n": 146,
+     "right": 87,
+     "hit": 59.6,
+     "chance": 57.5,
+     "p": 0.6699
+    },
+    "second": {
+     "n": 133,
+     "right": 78,
+     "hit": 58.6,
+     "chance": 58.1,
+     "p": 0.929
+    }
+   },
+   "1b Full Moon -> down over next 5 sessions": {
+    "all": {
+     "n": 282,
+     "right": 114,
+     "hit": 40.4,
+     "chance": 42.5,
+     "p": 0.5003
+    },
+    "first": {
+     "n": 148,
+     "right": 58,
+     "hit": 39.2,
+     "chance": 42.8,
+     "p": 0.3974
+    },
+    "second": {
+     "n": 134,
+     "right": 56,
+     "hit": 41.8,
+     "chance": 42.1,
+     "p": 1.0
+    }
+   },
+   "1b Full Moon window (+-2 days) volatility": {
+    "all": {
+     "event": 1.004,
+     "other": 0.999,
+     "sessions": 1055,
+     "p": 0.8884307658982046
+    },
+    "first": {
+     "event": 0.997,
+     "other": 1.001,
+     "sessions": 534,
+     "p": 0.9273720491775114
+    },
+    "second": {
+     "event": 1.01,
+     "other": 0.998,
+     "sessions": 521,
+     "p": 0.7720389693104327
+    },
+    "big_day_rate": [
+     9.6,
+     9.4
+    ]
+   },
+   "1c Void-of-course Moon (most of the session) volatility": {
+    "all": {
+     "event": 0.945,
+     "other": 1.009,
+     "sessions": 923,
+     "p": 0.042523684776883335
+    },
+    "first": {
+     "event": 0.921,
+     "other": 1.014,
+     "sessions": 482,
+     "p": 0.028678135669864893
+    },
+    "second": {
+     "event": 0.972,
+     "other": 1.004,
+     "sessions": 441,
+     "p": 0.48834163183737206
+    },
+    "big_day_rate": [
+     7.5,
+     9.8
+    ]
+   },
+   "2 Mercury retrograde volatility": {
+    "all": {
+     "event": 0.99,
+     "other": 1.002,
+     "sessions": 1231,
+     "p": 0.7458762663475067
+    },
+    "first": {
+     "event": 0.99,
+     "other": 1.002,
+     "sessions": 619,
+     "p": 0.8437067649492169
+    },
+    "second": {
+     "event": 0.99,
+     "other": 1.002,
+     "sessions": 612,
+     "p": 0.7807190751612072
+    },
+    "big_day_rate": [
+     8.9,
+     9.6
+    ]
+   },
+   "2 Mercury station (+-3 days) volatility": {
+    "all": {
+     "event": 1.012,
+     "other": 0.998,
+     "sessions": 774,
+     "p": 0.7201995190056709
+    },
+    "first": {
+     "event": 1.009,
+     "other": 0.999,
+     "sessions": 392,
+     "p": 0.8469937708763838
+    },
+    "second": {
+     "event": 1.016,
+     "other": 0.998,
+     "sessions": 382,
+     "p": 0.7595802520942445
+    },
+    "big_day_rate": [
+     9.9,
+     9.4
+    ]
+   },
+   "2 Mercury retrograde sharp reversals (1%+ either way)": {
+    "event_pct": 5.85,
+    "other_pct": 5.6,
+    "diff": {
+     "event": 0.058,
+     "other": 0.056,
+     "sessions": 1231,
+     "p": 0.8121063775608865
+    }
+   },
+   "3 Mars hard aspect to Saturn or Uranus (2 deg) volatility": {
+    "all": {
+     "event": 0.921,
+     "other": 1.007,
+     "sessions": 540,
+     "p": 0.05901026028546195
+    },
+    "first": {
+     "event": 0.936,
+     "other": 1.006,
+     "sessions": 267,
+     "p": 0.28938330197002393
+    },
+    "second": {
+     "event": 0.905,
+     "other": 1.009,
+     "sessions": 273,
+     "p": 0.10533039584381396
+    },
+    "big_day_rate": [
+     8.5,
+     9.5
+    ]
+   },
+   "3 Mars hard aspect to any planet (2 deg) volatility": {
+    "all": {
+     "event": 0.985,
+     "other": 1.007,
+     "sessions": 1995,
+     "p": 0.45190007384282666
+    },
+    "first": {
+     "event": 0.97,
+     "other": 1.014,
+     "sessions": 995,
+     "p": 0.2460595618486494
+    },
+    "second": {
+     "event": 1.0,
+     "other": 1.0,
+     "sessions": 1000,
+     "p": 0.9979820389481582
+    },
+    "big_day_rate": [
+     9.6,
+     9.3
+    ]
+   },
+   "4 stations / ingresses -> swing high or low within +-2 sessions": {
+    "Mercury station": {
+     "events": 163,
+     "with_pivot_pct": 50.3,
+     "base_pct": 52.6,
+     "p": 0.5835
+    },
+    "Venus station": {
+     "events": 33,
+     "with_pivot_pct": 60.6,
+     "base_pct": 52.6,
+     "p": 0.3877
+    },
+    "Mars station": {
+     "events": 24,
+     "with_pivot_pct": 33.3,
+     "base_pct": 52.6,
+     "p": 0.067
+    },
+    "Mercury ingress": {
+     "events": 382,
+     "with_pivot_pct": 51.8,
+     "base_pct": 52.6,
+     "p": 0.7979
+    },
+    "Venus ingress": {
+     "events": 327,
+     "with_pivot_pct": 54.7,
+     "base_pct": 52.6,
+     "p": 0.4388
+    },
+    "Mars ingress": {
+     "events": 174,
+     "with_pivot_pct": 51.7,
+     "base_pct": 52.6,
+     "p": 0.8204
+    }
+   },
+   "5 yoga calls filtered by the rules": {
+    "none": {
+     "n": 1124,
+     "hit": 49.0,
+     "chance": 48.8,
+     "p": 0.904
+    },
+    "not Mercury retrograde": {
+     "n": 903,
+     "hit": 48.8,
+     "chance": 48.7,
+     "p": 0.9732
+    },
+    "no Mars hard aspect": {
+     "n": 770,
+     "hit": 49.9,
+     "chance": 48.7,
+     "p": 0.5361
+    },
+    "not void-of-course": {
+     "n": 949,
+     "hit": 48.8,
+     "chance": 48.9,
+     "p": 0.9477
+    },
+    "calm (no Mercury Rx, Mars hard, VOC)": {
+     "n": 525,
+     "hit": 49.9,
+     "chance": 48.7,
+     "p": 0.5969
+    },
+    "bullish yogas within 2 days of New Moon": {
+     "n": 61,
+     "hit": 52.5,
+     "chance": 54.6,
+     "p": 0.7961
+    }
+   }
+  }
+ },
+ "sky_now": [
+  [
+   "Thu 19 Nov 2026 19:00 ET",
+   "Mars hard aspect to Jupiter already within 2 deg orb"
+  ],
+  [
+   "Thu 19 Nov 2026 19:00 ET",
+   "Mars hard aspect to Sun already within 2 deg orb"
+  ],
+  [
+   "Tue 24 Nov 2026 10:00 ET",
+   "full moon"
+  ],
+  [
+   "Wed 25 Nov 2026 19:00 ET",
+   "Mars ingress into Virgo (tropical)"
+  ],
+  [
+   "Sun 29 Nov 2026 16:00 ET",
+   "Mars hard aspect to Uranus enters 2 deg orb"
+  ],
+  [
+   "Fri 04 Dec 2026 04:00 ET",
+   "Venus ingress into Scorpio (tropical)"
+  ],
+  [
+   "Sun 06 Dec 2026 04:00 ET",
+   "Mercury ingress into Sagittarius (tropical)"
+  ],
+  [
+   "Mon 07 Dec 2026 17:00 ET",
+   "Mars hard aspect to Mercury enters 2 deg orb"
+  ],
+  [
+   "Tue 08 Dec 2026 20:00 ET",
+   "new moon"
+  ],
+  [
+   "Wed 23 Dec 2026 21:00 ET",
+   "full moon"
+  ],
+  [
+   "Fri 25 Dec 2026 14:00 ET",
+   "Mercury ingress into Capricorn (tropical)"
+  ],
+  [
+   "Thu 07 Jan 2027 04:00 ET",
+   "Venus ingress into Sagittarius (tropical)"
+  ],
+  [
+   "Thu 07 Jan 2027 16:00 ET",
+   "new moon"
+  ],
+  [
+   "Sun 10 Jan 2027 08:00 ET",
+   "Mars station (turns retrograde)"
+  ],
+  [
+   "Wed 13 Jan 2027 02:00 ET",
+   "Mercury ingress into Aquarius (tropical)"
+  ]
+ ],
+ "now": {
+  "at": "Sun 29 Nov 2026 12:00 ET",
+  "moon_sun_elongation": 250.2,
+  "mercury_retrograde": false,
+  "voc": false
+ },
+ "family": {
+  "tests": 42,
+  "lowest": [
+   {
+    "market": "spx",
+    "test": "4 stations / ingresses -> swing high or low within +-2 sessions | Mars station",
+    "p": 0.0417,
+    "bh_q": 0.59
+   },
+   {
+    "market": "sensex",
+    "test": "1c Void-of-course Moon (most of the session) volatility",
+    "p": 0.0425,
+    "bh_q": 0.59
+   },
+   {
+    "market": "sensex",
+    "test": "3 Mars hard aspect to Saturn or Uranus (2 deg) volatility",
+    "p": 0.059,
+    "bh_q": 0.59
+   },
+   {
+    "market": "sensex",
+    "test": "4 stations / ingresses -> swing high or low within +-2 sessions | Mars station",
+    "p": 0.067,
+    "bh_q": 0.59
+   },
+   {
+    "market": "spx",
+    "test": "3 Mars hard aspect to Saturn or Uranus (2 deg) volatility",
+    "p": 0.0732,
+    "bh_q": 0.59
+   },
+   {
+    "market": "spx",
+    "test": "4 stations / ingresses -> swing high or low within +-2 sessions | Mercury station",
+    "p": 0.0843,
+    "bh_q": 0.59
+   },
+   {
+    "market": "spx",
+    "test": "2 Mercury retrograde volatility",
+    "p": 0.1244,
+    "bh_q": 0.746
+   },
+   {
+    "market": "spx",
+    "test": "1c Void-of-course Moon (most of the session) volatility",
+    "p": 0.1632,
+    "bh_q": 0.857
+   }
+  ]
+ }
+}

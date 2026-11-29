@@ -1270,6 +1270,19 @@
     "build/pdfref/yoga_vedic_combos_ET.json",
     "PROJECT_KNOWLEDGE.md"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "88",
+   "topic": "Five traditional (Western-style) short-term timing rules pasted by the user: lunar cycle and void-of-course Moon, Mercury retrograde and stations, Mars hard aspects to Saturn/Uranus, Mercury/Venus/Mars stations and ingresses as pivots; alone and as filters on the FinAstrology11 yoga calls (S&P, Sensex 2000-2026)",
+   "analysis": "Tropical signs and Ptolemaic aspects as the tradition uses them; hourly ephemeris. Direction: one call per lunation, 5 sessions after New Moon (up) or Full Moon (down), 0.5% rule, same-year chance. Volatility: |daily return| / that year's mean, event vs other sessions, SEs clustered by month. Pivots: close highest/lowest of 11 sessions within +-2 sessions of a station/ingress vs the base rate. Halves split 20 Nov 2013; BH across 42 tests.",
+   "result": "Nothing holds. New Moon up 57.3% vs 58.9% (S&P), 59.1% vs 57.8% (Sensex); Full Moon down 43.5% vs 41.0%, 40.4% vs 42.5%. Full Moon windows no more volatile (1.00). Mercury retrograde S&P 1.06x normal volatility (p 0.12), Sensex 0.99x. Mars hard aspects to Saturn/Uranus are quieter, not wilder (0.91x, 0.92x). Mars stations: S&P 75% pivots of 24 vs 54% (p 0.04), Sensex 33% (opposite). Void-of-course Moon slightly quieter (0.96x, 0.95x; Sensex p 0.04, first half only). Yoga calls filtered by the rules: 48.0-49.9% vs 48.7-49.2% chance. Lowest BH q 0.59. Treated as an outside forecast: scored, not added to the rules.",
+   "files": [
+    "tools/western_timing_rules.py",
+    "build/pdfref/western_timing_rules_ET.json",
+    "PROJECT_KNOWLEDGE.md",
+    "CLAUDE.md"
+   ]
   }
  ]
 }
