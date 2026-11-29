@@ -1258,6 +1258,18 @@
     "build/pdfref/yoga_fine_positions_ET.json",
     "PROJECT_KNOWLEDGE.md"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "88",
+   "topic": "Classical yoga + Moon-strength rule (fixed in advance) and a held-out search for 60%+ yoga combinations (S&P, Sensex 2000-2026)",
+   "analysis": "Moon strength at sunrise from exaltation/own/debility, paksha, and Jupiter/Venus vs Saturn/Mars/Rahu-Ketu by whole-sign drishti; bullish yogas only with strength >= +1 (or +2), bearish only with <= -1 (or -2); search of 147 cells (yoga x Moon nakshatra, Moon sign, weekday, Moon strength, planets touching the Moon) with 20+ calls on 2000-2013 for 60%+ (p<0.05), re-scored 2013-2026, 200 shuffles as the luck baseline.",
+   "result": "Classical rule 47.3% of 843 vs 48.0% (2013-2026: 43.2%); strict 46.1% vs 47.7%. Search: 2 cells at 60%+ vs 1.8 on shuffled outcomes; Saubhagya on Fridays 82.8% then 66.7% of 24 (p 0.41); Atiganda with Mars touching the Moon 62.0% then 33.3%; pooled later 46.0% vs 49.5%. No combination reliably crosses 60%.",
+   "files": [
+    "tools/yoga_vedic_combos.py",
+    "build/pdfref/yoga_vedic_combos_ET.json",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }

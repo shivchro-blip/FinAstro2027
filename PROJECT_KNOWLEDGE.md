@@ -111,6 +111,7 @@ Known data problems:
 | `tools/yoga_november_positions.py` | November 2026: for each yoga called on both the S&P and the Sensex, the planetary positions at each market's sunrise (sign, degree, nakshatra-pada, retrograde, combust, tithi) and what changed between the success and the failure day. Writes `yoga_november_positions_ET.json` |
 | `tools/yoga_60day.py` | Yoga ideas scored on the last 60 days (30 Sep – 27 Nov 2026) and in every 60-day window since Nov 2001, each candidate fixed from earlier data only (claimed list, recent-fit and history-fit lists, bearish in Shukla paksha, SMA50 trend, claimed + trend, always up). Writes `yoga_60day_ET.json` |
 | `tools/yoga_fine_positions.py` | Success vs failure within the same yoga: 621 (yoga, detail, value) cells of small positional details at sunrise (yoga third, Moon nakshatra and sign, Sun and planet signs, retrogrades, combustion, paksha, weekday) found on 2000–2013, re-scored on 2013–2026, against 200 shuffled-outcome repeats. Writes `yoga_fine_positions_ET.json` |
+| `tools/yoga_vedic_combos.py` | A classical Moon-strength rule fixed before testing (bullish yoga only with a supported Moon, bearish only with an afflicted Moon: exaltation/own/debility, paksha, Jupiter/Venus vs Saturn/Mars/nodes by whole-sign drishti), plus a held-out search of yoga × nakshatra, sign, weekday, Moon strength and aspects to the Moon for 60%+ cells. Writes `yoga_vedic_combos_ET.json` |
 | `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
 | `tools/solar_return_engine.py` | Solar return in four models: A tropical and B sidereal monthly degree returns, C/D annual return ÷ 12. Natal: NYSE 10:10 LMT, with alternative birth times as sensitivity. Placidus and whole-sign houses, mean and true node. Applies an orb-weighted aspect rubric (the user's 24 Nov spec), tests it on the S&P 1928–2026 against an always-bullish baseline, verifies the given 2027 timestamps and casts charts to Dec 2027 |
 | `tools/gold_jupiter_crash.py` | The user's gold-crash note (Jupiter–Saturn trine/aspect/conjunction, Jupiter with a node or Pluto, Jupiter hemmed, malefic Vedha on Jupiter). Checks each claimed year from its peak to the low within 12 months, measures how common each condition is on monthly gold since 1972 (`backtest/gold_monthly_1833.csv`, datasets/gold-prices), and lists active spans to end-2027 |
@@ -926,6 +927,18 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**A classical yoga + Moon-strength rule, and a search for 60%+ combinations (29 Nov 2026)** (`tools/yoga_vedic_combos.py`)
+
+- **A. Classical rule (fixed before testing):** a bullish yoga is taken only with a supported Moon (strength ≥ +1), a bearish one only with an afflicted Moon (≤ −1).
+  - Result: 47.3% of 843 calls vs 48.0% chance. 2000–2013: 50.4%; 2013–2026: 43.2%.
+  - The stricter ±2 version: 46.1% vs 47.7%. Not supported.
+- **B. Held-out search:** 147 cells with 20+ calls on 2000–2013 (yoga × Moon nakshatra, Moon sign, weekday, Moon strength, Jupiter/Venus/Saturn/Mars/nodes touching the Moon).
+  - 2 reached 60%+ (p < 0.05); shuffled outcomes give 1.8 on average.
+  - Saubhagya on Fridays: 82.8%, then 66.7% of 24 on 2013–2026 (chance 57.4%, p 0.41).
+  - Atiganda with Mars touching the Moon: 62.0%, then 33.3%.
+  - Pooled on 2013–2026: 46.0% vs 49.5%.
+- **Verdict:** no combination reliably crosses 60%. Saubhagya on Fridays is the only one still above 60%, and it is consistent with luck. Its next instance is the S&P on Fri 4 Dec 2026.
 
 **Small positional differences between successes and failures of the same yoga (29 Nov 2026)** (`tools/yoga_fine_positions.py`)
 
