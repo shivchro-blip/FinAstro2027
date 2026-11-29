@@ -1568,6 +1568,52 @@ def yc_line(y, row):
     return f"<b>FinAstrology11 yoga</b> (outside forecast): {'; '.join(bits)} <span class='s'>{rec} (<a href='#yoga'>details</a>)</span>"
 
 
+def yc_all_html(am):
+    """November 2026 with every day-call method, with and without the yoga claim (a what-if; the claim stays outside the rules)."""
+    if not am or am.get("missing") or not am.get("markets"):
+        return f"<p class='s'>All-methods comparison not available: {E((am or {}).get('missing', 'not computed'))}.</p>" if am else ""
+    M = am["markets"]
+
+    def cell(s):
+        a, r = s["all"], s["rule"]
+        if not a["n"]:
+            return "<td class='n'>–</td>"
+        return (f"<td class='n'>{a['right']}/{a['n']} = {a['hit']}% <span class='s'>(chance {a['chance']}%)</span>"
+                f"<div class='s'>0.5%+ moves: {r['right']}/{r['n']} = {r['hit'] if r['hit'] is not None else '–'}% (chance {r['chance'] if r['chance'] is not None else '–'}%)</div></td>")
+    rows = (("All our methods pooled (each method's call counted)", "pooled", "without", "pool"),
+            ("… plus the yoga claim as one more method", "pooled", "with_yoga", "pool_y"),
+            ("One call a day: all methods vote (ties make no call)", "vote", "without", "vote"),
+            ("… with the yoga claim's vote added", "vote", "with_yoga", "vote_y"),
+            ("Combined model, all layers (calls 2+ points from normal)", "model", "without", "model"),
+            ("… with a yoga layer fitted like its other layers", "model", "with_yoga", "model_y"))
+    o = [f"<h3>November 2026: all our methods, with the yoga claim added</h3><p class='s'>A what-if, sessions to {dt.date.fromisoformat(am['last']).day} {dt.date.fromisoformat(am['last']):%b}: the {len(am['layers'])} methods the calendar "
+         "scores for day calls (signal table, combined model, supported catalogue rules, calendar layer and, on the S&amp;P, gochara, Chandra and Tara bala, Solar return "
+         "and the Mars–Jupiter–node lead), as the November review pools them, with the yoga call added three ways. The claim stays outside the rules.</p>",
+         "<div class='wrap'><table><thead><tr><th>November 2026, same day</th><th class='n'>S&amp;P</th><th class='n'>Sensex</th><th class='n'>Both</th></tr></thead><tbody>"]
+    for lab, grp, var, bk in rows:
+        o.append(f"<tr><td>{E(lab)}</td>{cell(M['spx'][grp][var])}{cell(M['sensex'][grp][var])}{cell(am['both'][bk])}</tr>")
+    o.append("</tbody></table></div>")
+    ch = []
+    for mk in ("spx", "sensex"):
+        for c in M[mk]["vote"]["changed"]:
+            ch.append(f"{E(SHORT[mk])} vote {dt.date.fromisoformat(c['date']):%d %b}: {E(c['before'])} → {E(c['after'])} (yoga {E(c['yoga'])}; moved {c['move']:+.2f}%)")
+        for c in M[mk]["model"]["changed"]:
+            ch.append(f"{E(SHORT[mk])} model {dt.date.fromisoformat(c['date']):%d %b}: {c['p']}% → {c['p_yoga']}% (normal {c['base']}%), {E(c['before'])} → {E(c['after'])} "
+                      f"(moved {c['move']:+.2f}%)")
+
+    def lay(mk):
+        L = M[mk]["model"]["layer"]
+        st = L["states"]
+        return (f"{E(SHORT[mk])}: bullish-yoga days rose {st['Bullish']['up']}% of {st['Bullish']['sessions']:,} sessions, bearish {st['Bearish']['up']}%, others "
+                f"{st['no call']['up']}% (normal {L['base']}%), so the layer moves the chance of a rise by {st['Bullish']['shift']:+.1f}, {st['Bearish']['shift']:+.1f} and "
+                f"{st['no call']['shift']:+.1f} points; walk-forward Brier {L['brier']['base']} → {L['brier']['with_yoga']} ({'kept, by a hair' if L['kept'] else 'not kept'})")
+    o.append("<p class='s'>Calls the claim changed: " + ("; ".join(ch) or "none") + ". The yoga layer as the model fits it (" + E(M["spx"]["model"]["layer"]["fitted"])
+             + "): " + "; ".join(lay(mk) for mk in ("spx", "sensex")) + "."
+             + (" On both markets the claim's “bullish” yogas rose less often than usual, so the model would read them as slightly bearish."
+                if all(M[mk]["model"]["layer"]["states"]["Bullish"]["up"] < M[mk]["model"]["layer"]["base"] for mk in ("spx", "sensex")) else "") + "</p>")
+    return "".join(o)
+
+
 def yc_html(y, b):
     L, N, F = y["long"], y["november"], y["forward"]
     cl = y["claim"]
@@ -1611,6 +1657,7 @@ def yc_html(y, b):
              + (f"; {E('; '.join(y['marked']))}" if y["marked"] else "") + ". The market rose on "
              f"{N['markets']['spx']['up_share']['all']:.0f}% of S&amp;P sessions and {N['markets']['sensex']['up_share']['all']:.0f}% of Sensex sessions in November, "
              "which sets each market's chance figure.</p>")
+    o.append(yc_all_html(y.get("all_methods")))
     # long records
     o.append("<h3>The long records</h3><div class='wrap'><table><thead><tr><th>Test (yoga at sunrise unless stated)</th><th class='n'>Every call: right</th><th class='n'>Chance</th>"
              "<th class='n'>p</th><th class='n'>Moves of 0.5%+: right</th><th class='n'>Chance</th><th class='n'>p</th></tr></thead><tbody>")

@@ -955,6 +955,20 @@ Results, as the share of calls right:
   - The best list picked on 2000–2013 fell from 56–60% to 48–50% on 2013–2026.
   - In usual panchang practice Dhriti, Siddhi and Shukla count as auspicious yogas, so the post's bearish list is not the traditional good/bad split. This is general usage, not a project source.
 - **Forward record:** the calls from 30 Nov 2026, the first session after the post, are listed in the 2026 calendar and scored as prices arrive. This is the claim's only clean test.
+- **With all our methods, November 2026 (what-if, user request, 29 Nov 2026).** The 17 day-call methods the calendar scores (forward_daybyday's layers less the every-day lean, as the November review pools them; same-day close against the previous close) were scored with the claim added three ways. The claim stays outside the rules.
+
+| November 2026, same day | S&P | Sensex | Both | Chance (both) |
+|---|---|---|---|---|
+| All our methods pooled | 110/224 = 49.1% | 37/51 = 72.5% | 147/275 = 53.5% | 53.4% |
+| Plus the yoga claim as one more method | 114/230 = 49.6% | 40/57 = 70.2% | 154/287 = 53.7% | 53.2% |
+| One call a day (all methods vote) | 8/18 = 44.4% | 13/17 = 76.5% | 21/35 = 60.0% | 61.2% |
+| With the yoga vote | 8/16 = 50.0% | 12/16 = 75.0% | 20/32 = 62.5% | 61.4% |
+| Combined model, all layers | 6/15 = 40.0% | 7/9 = 77.8% | 13/24 = 54.2% | 52.2% |
+| With a yoga layer fitted like the others | 5/14 = 35.7% | 6/8 = 75.0% | 11/22 = 50.0% | 51.7% |
+
+  - **The vote:** the claim turned three calls into no call: S&P 2 Nov (Bullish; fell 0.51%), S&P 9 Nov (Bearish; rose 2.35%) and Sensex 3 Nov (Bullish; rose 1.62%).
+  - **The model layer:** fitted on 2000 – Oct 2026, the claim's "bullish" yoga days rose less often than usual (S&P 50.7% vs 53.7%, Sensex 52.4% vs 53.3%). The model therefore lowers the chance of a rise on them, by 2.4 and 0.7 points. On the S&P the layer passes the walk-forward "kept" test by a hair (Brier 0.24829 → 0.24823); on the Sensex it fails.
+  - **Verdict:** none of these differs from chance (all p > 0.4). The claim adds nothing measurable to our methods.
 
 **QA audit of the 2027 calendar (29 Nov 2026)** (`build/pdfref/QA_AUDIT_calendar_2027_NY_master.md`; `tests/test_audit_calendar_2027.py`)
 

@@ -27,6 +27,10 @@ Long records: 20 Nov 2000 - 31 Oct 2026 on both markets (halves split at 20 Nov 
 2000. Also: each yoga alone (Benjamini-Hochberg over the 16 yoga-market tests); the claimed list's rank among 20,000
 random lists of 3 bullish and 5 bearish yogas; the months and 12-month stretches at 65% or more; the last 12 months
 against the 25 years before; and what fitting the best 3+5 list on one year and trading it the next would have given.
+What-if, November 2026: every day-call method the calendar scores (forward_daybyday's layers, pooled as the November
+review pools them, from the November day data) with the claim added as one more method, as one more vote in a single
+call a day, and as a combined-model layer fitted like the others (combined_probability.fit: shrunk state rates, log
+likelihood ratios, walk-forward Brier for 'kept'). The claim stays outside the rules.
 Writes build/pdfref/yoga_claim_ET.json (shown in the 2026 calendar).
 """
 from __future__ import annotations
@@ -34,6 +38,7 @@ from __future__ import annotations
 import collections
 import csv
 import datetime as dt
+import gzip
 import importlib.util
 import json
 import math
@@ -448,6 +453,113 @@ def month_block(ss):
     return out
 
 
+# ------------------------------------------------------------------ what-if: every method plus the yoga claim, November 2026
+DAYS_NOV = OUT / "backtest" / "days_2026-11-01_to_2026-11-30.json.gz"    # November day data (tools/week_deep_dive.py nov), as november_review.py reads it
+SHRINK = 200                                                               # as combined_probability.py: pseudo-days pulling a state's rate to the base
+FIT_FROM, WF_SPLIT = dt.date(2000, 1, 1), dt.date(2013, 1, 1)             # the combined model's history start and walk-forward split
+
+
+def _logit(p):
+    p = min(max(p, 1e-6), 1 - 1e-6)
+    return math.log(p / (1 - p))
+
+
+def _sig(z):
+    return 1 / (1 + math.exp(-z))
+
+
+def sunrise_states(mk, rows, a, b):
+    """(date, r1, the claim's call from the yoga at local sunrise) for every session in [a, b]."""
+    loc = CONF["locations"][MK[mk]["loc"]]
+    return [(rows[i][0], (rows[i][2] / rows[i - 1][2] - 1) * 100, call_of(yoga(panchang.sunrise(rows[i][0], loc))))
+            for i in range(1, len(rows)) if a <= rows[i][0] <= b]
+
+
+def fit_layer(st):
+    """The claim as a combined-model layer, fitted as combined_probability.fit does: per state (bullish, bearish, no call)
+    the share of up sessions, shrunk toward the base rate; its log likelihood ratio is what the layer adds to the log-odds."""
+    base = sum(r > 0 for _, r, _ in st) / len(st)
+    cnt = {s: [0, 0] for s in (1, -1, 0)}
+    for _, r, s in st:
+        cnt[s][0] += 1
+        cnt[s][1] += r > 0
+    llr = {s: _logit((k + SHRINK * base) / (n + SHRINK)) - _logit(base) for s, (n, k) in cnt.items()}
+    return base, cnt, llr
+
+
+def all_methods(prices, nov):
+    """November 2026 scored with every method the calendar uses for day calls (forward_daybyday's layers, pooled as the
+    November review pools them), then with the yoga claim added three ways: as one more method in the pool, as one more
+    vote in a single combined call a day, and as a layer of the combined model fitted like its others. A what-if: the
+    claim stays outside the rules."""
+    if not DAYS_NOV.exists():
+        return dict(missing=f"{DAYS_NOV.name} is not built (python tools/week_deep_dive.py nov)")
+    NR = load(ROOT / "tools" / "november_review.py", "nr_yoga")
+    AF = load(ROOT / "tools" / "author_forecasts.py", "af_yoga")
+    fdays = {d: v for f in AF.FORECASTS if f["kind"] == "days" for d, v in f["days"].items()}
+    days = json.load(gzip.open(DAYS_NOV, "rt", encoding="utf-8"))["days"]
+    review = json.loads((OUT / "november_review_2026-11_ET.json").read_text()) if (OUT / "november_review_2026-11_ET.json").exists() else {}
+    last = dt.date.fromisoformat(review.get("last", "2026-11-27"))
+    ycall = {r["date"]: {mk: {"Bullish": 1, "Bearish": -1}.get((r.get(mk) or {}).get("call"), 0) for mk in MK} for r in nov["days"]}
+    # the calendar's day-call methods as forward_daybyday.score pools them: its layers less the every-day lean, which is not a call
+    methods = {m for m in NR.FD_LAYERS if not m.startswith("Combined lean")}
+    res, both = dict(layers=sorted(methods), last=str(last), markets={}), collections.defaultdict(list)
+    for mk in MK:
+        rows = prices[mk]
+        r1 = {rows[i][0]: (rows[i][2] / rows[i - 1][2] - 1) * 100 for i in range(1, len(rows))}
+        ss = [dict(d=d, r1=v) for d, v in r1.items() if NOV[0] <= d <= last]
+        u = up_shares(ss, period=lambda d: "p")["p"]
+        # the yoga layer for the model, fitted on the model's history before November; kept only if it helps out of sample
+        st = sunrise_states(mk, rows, FIT_FROM, NOV[0] - dt.timedelta(days=1))
+        base, cnt, llr = fit_layer(st)
+        b0, _, w0 = fit_layer([s for s in st if s[0] < WF_SPLIT])
+        test = [s for s in st if s[0] >= WF_SPLIT]
+        brier0 = statistics.mean((b0 - (r > 0)) ** 2 for _, r, _ in test)
+        brier1 = statistics.mean((_sig(_logit(b0) + w0[s]) - (r > 0)) ** 2 for _, r, s in test)
+        it = collections.defaultdict(list)
+        changed = dict(vote=[], model=[])
+        for x in days:
+            d = dt.date.fromisoformat(x["date"])
+            pr = x["prob"].get(mk)
+            if not pr or d > last or d not in r1:
+                continue
+            r, y = r1[d], ycall.get(x["date"], {}).get(mk, 0)
+            calls = [c1 for layer, c1, _ in NR.layer_calls(x, mk, pr, fdays) if layer in methods and c1]
+            it["pool"] += [(c, r, u) for c in calls]
+            it["pool_y"] += [(c, r, u) for c in calls + ([y] if y else [])]
+            v0, v1 = NR.sgn(sum(calls)), NR.sgn(sum(calls) + y)
+            it["vote"] += [(v0, r, u)] if v0 else []
+            it["vote_y"] += [(v1, r, u)] if v1 else []
+            if v0 != v1:
+                changed["vote"].append(dict(date=x["date"], net=sum(calls), methods=len(calls), yoga=word(y), move=round(r, 2),
+                                              before=word(v0), after=word(v1)))
+            p0, b = pr["all"]["up1"], pr["base"]["up1"]
+            p1 = _sig(_logit(p0 / 100) + llr[y]) * 100
+            m0, m1 = NR.band(p0, b), NR.band(p1, b)
+            it["model"] += [(m0, r, u)] if m0 else []
+            it["model_y"] += [(m1, r, u)] if m1 else []
+            if m0 != m1:
+                changed["model"].append(dict(date=x["date"], p=round(p0, 1), p_yoga=round(p1, 1), base=b, yoga=word(y), move=round(r, 2),
+                                               before=word(m0), after=word(m1)))
+        for k, v in it.items():
+            both[k] += v
+        sc = {k: dict(all=judge(v, "all"), rule=judge(v, "rule")) for k, v in it.items()}
+        fp = review.get("fd_pooled", {}).get(mk, {})
+        res["markets"][mk] = dict(
+            up_share=dict(all=round(u[0] * 100, 1), rule=round(u[1] * 100, 1)),
+            pooled=dict(without=sc["pool"], with_yoga=sc["pool_y"]), vote=dict(without=sc["vote"], with_yoga=sc["vote_y"], changed=changed["vote"]),
+            model=dict(without=sc["model"], with_yoga=sc["model_y"], changed=changed["model"],
+                       layer=dict(fitted=f"{st[0][0]} to {st[-1][0]}", base=round(base * 100, 1),
+                                  states={word(s): dict(sessions=n, up=round(k / n * 100, 1), llr=round(llr[s], 4),
+                                                        shift=round((_sig(_logit(base) + llr[s]) - base) * 100, 2)) for s, (n, k) in cnt.items()},
+                                  brier=dict(base=round(brier0, 5), with_yoga=round(brier1, 5)), kept=brier1 < brier0)),
+            check=dict(ok=(sc["pool"]["all"]["right"], sc["pool"]["all"]["n"]) == (fp.get("d1_right"), fp.get("d1_calls")),
+                       detail=f"pooled same-day calls without the claim {sc['pool']['all']['right']}/{sc['pool']['all']['n']}; the November review's "
+                              f"{fp.get('d1_right')}/{fp.get('d1_calls')}"))
+    res["both"] = {k: dict(all=judge(v, "all"), rule=judge(v, "rule")) for k, v in both.items()}
+    return res
+
+
 def verdict(res):
     L, N, F = res["long"], res["november"], res["forward"]
     s, x = L["spx"], L["sensex"]
@@ -479,6 +591,22 @@ def verdict(res):
              f"{x['fit_next']['fitted_range'][0]:.0f}–{x['fit_next']['fitted_range'][1]:.0f}% that year on the Sensex and {x['fit_next']['next_pooled']}% the year after "
              f"(25 tries, never 65% in a following year); on the S&P {s['fit_next']['fitted_range'][0]:.0f}–{s['fit_next']['fitted_range'][1]:.0f}% and "
              f"{s['fit_next']['next_pooled']}%.")
+    am = res.get("all_methods") or {}
+    if am.get("markets"):
+        B, M = am["both"], am["markets"]
+        lay = {mk: M[mk]["model"]["layer"] for mk in MK}
+        chv = [c for mk in MK for c in M[mk]["vote"]["changed"]]
+        chs = (f"the claim turned {len(chv)} calls into no call" if chv and all(c["after"] == "no call" for c in chv)
+               else f"the claim changed {len(chv)} calls")
+        same = all((B[k]["all"]["p"] or 1) > 0.05 for k in B)
+        v.append(f"With all our methods (a what-if for November): the {len(am['layers'])} day-call methods pooled were right {B['pool']['all']['hit']}% "
+                 f"({B['pool']['all']['right']}/{B['pool']['all']['n']}; chance {B['pool']['all']['chance']}%), and {B['pool_y']['all']['hit']}% with the yoga claim added "
+                 f"({B['pool_y']['all']['right']}/{B['pool_y']['all']['n']}; chance {B['pool_y']['all']['chance']}%). As one call a day the vote went from "
+                 f"{B['vote']['all']['hit']}% to {B['vote_y']['all']['hit']}% ({chs}); in the "
+                 f"combined model, where a yoga layer is fitted like the others, from {B['model']['all']['hit']}% to {B['model_y']['all']['hit']}%. The layer moves the "
+                 f"chance of a rise by {lay['spx']['states']['Bullish']['shift']:+.1f} points (S&P) and {lay['sensex']['states']['Bullish']['shift']:+.1f} (Sensex) on "
+                 f"the claim's bullish days" + (": those days rose less often than usual" if all(lay[mk]["states"]["Bullish"]["shift"] < 0 for mk in MK) else "")
+                 + (". None of it differs from chance." if same else "."))
     fs, fx = F["score"]["spx"]["all"], F["score"]["sensex"]["all"]
     if fs["n"] or fx["n"]:
         v.append(f"Forward record from 30 Nov 2026 (after the post): S&P {fs['right']} of {fs['n']}, Sensex {fx['right']} of {fx['n']} so far.")
@@ -522,7 +650,7 @@ def main():
     nov = dict(days=[], markets={})
     rows = {}
     for mk in MK:
-        ss = sessions(mk, prices[mk], *NOV)
+        ss = sessions(mk, prices[mk], NOV[0], FWD - dt.timedelta(days=1))      # November before the post; 30 Nov is the forward record's
         nov["markets"][mk] = month_block(ss)
         for x in ss:
             rows.setdefault(x["d"], {})[mk] = day_row(mk, x["d"], x)
@@ -532,6 +660,7 @@ def main():
             nov["days"].append(dict(date=str(d), weekday=f"{d:%a}", **{mk: rows.get(d, {}).get(mk) for mk in MK}))
         d += dt.timedelta(days=1)
     res["november"] = nov
+    res["all_methods"] = all_methods(prices, nov)
     # forward record
     FD = load(ROOT / "tools" / "forward_daybyday.py", "fd_yoga")
     fwd = dict(start=str(FWD), calls=[], score={})

@@ -139,6 +139,29 @@ def test_long_records_at_chance(j):
     assert abs(rec["before"]["all"]["hit"] - rec["before"]["all"]["chance"]) < 3
 
 
+def test_all_methods_what_if(j):
+    """November with every day-call method, with and without the claim: the recount equals the November review's pooled figure,
+    and adding the claim adds exactly its own calls."""
+    am = j["all_methods"]
+    assert am.get("markets"), am
+    rev = json.loads((ROOT / "build" / "pdfref" / "november_review_2026-11_ET.json").read_text())
+    assert "Combined lean, every day (above / below base)" not in am["layers"]          # a lean every day, not a call: out of the pool, as in the review
+    for mk in ("spx", "sensex"):
+        m = am["markets"][mk]
+        assert m["check"]["ok"], m["check"]
+        w, wy = m["pooled"]["without"]["all"], m["pooled"]["with_yoga"]["all"]
+        assert (w["right"], w["n"]) == (rev["fd_pooled"][mk]["d1_right"], rev["fd_pooled"][mk]["d1_calls"])
+        y = j["november"]["markets"][mk]["main"]["all"]
+        assert (wy["right"] - w["right"], wy["n"] - w["n"]) == (y["right"], y["n"])
+        lay = m["model"]["layer"]
+        assert sum(s["sessions"] for s in lay["states"].values()) > 6000 and isinstance(lay["kept"], bool)
+        assert abs(lay["states"]["Bullish"]["shift"]) < 5 and abs(lay["states"]["Bearish"]["shift"]) < 5     # shrunk weights stay small
+        for c in m["vote"]["changed"] + m["model"]["changed"]:
+            assert c["before"] != c["after"]
+    b = am["both"]
+    assert b["pool_y"]["all"]["n"] - b["pool"]["all"]["n"] == sum(j["november"]["markets"][mk]["main"]["all"]["n"] for mk in ("spx", "sensex"))
+
+
 def test_forward_record(j):
     F = j["forward"]
     assert F["start"] == "2026-11-30" and F["calls"][0]["date"] == "2026-11-30"
@@ -171,4 +194,5 @@ def test_calendar_section_and_day_lines():
     i = page.index("id='yoga'")
     sec = page[i:page.index("<h2 ", i + 10)]
     assert "November 2026, day by day" in sec and "Where “65 to 74%” comes from" in sec
+    assert "November 2026: all our methods, with the yoga claim added" in sec
     assert not re.search(r"S&(?!amp;)", sec)                                                     # every ampersand escaped in the section
