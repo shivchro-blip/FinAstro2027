@@ -91,3 +91,7 @@ build/pdfref/sky_changes_*.json
 !build/pdfref/sky_changes_2026-11-24_to_2026-12-31_ET.json
 # day-data cache of tools/week_deep_dive.py (rebuilt on demand)
 build/pdfref/backtest/days_*.json.gz
+
+# --- Nitya Yoga Research Engine: local database, raw downloads and run artifacts (rebuildable; see nitya_yoga/documentation)
+build/nitya_yoga/
+!reports/nitya_yoga_dashboard.html

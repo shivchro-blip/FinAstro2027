@@ -1,0 +1,29 @@
+# Derived from research_v1. Changed ONLY: instrument (GC=F futures as a proxy for XAUUSD) and data (daily COMEX
+# settlement prices, observed at 13:30 ET; no intraday bars, no bid/ask). Covers the full 2015-2026 period with all three
+# splits, at daily resolution: horizons shorter than the gap to the next settlement collapse and are reported ineligible.
+config_version: research_v1_gcf_1d
+based_on: research_v1
+classification: classification_finastrology11_v1.yaml
+instrument: {symbol: GC=F, asset: "COMEX gold futures, continuous front month (Yahoo daily settlement)", proxy_for: XAUUSD}
+period: {start: "2015-01-01", end: "2026-11-28"}
+astrology: {system: vedic, zodiac: sidereal, ayanamsa: LAHIRI, reference: geocentric, ephemeris: swiss_ephemeris, positions: apparent}
+time: {internal: UTC, display: America/New_York}
+data: {source: parent_csv_daily_settlement, interval: 1d, dataset: gcf_daily_settlement, price_basis: settlement}
+sessions: {primary: comex_globex_v1, secondary: nyse_v1}
+horizons: {elapsed_hours: [1, 4, 8, 12, 24], trading_hours: [1, 4, 8, 12, 24], full_yoga: true, next_session: true}
+entry: {rule: first_executable_price_at_or_after_yoga_start, require_before_yoga_end: true}
+threshold_pct: 0.0
+sensitivity_thresholds_pct: [0.05, 0.10, 0.25]
+splits:
+  train: ["2015-01-01", "2020-12-31"]
+  validation: ["2021-01-01", "2023-12-31"]
+  test: ["2024-01-01", "2026-11-28"]
+costs:
+  units: "USD per ounce, round trip, on top of the price basis"
+  scenarios:
+    - {name: none, spread: 0.0, slippage: 0.0, commission: 0.0}
+    - {name: assumed_typical, spread: 0.30, slippage: 0.10, commission: 0.0}
+    - {name: assumed_conservative, spread: 0.60, slippage: 0.30, commission: 0.0}
+statistics: {bootstrap_reps: 10000, permutations: 10000, seed: 20261128, clusters: [day, week], alpha: 0.05}
+regimes: {trend_sma: [50, 200], vol_window: 20, vol_lookback: 252, momentum_window: 20, momentum_lookback: 252}
+risk_free_rate_annual: 0.0
