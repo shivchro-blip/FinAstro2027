@@ -562,66 +562,115 @@
   }
  },
  "sky_now": [
-  [
-   "Thu 19 Nov 2026 19:00 ET",
-   "Mars hard aspect to Jupiter already within 2 deg orb"
-  ],
-  [
-   "Thu 19 Nov 2026 19:00 ET",
-   "Mars hard aspect to Sun already within 2 deg orb"
-  ],
-  [
-   "Tue 24 Nov 2026 10:00 ET",
-   "full moon"
-  ],
-  [
-   "Wed 25 Nov 2026 19:00 ET",
-   "Mars ingress into Virgo (tropical)"
-  ],
-  [
-   "Sun 29 Nov 2026 16:00 ET",
-   "Mars hard aspect to Uranus enters 2 deg orb"
-  ],
-  [
-   "Fri 04 Dec 2026 04:00 ET",
-   "Venus ingress into Scorpio (tropical)"
-  ],
-  [
-   "Sun 06 Dec 2026 04:00 ET",
-   "Mercury ingress into Sagittarius (tropical)"
-  ],
-  [
-   "Mon 07 Dec 2026 17:00 ET",
-   "Mars hard aspect to Mercury enters 2 deg orb"
-  ],
-  [
-   "Tue 08 Dec 2026 20:00 ET",
-   "new moon"
-  ],
-  [
-   "Wed 23 Dec 2026 21:00 ET",
-   "full moon"
-  ],
-  [
-   "Fri 25 Dec 2026 14:00 ET",
-   "Mercury ingress into Capricorn (tropical)"
-  ],
-  [
-   "Thu 07 Jan 2027 04:00 ET",
-   "Venus ingress into Sagittarius (tropical)"
-  ],
-  [
-   "Thu 07 Jan 2027 16:00 ET",
-   "new moon"
-  ],
-  [
-   "Sun 10 Jan 2027 08:00 ET",
-   "Mars station (turns retrograde)"
-  ],
-  [
-   "Wed 13 Jan 2027 02:00 ET",
-   "Mercury ingress into Aquarius (tropical)"
-  ]
+  {
+   "at": "2026-11-19T19:00-05:00",
+   "end": "2026-11-22T22:00-05:00",
+   "kind": "Mars hard",
+   "rule": "3 Mars hard aspect to any planet (2 deg) volatility",
+   "text": "Mars square Sun (within 2 deg)",
+   "already": true
+  },
+  {
+   "at": "2026-11-19T19:00-05:00",
+   "end": "2026-11-21T15:00-05:00",
+   "kind": "Mars hard",
+   "rule": "3 Mars hard aspect to any planet (2 deg) volatility",
+   "text": "Mars conjunct Jupiter (within 2 deg)",
+   "already": true
+  },
+  {
+   "at": "2026-11-24T10:00-05:00",
+   "end": null,
+   "kind": "full_moon",
+   "rule": "1b Full Moon -> down over next 5 sessions",
+   "text": "Full Moon"
+  },
+  {
+   "at": "2026-11-25T19:00-05:00",
+   "end": null,
+   "kind": "Mars ingress",
+   "rule": "Mars ingress",
+   "text": "Mars enters Virgo (tropical)"
+  },
+  {
+   "at": "2026-11-29T16:00-05:00",
+   "end": "2026-12-10T00:00-05:00",
+   "kind": "Mars hard",
+   "rule": "3 Mars hard aspect to Saturn or Uranus (2 deg) volatility",
+   "text": "Mars square Uranus (within 2 deg)",
+   "already": false
+  },
+  {
+   "at": "2026-12-04T04:00-05:00",
+   "end": null,
+   "kind": "Venus ingress",
+   "rule": "Venus ingress",
+   "text": "Venus enters Scorpio (tropical)"
+  },
+  {
+   "at": "2026-12-06T04:00-05:00",
+   "end": null,
+   "kind": "Mercury ingress",
+   "rule": "Mercury ingress",
+   "text": "Mercury enters Sagittarius (tropical)"
+  },
+  {
+   "at": "2026-12-07T17:00-05:00",
+   "end": "2026-12-10T23:00-05:00",
+   "kind": "Mars hard",
+   "rule": "3 Mars hard aspect to any planet (2 deg) volatility",
+   "text": "Mars square Mercury (within 2 deg)",
+   "already": false
+  },
+  {
+   "at": "2026-12-08T20:00-05:00",
+   "end": null,
+   "kind": "new_moon",
+   "rule": "1a New Moon -> up over next 5 sessions",
+   "text": "New Moon"
+  },
+  {
+   "at": "2026-12-23T21:00-05:00",
+   "end": null,
+   "kind": "full_moon",
+   "rule": "1b Full Moon -> down over next 5 sessions",
+   "text": "Full Moon"
+  },
+  {
+   "at": "2026-12-25T14:00-05:00",
+   "end": null,
+   "kind": "Mercury ingress",
+   "rule": "Mercury ingress",
+   "text": "Mercury enters Capricorn (tropical)"
+  },
+  {
+   "at": "2027-01-07T04:00-05:00",
+   "end": null,
+   "kind": "Venus ingress",
+   "rule": "Venus ingress",
+   "text": "Venus enters Sagittarius (tropical)"
+  },
+  {
+   "at": "2027-01-07T16:00-05:00",
+   "end": null,
+   "kind": "new_moon",
+   "rule": "1a New Moon -> up over next 5 sessions",
+   "text": "New Moon"
+  },
+  {
+   "at": "2027-01-10T08:00-05:00",
+   "end": null,
+   "kind": "Mars station",
+   "rule": "Mars station",
+   "text": "Mars stations retrograde"
+  },
+  {
+   "at": "2027-01-13T02:00-05:00",
+   "end": null,
+   "kind": "Mercury ingress",
+   "rule": "Mercury ingress",
+   "text": "Mercury enters Aquarius (tropical)"
+  }
  ],
  "now": {
   "at": "Sun 29 Nov 2026 12:00 ET",

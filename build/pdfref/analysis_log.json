@@ -1283,6 +1283,21 @@
     "PROJECT_KNOWLEDGE.md",
     "CLAUDE.md"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "89",
+   "topic": "All findings in one place, now to 31 Dec 2026: a consolidated first section of the 2026 calendar",
+   "analysis": "No new test. The calendar's new first section gathers every method's out-of-sample verdict (rule tables, combined model, big-day factors, Solar return, Paap Kartari, 2026 document, new sources, gold Jupiter note, Model v1.0, dashas, Global Predictions, the yoga claim and its six follow-ups, the five traditional timing rules, the Nitya Yoga engine), our own labels from today to 31 Dec, and every dated item to the year end with its record and weight. New sections for the yoga follow-ups (#yf) and the timing rules (#wt); timing-rule events in the day cards.",
+   "result": "Nothing beats chance on direction out of sample; only Venus retrograde (S&P, Sensex) and Jupiter-Pluto 5/9 (S&P) survived the clean big-day test. Everything else is a lean or an outside forecast scored but not used.",
+   "files": [
+    "tools/calendar_2026.py",
+    "tools/western_timing_rules.py",
+    "tools/publish_reports.py",
+    "tests/test_all_findings.py",
+    "tests/test_audit_calendar_2026.py",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

@@ -271,29 +271,43 @@ def main():
             yo[name] = dict(n=len(its), hit=round(k_ / len(its) * 100, 1), chance=round(sum(pr) / len(its) * 100, 1), p=round(ST.poisson_binomial_p(k_, pr), 4)) if its else dict(n=0)
         R["5 yoga calls filtered by the rules"] = yo
         res["markets"][mk] = R
-    # the sky now (29 Nov 2026 - 31 Dec 2026)
+    # the sky now: these events from 20 Nov 2026 to 15 Jan 2027, each with the record of its rule
+    SIGNS = ("Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces")
+    w0, w1 = dt.datetime(2026, 11, 20, tzinfo=UTC), dt.datetime(2027, 1, 15, tzinfo=UTC)
+    h0, h1 = hour_index(w0), hour_index(w1)
     now = []
     for key in ("new_moon", "full_moon", "Mercury station", "Venus station", "Mars station", "Mercury ingress", "Venus ingress", "Mars ingress"):
         for h in ev[key]:
-            t = T0 + dt.timedelta(hours=h)
-            if dt.datetime(2026, 11, 20, tzinfo=UTC) <= t <= dt.datetime(2027, 1, 15, tzinfo=UTC):
-                b = key.split()[0]
-                extra = ""
-                if "ingress" in key:
-                    extra = f" into {('Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces')[int(lon[b][h] // 30)]} (tropical)"
-                if "station" in key:
-                    extra = " (turns direct)" if spd[b][h] > 0 else " (turns retrograde)"
-                now.append((t, key.replace("_", " ") + extra))
-    for o in ("Saturn", "Uranus", "Sun", "Jupiter", "Pluto", "Neptune", "Venus", "Mercury"):
+            if h0 <= h <= h1:
+                b_ = key.split()[0]
+                if key == "new_moon":
+                    text, rule = "New Moon", "1a New Moon -> up over next 5 sessions"
+                elif key == "full_moon":
+                    text, rule = "Full Moon", "1b Full Moon -> down over next 5 sessions"
+                elif "ingress" in key:
+                    text, rule = f"{b_} enters {SIGNS[int(lon[b_][h] // 30)]} (tropical)", key
+                else:
+                    text, rule = f"{b_} stations {'direct' if spd[b_][h] > 0 else 'retrograde'}", key
+                now.append(dict(at=T0 + dt.timedelta(hours=h), end=None, kind=key, rule=rule, text=text))
+    for o in ("Saturn", "Uranus", "Sun", "Mercury", "Venus", "Jupiter", "Neptune", "Pluto"):
         f = ev[f"Mars hard {o}"]
-        h0, h1 = hour_index(dt.datetime(2026, 11, 20, tzinfo=UTC)), hour_index(dt.datetime(2027, 1, 15, tzinfo=UTC))
-        on = False
-        for h in range(h0, h1):
-            if f[h] and not on:
-                what = "already within" if h == h0 else "enters"
-                now.append((T0 + dt.timedelta(hours=h), f"Mars hard aspect to {o} {what} 2 deg orb"))
-            on = bool(f[h])
-    res["sky_now"] = [(t.astimezone(YC.ET).strftime("%a %d %b %Y %H:%M ET"), what) for t, what in sorted(now)]
+        h = h0
+        while h < h1:
+            if f[h]:
+                e_ = h
+                while e_ < n - 1 and f[e_ + 1]:
+                    e_ += 1
+                k = (h + e_) // 2
+                sep = abs(((lon["Mars"][k] - lon[o][k]) + 180) % 360 - 180)
+                asp = min(((abs(sep - t), nm) for t, nm in ((0, "conjunct"), (90, "square"), (180, "opposite"))))[1]
+                rule = "3 Mars hard aspect to Saturn or Uranus (2 deg) volatility" if o in ("Saturn", "Uranus") else "3 Mars hard aspect to any planet (2 deg) volatility"
+                now.append(dict(at=T0 + dt.timedelta(hours=h), end=T0 + dt.timedelta(hours=e_), kind="Mars hard", rule=rule,
+                                text=f"Mars {asp} {o} (within 2 deg)", already=h == h0))
+                h = e_ + 1
+            else:
+                h += 1
+    res["sky_now"] = [dict(at=x["at"].astimezone(YC.ET).isoformat(timespec="minutes"), end=x["end"].astimezone(YC.ET).isoformat(timespec="minutes") if x["end"] else None,
+                           **{k: v for k, v in x.items() if k not in ("at", "end")}) for x in sorted(now, key=lambda x: x["at"])]
     rx = [(T0 + dt.timedelta(hours=h)) for h in range(hour_index(dt.datetime(2026, 11, 29, 17, tzinfo=UTC)), hour_index(dt.datetime(2026, 11, 29, 18, tzinfo=UTC)))]
     hh = rx[0]
     k = hour_index(hh)
@@ -320,8 +334,8 @@ def main():
                                                         for (m, t, p_), qq in zip(fam, q)), key=lambda x: x["p"])[:8])
     OUT.write_text(json.dumps(res, indent=1, default=str))
     print(json.dumps(res["now"]))
-    for t, w in res["sky_now"]:
-        print("  ", t, w)
+    for x in res["sky_now"]:
+        print("  ", x["at"], x["end"] or "", x["text"])
     print("\nfamily", json.dumps(res["family"], indent=1))
     for mk, R in res["markets"].items():
         print("\n==", mk)

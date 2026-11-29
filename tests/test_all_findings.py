@@ -1,0 +1,69 @@
+"""The 2026 calendar's "All findings in one place" section (user, 29 Nov 2026): the yoga follow-ups and the five
+traditional timing rules (tools/western_timing_rules.py) are loaded, summarised and dated, and nothing already over is listed.
+
+    python -m pytest -q tests/test_all_findings.py
+"""
+import datetime as dt
+import importlib.util
+import json
+import pathlib
+import re
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PAGE = ROOT / "reports" / "calendar_2026-11-24_to_2026-12-31_ET.html"
+WT = ROOT / "build" / "pdfref" / "western_timing_rules_ET.json"
+
+
+def _cal():
+    spec = importlib.util.spec_from_file_location("cal26_all", ROOT / "tools" / "calendar_2026.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+CAL = _cal()
+
+
+def test_page_has_the_section_and_links():
+    h = PAGE.read_text(encoding="utf-8")
+    for sid in ("all", "yf", "wt"):
+        assert f"id='{sid}'" in h and f"href='#{sid}'" in h
+    assert h.index("id='all'") < h.index("id='read'")
+    sec = h[h.index("id='all'"):h.index("id='read'")]
+    for name in ("Signal-table labels", "Solar return", "Global Predictions", "FinAstrology11 yoga claim", "Five traditional timing rules", "Nitya Yoga Research Engine"):
+        assert name in sec
+
+
+def test_timing_rules_record():
+    w = json.loads(WT.read_text())
+    assert w["family"]["tests"] >= 40 and all(x["bh_q"] > 0.05 for x in w["family"]["lowest"])
+    for x in w["sky_now"]:
+        assert x["rule"].startswith(("1a", "1b", "3 ")) or x["rule"] in w["markets"]["spx"][CAL.WT_PIVOT]
+        assert CAL.wt_record(w, x["rule"])
+    nm = [x for x in w["sky_now"] if x["kind"] == "new_moon"]
+    assert any(x["at"].startswith("2026-12-08") for x in nm)
+
+
+def test_wt_on_windows():
+    w = {"sky_now": [dict(at="2026-11-29T16:00-05:00", end="2026-12-10T00:00-05:00", text="Mars square Uranus", rule="r"),
+                     dict(at="2026-12-08T20:00-05:00", end=None, text="New Moon", rule="r")]}
+    assert [x["text"] for x in CAL.wt_on(w, dt.date(2026, 12, 8))] == ["Mars square Uranus", "New Moon"]
+    assert CAL.wt_on(w, dt.date(2026, 12, 11)) == []
+    assert CAL.wt_on(None, dt.date(2026, 12, 8)) == []
+
+
+def test_dated_items_not_over():
+    """Every row in the dated-item table is on or after the page's start of 'now', and no ended window is listed."""
+    h = PAGE.read_text(encoding="utf-8")
+    sec = h[h.index("id='all'"):h.index("id='read'")]
+    start = dt.datetime.strptime(re.search(r"Every dated item, (\d\d \w\w\w)", sec).group(1) + " 2026", "%d %b %Y").date()
+    dates = [dt.date.fromisoformat(d) for d in re.findall(r"href='#d(\d{4}-\d\d-\d\d)'", sec)]
+    assert dates and dates == sorted(dates) and min(dates) >= start
+    assert "Mars square Sun" not in sec and "24 – 27 Nov 2026" not in sec
+
+
+def test_follow_up_rows():
+    yf = {k: json.loads((ROOT / "build" / "pdfref" / f"yoga_{k}_ET.json").read_text()) for k in CAL.YF_KEYS}
+    rows = CAL.yf_rows(yf, json.loads((ROOT / "build" / "pdfref" / "yoga_claim_ET.json").read_text()))
+    assert len(rows) == len(CAL.YF_KEYS)
+    assert any("Saubhagya" in r[1] and "Next:" in r[1] for r in rows)
