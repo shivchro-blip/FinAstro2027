@@ -1,6 +1,6 @@
 # Gold findings tracker
 
-Generated 29 Nov 2026 15:09 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
+Generated 29 Nov 2026 16:09 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
 
 ## Recent findings
 
@@ -104,6 +104,7 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, U2
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
+| 2026-11-29 | #89 | All findings in one place, now to 31 Dec 2026: a consolidated first section of the 2026 calendar | Nothing beats chance on direction out of sample; only Venus retrograde (S&P, Sensex) and Jupiter-Pluto 5/9 (S&P) survived the clean big-day test. Everything else is a lean or an outside forecast scored but not used. |
 | 2026-11-29 | #88 | Five traditional (Western-style) short-term timing rules pasted by the user: lunar cycle and void-of-course Moon, Mercury retrograde and stations, Mars hard aspects to Saturn/Uranus, Mercury/Venus/Mars stations and ingresses as pivots; alone and as filters on the FinAstrology11 yoga calls (S&P, Sensex 2000-2026) | Nothing holds. New Moon up 57.3% vs 58.9% (S&P), 59.1% vs 57.8% (Sensex); Full Moon down 43.5% vs 41.0%, 40.4% vs 42.5%. Full Moon windows no more volatile (1.00). Mercury retrograde S&P 1.06x normal volatility (p 0.12), Sensex 0.99x. Mars hard aspects to Saturn/Uranus are quieter, not wilder (0.91x, 0.92x). Mars stations: S&P 75% pivots of 24 vs 54% (p 0.04), Sensex 33% (opposite). Void-of-course Moon slightly quieter (0.96x, 0.95x; Sensex p 0.04, first half only). Yoga calls filtered by the rules: 48.0-49.9% vs 48.7-49.2% chance. Lowest BH q 0.59. Treated as an outside forecast: scored, not added to the rules. |
 | 2026-11-29 | #88 | Classical yoga + Moon-strength rule (fixed in advance) and a held-out search for 60%+ yoga combinations (S&P, Sensex 2000-2026) | Classical rule 47.3% of 843 vs 48.0% (2013-2026: 43.2%); strict 46.1% vs 47.7%. Search: 2 cells at 60%+ vs 1.8 on shuffled outcomes; Saubhagya on Fridays 82.8% then 66.7% of 24 (p 0.41); Atiganda with Mars touching the Moon 62.0% then 33.3%; pooled later 46.0% vs 49.5%. No combination reliably crosses 60%. |
 | 2026-11-29 | #88 | Small positional differences between successful and failed calls of the same yoga (S&P, Sensex 2000-2026) | 42 differences found vs 40.9 on shuffled outcomes (48% of shuffles find as many); 2013-2026: 20 of 41 kept direction; pooled 50.7% vs 51.0% (p 0.8771). Strongest lead Saubhagya on Fridays (24/29 then 16/24, p 0.4123), consistent with luck across 41 cells. No positional detail separates successes from failures. |

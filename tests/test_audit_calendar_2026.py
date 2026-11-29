@@ -61,6 +61,22 @@ def test_publish_keeps_the_full_2026_page_when_another_range_exists(tmp_path):
     assert not (d / "calendar_2026-12-01_to_2026-12-31_ET.html").exists()
 
 
+def test_publish_leaves_the_nitya_yoga_dashboard(tmp_path):
+    """The engine's dashboard is published by nitya_yoga itself; publishing the calendars must not delete it."""
+    pub = load("pub_audit3", "tools/publish_reports.py")
+    b, d = tmp_path / "b", tmp_path / "r"
+    b.mkdir()
+    d.mkdir()
+    (b / "calendar_2026-11-24_to_2026-12-31_ET.html").write_text("FULL")
+    (b / "calendar_2027_NY_master.html").write_text("2027")
+    (d / "nitya_yoga_dashboard.html").write_text("DASH")
+    (d / "stray.html").write_text("X")
+    pub.B, pub.DEST = b, d
+    pub.main()
+    assert (d / "nitya_yoga_dashboard.html").read_text() == "DASH"
+    assert not (d / "stray.html").exists()
+
+
 def test_publish_refuses_and_deletes_nothing_when_a_kept_page_is_missing(tmp_path):
     pub = load("pub_audit2", "tools/publish_reports.py")
     b, d = tmp_path / "b", tmp_path / "r"
