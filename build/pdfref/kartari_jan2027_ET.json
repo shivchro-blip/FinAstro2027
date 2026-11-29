@@ -36,6 +36,29 @@
     },
     {
      "sessions": [
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22"
+     ],
+     "holidays": [
+      "Mon 18 Jan Martin Luther King Jr. Day (NYSE closed)"
+     ],
+     "entry": "2027-01-15",
+     "start": "2027-01-16 02:48:43+00:00",
+     "end": "2027-01-25 08:01:24+00:00",
+     "pair": "Pluto | Rahu",
+     "sun": false,
+     "days": 9.2,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [],
+     "start_local": "2027-01-15 21:48:43-05:00",
+     "end_local": "2027-01-25 03:01:24-05:00",
+     "tz": "ET"
+    },
+    {
+     "sessions": [
       "2027-01-25"
      ],
      "holidays": [],
@@ -57,225 +80,259 @@
    ],
    "groups": {
     "All B116 windows": {
-     "n": 236,
-     "worked": 78,
-     "failed": 112,
-     "flat": 46,
+     "n": 308,
+     "worked": 104,
+     "failed": 148,
+     "flat": 56,
      "hit_rate": 41,
      "base_rate": 39,
-     "exp": 73.54236460262247,
-     "avg_dir_ret": -0.25,
+     "exp": 97.55029662047598,
+     "avg_dir_ret": -0.2,
      "verdict": "Mixed",
-     "p_value": 0.2766,
+     "p_value": 0.2202,
      "years_active": 26,
-     "years_right": 7,
-     "median_ret": 0.4,
-     "windows": 236,
-     "big_per_window": 0.58
+     "years_right": 5,
+     "median_ret": 0.42,
+     "windows": 308,
+     "big_per_window": 0.57
     },
     "Sun is one of the hemming malefics": {
-     "n": 197,
-     "worked": 61,
-     "failed": 92,
-     "flat": 44,
-     "hit_rate": 40,
+     "n": 234,
+     "worked": 73,
+     "failed": 112,
+     "flat": 49,
+     "hit_rate": 39,
      "base_rate": 39,
-     "exp": 59.91080231861333,
+     "exp": 72.7737433394277,
      "avg_dir_ret": -0.31,
      "verdict": "Mixed",
-     "p_value": 0.4588,
+     "p_value": 0.5143,
+     "years_active": 26,
+     "years_right": 8,
+     "median_ret": 0.43,
+     "windows": 234,
+     "big_per_window": 0.61
+    },
+    "Sun not among them": {
+     "n": 74,
+     "worked": 31,
+     "failed": 36,
+     "flat": 7,
+     "hit_rate": 46,
+     "base_rate": 37,
+     "exp": 24.7765532810482,
+     "avg_dir_ret": 0.13,
+     "verdict": "Mixed",
+     "p_value": 0.0751,
+     "years_active": 21,
+     "years_right": 7,
+     "median_ret": 0.22,
+     "windows": 74,
+     "big_per_window": 0.45
+    },
+    "Mercury combust at the start": {
+     "n": 190,
+     "worked": 56,
+     "failed": 95,
+     "flat": 39,
+     "hit_rate": 37,
+     "base_rate": 39,
+     "exp": 59.42323904301132,
+     "avg_dir_ret": -0.36,
+     "verdict": "Mixed",
+     "p_value": 0.7421,
+     "years_active": 26,
+     "years_right": 6,
+     "median_ret": 0.49,
+     "windows": 190,
+     "big_per_window": 0.56
+    },
+    "Mercury combust, malefics other than the Sun (B116's 'more profound')": {
+     "n": 30,
+     "worked": 9,
+     "failed": 15,
+     "flat": 6,
+     "hit_rate": 38,
+     "base_rate": 37,
+     "exp": 8.96652442967501,
+     "avg_dir_ret": -0.11,
+     "verdict": "Mixed",
+     "p_value": 0.5709,
+     "years_active": 16,
+     "years_right": 6,
+     "median_ret": 0.45,
+     "windows": 30,
+     "big_per_window": 0.57
+    },
+    "A benefic aspects Mercury (B116: volatile, both sides)": {
+     "n": 149,
+     "worked": 53,
+     "failed": 71,
+     "flat": 25,
+     "hit_rate": 43,
+     "base_rate": 39,
+     "exp": 48.2598934509773,
+     "avg_dir_ret": -0.23,
+     "verdict": "Mixed",
+     "p_value": 0.2167,
+     "years_active": 26,
+     "years_right": 9,
+     "median_ret": 0.41,
+     "windows": 149,
+     "big_per_window": 0.34
+    },
+    "No benefic aspect": {
+     "n": 159,
+     "worked": 51,
+     "failed": 77,
+     "flat": 31,
+     "hit_rate": 40,
+     "base_rate": 39,
+     "exp": 49.29040316949859,
+     "avg_dir_ret": -0.18,
+     "verdict": "Mixed",
+     "p_value": 0.4105,
+     "years_active": 26,
+     "years_right": 6,
+     "median_ret": 0.43,
+     "windows": 159,
+     "big_per_window": 0.79
+    },
+    "Windows of 7+ days": {
+     "n": 165,
+     "worked": 61,
+     "failed": 78,
+     "flat": 26,
+     "hit_rate": 44,
+     "base_rate": 37,
+     "exp": 51.535375968950305,
+     "avg_dir_ret": -0.15,
+     "verdict": "Mixed",
+     "p_value": 0.0588,
      "years_active": 26,
      "years_right": 7,
      "median_ret": 0.4,
-     "windows": 197,
-     "big_per_window": 0.62
-    },
-    "Sun not among them": {
-     "n": 39,
-     "worked": 17,
-     "failed": 20,
-     "flat": 2,
-     "hit_rate": 46,
-     "base_rate": 37,
-     "exp": 13.631562284009133,
-     "avg_dir_ret": 0.05,
-     "verdict": "Mixed",
-     "p_value": 0.1639,
-     "years_active": 18,
-     "years_right": 8,
-     "median_ret": 0.53,
-     "windows": 39,
-     "big_per_window": 0.38
-    },
-    "Mercury combust at the start": {
-     "n": 147,
-     "worked": 43,
-     "failed": 71,
-     "flat": 33,
-     "hit_rate": 38,
-     "base_rate": 39,
-     "exp": 44.57631162972465,
-     "avg_dir_ret": -0.38,
-     "verdict": "Mixed",
-     "p_value": 0.6526,
-     "years_active": 26,
-     "years_right": 8,
-     "median_ret": 0.42,
-     "windows": 147,
-     "big_per_window": 0.55
-    },
-    "Mercury combust, malefics other than the Sun (B116's 'more profound')": {
-     "n": 12,
-     "worked": 4,
-     "failed": 7,
-     "flat": 1,
-     "hit_rate": 36,
-     "base_rate": 35,
-     "exp": 3.8875480600801753,
-     "avg_dir_ret": -0.31,
-     "verdict": "Mixed",
-     "p_value": 0.5839,
-     "years_active": 10,
-     "years_right": 4,
-     "median_ret": 0.83,
-     "windows": 12,
-     "big_per_window": 0.42
-    },
-    "A benefic aspects Mercury (B116: volatile, both sides)": {
-     "n": 121,
-     "worked": 41,
-     "failed": 59,
-     "flat": 21,
-     "hit_rate": 41,
-     "base_rate": 39,
-     "exp": 39.14361944501766,
-     "avg_dir_ret": -0.24,
-     "verdict": "Mixed",
-     "p_value": 0.388,
-     "years_active": 26,
-     "years_right": 10,
-     "median_ret": 0.44,
-     "windows": 121,
-     "big_per_window": 0.37
-    },
-    "No benefic aspect": {
-     "n": 115,
-     "worked": 37,
-     "failed": 53,
-     "flat": 25,
-     "hit_rate": 41,
-     "base_rate": 38,
-     "exp": 34.39874515760485,
-     "avg_dir_ret": -0.26,
-     "verdict": "Mixed",
-     "p_value": 0.322,
-     "years_active": 26,
-     "years_right": 6,
-     "median_ret": 0.36,
-     "windows": 115,
-     "big_per_window": 0.8
-    },
-    "Windows of 7+ days": {
-     "n": 117,
-     "worked": 43,
-     "failed": 54,
-     "flat": 20,
-     "hit_rate": 44,
-     "base_rate": 37,
-     "exp": 36.173329318778016,
-     "avg_dir_ret": -0.17,
-     "verdict": "Mixed",
-     "p_value": 0.093,
-     "years_active": 26,
-     "years_right": 8,
-     "median_ret": 0.36,
-     "windows": 117,
-     "big_per_window": 0.84
+     "windows": 165,
+     "big_per_window": 0.79
     },
     "Windows under 2 days": {
-     "n": 39,
-     "worked": 11,
-     "failed": 20,
-     "flat": 8,
-     "hit_rate": 35,
-     "base_rate": 40,
-     "exp": 12.398198801963327,
-     "avg_dir_ret": -0.46,
-     "verdict": "Mixed",
-     "p_value": 0.7544,
-     "years_active": 18,
-     "years_right": 4,
-     "median_ret": 0.51,
-     "windows": 39,
-     "big_per_window": 0.05
-    },
-    "Starting in December or January": {
-     "n": 49,
-     "worked": 14,
-     "failed": 25,
-     "flat": 10,
-     "hit_rate": 36,
+     "n": 45,
+     "worked": 12,
+     "failed": 26,
+     "flat": 7,
+     "hit_rate": 32,
      "base_rate": 41,
-     "exp": 15.959491551561324,
-     "avg_dir_ret": 0.04,
-     "verdict": "Mixed",
-     "p_value": 0.7872,
-     "years_active": 23,
-     "years_right": 7,
-     "median_ret": 0.52,
-     "windows": 49,
-     "big_per_window": 0.39
-    },
-    "Like 01 Jan: Sun in pair, Mercury combust, benefic aspect": {
-     "n": 70,
-     "worked": 20,
-     "failed": 36,
-     "flat": 14,
-     "hit_rate": 36,
-     "base_rate": 40,
-     "exp": 22.206633142753944,
+     "exp": 15.419617578635984,
      "avg_dir_ret": -0.6,
      "verdict": "Mixed",
-     "p_value": 0.7687,
+     "p_value": 0.9039,
+     "years_active": 18,
+     "years_right": 4,
+     "median_ret": 0.68,
+     "windows": 45,
+     "big_per_window": 0.04
+    },
+    "Starting in December or January": {
+     "n": 67,
+     "worked": 20,
+     "failed": 37,
+     "flat": 10,
+     "hit_rate": 35,
+     "base_rate": 40,
+     "exp": 22.745388958360667,
+     "avg_dir_ret": -0.16,
+     "verdict": "Mixed",
+     "p_value": 0.8093,
+     "years_active": 26,
+     "years_right": 7,
+     "median_ret": 0.66,
+     "windows": 67,
+     "big_per_window": 0.36
+    },
+    "Like 01 Jan: Sun in pair, Mercury combust, benefic aspect": {
+     "n": 83,
+     "worked": 25,
+     "failed": 44,
+     "flat": 14,
+     "hit_rate": 36,
+     "base_rate": 39,
+     "exp": 27.174696753033857,
+     "avg_dir_ret": -0.6,
+     "verdict": "Mixed",
+     "p_value": 0.7433,
      "years_active": 24,
      "years_right": 9,
-     "median_ret": 0.51,
-     "windows": 70,
-     "big_per_window": 0.37
+     "median_ret": 0.53,
+     "windows": 83,
+     "big_per_window": 0.33
     },
     "Like 01 Jan and also 7+ days long": {
-     "n": 28,
-     "worked": 9,
-     "failed": 12,
+     "n": 37,
+     "worked": 13,
+     "failed": 17,
      "flat": 7,
      "hit_rate": 43,
      "base_rate": 38,
-     "exp": 7.951059244042298,
-     "avg_dir_ret": -0.53,
+     "exp": 11.418050116353863,
+     "avg_dir_ret": -0.44,
      "verdict": "Mixed",
-     "p_value": 0.3961,
-     "years_active": 14,
-     "years_right": 5,
-     "median_ret": 0.19,
-     "windows": 28,
-     "big_per_window": 0.54
+     "p_value": 0.3378,
+     "years_active": 17,
+     "years_right": 7,
+     "median_ret": 0.4,
+     "windows": 37,
+     "big_per_window": 0.43
+    },
+    "Like 15 Jan: Sun not in pair, Mercury combust, no benefic aspect": {
+     "n": 19,
+     "worked": 5,
+     "failed": 10,
+     "flat": 4,
+     "hit_rate": 33,
+     "base_rate": 36,
+     "exp": 5.362391215377472,
+     "avg_dir_ret": -0.19,
+     "verdict": "Mixed",
+     "p_value": 0.6704,
+     "years_active": 9,
+     "years_right": 3,
+     "median_ret": 0.53,
+     "windows": 19,
+     "big_per_window": 0.68
+    },
+    "Like 15 Jan and also 7+ days long": {
+     "n": 6,
+     "worked": 3,
+     "failed": 3,
+     "flat": 0,
+     "hit_rate": 50,
+     "base_rate": 31,
+     "exp": 1.8492137786091623,
+     "avg_dir_ret": 0.02,
+     "verdict": "Worked",
+     "p_value": 0.271,
+     "years_active": 4,
+     "years_right": 2,
+     "median_ret": -0.23,
+     "windows": 6,
+     "big_per_window": 1.17
     },
     "Like 25 Jan: Sun in pair, Mercury not combust, benefic aspect": {
-     "n": 32,
-     "worked": 11,
+     "n": 37,
+     "worked": 13,
      "failed": 15,
-     "flat": 6,
-     "hit_rate": 42,
-     "base_rate": 41,
-     "exp": 10.619236736124924,
-     "avg_dir_ret": 0.08,
+     "flat": 9,
+     "hit_rate": 46,
+     "base_rate": 40,
+     "exp": 11.331021020395234,
+     "avg_dir_ret": 0.13,
      "verdict": "Mixed",
-     "p_value": 0.514,
-     "years_active": 16,
-     "years_right": 4,
-     "median_ret": 0.41,
-     "windows": 32,
-     "big_per_window": 0.38
+     "p_value": 0.3232,
+     "years_active": 18,
+     "years_right": 6,
+     "median_ret": 0.24,
+     "windows": 37,
+     "big_per_window": 0.35
     }
    },
    "table": [
@@ -351,6 +408,19 @@
      "n": 9,
      "big": 3,
      "worst": -8.37
+    },
+    {
+     "start": "25 Dec 2000",
+     "end": "01 Jan 2001",
+     "pair": "Sun | Ketu",
+     "days": 7.0,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.1,
+     "n": 4,
+     "big": 0,
+     "worst": 0.71
     },
     {
      "start": "12 Feb 2001",
@@ -451,6 +521,21 @@
     },
     {
      "start": "06 Dec 2001",
+     "end": "06 Dec 2001",
+     "pair": "Pluto | Ketu",
+     "days": 0.8,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": -2.84,
+     "n": 5,
+     "big": 0,
+     "worst": -1.03
+    },
+    {
+     "start": "06 Dec 2001",
      "end": "13 Dec 2001",
      "pair": "Sun | Ketu",
      "days": 7.0,
@@ -523,6 +608,19 @@
      "worst": -4.22
     },
     {
+     "start": "02 Jul 2002",
+     "end": "18 Jul 2002",
+     "pair": "Saturn | Sun",
+     "days": 16.6,
+     "sign": "Taurus",
+     "combust": false,
+     "benefic": [],
+     "ret": -8.99,
+     "n": 12,
+     "big": 6,
+     "worst": -12.48
+    },
+    {
      "start": "20 Jul 2002",
      "end": "25 Jul 2002",
      "pair": "Sun | Mars",
@@ -564,6 +662,21 @@
      "n": 4,
      "big": 2,
      "worst": 1.61
+    },
+    {
+     "start": "25 Nov 2002",
+     "end": "30 Nov 2002",
+     "pair": "Ketu | Pluto",
+     "days": 5.2,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 0.62,
+     "n": 4,
+     "big": 2,
+     "worst": -1.85
     },
     {
      "start": "11 Jan 2003",
@@ -653,9 +766,9 @@
     },
     {
      "start": "26 Dec 2003",
-     "end": "31 Jan 2004",
+     "end": "02 Feb 2004",
      "pair": "Pluto | Sun",
-     "days": 35.7,
+     "days": 37.3,
      "sign": "Sagittarius",
      "combust": true,
      "benefic": [
@@ -710,6 +823,19 @@
      "worst": -1.49
     },
     {
+     "start": "01 May 2004",
+     "end": "08 May 2004",
+     "pair": "Uranus | Rahu",
+     "days": 7.8,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [],
+     "ret": -0.78,
+     "n": 5,
+     "big": 0,
+     "worst": -0.78
+    },
+    {
      "start": "24 May 2004",
      "end": "08 Jun 2004",
      "pair": "Rahu | Sun",
@@ -736,6 +862,19 @@
      "n": 5,
      "big": 0,
      "worst": -0.42
+    },
+    {
+     "start": "26 Jun 2004",
+     "end": "08 Jul 2004",
+     "pair": "Saturn | Mars",
+     "days": 11.7,
+     "sign": "Gemini",
+     "combust": true,
+     "benefic": [],
+     "ret": -1.42,
+     "n": 7,
+     "big": 0,
+     "worst": -2.23
     },
     {
      "start": "08 Jul 2004",
@@ -781,6 +920,21 @@
      "worst": 0.41
     },
     {
+     "start": "05 Oct 2004",
+     "end": "17 Oct 2004",
+     "pair": "Sun | Ketu",
+     "days": 11.6,
+     "sign": "Virgo",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -2.38,
+     "n": 9,
+     "big": 0,
+     "worst": -2.81
+    },
+    {
      "start": "17 Oct 2004",
      "end": "24 Oct 2004",
      "pair": "Ketu | Pluto",
@@ -792,6 +946,19 @@
      "n": 5,
      "big": 0,
      "worst": -1.21
+    },
+    {
+     "start": "24 Oct 2004",
+     "end": "20 Nov 2004",
+     "pair": "Sun | Pluto",
+     "days": 27.1,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [],
+     "ret": 6.81,
+     "n": 20,
+     "big": 0,
+     "worst": -0.09
     },
     {
      "start": "07 Dec 2004",
@@ -864,6 +1031,21 @@
      "n": 8,
      "big": 0,
      "worst": -0.72
+    },
+    {
+     "start": "12 Apr 2005",
+     "end": "06 May 2005",
+     "pair": "Uranus | Rahu",
+     "days": 24.1,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -0.73,
+     "n": 18,
+     "big": 0,
+     "worst": -3.7
     },
     {
      "start": "06 May 2005",
@@ -967,6 +1149,21 @@
      "worst": -0.73
     },
     {
+     "start": "14 Feb 2006",
+     "end": "01 Mar 2006",
+     "pair": "Uranus | Rahu",
+     "days": 14.8,
+     "sign": "Aquarius",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.41,
+     "n": 10,
+     "big": 0,
+     "worst": 1.0
+    },
+    {
      "start": "01 Mar 2006",
      "end": "11 Mar 2006",
      "pair": "Sun | Rahu",
@@ -978,6 +1175,21 @@
      "n": 8,
      "big": 0,
      "worst": -0.66
+    },
+    {
+     "start": "11 Mar 2006",
+     "end": "25 Mar 2006",
+     "pair": "Uranus | Sun",
+     "days": 13.3,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.68,
+     "n": 10,
+     "big": 0,
+     "worst": 0.21
     },
     {
      "start": "25 Mar 2006",
@@ -1034,6 +1246,21 @@
      "worst": -2.87
     },
     {
+     "start": "18 Jun 2006",
+     "end": "18 Jul 2006",
+     "pair": "Sun | Saturn",
+     "days": 30.0,
+     "sign": "Gemini",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -1.36,
+     "n": 20,
+     "big": 1,
+     "worst": -1.36
+    },
+    {
      "start": "20 Aug 2006",
      "end": "26 Aug 2006",
      "pair": "Saturn | Sun",
@@ -1060,6 +1287,21 @@
      "n": 5,
      "big": 0,
      "worst": 0.55
+    },
+    {
+     "start": "01 Sep 2006",
+     "end": "10 Sep 2006",
+     "pair": "Sun | Ketu",
+     "days": 8.3,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": -0.92,
+     "n": 4,
+     "big": 0,
+     "worst": -1.3
     },
     {
      "start": "10 Sep 2006",
@@ -1105,6 +1347,21 @@
      "worst": 0.12
     },
     {
+     "start": "18 Dec 2006",
+     "end": "25 Dec 2006",
+     "pair": "Mars | Pluto",
+     "days": 7.2,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -1.14,
+     "n": 5,
+     "big": 0,
+     "worst": -1.14
+    },
+    {
      "start": "25 Dec 2006",
      "end": "07 Jan 2007",
      "pair": "Pluto | Sun",
@@ -1148,6 +1405,19 @@
      "worst": -1.31
     },
     {
+     "start": "31 Mar 2007",
+     "end": "01 Apr 2007",
+     "pair": "Rahu | Uranus",
+     "days": 0.9,
+     "sign": "Aquarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 1.67,
+     "n": 5,
+     "big": 0,
+     "worst": null
+    },
+    {
      "start": "01 Apr 2007",
      "end": "24 Apr 2007",
      "pair": "Uranus | Sun",
@@ -1187,6 +1457,21 @@
      "n": 5,
      "big": 0,
      "worst": null
+    },
+    {
+     "start": "18 Aug 2007",
+     "end": "21 Aug 2007",
+     "pair": "Saturn | Ketu",
+     "days": 3.4,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 0.08,
+     "n": 2,
+     "big": 0,
+     "worst": -0.03
     },
     {
      "start": "21 Aug 2007",
@@ -1276,6 +1561,19 @@
      "worst": -17.47
     },
     {
+     "start": "06 Oct 2008",
+     "end": "31 Oct 2008",
+     "pair": "Saturn | Sun",
+     "days": 25.0,
+     "sign": "Virgo",
+     "combust": true,
+     "benefic": [],
+     "ret": -8.34,
+     "n": 19,
+     "big": 12,
+     "worst": -19.68
+    },
+    {
      "start": "25 Nov 2008",
      "end": "28 Nov 2008",
      "pair": "Sun | Mars",
@@ -1287,6 +1585,19 @@
      "n": 3,
      "big": 1,
      "worst": 0.66
+    },
+    {
+     "start": "28 Nov 2008",
+     "end": "05 Dec 2008",
+     "pair": "Mars | Pluto",
+     "days": 6.8,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": -2.25,
+     "n": 5,
+     "big": 5,
+     "worst": -8.93
     },
     {
      "start": "05 Dec 2008",
@@ -1318,16 +1629,16 @@
     },
     {
      "start": "27 Jan 2009",
-     "end": "31 Jan 2009",
+     "end": "15 Feb 2009",
      "pair": "Pluto | Mars",
-     "days": 4.5,
+     "days": 19.4,
      "sign": "Sagittarius",
      "combust": true,
      "benefic": [],
-     "ret": -1.28,
-     "n": 4,
-     "big": 3,
-     "worst": -1.28
+     "ret": -1.16,
+     "n": 14,
+     "big": 5,
+     "worst": -1.33
     },
     {
      "start": "15 Feb 2009",
@@ -1356,6 +1667,19 @@
      "n": 4,
      "big": 2,
      "worst": -1.0
+    },
+    {
+     "start": "12 Mar 2009",
+     "end": "22 Mar 2009",
+     "pair": "Mars | Uranus",
+     "days": 9.1,
+     "sign": "Aquarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 2.37,
+     "n": 6,
+     "big": 2,
+     "worst": 0.42
     },
     {
      "start": "22 Mar 2009",
@@ -1397,6 +1721,19 @@
      "n": 4,
      "big": 1,
      "worst": 0.53
+    },
+    {
+     "start": "18 Jul 2009",
+     "end": "22 Jul 2009",
+     "pair": "Ketu | Saturn",
+     "days": 4.7,
+     "sign": "Cancer",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.46,
+     "n": 3,
+     "big": 1,
+     "worst": 1.14
     },
     {
      "start": "22 Jul 2009",
@@ -1457,6 +1794,19 @@
      "worst": -1.03
     },
     {
+     "start": "07 Dec 2009",
+     "end": "24 Dec 2009",
+     "pair": "Pluto | Rahu",
+     "days": 17.3,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 1.32,
+     "n": 13,
+     "big": 0,
+     "worst": -1.27
+    },
+    {
      "start": "24 Dec 2009",
      "end": "04 Jan 2010",
      "pair": "Sun | Rahu",
@@ -1473,16 +1823,16 @@
     },
     {
      "start": "11 Jan 2010",
-     "end": "31 Jan 2010",
+     "end": "02 Feb 2010",
      "pair": "Pluto | Rahu",
-     "days": 20.3,
+     "days": 22.3,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
       "Venus"
      ],
-     "ret": -6.21,
-     "n": 14,
+     "ret": -4.87,
+     "n": 15,
      "big": 1,
      "worst": -6.21
     },
@@ -1584,6 +1934,19 @@
      "worst": -0.46
     },
     {
+     "start": "20 Nov 2010",
+     "end": "27 Nov 2010",
+     "pair": "Mars | Pluto",
+     "days": 6.8,
+     "sign": "Scorpio",
+     "combust": false,
+     "benefic": [],
+     "ret": -0.86,
+     "n": 4,
+     "big": 0,
+     "worst": -1.58
+    },
+    {
      "start": "27 Nov 2010",
      "end": "04 Dec 2010",
      "pair": "Mars | Rahu",
@@ -1595,6 +1958,19 @@
      "n": 5,
      "big": 1,
      "worst": -0.74
+    },
+    {
+     "start": "04 Dec 2010",
+     "end": "05 Dec 2010",
+     "pair": "Rahu | Pluto",
+     "days": 1.0,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 1.28,
+     "n": 5,
+     "big": 0,
+     "worst": -0.13
     },
     {
      "start": "13 Dec 2010",
@@ -1610,6 +1986,19 @@
      "worst": -0.42
     },
     {
+     "start": "15 Dec 2010",
+     "end": "19 Dec 2010",
+     "pair": "Sun | Rahu",
+     "days": 4.1,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.7,
+     "n": 2,
+     "big": 0,
+     "worst": 0.62
+    },
+    {
      "start": "14 Jan 2011",
      "end": "18 Jan 2011",
      "pair": "Rahu | Pluto",
@@ -1621,6 +2010,19 @@
      "n": 5,
      "big": 0,
      "worst": 0.74
+    },
+    {
+     "start": "18 Jan 2011",
+     "end": "04 Feb 2011",
+     "pair": "Pluto | Sun",
+     "days": 17.5,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 1.07,
+     "n": 13,
+     "big": 0,
+     "worst": -1.31
     },
     {
      "start": "04 Feb 2011",
@@ -1647,6 +2049,19 @@
      "n": 3,
      "big": 1,
      "worst": -2.75
+    },
+    {
+     "start": "25 Feb 2011",
+     "end": "09 Mar 2011",
+     "pair": "Sun | Uranus",
+     "days": 12.3,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.2,
+     "n": 8,
+     "big": 0,
+     "worst": 0.02
     },
     {
      "start": "19 Apr 2011",
@@ -1783,6 +2198,19 @@
      "worst": -0.21
     },
     {
+     "start": "02 Dec 2011",
+     "end": "04 Dec 2011",
+     "pair": "Sun | Rahu",
+     "days": 2.0,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": -0.82,
+     "n": 5,
+     "big": 0,
+     "worst": -0.02
+    },
+    {
      "start": "04 Dec 2011",
      "end": "06 Dec 2011",
      "pair": "Saturn | Sun",
@@ -1794,6 +2222,19 @@
      "n": 5,
      "big": 0,
      "worst": 1.03
+    },
+    {
+     "start": "06 Dec 2011",
+     "end": "26 Dec 2011",
+     "pair": "Saturn | Rahu",
+     "days": 20.0,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.66,
+     "n": 14,
+     "big": 2,
+     "worst": -4.12
     },
     {
      "start": "26 Dec 2011",
@@ -1809,17 +2250,30 @@
      "worst": -1.24
     },
     {
+     "start": "29 Dec 2011",
+     "end": "13 Jan 2012",
+     "pair": "Rahu | Pluto",
+     "days": 15.2,
+     "sign": "Scorpio",
+     "combust": false,
+     "benefic": [],
+     "ret": 3.67,
+     "n": 10,
+     "big": 0,
+     "worst": 0.64
+    },
+    {
      "start": "13 Jan 2012",
-     "end": "31 Jan 2012",
+     "end": "07 Feb 2012",
      "pair": "Pluto | Sun",
-     "days": 18.2,
+     "days": 24.8,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
       "Jupiter"
      ],
-     "ret": 1.35,
-     "n": 11,
+     "ret": 3.77,
+     "n": 16,
      "big": 0,
      "worst": -0.49
     },
@@ -1905,6 +2359,19 @@
      "worst": -0.23
     },
     {
+     "start": "05 Oct 2012",
+     "end": "25 Oct 2012",
+     "pair": "Saturn | Rahu",
+     "days": 20.0,
+     "sign": "Libra",
+     "combust": false,
+     "benefic": [],
+     "ret": -3.6,
+     "n": 14,
+     "big": 0,
+     "worst": -3.6
+    },
+    {
      "start": "25 Oct 2012",
      "end": "26 Oct 2012",
      "pair": "Sun | Rahu",
@@ -1920,9 +2387,39 @@
      "worst": 0.23
     },
     {
+     "start": "26 Oct 2012",
+     "end": "17 Nov 2012",
+     "pair": "Rahu | Mars",
+     "days": 22.2,
+     "sign": "Scorpio",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -3.76,
+     "n": 14,
+     "big": 1,
+     "worst": -4.22
+    },
+    {
      "start": "17 Nov 2012",
      "end": "17 Nov 2012",
      "pair": "Sun | Rahu",
+     "days": 0.2,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 3.41,
+     "n": 5,
+     "big": 0,
+     "worst": null
+    },
+    {
+     "start": "17 Nov 2012",
+     "end": "17 Nov 2012",
+     "pair": "Saturn | Sun",
      "days": 0.2,
      "sign": "Scorpio",
      "combust": true,
@@ -1981,16 +2478,16 @@
     },
     {
      "start": "18 Jan 2013",
-     "end": "31 Jan 2013",
+     "end": "04 Feb 2013",
      "pair": "Sun | Mars",
-     "days": 13.4,
+     "days": 17.5,
      "sign": "Capricorn",
      "combust": true,
      "benefic": [
       "Jupiter"
      ],
-     "ret": 1.42,
-     "n": 8,
+     "ret": 2.18,
+     "n": 10,
      "big": 0,
      "worst": 0.34
     },
@@ -2008,6 +2505,21 @@
      "worst": -1.43
     },
     {
+     "start": "26 Feb 2013",
+     "end": "04 Mar 2013",
+     "pair": "Sun | Mars",
+     "days": 6.2,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 2.04,
+     "n": 4,
+     "big": 0,
+     "worst": 0.61
+    },
+    {
      "start": "20 Apr 2013",
      "end": "07 May 2013",
      "pair": "Uranus | Mars",
@@ -2019,6 +2531,19 @@
      "n": 12,
      "big": 0,
      "worst": 0.47
+    },
+    {
+     "start": "07 May 2013",
+     "end": "09 May 2013",
+     "pair": "Mars | Ketu",
+     "days": 1.8,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.5,
+     "n": 5,
+     "big": 0,
+     "worst": 0.04
     },
     {
      "start": "09 May 2013",
@@ -2062,6 +2587,22 @@
      "worst": -1.9
     },
     {
+     "start": "25 Sep 2013",
+     "end": "06 Oct 2013",
+     "pair": "Sun | Rahu",
+     "days": 11.3,
+     "sign": "Libra",
+     "combust": false,
+     "benefic": [
+      "Jupiter",
+      "Venus"
+     ],
+     "ret": -0.41,
+     "n": 8,
+     "big": 0,
+     "worst": -1.25
+    },
+    {
      "start": "06 Oct 2013",
      "end": "08 Oct 2013",
      "pair": "Rahu | Saturn",
@@ -2090,6 +2631,21 @@
      "n": 5,
      "big": 0,
      "worst": -0.87
+    },
+    {
+     "start": "30 Oct 2013",
+     "end": "01 Nov 2013",
+     "pair": "Sun | Saturn",
+     "days": 2.0,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 0.41,
+     "n": 5,
+     "big": 0,
+     "worst": -0.38
     },
     {
      "start": "01 Nov 2013",
@@ -2122,6 +2678,21 @@
      "worst": -0.93
     },
     {
+     "start": "25 Nov 2013",
+     "end": "20 Dec 2013",
+     "pair": "Saturn | Sun",
+     "days": 24.6,
+     "sign": "Libra",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 0.4,
+     "n": 17,
+     "big": 0,
+     "worst": -1.51
+    },
+    {
      "start": "29 Dec 2013",
      "end": "31 Dec 2013",
      "pair": "Sun | Pluto",
@@ -2148,6 +2719,19 @@
      "n": 3,
      "big": 0,
      "worst": 0.68
+    },
+    {
+     "start": "18 Apr 2014",
+     "end": "22 Apr 2014",
+     "pair": "Uranus | Ketu",
+     "days": 3.9,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [],
+     "ret": -0.08,
+     "n": 5,
+     "big": 0,
+     "worst": 0.38
     },
     {
      "start": "22 Apr 2014",
@@ -2179,6 +2763,19 @@
      "worst": -0.16
     },
     {
+     "start": "17 Sep 2014",
+     "end": "12 Oct 2014",
+     "pair": "Rahu | Saturn",
+     "days": 25.0,
+     "sign": "Virgo",
+     "combust": false,
+     "benefic": [],
+     "ret": -4.64,
+     "n": 18,
+     "big": 1,
+     "worst": -4.64
+    },
+    {
      "start": "12 Oct 2014",
      "end": "16 Oct 2014",
      "pair": "Sun | Saturn",
@@ -2203,6 +2800,19 @@
      "n": 13,
      "big": 0,
      "worst": 0.62
+    },
+    {
+     "start": "18 Nov 2014",
+     "end": "24 Nov 2014",
+     "pair": "Rahu | Saturn",
+     "days": 6.0,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.36,
+     "n": 2,
+     "big": 0,
+     "worst": 0.36
     },
     {
      "start": "25 Nov 2014",
@@ -2237,16 +2847,16 @@
     },
     {
      "start": "30 Jan 2015",
-     "end": "31 Jan 2015",
+     "end": "25 Feb 2015",
      "pair": "Pluto | Sun",
-     "days": 1.2,
+     "days": 26.6,
      "sign": "Capricorn",
      "combust": true,
      "benefic": [
       "Jupiter"
      ],
-     "ret": 2.04,
-     "n": 5,
+     "ret": 4.58,
+     "n": 18,
      "big": 0,
      "worst": -1.3
     },
@@ -2266,6 +2876,21 @@
      "worst": 0.66
     },
     {
+     "start": "06 Apr 2015",
+     "end": "08 Apr 2015",
+     "pair": "Ketu | Uranus",
+     "days": 1.9,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.7,
+     "n": 5,
+     "big": 0,
+     "worst": 0.45
+    },
+    {
      "start": "08 Apr 2015",
      "end": "10 Apr 2015",
      "pair": "Uranus | Sun",
@@ -2279,6 +2904,21 @@
      "n": 5,
      "big": 0,
      "worst": 0.27
+    },
+    {
+     "start": "10 Apr 2015",
+     "end": "22 Apr 2015",
+     "pair": "Sun | Mars",
+     "days": 12.8,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 0.8,
+     "n": 9,
+     "big": 0,
+     "worst": -0.48
     },
     {
      "start": "27 May 2015",
@@ -2346,6 +2986,19 @@
      "worst": -0.13
     },
     {
+     "start": "24 Nov 2015",
+     "end": "29 Nov 2015",
+     "pair": "Saturn | Pluto",
+     "days": 4.8,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.05,
+     "n": 2,
+     "big": 0,
+     "worst": -0.42
+    },
+    {
      "start": "29 Nov 2015",
      "end": "19 Dec 2015",
      "pair": "Sun | Pluto",
@@ -2375,9 +3028,9 @@
     },
     {
      "start": "30 Jan 2016",
-     "end": "31 Jan 2016",
+     "end": "05 Feb 2016",
      "pair": "Pluto | Sun",
-     "days": 1.5,
+     "days": 6.8,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
@@ -2387,7 +3040,7 @@
      "ret": -3.1,
      "n": 5,
      "big": 0,
-     "worst": null
+     "worst": -3.1
     },
     {
      "start": "17 Mar 2016",
@@ -2404,6 +3057,19 @@
      "n": 5,
      "big": 0,
      "worst": 0.43
+    },
+    {
+     "start": "23 Mar 2016",
+     "end": "31 Mar 2016",
+     "pair": "Sun | Uranus",
+     "days": 8.0,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.13,
+     "n": 5,
+     "big": 0,
+     "worst": -0.04
     },
     {
      "start": "06 Jun 2016",
@@ -2460,6 +3126,19 @@
      "worst": -0.62
     },
     {
+     "start": "10 Dec 2016",
+     "end": "28 Dec 2016",
+     "pair": "Sun | Pluto",
+     "days": 18.3,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 0.41,
+     "n": 11,
+     "big": 0,
+     "worst": -0.43
+    },
+    {
      "start": "28 Dec 2016",
      "end": "07 Jan 2017",
      "pair": "Saturn | Sun",
@@ -2473,15 +3152,28 @@
      "worst": -1.32
     },
     {
-     "start": "29 Jan 2017",
-     "end": "31 Jan 2017",
-     "pair": "Pluto | Sun",
-     "days": 1.9,
+     "start": "07 Jan 2017",
+     "end": "29 Jan 2017",
+     "pair": "Saturn | Pluto",
+     "days": 22.6,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [],
-     "ret": 0.12,
-     "n": 5,
+     "ret": 0.78,
+     "n": 14,
+     "big": 0,
+     "worst": -0.58
+    },
+    {
+     "start": "29 Jan 2017",
+     "end": "21 Feb 2017",
+     "pair": "Pluto | Sun",
+     "days": 23.1,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 3.08,
+     "n": 16,
      "big": 0,
      "worst": -0.69
     },
@@ -2530,6 +3222,22 @@
      "worst": null
     },
     {
+     "start": "26 Mar 2017",
+     "end": "14 Apr 2017",
+     "pair": "Uranus | Mars",
+     "days": 18.6,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [
+      "Jupiter",
+      "Venus"
+     ],
+     "ret": -0.64,
+     "n": 14,
+     "big": 0,
+     "worst": -0.64
+    },
+    {
      "start": "14 Apr 2017",
      "end": "20 Apr 2017",
      "pair": "Sun | Mars",
@@ -2541,6 +3249,19 @@
      "n": 3,
      "big": 0,
      "worst": 0.4
+    },
+    {
+     "start": "20 Apr 2017",
+     "end": "28 Apr 2017",
+     "pair": "Uranus | Sun",
+     "days": 8.4,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [],
+     "ret": 2.16,
+     "n": 6,
+     "big": 0,
+     "worst": 0.45
     },
     {
      "start": "10 May 2017",
@@ -2595,6 +3316,19 @@
      "worst": 0.05
     },
     {
+     "start": "03 Sep 2017",
+     "end": "13 Sep 2017",
+     "pair": "Rahu | Mars",
+     "days": 10.6,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.88,
+     "n": 7,
+     "big": 0,
+     "worst": -0.76
+    },
+    {
      "start": "16 Sep 2017",
      "end": "05 Oct 2017",
      "pair": "Mars | Sun",
@@ -2625,6 +3359,19 @@
      "worst": -0.41
     },
     {
+     "start": "28 Nov 2017",
+     "end": "06 Dec 2017",
+     "pair": "Saturn | Pluto",
+     "days": 8.2,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 1.08,
+     "n": 6,
+     "big": 0,
+     "worst": 0.95
+    },
+    {
      "start": "06 Dec 2017",
      "end": "12 Dec 2017",
      "pair": "Sun | Saturn",
@@ -2653,6 +3400,19 @@
      "worst": -0.35
     },
     {
+     "start": "24 Jan 2018",
+     "end": "03 Feb 2018",
+     "pair": "Pluto | Sun",
+     "days": 10.1,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": -2.71,
+     "n": 8,
+     "big": 1,
+     "worst": -2.71
+    },
+    {
      "start": "03 Feb 2018",
      "end": "09 Feb 2018",
      "pair": "Pluto | Ketu",
@@ -2666,6 +3426,19 @@
      "n": 4,
      "big": 2,
      "worst": -6.56
+    },
+    {
+     "start": "09 Feb 2018",
+     "end": "17 Feb 2018",
+     "pair": "Ketu | Sun",
+     "days": 8.0,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [],
+     "ret": 5.86,
+     "n": 6,
+     "big": 0,
+     "worst": 1.49
     },
     {
      "start": "28 Mar 2018",
@@ -2752,6 +3525,19 @@
      "worst": -0.53
     },
     {
+     "start": "18 Jan 2019",
+     "end": "21 Jan 2019",
+     "pair": "Pluto | Ketu",
+     "days": 3.2,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.09,
+     "n": 5,
+     "big": 0,
+     "worst": -0.12
+    },
+    {
      "start": "21 Jan 2019",
      "end": "29 Jan 2019",
      "pair": "Ketu | Sun",
@@ -2808,6 +3594,19 @@
      "worst": -3.37
     },
     {
+     "start": "14 Jun 2019",
+     "end": "16 Jun 2019",
+     "pair": "Sun | Rahu",
+     "days": 2.0,
+     "sign": "Gemini",
+     "combust": false,
+     "benefic": [],
+     "ret": 2.16,
+     "n": 5,
+     "big": 0,
+     "worst": -0.16
+    },
+    {
      "start": "16 Jun 2019",
      "end": "18 Jun 2019",
      "pair": "Rahu | Mars",
@@ -2834,6 +3633,21 @@
      "n": 5,
      "big": 0,
      "worst": 0.12
+    },
+    {
+     "start": "09 Jul 2019",
+     "end": "21 Jul 2019",
+     "pair": "Sun | Mars",
+     "days": 11.5,
+     "sign": "Cancer",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -0.1,
+     "n": 8,
+     "big": 0,
+     "worst": -0.1
     },
     {
      "start": "14 Aug 2019",
@@ -2994,6 +3808,19 @@
      "worst": -0.44
     },
     {
+     "start": "19 Dec 2020",
+     "end": "04 Jan 2021",
+     "pair": "Sun | Pluto",
+     "days": 15.9,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": -0.24,
+     "n": 9,
+     "big": 0,
+     "worst": -0.6
+    },
+    {
      "start": "04 Jan 2021",
      "end": "09 Jan 2021",
      "pair": "Pluto | Saturn",
@@ -3093,6 +3920,19 @@
      "worst": -0.82
     },
     {
+     "start": "23 Nov 2021",
+     "end": "25 Nov 2021",
+     "pair": "Mars | Ketu",
+     "days": 1.9,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": -2.48,
+     "n": 5,
+     "big": 0,
+     "worst": 0.17
+    },
+    {
      "start": "25 Nov 2021",
      "end": "28 Nov 2021",
      "pair": "Ketu | Sun",
@@ -3132,6 +3972,19 @@
      "worst": -2.8
     },
     {
+     "start": "16 Jan 2022",
+     "end": "23 Jan 2022",
+     "pair": "Sun | Saturn",
+     "days": 6.8,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [],
+     "ret": -5.68,
+     "n": 4,
+     "big": 0,
+     "worst": -5.68
+    },
+    {
      "start": "23 Jan 2022",
      "end": "28 Jan 2022",
      "pair": "Pluto | Sun",
@@ -3158,6 +4011,21 @@
      "worst": -6.19
     },
     {
+     "start": "02 Mar 2022",
+     "end": "05 Mar 2022",
+     "pair": "Saturn | Sun",
+     "days": 2.9,
+     "sign": "Capricorn",
+     "combust": false,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": -3.15,
+     "n": 5,
+     "big": 0,
+     "worst": 0.53
+    },
+    {
      "start": "02 Apr 2022",
      "end": "18 Apr 2022",
      "pair": "Sun | Uranus",
@@ -3169,6 +4037,19 @@
      "n": 9,
      "big": 0,
      "worst": -3.39
+    },
+    {
+     "start": "18 Apr 2022",
+     "end": "24 Apr 2022",
+     "pair": "Uranus | Rahu",
+     "days": 6.1,
+     "sign": "Aries",
+     "combust": false,
+     "benefic": [],
+     "ret": -2.75,
+     "n": 5,
+     "big": 1,
+     "worst": -2.75
     },
     {
      "start": "21 May 2022",
@@ -3238,6 +4119,19 @@
      "worst": 0.22
     },
     {
+     "start": "16 Feb 2023",
+     "end": "02 Mar 2023",
+     "pair": "Pluto | Saturn",
+     "days": 13.9,
+     "sign": "Capricorn",
+     "combust": false,
+     "benefic": [],
+     "ret": -4.73,
+     "n": 9,
+     "big": 1,
+     "worst": -4.73
+    },
+    {
      "start": "02 Mar 2023",
      "end": "15 Mar 2023",
      "pair": "Saturn | Sun",
@@ -3264,6 +4158,21 @@
      "worst": -0.32
     },
     {
+     "start": "24 Apr 2023",
+     "end": "01 May 2023",
+     "pair": "Sun | Uranus",
+     "days": 7.3,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 0.83,
+     "n": 6,
+     "big": 0,
+     "worst": -1.88
+    },
+    {
      "start": "01 May 2023",
      "end": "09 May 2023",
      "pair": "Rahu | Sun",
@@ -3277,6 +4186,21 @@
      "n": 5,
      "big": 0,
      "worst": -2.56
+    },
+    {
+     "start": "09 May 2023",
+     "end": "27 May 2023",
+     "pair": "Rahu | Uranus",
+     "days": 17.8,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.63,
+     "n": 14,
+     "big": 0,
+     "worst": -0.68
     },
     {
      "start": "04 Jun 2023",
@@ -3324,6 +4248,21 @@
      "worst": -2.1
     },
     {
+     "start": "20 Oct 2023",
+     "end": "29 Oct 2023",
+     "pair": "Sun | Mars",
+     "days": 9.4,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -3.75,
+     "n": 6,
+     "big": 0,
+     "worst": -3.75
+    },
+    {
      "start": "26 Nov 2023",
      "end": "22 Dec 2023",
      "pair": "Sun | Pluto",
@@ -3337,18 +4276,33 @@
      "worst": -0.22
     },
     {
+     "start": "22 Dec 2023",
+     "end": "27 Dec 2023",
+     "pair": "Mars | Sun",
+     "days": 5.2,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 0.73,
+     "n": 3,
+     "big": 0,
+     "worst": 0.17
+    },
+    {
      "start": "27 Jan 2024",
-     "end": "31 Jan 2024",
+     "end": "05 Feb 2024",
      "pair": "Mars | Pluto",
-     "days": 4.1,
+     "days": 8.9,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
       "Jupiter",
       "Venus"
      ],
-     "ret": 0.7,
-     "n": 2,
+     "ret": 1.38,
+     "n": 5,
      "big": 0,
      "worst": -0.93
     },
@@ -3364,6 +4318,21 @@
      "n": 7,
      "big": 0,
      "worst": -0.32
+    },
+    {
+     "start": "14 Feb 2024",
+     "end": "22 Feb 2024",
+     "pair": "Mars | Sun",
+     "days": 8.0,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 0.58,
+     "n": 5,
+     "big": 1,
+     "worst": 0.45
     },
     {
      "start": "28 Feb 2024",
@@ -3451,18 +4420,18 @@
     },
     {
      "start": "29 Jan 2025",
-     "end": "31 Jan 2025",
+     "end": "09 Feb 2025",
      "pair": "Pluto | Sun",
-     "days": 2.4,
+     "days": 11.2,
      "sign": "Capricorn",
      "combust": true,
      "benefic": [
       "Jupiter"
      ],
-     "ret": -0.49,
-     "n": 5,
+     "ret": -0.69,
+     "n": 8,
      "big": 0,
-     "worst": -0.47
+     "worst": -1.21
     },
     {
      "start": "09 Feb 2025",
@@ -3478,6 +4447,19 @@
      "n": 10,
      "big": 0,
      "worst": -1.17
+    },
+    {
+     "start": "25 Feb 2025",
+     "end": "02 Mar 2025",
+     "pair": "Saturn | Rahu",
+     "days": 4.8,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [],
+     "ret": -0.48,
+     "n": 4,
+     "big": 0,
+     "worst": -2.03
     },
     {
      "start": "24 May 2025",
@@ -3506,6 +4488,19 @@
      "worst": 1.11
     },
     {
+     "start": "22 Jul 2025",
+     "end": "31 Jul 2025",
+     "pair": "Sun | Ketu",
+     "days": 9.1,
+     "sign": "Cancer",
+     "combust": false,
+     "benefic": [],
+     "ret": 0.47,
+     "n": 7,
+     "big": 0,
+     "worst": -1.13
+    },
+    {
      "start": "11 Sep 2025",
      "end": "13 Sep 2025",
      "pair": "Ketu | Sun",
@@ -3517,6 +4512,19 @@
      "n": 5,
      "big": 0,
      "worst": -0.05
+    },
+    {
+     "start": "13 Sep 2025",
+     "end": "13 Sep 2025",
+     "pair": "Sun | Mars",
+     "days": 0.2,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.22,
+     "n": 5,
+     "big": 0,
+     "worst": null
     },
     {
      "start": "15 Sep 2025",
@@ -3564,6 +4572,21 @@
      "worst": -2.06
     },
     {
+     "start": "21 Jan 2026",
+     "end": "22 Jan 2026",
+     "pair": "Sun | Pluto",
+     "days": 1.1,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 2.67,
+     "n": 5,
+     "big": 0,
+     "worst": 1.16
+    },
+    {
      "start": "12 Feb 2026",
      "end": "17 Feb 2026",
      "pair": "Rahu | Saturn",
@@ -3595,6 +4618,21 @@
      "worst": -1.6
     },
     {
+     "start": "13 Mar 2026",
+     "end": "15 Mar 2026",
+     "pair": "Mars | Sun",
+     "days": 2.1,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -0.99,
+     "n": 5,
+     "big": 0,
+     "worst": -0.61
+    },
+    {
      "start": "15 Mar 2026",
      "end": "13 Apr 2026",
      "pair": "Rahu | Mars",
@@ -3621,6 +4659,19 @@
      "n": 5,
      "big": 0,
      "worst": -0.87
+    },
+    {
+     "start": "20 Apr 2026",
+     "end": "14 May 2026",
+     "pair": "Mars | Sun",
+     "days": 23.7,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [],
+     "ret": 4.71,
+     "n": 17,
+     "big": 0,
+     "worst": -0.63
     },
     {
      "start": "14 May 2026",
@@ -3697,6 +4748,28 @@
     },
     {
      "sessions": [
+      "2027-01-18",
+      "2027-01-19",
+      "2027-01-20",
+      "2027-01-21",
+      "2027-01-22"
+     ],
+     "holidays": [],
+     "entry": "2027-01-15",
+     "start": "2027-01-16 02:48:43+00:00",
+     "end": "2027-01-25 08:01:24+00:00",
+     "pair": "Pluto | Rahu",
+     "sun": false,
+     "days": 9.2,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [],
+     "start_local": "2027-01-16 08:18:43+05:30",
+     "end_local": "2027-01-25 13:31:24+05:30",
+     "tz": "IST"
+    },
+    {
+     "sessions": [
       "2027-01-25"
      ],
      "holidays": [
@@ -3720,225 +4793,259 @@
    ],
    "groups": {
     "All B116 windows": {
-     "n": 236,
-     "worked": 94,
-     "failed": 103,
-     "flat": 39,
-     "hit_rate": 48,
+     "n": 308,
+     "worked": 131,
+     "failed": 133,
+     "flat": 44,
+     "hit_rate": 50,
      "base_rate": 41,
-     "exp": 80.12193992210155,
-     "avg_dir_ret": -0.12,
+     "exp": 107.27149900067401,
+     "avg_dir_ret": -0.04,
      "verdict": "Mixed",
-     "p_value": 0.0268,
+     "p_value": 0.0019,
      "years_active": 26,
-     "years_right": 11,
-     "median_ret": 0.08,
-     "windows": 236,
-     "big_per_window": 0.83
+     "years_right": 13,
+     "median_ret": 0.02,
+     "windows": 308,
+     "big_per_window": 0.82
     },
     "Sun is one of the hemming malefics": {
-     "n": 197,
-     "worked": 82,
-     "failed": 81,
-     "flat": 34,
-     "hit_rate": 50,
+     "n": 234,
+     "worked": 101,
+     "failed": 97,
+     "flat": 36,
+     "hit_rate": 51,
      "base_rate": 41,
-     "exp": 66.15995725240799,
-     "avg_dir_ret": -0.01,
-     "verdict": "Mixed",
-     "p_value": 0.0076,
+     "exp": 80.84114611419069,
+     "avg_dir_ret": 0.05,
+     "verdict": "Worked",
+     "p_value": 0.0024,
      "years_active": 26,
-     "years_right": 11,
-     "median_ret": -0.09,
-     "windows": 197,
-     "big_per_window": 0.87
+     "years_right": 13,
+     "median_ret": -0.08,
+     "windows": 234,
+     "big_per_window": 0.85
     },
     "Sun not among them": {
-     "n": 39,
-     "worked": 12,
-     "failed": 22,
-     "flat": 5,
-     "hit_rate": 35,
-     "base_rate": 41,
-     "exp": 13.961982669693535,
-     "avg_dir_ret": -0.67,
-     "verdict": "Mixed",
-     "p_value": 0.8037,
-     "years_active": 17,
-     "years_right": 4,
-     "median_ret": 0.78,
-     "windows": 39,
-     "big_per_window": 0.64
-    },
-    "Mercury combust at the start": {
-     "n": 147,
-     "worked": 57,
-     "failed": 67,
-     "flat": 23,
-     "hit_rate": 46,
+     "n": 74,
+     "worked": 30,
+     "failed": 36,
+     "flat": 8,
+     "hit_rate": 45,
      "base_rate": 40,
-     "exp": 50.00650580454107,
-     "avg_dir_ret": -0.27,
+     "exp": 26.43035288648339,
+     "avg_dir_ret": -0.32,
      "verdict": "Mixed",
-     "p_value": 0.1177,
-     "years_active": 26,
-     "years_right": 11,
-     "median_ret": 0.15,
-     "windows": 147,
-     "big_per_window": 0.67
-    },
-    "Mercury combust, malefics other than the Sun (B116's 'more profound')": {
-     "n": 12,
-     "worked": 3,
-     "failed": 8,
-     "flat": 1,
-     "hit_rate": 27,
-     "base_rate": 36,
-     "exp": 4.009560174730734,
-     "avg_dir_ret": -1.12,
-     "verdict": "Mixed",
-     "p_value": 0.8266,
-     "years_active": 9,
-     "years_right": 2,
-     "median_ret": 0.91,
-     "windows": 12,
-     "big_per_window": 0.42
-    },
-    "A benefic aspects Mercury (B116: volatile, both sides)": {
-     "n": 121,
-     "worked": 48,
-     "failed": 57,
-     "flat": 16,
-     "hit_rate": 46,
-     "base_rate": 41,
-     "exp": 43.40714509954637,
-     "avg_dir_ret": -0.03,
-     "verdict": "Mixed",
-     "p_value": 0.2081,
-     "years_active": 26,
-     "years_right": 11,
-     "median_ret": 0.4,
-     "windows": 121,
+     "p_value": 0.2194,
+     "years_active": 23,
+     "years_right": 8,
+     "median_ret": 0.41,
+     "windows": 74,
      "big_per_window": 0.73
     },
-    "No benefic aspect": {
-     "n": 115,
-     "worked": 46,
-     "failed": 46,
-     "flat": 23,
-     "hit_rate": 50,
-     "base_rate": 40,
-     "exp": 36.71479482255516,
-     "avg_dir_ret": -0.21,
-     "verdict": "Mixed",
-     "p_value": 0.0317,
-     "years_active": 26,
-     "years_right": 11,
-     "median_ret": -0.07,
-     "windows": 115,
-     "big_per_window": 0.94
-    },
-    "Windows of 7+ days": {
-     "n": 117,
-     "worked": 48,
-     "failed": 49,
-     "flat": 20,
-     "hit_rate": 49,
-     "base_rate": 39,
-     "exp": 37.36607950798726,
-     "avg_dir_ret": -0.09,
-     "verdict": "Mixed",
-     "p_value": 0.0181,
-     "years_active": 26,
-     "years_right": 9,
-     "median_ret": -0.04,
-     "windows": 117,
-     "big_per_window": 1.24
-    },
-    "Windows under 2 days": {
-     "n": 39,
-     "worked": 14,
-     "failed": 20,
-     "flat": 5,
-     "hit_rate": 41,
-     "base_rate": 43,
-     "exp": 14.469432197823636,
-     "avg_dir_ret": -0.06,
-     "verdict": "Mixed",
-     "p_value": 0.6284,
-     "years_active": 20,
-     "years_right": 7,
-     "median_ret": 0.68,
-     "windows": 39,
-     "big_per_window": 0.1
-    },
-    "Starting in December or January": {
-     "n": 49,
-     "worked": 20,
-     "failed": 21,
-     "flat": 8,
-     "hit_rate": 49,
-     "base_rate": 43,
-     "exp": 17.526937165569432,
-     "avg_dir_ret": -0.14,
-     "verdict": "Mixed",
-     "p_value": 0.2654,
-     "years_active": 24,
-     "years_right": 11,
-     "median_ret": 0.05,
-     "windows": 49,
-     "big_per_window": 0.57
-    },
-    "Like 01 Jan: Sun in pair, Mercury combust, benefic aspect": {
-     "n": 70,
-     "worked": 25,
-     "failed": 35,
-     "flat": 10,
-     "hit_rate": 42,
+    "Mercury combust at the start": {
+     "n": 190,
+     "worked": 76,
+     "failed": 89,
+     "flat": 25,
+     "hit_rate": 46,
      "base_rate": 41,
-     "exp": 24.846419434161145,
-     "avg_dir_ret": -0.38,
+     "exp": 67.35267243816037,
+     "avg_dir_ret": -0.16,
      "verdict": "Mixed",
-     "p_value": 0.5331,
-     "years_active": 24,
-     "years_right": 8,
-     "median_ret": 0.48,
-     "windows": 70,
-     "big_per_window": 0.57
+     "p_value": 0.0989,
+     "years_active": 26,
+     "years_right": 11,
+     "median_ret": 0.16,
+     "windows": 190,
+     "big_per_window": 0.72
     },
-    "Like 01 Jan and also 7+ days long": {
-     "n": 28,
-     "worked": 10,
-     "failed": 13,
-     "flat": 5,
+    "Mercury combust, malefics other than the Sun (B116's 'more profound')": {
+     "n": 30,
+     "worked": 12,
+     "failed": 16,
+     "flat": 2,
      "hit_rate": 43,
-     "base_rate": 38,
-     "exp": 8.749397465899758,
-     "avg_dir_ret": -0.18,
+     "base_rate": 39,
+     "exp": 10.902745258579005,
+     "avg_dir_ret": -0.36,
      "verdict": "Mixed",
-     "p_value": 0.3681,
-     "years_active": 15,
-     "years_right": 5,
+     "p_value": 0.4034,
+     "years_active": 18,
+     "years_right": 6,
+     "median_ret": 0.62,
+     "windows": 30,
+     "big_per_window": 0.8
+    },
+    "A benefic aspects Mercury (B116: volatile, both sides)": {
+     "n": 149,
+     "worked": 61,
+     "failed": 70,
+     "flat": 18,
+     "hit_rate": 47,
+     "base_rate": 41,
+     "exp": 53.47942027213465,
+     "avg_dir_ret": -0.07,
+     "verdict": "Mixed",
+     "p_value": 0.1065,
+     "years_active": 26,
+     "years_right": 10,
      "median_ret": 0.3,
-     "windows": 28,
+     "windows": 149,
+     "big_per_window": 0.68
+    },
+    "No benefic aspect": {
+     "n": 159,
+     "worked": 70,
+     "failed": 63,
+     "flat": 26,
+     "hit_rate": 53,
+     "base_rate": 40,
+     "exp": 53.79207872853939,
+     "avg_dir_ret": -0.01,
+     "verdict": "Mixed",
+     "p_value": 0.003,
+     "years_active": 26,
+     "years_right": 15,
+     "median_ret": -0.11,
+     "windows": 159,
      "big_per_window": 0.96
     },
-    "Like 25 Jan: Sun in pair, Mercury not combust, benefic aspect": {
-     "n": 32,
-     "worked": 19,
-     "failed": 11,
-     "flat": 2,
-     "hit_rate": 63,
-     "base_rate": 43,
-     "exp": 12.847599075543815,
-     "avg_dir_ret": 0.87,
-     "verdict": "Worked",
-     "p_value": 0.019,
-     "years_active": 17,
+    "Windows of 7+ days": {
+     "n": 165,
+     "worked": 69,
+     "failed": 72,
+     "flat": 24,
+     "hit_rate": 49,
+     "base_rate": 38,
+     "exp": 53.89918508666972,
+     "avg_dir_ret": -0.13,
+     "verdict": "Mixed",
+     "p_value": 0.0062,
+     "years_active": 26,
+     "years_right": 13,
+     "median_ret": 0.14,
+     "windows": 165,
+     "big_per_window": 1.18
+    },
+    "Windows under 2 days": {
+     "n": 45,
+     "worked": 15,
+     "failed": 24,
+     "flat": 6,
+     "hit_rate": 38,
+     "base_rate": 44,
+     "exp": 16.965487108234758,
+     "avg_dir_ret": -0.07,
+     "verdict": "Mixed",
+     "p_value": 0.7861,
+     "years_active": 20,
+     "years_right": 6,
+     "median_ret": 0.77,
+     "windows": 45,
+     "big_per_window": 0.13
+    },
+    "Starting in December or January": {
+     "n": 67,
+     "worked": 30,
+     "failed": 29,
+     "flat": 8,
+     "hit_rate": 51,
+     "base_rate": 42,
+     "exp": 25.01907482399669,
+     "avg_dir_ret": -0.06,
+     "verdict": "Mixed",
+     "p_value": 0.1193,
+     "years_active": 24,
      "years_right": 10,
-     "median_ret": -0.78,
-     "windows": 32,
-     "big_per_window": 1.0
+     "median_ret": 0.05,
+     "windows": 67,
+     "big_per_window": 0.7
+    },
+    "Like 01 Jan: Sun in pair, Mercury combust, benefic aspect": {
+     "n": 83,
+     "worked": 32,
+     "failed": 42,
+     "flat": 9,
+     "hit_rate": 43,
+     "base_rate": 42,
+     "exp": 30.767511157109745,
+     "avg_dir_ret": -0.27,
+     "verdict": "Mixed",
+     "p_value": 0.429,
+     "years_active": 24,
+     "years_right": 7,
+     "median_ret": 0.54,
+     "windows": 83,
+     "big_per_window": 0.48
+    },
+    "Like 01 Jan and also 7+ days long": {
+     "n": 37,
+     "worked": 15,
+     "failed": 18,
+     "flat": 4,
+     "hit_rate": 45,
+     "base_rate": 39,
+     "exp": 12.822328323377482,
+     "avg_dir_ret": -0.13,
+     "verdict": "Mixed",
+     "p_value": 0.272,
+     "years_active": 18,
+     "years_right": 7,
+     "median_ret": 0.42,
+     "windows": 37,
+     "big_per_window": 0.73
+    },
+    "Like 16 Jan: Sun not in pair, Mercury combust, no benefic aspect": {
+     "n": 19,
+     "worked": 9,
+     "failed": 10,
+     "flat": 0,
+     "hit_rate": 47,
+     "base_rate": 39,
+     "exp": 7.3981424358987,
+     "avg_dir_ret": -0.42,
+     "verdict": "Mixed",
+     "p_value": 0.2982,
+     "years_active": 12,
+     "years_right": 4,
+     "median_ret": 0.57,
+     "windows": 19,
+     "big_per_window": 1.11
+    },
+    "Like 16 Jan and also 7+ days long": {
+     "n": 6,
+     "worked": 2,
+     "failed": 4,
+     "flat": 0,
+     "hit_rate": 33,
+     "base_rate": 32,
+     "exp": 1.9326926070325636,
+     "avg_dir_ret": -1.94,
+     "verdict": "Mixed",
+     "p_value": 0.6263,
+     "years_active": 4,
+     "years_right": 1,
+     "median_ret": 1.38,
+     "windows": 6,
+     "big_per_window": 2.17
+    },
+    "Like 25 Jan: Sun in pair, Mercury not combust, benefic aspect": {
+     "n": 37,
+     "worked": 21,
+     "failed": 13,
+     "flat": 3,
+     "hit_rate": 62,
+     "base_rate": 41,
+     "exp": 14.094177111644008,
+     "avg_dir_ret": 0.55,
+     "verdict": "Worked",
+     "p_value": 0.0135,
+     "years_active": 20,
+     "years_right": 11,
+     "median_ret": -0.77,
+     "windows": 37,
+     "big_per_window": 1.08
     }
    },
    "table": [
@@ -4007,6 +5114,19 @@
      "n": 9,
      "big": 3,
      "worst": -9.49
+    },
+    {
+     "start": "26 Dec 2000",
+     "end": "02 Jan 2001",
+     "pair": "Sun | Ketu",
+     "days": 7.0,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.7,
+     "n": 4,
+     "big": 1,
+     "worst": -2.02
     },
     {
      "start": "13 Feb 2001",
@@ -4106,6 +5226,21 @@
      "worst": 2.69
     },
     {
+     "start": "06 Dec 2001",
+     "end": "07 Dec 2001",
+     "pair": "Pluto | Ketu",
+     "days": 0.8,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 0.07,
+     "n": 5,
+     "big": 0,
+     "worst": 0.64
+    },
+    {
      "start": "07 Dec 2001",
      "end": "14 Dec 2001",
      "pair": "Sun | Ketu",
@@ -4179,6 +5314,19 @@
      "worst": 1.24
     },
     {
+     "start": "02 Jul 2002",
+     "end": "19 Jul 2002",
+     "pair": "Saturn | Sun",
+     "days": 16.6,
+     "sign": "Taurus",
+     "combust": false,
+     "benefic": [],
+     "ret": -1.2,
+     "n": 12,
+     "big": 0,
+     "worst": -2.1
+    },
+    {
      "start": "21 Jul 2002",
      "end": "25 Jul 2002",
      "pair": "Sun | Mars",
@@ -4220,6 +5368,21 @@
      "n": 3,
      "big": 0,
      "worst": 0.87
+    },
+    {
+     "start": "25 Nov 2002",
+     "end": "30 Nov 2002",
+     "pair": "Ketu | Pluto",
+     "days": 5.2,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 2.78,
+     "n": 5,
+     "big": 0,
+     "worst": 1.03
     },
     {
      "start": "12 Jan 2003",
@@ -4309,9 +5472,9 @@
     },
     {
      "start": "27 Dec 2003",
-     "end": "01 Feb 2004",
+     "end": "02 Feb 2004",
      "pair": "Pluto | Sun",
-     "days": 35.7,
+     "days": 37.3,
      "sign": "Sagittarius",
      "combust": true,
      "benefic": [
@@ -4366,6 +5529,19 @@
      "worst": -3.77
     },
     {
+     "start": "01 May 2004",
+     "end": "09 May 2004",
+     "pair": "Uranus | Rahu",
+     "days": 7.8,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [],
+     "ret": 0.26,
+     "n": 5,
+     "big": 0,
+     "worst": -1.24
+    },
+    {
      "start": "24 May 2004",
      "end": "08 Jun 2004",
      "pair": "Rahu | Sun",
@@ -4392,6 +5568,19 @@
      "n": 5,
      "big": 0,
      "worst": -2.64
+    },
+    {
+     "start": "27 Jun 2004",
+     "end": "08 Jul 2004",
+     "pair": "Saturn | Mars",
+     "days": 11.7,
+     "sign": "Gemini",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.84,
+     "n": 9,
+     "big": 2,
+     "worst": 0.82
     },
     {
      "start": "08 Jul 2004",
@@ -4437,6 +5626,21 @@
      "worst": 1.01
     },
     {
+     "start": "05 Oct 2004",
+     "end": "17 Oct 2004",
+     "pair": "Sun | Ketu",
+     "days": 11.6,
+     "sign": "Virgo",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -1.25,
+     "n": 7,
+     "big": 0,
+     "worst": -1.42
+    },
+    {
      "start": "17 Oct 2004",
      "end": "25 Oct 2004",
      "pair": "Ketu | Pluto",
@@ -4448,6 +5652,19 @@
      "n": 4,
      "big": 0,
      "worst": -1.85
+    },
+    {
+     "start": "25 Oct 2004",
+     "end": "21 Nov 2004",
+     "pair": "Sun | Pluto",
+     "days": 27.1,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [],
+     "ret": 5.68,
+     "n": 19,
+     "big": 0,
+     "worst": -1.06
     },
     {
      "start": "08 Dec 2004",
@@ -4520,6 +5737,21 @@
      "n": 9,
      "big": 0,
      "worst": 0.25
+    },
+    {
+     "start": "12 Apr 2005",
+     "end": "07 May 2005",
+     "pair": "Uranus | Rahu",
+     "days": 24.1,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -1.18,
+     "n": 17,
+     "big": 2,
+     "worst": -5.1
     },
     {
      "start": "07 May 2005",
@@ -4623,6 +5855,21 @@
      "worst": 2.44
     },
     {
+     "start": "14 Feb 2006",
+     "end": "01 Mar 2006",
+     "pair": "Uranus | Rahu",
+     "days": 14.8,
+     "sign": "Aquarius",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 4.75,
+     "n": 11,
+     "big": 0,
+     "worst": -1.05
+    },
+    {
      "start": "01 Mar 2006",
      "end": "12 Mar 2006",
      "pair": "Sun | Rahu",
@@ -4634,6 +5881,21 @@
      "n": 7,
      "big": 1,
      "worst": -0.54
+    },
+    {
+     "start": "12 Mar 2006",
+     "end": "25 Mar 2006",
+     "pair": "Uranus | Sun",
+     "days": 13.3,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.72,
+     "n": 9,
+     "big": 0,
+     "worst": 0.34
     },
     {
      "start": "25 Mar 2006",
@@ -4690,6 +5952,21 @@
      "worst": -17.22
     },
     {
+     "start": "18 Jun 2006",
+     "end": "18 Jul 2006",
+     "pair": "Sun | Saturn",
+     "days": 30.0,
+     "sign": "Gemini",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 4.13,
+     "n": 21,
+     "big": 8,
+     "worst": -0.63
+    },
+    {
      "start": "21 Aug 2006",
      "end": "27 Aug 2006",
      "pair": "Saturn | Sun",
@@ -4716,6 +5993,21 @@
      "n": 5,
      "big": 0,
      "worst": 0.68
+    },
+    {
+     "start": "02 Sep 2006",
+     "end": "10 Sep 2006",
+     "pair": "Sun | Ketu",
+     "days": 8.3,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 1.19,
+     "n": 5,
+     "big": 0,
+     "worst": 0.64
     },
     {
      "start": "10 Sep 2006",
@@ -4759,6 +6051,21 @@
      "n": 5,
      "big": 3,
      "worst": -3.02
+    },
+    {
+     "start": "18 Dec 2006",
+     "end": "26 Dec 2006",
+     "pair": "Mars | Pluto",
+     "days": 7.2,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -1.89,
+     "n": 4,
+     "big": 1,
+     "worst": -2.85
     },
     {
      "start": "26 Dec 2006",
@@ -4805,6 +6112,19 @@
     },
     {
      "start": "01 Apr 2007",
+     "end": "01 Apr 2007",
+     "pair": "Rahu | Uranus",
+     "days": 0.9,
+     "sign": "Aquarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 0.81,
+     "n": 5,
+     "big": 1,
+     "worst": -4.72
+    },
+    {
+     "start": "01 Apr 2007",
      "end": "24 Apr 2007",
      "pair": "Uranus | Sun",
      "days": 22.5,
@@ -4843,6 +6163,21 @@
      "n": 5,
      "big": 0,
      "worst": null
+    },
+    {
+     "start": "18 Aug 2007",
+     "end": "22 Aug 2007",
+     "pair": "Saturn | Ketu",
+     "days": 3.4,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": -1.08,
+     "n": 2,
+     "big": 2,
+     "worst": -1.08
     },
     {
      "start": "22 Aug 2007",
@@ -4932,6 +6267,19 @@
      "worst": -13.82
     },
     {
+     "start": "07 Oct 2008",
+     "end": "01 Nov 2008",
+     "pair": "Saturn | Sun",
+     "days": 25.0,
+     "sign": "Virgo",
+     "combust": true,
+     "benefic": [],
+     "ret": -17.06,
+     "n": 16,
+     "big": 14,
+     "worst": -27.9
+    },
+    {
      "start": "25 Nov 2008",
      "end": "29 Nov 2008",
      "pair": "Sun | Mars",
@@ -4943,6 +6291,19 @@
      "n": 2,
      "big": 1,
      "worst": 3.81
+    },
+    {
+     "start": "29 Nov 2008",
+     "end": "06 Dec 2008",
+     "pair": "Mars | Pluto",
+     "days": 6.8,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": -1.4,
+     "n": 5,
+     "big": 3,
+     "worst": -3.89
     },
     {
      "start": "06 Dec 2008",
@@ -4974,15 +6335,15 @@
     },
     {
      "start": "27 Jan 2009",
-     "end": "01 Feb 2009",
+     "end": "15 Feb 2009",
      "pair": "Pluto | Mars",
-     "days": 4.5,
+     "days": 19.4,
      "sign": "Sagittarius",
      "combust": true,
      "benefic": [],
-     "ret": 8.64,
-     "n": 4,
-     "big": 3,
+     "ret": 11.07,
+     "n": 14,
+     "big": 7,
      "worst": 3.8
     },
     {
@@ -5012,6 +6373,19 @@
      "n": 2,
      "big": 2,
      "worst": -1.99
+    },
+    {
+     "start": "13 Mar 2009",
+     "end": "22 Mar 2009",
+     "pair": "Mars | Uranus",
+     "days": 9.1,
+     "sign": "Aquarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 7.47,
+     "n": 6,
+     "big": 2,
+     "worst": 4.95
     },
     {
      "start": "22 Mar 2009",
@@ -5053,6 +6427,19 @@
      "n": 4,
      "big": 3,
      "worst": 3.38
+    },
+    {
+     "start": "18 Jul 2009",
+     "end": "23 Jul 2009",
+     "pair": "Ketu | Saturn",
+     "days": 4.7,
+     "sign": "Cancer",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.67,
+     "n": 3,
+     "big": 2,
+     "worst": 0.67
     },
     {
      "start": "23 Jul 2009",
@@ -5113,6 +6500,19 @@
      "worst": -1.29
     },
     {
+     "start": "07 Dec 2009",
+     "end": "24 Dec 2009",
+     "pair": "Pluto | Rahu",
+     "days": 17.3,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 1.51,
+     "n": 14,
+     "big": 1,
+     "worst": -2.93
+    },
+    {
      "start": "24 Dec 2009",
      "end": "05 Jan 2010",
      "pair": "Sun | Rahu",
@@ -5129,18 +6529,18 @@
     },
     {
      "start": "11 Jan 2010",
-     "end": "01 Feb 2010",
+     "end": "03 Feb 2010",
      "pair": "Pluto | Rahu",
-     "days": 20.3,
+     "days": 22.3,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
       "Venus"
      ],
-     "ret": -6.67,
-     "n": 13,
-     "big": 2,
-     "worst": -7.06
+     "ret": -7.78,
+     "n": 15,
+     "big": 3,
+     "worst": -7.78
     },
     {
      "start": "03 Feb 2010",
@@ -5240,6 +6640,19 @@
      "worst": -1.78
     },
     {
+     "start": "21 Nov 2010",
+     "end": "27 Nov 2010",
+     "pair": "Mars | Pluto",
+     "days": 6.8,
+     "sign": "Scorpio",
+     "combust": false,
+     "benefic": [],
+     "ret": -2.29,
+     "n": 5,
+     "big": 0,
+     "worst": -2.29
+    },
+    {
      "start": "27 Nov 2010",
      "end": "05 Dec 2010",
      "pair": "Mars | Rahu",
@@ -5251,6 +6664,19 @@
      "n": 5,
      "big": 0,
      "worst": 1.4
+    },
+    {
+     "start": "05 Dec 2010",
+     "end": "06 Dec 2010",
+     "pair": "Rahu | Pluto",
+     "days": 1.0,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": -2.29,
+     "n": 5,
+     "big": 0,
+     "worst": 0.07
     },
     {
      "start": "14 Dec 2010",
@@ -5266,6 +6692,19 @@
      "worst": -0.22
     },
     {
+     "start": "16 Dec 2010",
+     "end": "20 Dec 2010",
+     "pair": "Sun | Rahu",
+     "days": 4.1,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.71,
+     "n": 5,
+     "big": 0,
+     "worst": 1.1
+    },
+    {
      "start": "15 Jan 2011",
      "end": "18 Jan 2011",
      "pair": "Rahu | Pluto",
@@ -5277,6 +6716,19 @@
      "n": 5,
      "big": 0,
      "worst": 0.12
+    },
+    {
+     "start": "18 Jan 2011",
+     "end": "04 Feb 2011",
+     "pair": "Pluto | Sun",
+     "days": 17.5,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": -4.63,
+     "n": 13,
+     "big": 1,
+     "worst": -4.63
     },
     {
      "start": "04 Feb 2011",
@@ -5303,6 +6755,19 @@
      "n": 4,
      "big": 1,
      "worst": -3.18
+    },
+    {
+     "start": "25 Feb 2011",
+     "end": "09 Mar 2011",
+     "pair": "Sun | Uranus",
+     "days": 12.3,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 4.75,
+     "n": 8,
+     "big": 1,
+     "worst": 0.39
     },
     {
      "start": "19 Apr 2011",
@@ -5439,6 +6904,19 @@
      "worst": 2.2
     },
     {
+     "start": "02 Dec 2011",
+     "end": "04 Dec 2011",
+     "pair": "Sun | Rahu",
+     "days": 2.0,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": -1.64,
+     "n": 5,
+     "big": 1,
+     "worst": 2.2
+    },
+    {
      "start": "04 Dec 2011",
      "end": "07 Dec 2011",
      "pair": "Saturn | Sun",
@@ -5450,6 +6928,19 @@
      "n": 5,
      "big": 0,
      "worst": -0.25
+    },
+    {
+     "start": "07 Dec 2011",
+     "end": "27 Dec 2011",
+     "pair": "Saturn | Rahu",
+     "days": 20.0,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": -4.97,
+     "n": 14,
+     "big": 4,
+     "worst": -9.7
     },
     {
      "start": "27 Dec 2011",
@@ -5465,17 +6956,30 @@
      "worst": -2.67
     },
     {
+     "start": "29 Dec 2011",
+     "end": "13 Jan 2012",
+     "pair": "Rahu | Pluto",
+     "days": 15.2,
+     "sign": "Scorpio",
+     "combust": false,
+     "benefic": [],
+     "ret": 2.71,
+     "n": 11,
+     "big": 2,
+     "worst": -1.74
+    },
+    {
      "start": "13 Jan 2012",
-     "end": "01 Feb 2012",
+     "end": "07 Feb 2012",
      "pair": "Pluto | Sun",
-     "days": 18.2,
+     "days": 24.8,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
       "Jupiter"
      ],
-     "ret": 6.43,
-     "n": 11,
+     "ret": 9.61,
+     "n": 15,
      "big": 1,
      "worst": 0.22
     },
@@ -5561,6 +7065,19 @@
      "worst": 1.82
     },
     {
+     "start": "05 Oct 2012",
+     "end": "25 Oct 2012",
+     "pair": "Saturn | Rahu",
+     "days": 20.0,
+     "sign": "Libra",
+     "combust": false,
+     "benefic": [],
+     "ret": -1.83,
+     "n": 13,
+     "big": 0,
+     "worst": -2.52
+    },
+    {
      "start": "25 Oct 2012",
      "end": "26 Oct 2012",
      "pair": "Sun | Rahu",
@@ -5576,9 +7093,39 @@
      "worst": 0.26
     },
     {
+     "start": "26 Oct 2012",
+     "end": "17 Nov 2012",
+     "pair": "Rahu | Mars",
+     "days": 22.2,
+     "sign": "Scorpio",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -2.39,
+     "n": 13,
+     "big": 0,
+     "worst": -2.39
+    },
+    {
      "start": "17 Nov 2012",
      "end": "17 Nov 2012",
      "pair": "Sun | Rahu",
+     "days": 0.2,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.08,
+     "n": 5,
+     "big": 0,
+     "worst": null
+    },
+    {
+     "start": "17 Nov 2012",
+     "end": "18 Nov 2012",
+     "pair": "Saturn | Sun",
      "days": 0.2,
      "sign": "Scorpio",
      "combust": true,
@@ -5637,18 +7184,18 @@
     },
     {
      "start": "18 Jan 2013",
-     "end": "01 Feb 2013",
+     "end": "05 Feb 2013",
      "pair": "Sun | Mars",
-     "days": 13.4,
+     "days": 17.5,
      "sign": "Capricorn",
      "combust": true,
      "benefic": [
       "Jupiter"
      ],
-     "ret": -0.35,
-     "n": 10,
+     "ret": -1.07,
+     "n": 12,
      "big": 0,
-     "worst": -0.92
+     "worst": -1.52
     },
     {
      "start": "08 Feb 2013",
@@ -5664,6 +7211,21 @@
      "worst": -2.41
     },
     {
+     "start": "26 Feb 2013",
+     "end": "04 Mar 2013",
+     "pair": "Sun | Mars",
+     "days": 6.2,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": -2.35,
+     "n": 5,
+     "big": 0,
+     "worst": -2.43
+    },
+    {
      "start": "20 Apr 2013",
      "end": "08 May 2013",
      "pair": "Uranus | Mars",
@@ -5675,6 +7237,19 @@
      "n": 10,
      "big": 0,
      "worst": 0.81
+    },
+    {
+     "start": "08 May 2013",
+     "end": "10 May 2013",
+     "pair": "Mars | Ketu",
+     "days": 1.8,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [],
+     "ret": -0.84,
+     "n": 5,
+     "big": 0,
+     "worst": 0.25
     },
     {
      "start": "10 May 2013",
@@ -5718,6 +7293,22 @@
      "worst": -0.53
     },
     {
+     "start": "25 Sep 2013",
+     "end": "07 Oct 2013",
+     "pair": "Sun | Rahu",
+     "days": 11.3,
+     "sign": "Libra",
+     "combust": false,
+     "benefic": [
+      "Jupiter",
+      "Venus"
+     ],
+     "ret": 0.3,
+     "n": 6,
+     "big": 0,
+     "worst": -2.4
+    },
+    {
      "start": "07 Oct 2013",
      "end": "09 Oct 2013",
      "pair": "Rahu | Saturn",
@@ -5746,6 +7337,21 @@
      "n": 5,
      "big": 0,
      "worst": 0.5
+    },
+    {
+     "start": "31 Oct 2013",
+     "end": "02 Nov 2013",
+     "pair": "Sun | Saturn",
+     "days": 2.0,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -1.0,
+     "n": 5,
+     "big": 0,
+     "worst": 0.62
     },
     {
      "start": "02 Nov 2013",
@@ -5778,6 +7384,21 @@
      "worst": -0.89
     },
     {
+     "start": "26 Nov 2013",
+     "end": "20 Dec 2013",
+     "pair": "Saturn | Sun",
+     "days": 24.6,
+     "sign": "Libra",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 2.3,
+     "n": 19,
+     "big": 0,
+     "worst": -0.9
+    },
+    {
      "start": "29 Dec 2013",
      "end": "31 Dec 2013",
      "pair": "Sun | Pluto",
@@ -5804,6 +7425,19 @@
      "n": 3,
      "big": 0,
      "worst": -1.55
+    },
+    {
+     "start": "18 Apr 2014",
+     "end": "22 Apr 2014",
+     "pair": "Uranus | Ketu",
+     "days": 3.9,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.57,
+     "n": 2,
+     "big": 0,
+     "worst": 0.57
     },
     {
      "start": "22 Apr 2014",
@@ -5835,6 +7469,19 @@
      "worst": 0.15
     },
     {
+     "start": "17 Sep 2014",
+     "end": "12 Oct 2014",
+     "pair": "Rahu | Saturn",
+     "days": 25.0,
+     "sign": "Virgo",
+     "combust": false,
+     "benefic": [],
+     "ret": -1.25,
+     "n": 14,
+     "big": 0,
+     "worst": -1.44
+    },
+    {
      "start": "12 Oct 2014",
      "end": "17 Oct 2014",
      "pair": "Sun | Saturn",
@@ -5859,6 +7506,19 @@
      "n": 11,
      "big": 0,
      "worst": 0.92
+    },
+    {
+     "start": "18 Nov 2014",
+     "end": "24 Nov 2014",
+     "pair": "Rahu | Saturn",
+     "days": 6.0,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [],
+     "ret": -0.51,
+     "n": 2,
+     "big": 0,
+     "worst": -0.51
     },
     {
      "start": "26 Nov 2014",
@@ -5893,18 +7553,18 @@
     },
     {
      "start": "30 Jan 2015",
-     "end": "01 Feb 2015",
+     "end": "26 Feb 2015",
      "pair": "Pluto | Sun",
-     "days": 1.2,
+     "days": 26.6,
      "sign": "Capricorn",
      "combust": true,
      "benefic": [
       "Jupiter"
      ],
-     "ret": -1.59,
-     "n": 5,
+     "ret": -0.6,
+     "n": 17,
      "big": 0,
-     "worst": null
+     "worst": -3.27
     },
     {
      "start": "05 Apr 2015",
@@ -5922,6 +7582,21 @@
      "worst": 0.86
     },
     {
+     "start": "06 Apr 2015",
+     "end": "08 Apr 2015",
+     "pair": "Ketu | Uranus",
+     "days": 1.9,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.89,
+     "n": 5,
+     "big": 0,
+     "worst": 0.04
+    },
+    {
      "start": "08 Apr 2015",
      "end": "10 Apr 2015",
      "pair": "Uranus | Sun",
@@ -5935,6 +7610,21 @@
      "n": 5,
      "big": 0,
      "worst": 0.6
+    },
+    {
+     "start": "10 Apr 2015",
+     "end": "23 Apr 2015",
+     "pair": "Sun | Mars",
+     "days": 12.8,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -3.44,
+     "n": 8,
+     "big": 0,
+     "worst": -4.19
     },
     {
      "start": "27 May 2015",
@@ -6002,6 +7692,19 @@
      "worst": -1.48
     },
     {
+     "start": "25 Nov 2015",
+     "end": "30 Nov 2015",
+     "pair": "Saturn | Pluto",
+     "days": 4.8,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.37,
+     "n": 2,
+     "big": 0,
+     "worst": 0.71
+    },
+    {
      "start": "30 Nov 2015",
      "end": "20 Dec 2015",
      "pair": "Sun | Pluto",
@@ -6031,9 +7734,9 @@
     },
     {
      "start": "30 Jan 2016",
-     "end": "01 Feb 2016",
+     "end": "06 Feb 2016",
      "pair": "Pluto | Sun",
-     "days": 1.5,
+     "days": 6.8,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
@@ -6043,7 +7746,7 @@
      "ret": -1.02,
      "n": 5,
      "big": 0,
-     "worst": -0.18
+     "worst": -2.6
     },
     {
      "start": "17 Mar 2016",
@@ -6060,6 +7763,19 @@
      "n": 4,
      "big": 0,
      "worst": 1.12
+    },
+    {
+     "start": "24 Mar 2016",
+     "end": "01 Apr 2016",
+     "pair": "Sun | Uranus",
+     "days": 8.0,
+     "sign": "Pisces",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.02,
+     "n": 4,
+     "big": 0,
+     "worst": -1.73
     },
     {
      "start": "07 Jun 2016",
@@ -6116,6 +7832,19 @@
      "worst": -0.33
     },
     {
+     "start": "10 Dec 2016",
+     "end": "29 Dec 2016",
+     "pair": "Sun | Pluto",
+     "days": 18.3,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": -2.01,
+     "n": 13,
+     "big": 0,
+     "worst": -3.51
+    },
+    {
      "start": "29 Dec 2016",
      "end": "07 Jan 2017",
      "pair": "Saturn | Sun",
@@ -6129,15 +7858,28 @@
      "worst": 0.59
     },
     {
-     "start": "30 Jan 2017",
-     "end": "01 Feb 2017",
-     "pair": "Pluto | Sun",
-     "days": 1.9,
+     "start": "07 Jan 2017",
+     "end": "30 Jan 2017",
+     "pair": "Saturn | Pluto",
+     "days": 22.6,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [],
-     "ret": 1.28,
-     "n": 5,
+     "ret": 4.2,
+     "n": 14,
+     "big": 0,
+     "worst": -0.12
+    },
+    {
+     "start": "30 Jan 2017",
+     "end": "22 Feb 2017",
+     "pair": "Pluto | Sun",
+     "days": 23.1,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": 3.15,
+     "n": 17,
      "big": 0,
      "worst": -0.81
     },
@@ -6186,6 +7928,22 @@
      "worst": -0.63
     },
     {
+     "start": "26 Mar 2017",
+     "end": "14 Apr 2017",
+     "pair": "Uranus | Mars",
+     "days": 18.6,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [
+      "Jupiter",
+      "Venus"
+     ],
+     "ret": 0.14,
+     "n": 13,
+     "big": 0,
+     "worst": -0.63
+    },
+    {
      "start": "14 Apr 2017",
      "end": "20 Apr 2017",
      "pair": "Sun | Mars",
@@ -6197,6 +7955,19 @@
      "n": 3,
      "big": 0,
      "worst": -0.48
+    },
+    {
+     "start": "20 Apr 2017",
+     "end": "28 Apr 2017",
+     "pair": "Uranus | Sun",
+     "days": 8.4,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [],
+     "ret": 1.98,
+     "n": 7,
+     "big": 0,
+     "worst": 0.1
     },
     {
      "start": "10 May 2017",
@@ -6251,6 +8022,19 @@
      "worst": -0.66
     },
     {
+     "start": "03 Sep 2017",
+     "end": "14 Sep 2017",
+     "pair": "Rahu | Mars",
+     "days": 10.6,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.92,
+     "n": 8,
+     "big": 0,
+     "worst": -0.72
+    },
+    {
      "start": "17 Sep 2017",
      "end": "05 Oct 2017",
      "pair": "Mars | Sun",
@@ -6281,6 +8065,19 @@
      "worst": -2.5
     },
     {
+     "start": "28 Nov 2017",
+     "end": "06 Dec 2017",
+     "pair": "Saturn | Pluto",
+     "days": 8.2,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": -3.34,
+     "n": 7,
+     "big": 0,
+     "worst": -3.34
+    },
+    {
      "start": "06 Dec 2017",
      "end": "13 Dec 2017",
      "pair": "Sun | Saturn",
@@ -6309,6 +8106,19 @@
      "worst": 0.52
     },
     {
+     "start": "25 Jan 2018",
+     "end": "04 Feb 2018",
+     "pair": "Pluto | Sun",
+     "days": 10.1,
+     "sign": "Sagittarius",
+     "combust": false,
+     "benefic": [],
+     "ret": -3.03,
+     "n": 6,
+     "big": 1,
+     "worst": -3.03
+    },
+    {
      "start": "04 Feb 2018",
      "end": "09 Feb 2018",
      "pair": "Pluto | Ketu",
@@ -6322,6 +8132,19 @@
      "n": 5,
      "big": 0,
      "worst": -3.03
+    },
+    {
+     "start": "09 Feb 2018",
+     "end": "17 Feb 2018",
+     "pair": "Ketu | Sun",
+     "days": 8.0,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.01,
+     "n": 4,
+     "big": 0,
+     "worst": 0.01
     },
     {
      "start": "29 Mar 2018",
@@ -6408,6 +8231,19 @@
      "worst": -0.43
     },
     {
+     "start": "19 Jan 2019",
+     "end": "22 Jan 2019",
+     "pair": "Pluto | Ketu",
+     "days": 3.2,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": -0.99,
+     "n": 5,
+     "big": 0,
+     "worst": 0.16
+    },
+    {
      "start": "22 Jan 2019",
      "end": "30 Jan 2019",
      "pair": "Ketu | Sun",
@@ -6464,6 +8300,19 @@
      "worst": -0.41
     },
     {
+     "start": "14 Jun 2019",
+     "end": "16 Jun 2019",
+     "pair": "Sun | Rahu",
+     "days": 2.0,
+     "sign": "Gemini",
+     "combust": false,
+     "benefic": [],
+     "ret": -0.65,
+     "n": 5,
+     "big": 0,
+     "worst": -1.25
+    },
+    {
      "start": "16 Jun 2019",
      "end": "18 Jun 2019",
      "pair": "Rahu | Mars",
@@ -6490,6 +8339,21 @@
      "n": 5,
      "big": 0,
      "worst": -0.42
+    },
+    {
+     "start": "10 Jul 2019",
+     "end": "21 Jul 2019",
+     "pair": "Sun | Mars",
+     "days": 11.5,
+     "sign": "Cancer",
+     "combust": false,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -1.02,
+     "n": 8,
+     "big": 0,
+     "worst": -1.81
     },
     {
      "start": "14 Aug 2019",
@@ -6650,6 +8514,19 @@
      "worst": 0.02
     },
     {
+     "start": "20 Dec 2020",
+     "end": "05 Jan 2021",
+     "pair": "Sun | Pluto",
+     "days": 15.9,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [],
+     "ret": 2.59,
+     "n": 10,
+     "big": 1,
+     "worst": -3.0
+    },
+    {
      "start": "05 Jan 2021",
      "end": "10 Jan 2021",
      "pair": "Pluto | Saturn",
@@ -6749,6 +8626,19 @@
      "worst": -3.33
     },
     {
+     "start": "23 Nov 2021",
+     "end": "25 Nov 2021",
+     "pair": "Mars | Ketu",
+     "days": 1.9,
+     "sign": "Scorpio",
+     "combust": true,
+     "benefic": [],
+     "ret": -2.73,
+     "n": 5,
+     "big": 1,
+     "worst": -2.65
+    },
+    {
      "start": "25 Nov 2021",
      "end": "29 Nov 2021",
      "pair": "Ketu | Sun",
@@ -6788,6 +8678,19 @@
      "worst": -0.02
     },
     {
+     "start": "16 Jan 2022",
+     "end": "23 Jan 2022",
+     "pair": "Sun | Saturn",
+     "days": 6.8,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [],
+     "ret": -3.57,
+     "n": 5,
+     "big": 1,
+     "worst": -6.09
+    },
+    {
      "start": "23 Jan 2022",
      "end": "29 Jan 2022",
      "pair": "Pluto | Sun",
@@ -6814,6 +8717,21 @@
      "worst": -6.23
     },
     {
+     "start": "02 Mar 2022",
+     "end": "05 Mar 2022",
+     "pair": "Saturn | Sun",
+     "days": 2.9,
+     "sign": "Capricorn",
+     "combust": false,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": -1.48,
+     "n": 5,
+     "big": 0,
+     "worst": -2.05
+    },
+    {
      "start": "03 Apr 2022",
      "end": "18 Apr 2022",
      "pair": "Sun | Uranus",
@@ -6825,6 +8743,19 @@
      "n": 8,
      "big": 2,
      "worst": -3.56
+    },
+    {
+     "start": "18 Apr 2022",
+     "end": "24 Apr 2022",
+     "pair": "Uranus | Rahu",
+     "days": 6.1,
+     "sign": "Aries",
+     "combust": false,
+     "benefic": [],
+     "ret": -1.96,
+     "n": 5,
+     "big": 1,
+     "worst": -3.22
     },
     {
      "start": "22 May 2022",
@@ -6894,6 +8825,19 @@
      "worst": -0.41
     },
     {
+     "start": "16 Feb 2023",
+     "end": "02 Mar 2023",
+     "pair": "Pluto | Saturn",
+     "days": 13.9,
+     "sign": "Capricorn",
+     "combust": false,
+     "benefic": [],
+     "ret": -3.93,
+     "n": 10,
+     "big": 0,
+     "worst": -3.93
+    },
+    {
      "start": "02 Mar 2023",
      "end": "16 Mar 2023",
      "pair": "Saturn | Sun",
@@ -6920,6 +8864,21 @@
      "worst": -0.44
     },
     {
+     "start": "24 Apr 2023",
+     "end": "02 May 2023",
+     "pair": "Sun | Uranus",
+     "days": 7.3,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.76,
+     "n": 4,
+     "big": 0,
+     "worst": 0.12
+    },
+    {
      "start": "02 May 2023",
      "end": "10 May 2023",
      "pair": "Rahu | Sun",
@@ -6933,6 +8892,21 @@
      "n": 6,
      "big": 0,
      "worst": -0.1
+    },
+    {
+     "start": "10 May 2023",
+     "end": "27 May 2023",
+     "pair": "Rahu | Uranus",
+     "days": 17.8,
+     "sign": "Aries",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.2,
+     "n": 13,
+     "big": 0,
+     "worst": -0.53
     },
     {
      "start": "05 Jun 2023",
@@ -6980,6 +8954,21 @@
      "worst": -0.73
     },
     {
+     "start": "20 Oct 2023",
+     "end": "29 Oct 2023",
+     "pair": "Sun | Mars",
+     "days": 9.4,
+     "sign": "Libra",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -2.81,
+     "n": 5,
+     "big": 0,
+     "worst": -3.78
+    },
+    {
      "start": "27 Nov 2023",
      "end": "23 Dec 2023",
      "pair": "Sun | Pluto",
@@ -6993,18 +8982,33 @@
      "worst": 0.31
     },
     {
+     "start": "23 Dec 2023",
+     "end": "28 Dec 2023",
+     "pair": "Mars | Sun",
+     "days": 5.2,
+     "sign": "Sagittarius",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": 1.31,
+     "n": 2,
+     "big": 0,
+     "worst": 0.32
+    },
+    {
      "start": "27 Jan 2024",
-     "end": "01 Feb 2024",
+     "end": "05 Feb 2024",
      "pair": "Mars | Pluto",
-     "days": 4.1,
+     "days": 8.9,
      "sign": "Sagittarius",
      "combust": false,
      "benefic": [
       "Jupiter",
       "Venus"
      ],
-     "ret": 1.49,
-     "n": 3,
+     "ret": 1.46,
+     "n": 6,
      "big": 0,
      "worst": 0.62
     },
@@ -7020,6 +9024,21 @@
      "n": 6,
      "big": 0,
      "worst": -0.92
+    },
+    {
+     "start": "14 Feb 2024",
+     "end": "22 Feb 2024",
+     "pair": "Mars | Sun",
+     "days": 8.0,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 1.49,
+     "n": 6,
+     "big": 0,
+     "worst": 0.37
     },
     {
      "start": "28 Feb 2024",
@@ -7107,16 +9126,16 @@
     },
     {
      "start": "29 Jan 2025",
-     "end": "01 Feb 2025",
+     "end": "09 Feb 2025",
      "pair": "Pluto | Sun",
-     "days": 2.4,
+     "days": 11.2,
      "sign": "Capricorn",
      "combust": true,
      "benefic": [
       "Jupiter"
      ],
-     "ret": 3.53,
-     "n": 5,
+     "ret": 2.58,
+     "n": 8,
      "big": 0,
      "worst": 0.83
     },
@@ -7134,6 +9153,19 @@
      "n": 12,
      "big": 0,
      "worst": -4.37
+    },
+    {
+     "start": "25 Feb 2025",
+     "end": "02 Mar 2025",
+     "pair": "Saturn | Rahu",
+     "days": 4.8,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [],
+     "ret": -1.88,
+     "n": 2,
+     "big": 0,
+     "worst": -1.88
     },
     {
      "start": "25 May 2025",
@@ -7162,6 +9194,19 @@
      "worst": -0.36
     },
     {
+     "start": "23 Jul 2025",
+     "end": "01 Aug 2025",
+     "pair": "Sun | Ketu",
+     "days": 9.1,
+     "sign": "Cancer",
+     "combust": false,
+     "benefic": [],
+     "ret": -1.22,
+     "n": 7,
+     "big": 0,
+     "worst": -1.93
+    },
+    {
      "start": "12 Sep 2025",
      "end": "13 Sep 2025",
      "pair": "Ketu | Sun",
@@ -7173,6 +9218,19 @@
      "n": 5,
      "big": 0,
      "worst": 0.44
+    },
+    {
+     "start": "13 Sep 2025",
+     "end": "13 Sep 2025",
+     "pair": "Sun | Mars",
+     "days": 0.2,
+     "sign": "Leo",
+     "combust": true,
+     "benefic": [],
+     "ret": 0.88,
+     "n": 5,
+     "big": 0,
+     "worst": null
     },
     {
      "start": "15 Sep 2025",
@@ -7220,6 +9278,21 @@
      "worst": -1.99
     },
     {
+     "start": "21 Jan 2026",
+     "end": "22 Jan 2026",
+     "pair": "Sun | Pluto",
+     "days": 1.1,
+     "sign": "Capricorn",
+     "combust": true,
+     "benefic": [
+      "Venus"
+     ],
+     "ret": 0.8,
+     "n": 5,
+     "big": 0,
+     "worst": -0.45
+    },
+    {
      "start": "13 Feb 2026",
      "end": "18 Feb 2026",
      "pair": "Rahu | Saturn",
@@ -7251,6 +9324,21 @@
      "worst": -5.52
     },
     {
+     "start": "13 Mar 2026",
+     "end": "15 Mar 2026",
+     "pair": "Mars | Sun",
+     "days": 2.1,
+     "sign": "Aquarius",
+     "combust": true,
+     "benefic": [
+      "Jupiter"
+     ],
+     "ret": -2.4,
+     "n": 5,
+     "big": 0,
+     "worst": -1.93
+    },
+    {
      "start": "15 Mar 2026",
      "end": "13 Apr 2026",
      "pair": "Rahu | Mars",
@@ -7277,6 +9365,19 @@
      "n": 5,
      "big": 0,
      "worst": 0.96
+    },
+    {
+     "start": "21 Apr 2026",
+     "end": "14 May 2026",
+     "pair": "Mars | Sun",
+     "days": 23.7,
+     "sign": "Pisces",
+     "combust": false,
+     "benefic": [],
+     "ret": -3.98,
+     "n": 17,
+     "big": 0,
+     "worst": -5.04
     },
     {
      "start": "14 May 2026",

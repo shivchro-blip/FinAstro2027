@@ -234,7 +234,6 @@ def main():
             facts.update({k: v for k, v in h.facts.items() if k not in bodies})
         if facts:
             cond.append("Computed: " + fmt_facts(facts))
-        verdicts = [f"{r.verdict}" for r, _ in rules]
         mk = sorted({m for r, _ in rules for m in r.markets})
         quals = []
         for r, _ in rules:
@@ -246,7 +245,6 @@ def main():
         if "both_direct" in facts:
             quals.append(f"Direct-motion check at mid-window: both direct = {facts['both_direct']}")
         title = " / ".join(dict.fromkeys(r.title for r, _ in rules))
-        tone = verdicts[0].split()[0] if verdicts else ""
         ev = {
             "uid": hashlib.sha1(("|".join(r.id for r, _ in rules) + str(start) + str(end)).encode()).hexdigest()[:16],
             "source": "reference_pdfs",
@@ -371,6 +369,28 @@ def _ics_text(s):
     return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
 
 
+NY_ABBR = {"EST": -5, "EDT": -4}
+
+
+def ny_to_utc(s):
+    """'2027-01-24 15:01 EST' (the calendar's New York strings) -> aware UTC datetime; None for a date-only string."""
+    p = (s or "").split()
+    if len(p) != 3 or p[2] not in NY_ABBR:
+        return None
+    t = dt.datetime.fromisoformat(f"{p[0]} {p[1]}").replace(tzinfo=dt.timezone(dt.timedelta(hours=NY_ABBR[p[2]])))
+    return t.astimezone(UTC)
+
+
+def unique_uids(evs):
+    """Event UIDs for the .ics: the stored uid, and for a uid already used a deterministic -2, -3, ... suffix
+    (two events with one UID would be merged into one by calendar apps)."""
+    seen, out = collections.Counter(), []
+    for e in evs:
+        seen[e["uid"]] += 1
+        out.append(e["uid"] if seen[e["uid"]] == 1 else f"{e['uid']}-{seen[e['uid']]}")
+    return out
+
+
 def _fold(line):
     b = line.encode("utf-8")
     out = []
@@ -388,10 +408,12 @@ def write_ics(path, evs, calname):
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//FinAstro2027//pdfref//EN", "CALSCALE:GREGORIAN",
              f"X-WR-CALNAME:{calname}", "X-WR-TIMEZONE:America/New_York"]
     stamp = dt.datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
-    for e in evs:
+    for e, uid in zip(evs, unique_uids(evs)):
         d = e["date_time"]
-        start = d.get("start_UTC")
-        lines += ["BEGIN:VEVENT", f"UID:{e['uid']}@finastro2027", f"DTSTAMP:{stamp}"]
+        s_ny, e_ny = ny_to_utc(d.get("start_NY")), ny_to_utc(d.get("end_NY"))     # rows carried from the existing calendar have no UTC field
+        start = d.get("start_UTC") or (s_ny.isoformat() if s_ny else None)
+        end_utc = d.get("end_UTC") or (e_ny.isoformat() if e_ny else None)
+        lines += ["BEGIN:VEVENT", f"UID:{uid}@finastro2027", f"DTSTAMP:{stamp}"]
         if d["kind"] == "day" or not start or "date_only" in d.get("precision", ""):
             day = (d.get("date_NY") or d.get("start_NY") or d.get("date_ET") or "")[:10]
             try:
@@ -402,17 +424,19 @@ def write_ics(path, evs, calname):
         else:
             s = dt.datetime.fromisoformat(start).astimezone(UTC)
             lines.append(f"DTSTART:{s:%Y%m%dT%H%M%SZ}")
-            if d.get("end_UTC"):
-                en = dt.datetime.fromisoformat(d["end_UTC"]).astimezone(UTC)
+            if end_utc:
+                en = dt.datetime.fromisoformat(end_utc).astimezone(UTC)
                 lines.append(f"DTEND:{en:%Y%m%dT%H%M%SZ}")
-        desc = "\n".join([f"Date/Time (NY): {d.get('start_NY')}" + (f" -> {d.get('end_NY')}" if d.get("end_NY") else ""),
+        edge = (["In force before the scan began: the true start is earlier than the start shown."] if d.get("began_before_scan") else []) + \
+               (["Continues after the scan ends: the true end is later than the end shown."] if d.get("continues_after_scan") else [])
+        desc = "\n".join([f"Date/Time (NY): {d.get('start_NY') or d.get('date_NY')}" + (f" -> {d.get('end_NY')}" if d.get("end_NY") else "")] + edge + [
                           f"Planetary condition: {e['planetary_condition']}", f"Astrological rule: {e['astrological_rule']}",
                           f"Source interpretation: {e['source_interpretation']}",
                           f"Financial market significance: {e['financial_market_significance']}",
                           "Conditions & qualifications: " + " | ".join(e["conditions_and_qualifications"]),
                           "Source reference: " + " | ".join(e["source_reference"]), f"Calculation method: {e['calculation_method']}"])
         lines += [_fold("SUMMARY:" + _ics_text(e["event_title"][:240])), _fold("DESCRIPTION:" + _ics_text(desc)),
-                  _fold("CATEGORIES:" + _ics_text(",".join(e["markets"][:6]) or "general")), "END:VEVENT"]
+                  _fold("CATEGORIES:" + (",".join(_ics_text(m) for m in e["markets"][:6]) or "general")), "END:VEVENT"]
     lines.append("END:VCALENDAR")
     path.write_text("\r\n".join(lines) + "\r\n", encoding="utf-8")
 
@@ -424,7 +448,8 @@ def write_html(path, evs, meta):
     rows = []
     for e in evs:
         d = e["date_time"]
-        when = html.escape(str(d.get("start_NY") or d.get("date_NY") or "")) + (("<br>&rarr; " + html.escape(d["end_NY"])) if d.get("end_NY") else "")
+        when = (("before " if d.get("began_before_scan") else "") + html.escape(str(d.get("start_NY") or d.get("date_NY") or ""))
+                + (("<br>&rarr; " + ("after " if d.get("continues_after_scan") else "") + html.escape(d["end_NY"])) if d.get("end_NY") else ""))
         tone = e["source_interpretation"].lower()
         cls = "bull" if "bullish" in tone and "bearish" not in tone else "bear" if "bearish" in tone and "bullish" not in tone else "mix"
         details = "".join(f"<dt>{html.escape(k)}</dt><dd>{html.escape(v if isinstance(v, str) else ' | '.join(v))}</dd>"
@@ -454,7 +479,7 @@ summary{{cursor:pointer;font-weight:600}} dl{{margin:6px 0 0}} dt{{font-weight:6
 <h1>FinAstro 2027 &mdash; New York calendar</h1>
 <p class="m">{html.escape(meta['disclaimer'])} Times: {html.escape(meta['time_zone'])}. {c['new_events_major_yearly']} events from the two reference PDFs, {c['existing_rows_carried']} existing calendar rows ({c['existing_rows_with_pdf_text']} carry PDF text). Moon-only conditions ({c['new_events_moon_layer']}) are in the separate Moon-layer files.</p>
 {deep_dive}
-<div class="bar"><input id="q" placeholder="Filter text (e.g. Mercury, gold, Bearish)" size="34"><select id="src"><option value="">All sources</option><option value="pdf">PDF rules</option><option value="existing">Existing calendar</option></select><select id="mk"><option value="">All markets</option><option value="gold">Gold</option><option value="silver">Silver</option><option value="sugar">Sugar</option><option value="general">General</option></select></div>
+<div class="bar"><input id="q" aria-label="Filter text" placeholder="Filter text (e.g. Mercury, gold, Bearish)" size="34"><select id="src" aria-label="Source"><option value="">All sources</option><option value="pdf">PDF rules</option><option value="existing">Existing calendar</option></select><select id="mk" aria-label="Market"><option value="">All markets</option><option value="gold">Gold</option><option value="silver">Silver</option><option value="sugar">Sugar</option><option value="general">General</option></select></div>
 <table><tbody id="t">{''.join(rows)}</tbody></table>
 <script>
 const q=document.getElementById('q'),s=document.getElementById('src'),m=document.getElementById('mk');
@@ -471,8 +496,18 @@ def html_only():
     print("re-rendered calendar_2027_NY_master.html")
 
 
+def ics_only():
+    """Re-write calendar_2027_NY_master.ics from its JSON (the same events the HTML shows)."""
+    j = json.load(open(OUT / "calendar_2027_NY_master.json", encoding="utf-8"))
+    write_ics(OUT / "calendar_2027_NY_master.ics", j["events"], "FinAstro 2027 - New York (PDF rules + existing)")
+    print("re-wrote calendar_2027_NY_master.ics")
+
+
 if __name__ == "__main__":
-    if "--html-only" in sys.argv:
-        html_only()
+    if "--html-only" in sys.argv or "--ics-only" in sys.argv:
+        if "--html-only" in sys.argv:
+            html_only()
+        if "--ics-only" in sys.argv:
+            ics_only()
     else:
         main()

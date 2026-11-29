@@ -1123,6 +1123,27 @@
     "tests/test_audit_calendar_2026.py",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "83",
+   "topic": "QA audit of the 2027 calendar (calendar_2027_NY_master .html and .ics) and its pipeline; Paap Kartari window merge fixed",
+   "analysis": "Inventory, tests, pyflakes/ruff; all 2,211 events' NY/IST/UTC and EST/EDT labels; independent Swiss Ephemeris checks (868 pair-window boundaries on sign changes, 1,677 printed positions, 1,205 grid aspects, 17 Kartari boundaries); recomputation of all 59 deep-dive weeks (24,260 q-values, 12,148 big-day p/q), the big-day follow-up, 272 outlook gradings and 12 frozen months' sessions vs the 2027 holidays; .ics RFC 5545 checks; Chromium at 1280/390 px light/dark with all filters; escaping trace. Fixes in kartari_test.py (merge_spans), week_deep_dive.py (--notes-only), build_pdf_calendar.py (--ics-only, unique UIDs, NY times, categories, clipped windows, labels), deep_dive_render.py (grid and civil-date marks, de-duplicated markets), month_outlook.py (headline markets, B117 wording); tests/test_audit_calendar_2027.py.",
+   "result": "Paap Kartari windows were dropped across the yearly astronomy files (High): B117 1 Feb-1 Mar and 3-11 Aug 2027, B116 15-25 Jan, 28 Apr-11 May, 27 May-23 Jun 2027 missing; history 236->308 Mercury and 42->52 Jupiter windows; B116 Sensex p 0.027->0.0019 (no-benefic case p 0.032->0.003), B117 S&P p 0.12->0.034 (not graded: no stated direction); January, April and June gain B116 Sensex support; frozen calls unchanged. .ics: 11 duplicate UIDs and 601 rows without times fixed, categories separated, clipped windows noted. 1,347 grid times marked (4 wrong-day listings, root fix recommended), 19 civil-date events shown as dates. All recomputations otherwise reproduce exactly. pytest tests/: 92 passed. Verdict: ready for production with conditions.",
+   "files": [
+    "build/pdfref/QA_AUDIT_calendar_2027_NY_master.md",
+    "tools/kartari_test.py",
+    "tools/week_deep_dive.py",
+    "tools/build_pdf_calendar.py",
+    "tools/deep_dive_render.py",
+    "tools/month_outlook.py",
+    "build/pdfref/kartari_test_ET.json",
+    "build/pdfref/kartari_jan2027_ET.json",
+    "tests/test_audit_calendar_2027.py",
+    "reports/calendar_2027_NY_master.html",
+    "reports/calendar_2027_NY_master.ics",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

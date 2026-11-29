@@ -380,7 +380,8 @@ def verdicts(o, mname):
                 items.append(dict(topic="Jupiter in Paap Kartari (B117, 2026 document)",
                                   call="; ".join(f"{w['frm']} – {w['to']}" for w in b117["windows"]) + ", bearish",
                                   worth=f"direction {k['verdict']} (2000–2026 {k['all']['hit_rate']}% vs {k['all']['base_rate']}%, second half {k['h2']['hit_rate']}% vs "
-                                        f"{k['h2']['base_rate']}%); {k['big_in']}% big days in past windows vs {k['big_all']}% overall, not significant in the earlier test", level="none"))
+                                        f"{k['h2']['base_rate']}%); {k['big_in']}% big days in past windows vs {k['big_all']}% overall, not significant in the earlier test. "
+                                        "B117 prints no direction (bearish is inferred from B116), so its record is not graded as support", level="none"))
         lean = m["model"]["lean"]
         items.append(dict(topic="Combined model", call=f"{lean.get('down', 0)} sessions lean down, {lean.get('up', 0)} up, {lean.get('none', 0)} near normal",
                           worth=f"clean walk-forward 2013–2026 {md['hit']}% vs {md['exp']}% by chance: no edge", level="none"))
@@ -451,7 +452,7 @@ def headline(o, mname):
                     if tp == "Big days":
                         tp = "big-day factor " + ", ".join(f"{f} from {rng(ds[0], ds[0])}" for f, ds in o["markets"][mk]["big"]["clean_active"].items())
                     by.setdefault(tp, []).append(SHORT[mk])
-        txt.append(f"{mname} calls with some support: " + "; ".join(f"{k} ({' and '.join(m)})" for k, m in by.items()) + ".")
+        txt.append(f"{mname} calls with some support: " + "; ".join(f"{k} ({' and '.join(dict.fromkeys(m))})" for k, m in by.items()) + ".")
         if any(k in held for k in by):
             txt.append(f"When the table's rules are chosen on 2000–2013 only, {ps['held']} of {ps['n_tests']} rule-and-index tests held after 2013 "
                        f"({', '.join(held)} on both indices); about {round(ps['n_tests'] * 0.05, 1)} would by chance, so that is the best-supported table rule, not a proven one.")

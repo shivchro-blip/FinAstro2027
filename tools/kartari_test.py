@@ -75,16 +75,30 @@ def kartari(sky, body, cls):
 
 
 def spans_all(body, cls):
-    res = []
+    """Every window 1999-2028 from the yearly astronomy files. The files overlap by two months, so one window can come
+    from two files and be cut at a file's edge in one of them: windows with the same pair that overlap or touch are
+    joined, a window lying inside another is dropped, and a window that starts where the previous one (another pair)
+    ends is kept. (The earlier year-by-year merge dropped both the continuation past a file's edge and every window
+    that began exactly where a different pair's window ended.)"""
+    allsp = []
     for y in range(1999, 2029):
         f = ROOT / "build" / f"astronomy_{y}.json"
-        if not f.exists():
-            continue
-        for a, b, v in kartari(Sky.load(f), body, cls):
-            if res and abs((a - res[-1][1]).total_seconds()) < 120 and res[-1][2] == v:
+        if f.exists():
+            allsp += kartari(Sky.load(f), body, cls)
+    return merge_spans(allsp)
+
+
+def merge_spans(spans, touch=dt.timedelta(seconds=120)):
+    """Join windows (start, end, pair) found in overlapping files (see spans_all)."""
+    res = []
+    for a, b, v in sorted(spans, key=lambda s: (s[0], s[1])):
+        if res and res[-1][2] == v and a <= res[-1][1] + touch:
+            if b > res[-1][1]:
                 res[-1] = (res[-1][0], b, v)
-            elif not res or a > res[-1][1]:
-                res.append((a, b, v))
+        elif res and res[-1][0] <= a and b <= res[-1][1]:
+            continue
+        else:
+            res.append((a, b, v))
     return res
 
 

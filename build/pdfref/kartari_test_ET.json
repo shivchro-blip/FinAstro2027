@@ -5,199 +5,199 @@
    "title": "Mercury in Paap Kartari (2026 document B116)",
    "tone": "Bearish",
    "basis": "source: \u201cnegative event for financial markets\u201d",
-   "n": 236,
+   "n": 308,
    "record": {
     "spx": {
      "all": {
-      "n": 236,
-      "worked": 78,
-      "failed": 112,
-      "flat": 46,
+      "n": 308,
+      "worked": 104,
+      "failed": 148,
+      "flat": 56,
       "hit_rate": 41,
       "base_rate": 39,
-      "exp": 73.58065716740096,
-      "avg_dir_ret": -0.25,
+      "exp": 97.55029662047598,
+      "avg_dir_ret": -0.2,
       "verdict": "Mixed",
-      "p_value": 0.2785,
+      "p_value": 0.2202,
       "years_active": 26,
-      "years_right": 7
+      "years_right": 5
      },
      "h1": {
-      "n": 126,
-      "worked": 46,
-      "failed": 56,
-      "flat": 24,
+      "n": 162,
+      "worked": 61,
+      "failed": 74,
+      "flat": 27,
       "hit_rate": 45,
       "base_rate": 41,
-      "exp": 41.96257266497288,
-      "avg_dir_ret": -0.14,
+      "exp": 55.0960098816608,
+      "avg_dir_ret": -0.1,
       "verdict": "Mixed",
-      "p_value": 0.2375,
-      "years_active": 13,
-      "years_right": 4
-     },
-     "h2": {
-      "n": 110,
-      "worked": 32,
-      "failed": 56,
-      "flat": 22,
-      "hit_rate": 36,
-      "base_rate": 36,
-      "exp": 31.61808450242809,
-      "avg_dir_ret": -0.37,
-      "verdict": "Mixed",
-      "p_value": 0.5063,
+      "p_value": 0.1719,
       "years_active": 13,
       "years_right": 3
      },
-     "big_in": 7.1,
+     "h2": {
+      "n": 146,
+      "worked": 43,
+      "failed": 74,
+      "flat": 29,
+      "hit_rate": 37,
+      "base_rate": 36,
+      "exp": 42.454286738815135,
+      "avg_dir_ret": -0.32,
+      "verdict": "Mixed",
+      "p_value": 0.493,
+      "years_active": 13,
+      "years_right": 2
+     },
+     "big_in": 7.0,
      "big_all": 7.5,
-     "sessions_in": 1926
+     "sessions_in": 2462
     },
     "sensex": {
      "all": {
-      "n": 236,
-      "worked": 94,
-      "failed": 103,
-      "flat": 39,
-      "hit_rate": 48,
-      "base_rate": 41,
-      "exp": 80.0931306821124,
-      "avg_dir_ret": -0.12,
-      "verdict": "Mixed",
-      "p_value": 0.0265,
-      "years_active": 26,
-      "years_right": 11
-     },
-     "h1": {
-      "n": 126,
-      "worked": 54,
-      "failed": 54,
-      "flat": 18,
+      "n": 308,
+      "worked": 131,
+      "failed": 133,
+      "flat": 44,
       "hit_rate": 50,
-      "base_rate": 42,
-      "exp": 45.04874332074516,
+      "base_rate": 41,
+      "exp": 107.27149900067401,
       "avg_dir_ret": -0.04,
       "verdict": "Mixed",
-      "p_value": 0.0503,
+      "p_value": 0.0019,
+      "years_active": 26,
+      "years_right": 13
+     },
+     "h1": {
+      "n": 162,
+      "worked": 72,
+      "failed": 70,
+      "flat": 20,
+      "hit_rate": 51,
+      "base_rate": 42,
+      "exp": 59.12060515070651,
+      "avg_dir_ret": -0.03,
+      "verdict": "Mixed",
+      "p_value": 0.0181,
       "years_active": 13,
       "years_right": 8
      },
      "h2": {
-      "n": 110,
-      "worked": 40,
-      "failed": 49,
-      "flat": 21,
-      "hit_rate": 45,
+      "n": 146,
+      "worked": 59,
+      "failed": 63,
+      "flat": 24,
+      "hit_rate": 48,
       "base_rate": 39,
-      "exp": 35.0443873613672,
-      "avg_dir_ret": -0.21,
+      "exp": 48.15089384996752,
+      "avg_dir_ret": -0.04,
       "verdict": "Mixed",
-      "p_value": 0.1667,
+      "p_value": 0.0285,
       "years_active": 13,
-      "years_right": 3
+      "years_right": 5
      },
-     "big_in": 10.4,
+     "big_in": 10.0,
      "big_all": 9.4,
-     "sessions_in": 1886
+     "sessions_in": 2414
     }
    },
    "combust_subset": {
-    "n": 12,
+    "n": 30,
     "rec": {
      "spx": {
       "all": {
-       "n": 12,
-       "worked": 4,
-       "failed": 7,
-       "flat": 1,
-       "hit_rate": 36,
-       "base_rate": 35,
-       "exp": 3.8875480600801753,
-       "avg_dir_ret": -0.31,
+       "n": 30,
+       "worked": 9,
+       "failed": 15,
+       "flat": 6,
+       "hit_rate": 38,
+       "base_rate": 37,
+       "exp": 8.96652442967501,
+       "avg_dir_ret": -0.11,
        "verdict": "Mixed",
-       "p_value": 0.5839,
-       "years_active": 10,
-       "years_right": 4
+       "p_value": 0.5709,
+       "years_active": 16,
+       "years_right": 6
       },
       "h1": {
-       "n": 7,
-       "worked": 3,
-       "failed": 4,
-       "flat": 0,
-       "hit_rate": 43,
-       "base_rate": 38,
-       "exp": 2.680364353298086,
-       "avg_dir_ret": -0.5,
+       "n": 16,
+       "worked": 7,
+       "failed": 8,
+       "flat": 1,
+       "hit_rate": 47,
+       "base_rate": 39,
+       "exp": 5.853457097566231,
+       "avg_dir_ret": -0.02,
        "verdict": "Mixed",
-       "p_value": 0.5424,
-       "years_active": 6,
-       "years_right": 3
+       "p_value": 0.3602,
+       "years_active": 9,
+       "years_right": 4
       },
       "h2": {
-       "n": 5,
-       "worked": 1,
-       "failed": 3,
-       "flat": 1,
-       "hit_rate": 25,
-       "base_rate": 30,
-       "exp": 1.2071837067820894,
-       "avg_dir_ret": -0.06,
-       "verdict": "Mixed",
-       "p_value": 0.7624,
-       "years_active": 4,
-       "years_right": 1
+       "n": 14,
+       "worked": 2,
+       "failed": 7,
+       "flat": 5,
+       "hit_rate": 22,
+       "base_rate": 35,
+       "exp": 3.1130673321087756,
+       "avg_dir_ret": -0.21,
+       "verdict": "Failed",
+       "p_value": 0.8738,
+       "years_active": 7,
+       "years_right": 2
       },
-      "big_in": 8.8,
+      "big_in": 10.9,
       "big_all": 7.5,
-      "sessions_in": 57
+      "sessions_in": 156
      },
      "sensex": {
       "all": {
-       "n": 12,
-       "worked": 3,
-       "failed": 8,
-       "flat": 1,
-       "hit_rate": 27,
-       "base_rate": 36,
-       "exp": 4.009560174730734,
-       "avg_dir_ret": -1.12,
+       "n": 30,
+       "worked": 12,
+       "failed": 16,
+       "flat": 2,
+       "hit_rate": 43,
+       "base_rate": 39,
+       "exp": 10.902745258579005,
+       "avg_dir_ret": -0.36,
        "verdict": "Mixed",
-       "p_value": 0.8266,
-       "years_active": 9,
-       "years_right": 2
+       "p_value": 0.4034,
+       "years_active": 18,
+       "years_right": 6
       },
       "h1": {
-       "n": 7,
-       "worked": 2,
-       "failed": 4,
-       "flat": 1,
-       "hit_rate": 33,
+       "n": 16,
+       "worked": 7,
+       "failed": 7,
+       "flat": 2,
+       "hit_rate": 50,
        "base_rate": 40,
-       "exp": 2.424908291214222,
-       "avg_dir_ret": -1.39,
+       "exp": 5.536861857728081,
+       "avg_dir_ret": -0.46,
        "verdict": "Mixed",
-       "p_value": 0.7731,
-       "years_active": 5,
-       "years_right": 1
+       "p_value": 0.2952,
+       "years_active": 8,
+       "years_right": 3
       },
       "h2": {
-       "n": 5,
-       "worked": 1,
-       "failed": 4,
+       "n": 14,
+       "worked": 5,
+       "failed": 9,
        "flat": 0,
-       "hit_rate": 20,
-       "base_rate": 32,
-       "exp": 1.5846518835165126,
-       "avg_dir_ret": -0.73,
-       "verdict": "Failed",
-       "p_value": 0.8513,
-       "years_active": 4,
-       "years_right": 1
+       "hit_rate": 36,
+       "base_rate": 38,
+       "exp": 5.365883400850922,
+       "avg_dir_ret": -0.25,
+       "verdict": "Mixed",
+       "p_value": 0.6758,
+       "years_active": 10,
+       "years_right": 3
       },
-      "big_in": 8.6,
+      "big_in": 14.6,
       "big_all": 9.4,
-      "sessions_in": 58
+      "sessions_in": 164
      }
     }
    },
@@ -208,6 +208,13 @@
      "pair": "Sun | Pluto",
      "frm_iso": "2027-01-01T12:07:32-05:00",
      "to_iso": "2027-01-15T21:48:43-05:00"
+    },
+    {
+     "frm": "Fri 15 Jan 2027 21:48",
+     "to": "Mon 25 Jan 2027 03:01",
+     "pair": "Pluto | Rahu",
+     "frm_iso": "2027-01-15T21:48:43-05:00",
+     "to_iso": "2027-01-25T03:01:24-05:00"
     },
     {
      "frm": "Mon 25 Jan 2027 03:01",
@@ -231,11 +238,25 @@
      "to_iso": "2027-04-28T17:21:54-04:00"
     },
     {
+     "frm": "Wed 28 Apr 2027 17:21",
+     "to": "Tue 11 May 2027 08:49",
+     "pair": "Sun | Uranus",
+     "frm_iso": "2027-04-28T17:21:54-04:00",
+     "to_iso": "2027-05-11T08:49:17-04:00"
+    },
+    {
      "frm": "Sun 23 May 2027 09:02",
      "to": "Thu 27 May 2027 02:11",
      "pair": "Uranus | Ketu",
      "frm_iso": "2027-05-23T09:02:21-04:00",
      "to_iso": "2027-05-27T02:11:46-04:00"
+    },
+    {
+     "frm": "Thu 27 May 2027 02:11",
+     "to": "Wed 23 Jun 2027 03:59",
+     "pair": "Sun | Ketu",
+     "frm_iso": "2027-05-27T02:11:46-04:00",
+     "to_iso": "2027-06-23T03:59:35-04:00"
     },
     {
      "frm": "Sat 11 Dec 2027 17:16",
@@ -245,119 +266,119 @@
      "to_iso": "2028-01-07T11:46:46-05:00"
     }
    ],
-   "days": 10.9
+   "days": 11.1
   },
   {
    "key": "b117",
    "title": "Jupiter in Paap Kartari (2026 document B117)",
    "tone": "Bearish",
    "basis": "source prints no direction; tested as bearish (inferred from B116)",
-   "n": 42,
+   "n": 52,
    "record": {
     "spx": {
      "all": {
-      "n": 42,
-      "worked": 19,
-      "failed": 21,
-      "flat": 2,
-      "hit_rate": 48,
+      "n": 52,
+      "worked": 25,
+      "failed": 24,
+      "flat": 3,
+      "hit_rate": 51,
       "base_rate": 37,
-      "exp": 14.952141796812597,
-      "avg_dir_ret": 0.83,
+      "exp": 18.26985688545797,
+      "avg_dir_ret": 0.85,
       "verdict": "Worked",
-      "p_value": 0.1238,
-      "years_active": 19,
-      "years_right": 6
-     },
-     "h1": {
-      "n": 21,
-      "worked": 13,
-      "failed": 7,
-      "flat": 1,
-      "hit_rate": 65,
-      "base_rate": 46,
-      "exp": 9.179237112625037,
-      "avg_dir_ret": 2.44,
-      "verdict": "Worked",
-      "p_value": 0.0681,
-      "years_active": 10,
-      "years_right": 4
-     },
-     "h2": {
-      "n": 21,
-      "worked": 6,
-      "failed": 14,
-      "flat": 1,
-      "hit_rate": 30,
-      "base_rate": 29,
-      "exp": 5.772904684187555,
-      "avg_dir_ret": -0.79,
-      "verdict": "Mixed",
-      "p_value": 0.5394,
-      "years_active": 9,
-      "years_right": 2
-     },
-     "big_in": 11.6,
-     "big_all": 7.5,
-     "sessions_in": 965
-    },
-    "sensex": {
-     "all": {
-      "n": 42,
-      "worked": 19,
-      "failed": 21,
-      "flat": 2,
-      "hit_rate": 48,
-      "base_rate": 42,
-      "exp": 16.705606556484252,
-      "avg_dir_ret": 0.94,
-      "verdict": "Mixed",
-      "p_value": 0.2808,
+      "p_value": 0.0344,
       "years_active": 19,
       "years_right": 7
      },
      "h1": {
-      "n": 21,
-      "worked": 12,
-      "failed": 8,
-      "flat": 1,
-      "hit_rate": 60,
-      "base_rate": 45,
-      "exp": 8.961899164678474,
-      "avg_dir_ret": 2.38,
+      "n": 24,
+      "worked": 16,
+      "failed": 6,
+      "flat": 2,
+      "hit_rate": 73,
+      "base_rate": 47,
+      "exp": 10.32340756116402,
+      "avg_dir_ret": 3.79,
       "verdict": "Worked",
-      "p_value": 0.1271,
+      "p_value": 0.0129,
       "years_active": 10,
-      "years_right": 4
+      "years_right": 6
      },
      "h2": {
-      "n": 21,
-      "worked": 7,
-      "failed": 13,
+      "n": 28,
+      "worked": 9,
+      "failed": 18,
       "flat": 1,
-      "hit_rate": 35,
-      "base_rate": 39,
-      "exp": 7.743707391805778,
-      "avg_dir_ret": -0.5,
+      "hit_rate": 33,
+      "base_rate": 29,
+      "exp": 7.946449324293949,
+      "avg_dir_ret": -1.68,
       "verdict": "Mixed",
-      "p_value": 0.7112,
+      "p_value": 0.3971,
       "years_active": 9,
-      "years_right": 3
+      "years_right": 1
      },
-     "big_in": 14.4,
+     "big_in": 13.4,
+     "big_all": 7.5,
+     "sessions_in": 1323
+    },
+    "sensex": {
+     "all": {
+      "n": 52,
+      "worked": 24,
+      "failed": 24,
+      "flat": 4,
+      "hit_rate": 50,
+      "base_rate": 43,
+      "exp": 20.482337202689152,
+      "avg_dir_ret": 0.52,
+      "verdict": "Mixed",
+      "p_value": 0.1889,
+      "years_active": 19,
+      "years_right": 8
+     },
+     "h1": {
+      "n": 24,
+      "worked": 14,
+      "failed": 9,
+      "flat": 1,
+      "hit_rate": 61,
+      "base_rate": 47,
+      "exp": 10.7943112443623,
+      "avg_dir_ret": 2.75,
+      "verdict": "Worked",
+      "p_value": 0.1292,
+      "years_active": 10,
+      "years_right": 6
+     },
+     "h2": {
+      "n": 28,
+      "worked": 10,
+      "failed": 15,
+      "flat": 3,
+      "hit_rate": 40,
+      "base_rate": 39,
+      "exp": 9.688025958326847,
+      "avg_dir_ret": -1.4,
+      "verdict": "Mixed",
+      "p_value": 0.5244,
+      "years_active": 9,
+      "years_right": 2
+     },
+     "big_in": 13.7,
      "big_all": 9.4,
-     "sessions_in": 949
+     "sessions_in": 1293
     },
     "episode_big": {
      "spx": {
-      "windows": 42,
-      "above": 14,
-      "perm_p": 0.07
+      "windows": 52,
+      "above": 21,
+      "perm_p": 0.015
      },
      "sensex": {
-      "windows": 42,
-      "above": 18,
-      "perm_p": 0.055
+      "windows": 52,
+      "above": 22,
+      "perm_p": 0.077
      }
     }
    },
@@ -365,10 +386,10 @@
    "upcoming": [
     {
      "frm": "Mon 16 Nov 2026 01:23",
-     "to": "Sun 31 Jan 2027 13:30",
+     "to": "Mon 01 Mar 2027 06:04",
      "pair": "Ketu | Mars",
      "frm_iso": "2026-11-16T01:23:39-05:00",
-     "to_iso": "2027-01-31T13:30:00-05:00"
+     "to_iso": "2027-03-01T06:04:25-05:00"
     },
     {
      "frm": "Mon 19 Apr 2027 20:46",
@@ -378,6 +399,13 @@
      "to_iso": "2027-08-03T20:43:02-04:00"
     },
     {
+     "frm": "Tue 03 Aug 2027 20:43",
+     "to": "Wed 11 Aug 2027 07:02",
+     "pair": "Sun | Mars",
+     "frm_iso": "2027-08-03T20:43:02-04:00",
+     "to_iso": "2027-08-11T07:02:13-04:00"
+    },
+    {
      "frm": "Tue 31 Aug 2027 03:29",
      "to": "Sun 17 Oct 2027 16:38",
      "pair": "Ketu | Sun",
@@ -385,7 +413,7 @@
      "to_iso": "2027-10-17T16:38:58-04:00"
     }
    ],
-   "days": 33.9
+   "days": 38.1
   },
   {
    "key": "sk_mercury",
