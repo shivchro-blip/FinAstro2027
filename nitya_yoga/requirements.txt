@@ -1,0 +1,8 @@
+# Nitya Yoga Research Engine (in addition to the parent requirements.txt)
+pyswisseph>=2.10.3.2   # AGPL-3.0 or Swiss Ephemeris professional licence (Astrodienst): check before distributing
+PyYAML>=6.0
+numpy>=2.0
+pandas>=2.2
+openpyxl>=3.1          # XLSX export
+reportlab>=4.0         # PDF report
+astropy>=8.0           # independent astronomical validation only (optional: validation marks itself unavailable without it)
