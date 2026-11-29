@@ -1246,6 +1246,18 @@
     "build/pdfref/yoga_60day_ET.json",
     "PROJECT_KNOWLEDGE.md"
    ]
+  },
+  {
+   "date": "2026-11-29",
+   "pr": "88",
+   "topic": "Small positional differences between successful and failed calls of the same yoga (S&P, Sensex 2000-2026)",
+   "analysis": "2,107 calls (0.5%+ moves); details at sunrise: yoga third, Moon nakshatra and sign, Sun sign, Mercury-Saturn signs, retrogrades, combustion, paksha, weekday; 621 cells with 12+ calls discovered on 2000-2013 (10+ points from chance, p<0.10), re-scored on 2013-2026; 200 shuffles of outcomes within yoga, market and year as the luck baseline.",
+   "result": "42 differences found vs 40.9 on shuffled outcomes (48% of shuffles find as many); 2013-2026: 20 of 41 kept direction; pooled 50.7% vs 51.0% (p 0.8771). Strongest lead Saubhagya on Fridays (24/29 then 16/24, p 0.4123), consistent with luck across 41 cells. No positional detail separates successes from failures.",
+   "files": [
+    "tools/yoga_fine_positions.py",
+    "build/pdfref/yoga_fine_positions_ET.json",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }

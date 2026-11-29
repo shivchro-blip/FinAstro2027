@@ -110,6 +110,7 @@ Known data problems:
 | `tools/yoga_sun_moon.py` | Sun sign and Moon phase (paksha, quarter, tithi) at sunrise on the successful vs failed FinAstrology11 yoga calls (S&P, Sensex 2000–2026): pooled and per-yoga tables with BH, walk-forward, consistency across markets and halves, and the general paksha effect on all sessions. Writes `yoga_sun_moon_ET.json` |
 | `tools/yoga_november_positions.py` | November 2026: for each yoga called on both the S&P and the Sensex, the planetary positions at each market's sunrise (sign, degree, nakshatra-pada, retrograde, combust, tithi) and what changed between the success and the failure day. Writes `yoga_november_positions_ET.json` |
 | `tools/yoga_60day.py` | Yoga ideas scored on the last 60 days (30 Sep – 27 Nov 2026) and in every 60-day window since Nov 2001, each candidate fixed from earlier data only (claimed list, recent-fit and history-fit lists, bearish in Shukla paksha, SMA50 trend, claimed + trend, always up). Writes `yoga_60day_ET.json` |
+| `tools/yoga_fine_positions.py` | Success vs failure within the same yoga: 621 (yoga, detail, value) cells of small positional details at sunrise (yoga third, Moon nakshatra and sign, Sun and planet signs, retrogrades, combustion, paksha, weekday) found on 2000–2013, re-scored on 2013–2026, against 200 shuffled-outcome repeats. Writes `yoga_fine_positions_ET.json` |
 | `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
 | `tools/solar_return_engine.py` | Solar return in four models: A tropical and B sidereal monthly degree returns, C/D annual return ÷ 12. Natal: NYSE 10:10 LMT, with alternative birth times as sensitivity. Placidus and whole-sign houses, mean and true node. Applies an orb-weighted aspect rubric (the user's 24 Nov spec), tests it on the S&P 1928–2026 against an always-bullish baseline, verifies the given 2027 timestamps and casts charts to Dec 2027 |
 | `tools/gold_jupiter_crash.py` | The user's gold-crash note (Jupiter–Saturn trine/aspect/conjunction, Jupiter with a node or Pluto, Jupiter hemmed, malefic Vedha on Jupiter). Checks each claimed year from its peak to the low within 12 months, measures how common each condition is on monthly gold since 1972 (`backtest/gold_monthly_1833.csv`, datasets/gold-prices), and lists active spans to end-2027 |
@@ -925,6 +926,16 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**Small positional differences between successes and failures of the same yoga (29 Nov 2026)** (`tools/yoga_fine_positions.py`)
+
+- **The search:** 2,107 calls on the S&P and Sensex. On 2000–2013, 621 cells (yoga × detail × value, 12+ calls each) were checked. A "difference" means 10+ points from chance with p < 0.10; 42 were found.
+- **The same search on shuffled outcomes** (200 repeats) finds 40.9 on average; 48% of shuffles find at least as many. The differences are what chance produces.
+- **On 2013–2026:** 20 of 41 kept their direction, which is a coin toss. Applied as rules (failing cells inverted) they scored 50.7% against 51.0% chance (p 0.8771).
+- **Notable cases:**
+  - Siddhi with the Moon in Pisces went from 2/14 to 7/9.
+  - Atiganda with Venus in Virgo went from 10/12 to 3/12.
+  - Saubhagya kept all 5 of its cells. The strongest was Saubhagya on Fridays: 24/29, then 16/24 (p 0.4123). With 41 cells tested, one yoga keeping every cell is expected by luck. Worth watching, not using.
 
 **The past 60 days as a test, and the same test every 60 days since 2001 (29 Nov 2026)** (`tools/yoga_60day.py`)
 

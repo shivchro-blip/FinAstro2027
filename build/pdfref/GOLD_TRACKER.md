@@ -1,6 +1,6 @@
 # Gold findings tracker
 
-Generated 29 Nov 2026 14:27 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
+Generated 29 Nov 2026 14:43 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
 
 ## Recent findings
 
@@ -104,6 +104,7 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, U2
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
+| 2026-11-29 | #88 | Small positional differences between successful and failed calls of the same yoga (S&P, Sensex 2000-2026) | 42 differences found vs 40.9 on shuffled outcomes (48% of shuffles find as many); 2013-2026: 20 of 41 kept direction; pooled 50.7% vs 51.0% (p 0.8771). Strongest lead Saubhagya on Fridays (24/29 then 16/24, p 0.4123), consistent with luck across 41 cells. No positional detail separates successes from failures. |
 | 2026-11-29 | #88 | Past 60 days as an out-of-sample test of the yoga ideas, and the same test repeated every 60 days since 2001 (S&P, Sensex) | Last 60 days: S&P claimed 2/5, Sensex 7/10 (p 0.18), claimed+trend Sensex 4/4 (p 0.02); samples too small. Rolling: claimed 48.9/48.8 (S&P) and 49.2/48.8 (Sensex); recent-fit 47.3/48.8 and 48.6/48.3; history-fit 50.1/48.7 and 48.8/48.9; claimed+trend and trend below chance; bearish in Shukla 51.2/45.2 (p 0.04) and 48.3/45.4 (p 0.30) but in sample. Refitting every 60 days does not raise the percentage. |
 | 2026-11-29 | #88 | November 2026: planetary positions on the days the same yoga succeeded on one market and failed on the other | Split pairs: Shukla (S&P right 2 Nov, Sensex wrong 3 Nov), Vyaghata (S&P right 18 Nov, Sensex wrong 19 Nov), Shiva (S&P wrong 24 Nov, Sensex right 25 Nov). All planets but the Moon within 0.7 deg between the paired days; the Moon moved 7-8 deg and changed nakshatra each time. The splits follow the markets' opposite November trends (Sensex up 14/18 sessions, S&P down 12/19), not the sky; three pairs support no rule. |
 | 2026-11-29 | #88 | Sun sign and Moon phase at sunrise on successful vs failed FinAstrology11 yoga calls (S&P, Sensex 2000-2026) | Overall 48.9% vs 48.9%. Sun sign: Aquarius 59% (p 0.01), Cancer 41% (p 0.04), lowest q 0.15; yoga x sign lowest q 0.31, walk-forward 53.4% vs 45.7% (p 0.19, n 73). Quarters: nothing (q 0.21). Bearish yogas better in Shukla than Krishna paksha in all four market-half cells (7.4 pts, p 0.007), but markets fall more in Shukla paksha on all days (~3 pts); beyond that: +3.1 (p 0.12) vs -1.9 (p 0.32), difference p 0.065; walk-forward yoga x paksha 54.3% vs 52.0% (p 0.54). No reliable Sun or Moon condition; nothing added to the rules. |
