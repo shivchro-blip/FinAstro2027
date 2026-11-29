@@ -67,3 +67,14 @@ def test_follow_up_rows():
     rows = CAL.yf_rows(yf, json.loads((ROOT / "build" / "pdfref" / "yoga_claim_ET.json").read_text()))
     assert len(rows) == len(CAL.YF_KEYS)
     assert any("Saubhagya" in r[1] and "Next:" in r[1] for r in rows)
+
+
+def test_page_layout_and_script():
+    """The restyled page keeps its hero, sticky menu and back-to-top button, and each script block starts its own statement
+    (a missing semicolon once made the previous line call it, which silently disabled the 'today' highlight)."""
+    h = PAGE.read_text(encoding="utf-8")
+    assert "class='hero'" in h and "class='links'" in h and "id='totop'" in h
+    js = h[h.rindex("<script>"):]
+    assert js.count("(function(){") == js.count(";(function(){") >= 3
+    p27 = (ROOT / "reports" / "calendar_2027_NY_master.html").read_text(encoding="utf-8")
+    assert 'class="hero"' in p27 and '<tbody id="t">' in p27 and 'id="cnt"' in p27

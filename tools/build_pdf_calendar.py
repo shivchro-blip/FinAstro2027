@@ -465,26 +465,56 @@ def write_html(path, evs, meta):
     doc = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FinAstro 2027 New York</title>
 <style>
-:root{{--bg:#fbfaf7;--fg:#1d1d1f;--mut:#6b6b70;--line:#e3e1db;--bull:#1f7a4d;--bear:#b3261e;--mix:#7a5b00;--card:#fff}}
-@media (prefers-color-scheme:dark){{:root:not([data-theme=light]){{--bg:#151517;--fg:#ececee;--mut:#a0a0a8;--line:#2c2c30;--bull:#5fc48f;--bear:#ff8a80;--mix:#e0c060;--card:#1d1d20}}}}
-body{{background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif;margin:0;padding:16px}}
-h1{{font-size:20px;margin:0 0 4px}} p.m{{color:var(--mut);margin:0 0 12px;max-width:70em}}
-.bar{{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 12px}} input,select{{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}}
-table{{border-collapse:collapse;width:100%;background:var(--card)}} td{{border-top:1px solid var(--line);padding:6px 8px;vertical-align:top}}
-td.when{{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut);width:13em}}
+:root{{--bg:#f5f7fa;--fg:#1b2330;--mut:#5d6878;--line:#e1e6ee;--soft:#f0f3f7;--card:#fff;--bull:#167a3a;--bear:#c72a33;--mix:#9a6200;--acc:#2f5bd3;--accbg:#e8eefc;
+--shadow:0 1px 2px rgba(20,30,50,.06),0 2px 8px rgba(20,30,50,.05);--hero1:#1e3a8a;--hero2:#4f46e5;color-scheme:light}}
+@media (prefers-color-scheme:dark){{:root:not([data-theme=light]){{--bg:#0b0f17;--fg:#e4e9f1;--mut:#97a2b3;--line:#232b38;--soft:#141a24;--card:#111722;--bull:#4ccb73;--bear:#ff6b70;--mix:#e3ad3c;
+--acc:#7c9cff;--accbg:#1a2340;--shadow:0 1px 2px rgba(0,0,0,.4),0 2px 10px rgba(0,0,0,.25);--hero1:#172554;--hero2:#3730a3;color-scheme:dark}}}}
+:root[data-theme=dark]{{--bg:#0b0f17;--fg:#e4e9f1;--mut:#97a2b3;--line:#232b38;--soft:#141a24;--card:#111722;--bull:#4ccb73;--bear:#ff6b70;--mix:#e3ad3c;--acc:#7c9cff;--accbg:#1a2340;
+--shadow:0 1px 2px rgba(0,0,0,.4),0 2px 10px rgba(0,0,0,.25);--hero1:#172554;--hero2:#3730a3;color-scheme:dark}}
+*{{box-sizing:border-box}} html{{scroll-behavior:smooth}} [id]{{scroll-margin-top:70px}}
+body{{background:var(--bg);color:var(--fg);font:14.5px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;margin:0;-webkit-font-smoothing:antialiased}}
+.page{{max-width:1280px;margin:0 auto;padding:20px 20px 60px}} a{{color:var(--acc);text-decoration:none}} a:hover{{text-decoration:underline}}
+.hero{{padding:24px 26px;border-radius:16px;color:#fff;background:linear-gradient(120deg,var(--hero1),var(--hero2));box-shadow:var(--shadow);margin-bottom:16px;position:relative}}
+.hero h1{{font-size:26px;line-height:1.25;margin:0 0 8px;letter-spacing:-.01em}} .hero p.m{{color:rgba(255,255,255,.85);margin:0;max-width:980px}}
+.hero button{{position:absolute;top:18px;right:18px;font:inherit;font-size:12.5px;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;cursor:pointer}}
+.stats{{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:18px 0 0}}
+.stat{{border-radius:12px;padding:10px 14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);font-size:12.5px;color:rgba(255,255,255,.85)}}
+.stat b{{display:block;font-size:22px;color:#fff;font-variant-numeric:tabular-nums}}
+p.m{{color:var(--mut);margin:0 0 12px;max-width:80em}} p.m a{{white-space:nowrap}}
+.bar{{position:sticky;top:0;z-index:10;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px -20px 10px;padding:10px 20px;
+background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}}
+.bar b{{font-size:15px;margin-right:6px}} .bar .cnt{{margin-left:auto;color:var(--mut);font-size:12.5px}}
+input,select{{font:inherit;font-size:13px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--fg)}}
+input:focus,select:focus{{outline:2px solid var(--accbg);border-color:var(--acc)}}
+.tbl{{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}}
+table{{border-collapse:collapse;width:100%}} th{{background:var(--soft);font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);text-align:left;padding:8px 12px;font-weight:600}}
+td{{border-top:1px solid var(--line);padding:9px 12px;vertical-align:top}} #t tr:hover td{{background:color-mix(in srgb,var(--acc) 5%,transparent)}}
+td.when{{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mut);width:13em;font-size:13px}}
 tr.bull summary{{color:var(--bull)}} tr.bear summary{{color:var(--bear)}} tr.mix summary{{color:var(--mix)}}
-summary{{cursor:pointer;font-weight:600}} dl{{margin:6px 0 0}} dt{{font-weight:600;color:var(--mut);margin-top:4px}} dd{{margin:0 0 0 0}}
-@media (max-width:700px){{td.when{{width:auto;white-space:normal}} #t td:nth-child(3),#t td:nth-child(4){{display:none}}}}
-</style></head><body>
-<h1>FinAstro 2027 &mdash; New York calendar</h1>
+tr.bull td:first-child{{box-shadow:inset 3px 0 0 var(--bull)}} tr.bear td:first-child{{box-shadow:inset 3px 0 0 var(--bear)}} tr.mix td:first-child{{box-shadow:inset 3px 0 0 var(--mix)}}
+summary{{cursor:pointer;font-weight:600}} dl{{margin:8px 0 2px;padding:10px 12px;background:var(--soft);border-radius:8px}} dt{{font-weight:600;color:var(--mut);margin-top:6px;font-size:12px;text-transform:uppercase;letter-spacing:.03em}} dt:first-child{{margin-top:0}} dd{{margin:0}}
+.tag{{display:inline-block;padding:0 8px;border-radius:999px;font-size:11.5px;line-height:20px;font-weight:600;background:var(--soft);color:var(--mut)}}
+.dd27{{box-shadow:var(--shadow)}}
+#totop{{position:fixed;right:18px;bottom:18px;z-index:30;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);box-shadow:var(--shadow);cursor:pointer;font-size:18px;opacity:0;pointer-events:none;transition:opacity .2s}}
+#totop.show{{opacity:1;pointer-events:auto}}
+@media (max-width:700px){{.page{{padding:14px 16px 60px}}.hero{{padding:18px 16px}}.hero h1{{font-size:21px;padding-right:90px}}.bar{{margin:14px -16px 10px;padding:8px 16px}}.bar .cnt{{display:none}}
+td.when{{width:auto;white-space:normal}} #t td:nth-child(3),#t td:nth-child(4),th:nth-child(3),th:nth-child(4){{display:none}}}}
+@media print{{.bar,#totop,.hero button{{display:none}}.hero{{color:#000;background:none;border:1px solid #ccc}}.hero p.m,.stat{{color:#333}}.stat b{{color:#000}}}}
+</style></head><body><button id="totop" title="Back to top">&uarr;</button><div class="page">
+<div class="hero"><button onclick="theme()" title="Switch light / dark">Light / dark</button><h1>FinAstro 2027 &mdash; New York calendar</h1>
 <p class="m">{html.escape(meta['disclaimer'])} Times: {html.escape(meta['time_zone'])}. {c['new_events_major_yearly']} events from the two reference PDFs, {c['existing_rows_carried']} existing calendar rows ({c['existing_rows_with_pdf_text']} carry PDF text). Moon-only conditions ({c['new_events_moon_layer']}) are in the separate Moon-layer files.</p>
+<div class="stats"><div class="stat"><b>{len(evs):,}</b>events listed</div><div class="stat"><b>{c['new_events_major_yearly']:,}</b>from the reference PDFs</div><div class="stat"><b>{c['existing_rows_carried']:,}</b>existing calendar rows</div><div class="stat"><b>{c['new_events_moon_layer']:,}</b>Moon-layer conditions (separate)</div></div></div>
 {deep_dive}
-<div class="bar"><input id="q" aria-label="Filter text" placeholder="Filter text (e.g. Mercury, gold, Bearish)" size="34"><select id="src" aria-label="Source"><option value="">All sources</option><option value="pdf">PDF rules</option><option value="existing">Existing calendar</option></select><select id="mk" aria-label="Market"><option value="">All markets</option><option value="gold">Gold</option><option value="silver">Silver</option><option value="sugar">Sugar</option><option value="general">General</option></select></div>
-<table><tbody id="t">{''.join(rows)}</tbody></table>
+<div class="bar"><b>All events</b><input id="q" aria-label="Filter text" placeholder="Filter text (e.g. Mercury, gold, Bearish)" size="34"><select id="src" aria-label="Source"><option value="">All sources</option><option value="pdf">PDF rules</option><option value="existing">Existing calendar</option></select><select id="mk" aria-label="Market"><option value="">All markets</option><option value="gold">Gold</option><option value="silver">Silver</option><option value="sugar">Sugar</option><option value="general">General</option></select><span class="cnt" id="cnt"></span></div>
+<div class="tbl"><table><thead><tr><th>When (New York)</th><th>Event</th><th>Markets</th><th>Source</th></tr></thead><tbody id="t">{''.join(rows)}</tbody></table></div></div>
 <script>
 const q=document.getElementById('q'),s=document.getElementById('src'),m=document.getElementById('mk');
 function f(){{const v=q.value.toLowerCase();for(const r of document.getElementById('t').rows){{const ok=(!v||r.textContent.toLowerCase().includes(v))&&(!s.value||r.dataset.src===s.value)&&(!m.value||r.dataset.mk.includes(m.value)||(m.value==='gold'&&/gc|gold/.test(r.dataset.mk))||(m.value==='silver'&&/\\bsi\\b|silver/.test(r.dataset.mk)));r.style.display=ok?'':'none'}}}}
 q.oninput=f;s.onchange=f;m.onchange=f;
+const _f=f;f=function(){{_f();const rs=[...document.getElementById('t').rows];document.getElementById('cnt').textContent=rs.filter(r=>r.style.display!=='none').length.toLocaleString()+' of '+rs.length.toLocaleString()+' events'}};
+q.oninput=f;s.onchange=f;m.onchange=f;f();
+function theme(){{const r=document.documentElement;const cur=r.getAttribute('data-theme');const dark=matchMedia('(prefers-color-scheme: dark)').matches;r.setAttribute('data-theme',(cur?cur==='dark':dark)?'light':'dark')}}
+(function(){{const b=document.getElementById('totop');addEventListener('scroll',()=>b.classList.toggle('show',scrollY>800),{{passive:true}});b.onclick=()=>scrollTo({{top:0}})}})();
 </script></body></html>"""
     path.write_text(doc, encoding="utf-8")
 

@@ -14,11 +14,11 @@ E = html.escape
 MKS = (("spx", "S&P 500", "S&P"), ("sensex", "BSE Sensex", "Sensex"), ("gold", "Gold", "Gold"), ("silver", "Silver", "Silver"))
 GOOD = ("Strongest", "Supported", "Consistent")
 CSS = """<style>
-.dd27{margin:14px 0 22px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.dd27{margin:16px 0 22px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 20px}
 .dd27 h2{font-size:18px;margin:0 0 6px}.dd27 h3{font-size:15px;margin:16px 0 6px}
-.dd27 .call{border-left:4px solid var(--mix);padding:6px 10px;margin:8px 0;background:var(--bg)}
+.dd27 .call{border-left:4px solid var(--mix);padding:10px 14px;margin:10px 0;background:var(--bg);border-radius:0 10px 10px 0}
 .dd27 table{border-collapse:collapse;width:100%;margin:6px 0}.dd27 th,.dd27 td{border:1px solid var(--line);padding:4px 6px;vertical-align:top;font-size:13px}
-.dd27 th{background:var(--bg);text-align:left}.dd27 .s{font-size:12px;color:var(--mut)}.dd27 .wrap{overflow-x:auto}
+.dd27 th{background:var(--bg);text-align:left;font-size:12px;color:var(--mut)}.dd27 .s{font-size:12px;color:var(--mut)}.dd27 .wrap{overflow-x:auto}
 .dd27 td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.dd27 .up{color:var(--bull);font-weight:600}.dd27 .dn{color:var(--bear);font-weight:600}.dd27 .nav a{margin-right:10px}
 .dd27 details{margin:4px 0}.dd27 summary{cursor:pointer}
 </style>"""
