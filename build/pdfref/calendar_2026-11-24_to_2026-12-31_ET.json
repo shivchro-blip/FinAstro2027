@@ -1,7 +1,7 @@
 {
  "start": "2026-11-24",
  "end": "2026-12-31",
- "generated": "28 Nov 2026 20:24 ET",
+ "generated": "29 Nov 2026 07:49 ET",
  "checks": [
   {
    "name": "Deep dive: every week's double checks pass (event times, counts, independent recount, coverage)",
@@ -92,6 +92,11 @@
    "name": "New-source layer loaded, every item carries its test result",
    "ok": true,
    "detail": "13 items (BS Iyer, Tajika Nilakanthi, Hayanaratna); none used in the signals"
+  },
+  {
+   "name": "FinAstrology11 yoga claim (outside forecast): its checks pass and every S&P / Sensex session has its call",
+   "ok": true,
+   "detail": "the eight yogas map to their panchang numbers; Shukla is the 24th yoga, not Shula (9th); 84 of 84 November and forward sunrise yogas agree with a direct Swiss Ephemeris computation; S&P 19 sessions (expected 19), Sensex 18 sessions (expected 18); the claim is not in the rule catalogue"
   },
   {
    "name": "Every day present",

@@ -1,0 +1,5002 @@
+{
+ "generated": "2026-11-29 07:54 ET",
+ "claim": {
+  "source": "FinAstrology11",
+  "handle": "@FinAstrology11",
+  "where": "X",
+  "posted": "2026-11-28",
+  "market": "Nifty 50",
+  "note": "For learning and backtesting purpose.",
+  "bullish": [
+   "Shiva",
+   "Saubhagya",
+   "Priti"
+  ],
+  "bearish": [
+   "Shukla",
+   "Siddhi",
+   "Dhriti",
+   "Atiganda",
+   "Vyaghata"
+  ],
+  "accuracy": "65 to 74%"
+ },
+ "status": "Outside forecast (an X post naming no source): checked and scored, never added to the rules.",
+ "method": {
+  "yoga": "(sidereal Sun + Moon) / 13\u00b020\u2032, Lahiri; Shukla is the 24th yoga, not Shula (9th)",
+  "day": "the yoga in force at local sunrise: New York for the S&P, Mumbai for the Sensex (the panchang convention, as our TA/KD yoga rules)",
+  "readings": "checks: the yoga at the open (09:30 ET, 09:15 IST), for most of the session, and for the S&P the Indian almanac's yoga (Mumbai sunrise)",
+  "call": "a bullish yoga calls that session up, a bearish one down: close against the previous close; other yogas make no call",
+  "scoring": "every call (as the post's accuracy reads) and the 0.5% rule (smaller moves too small to count); chance = the share of sessions that went the call's way in the same Nov-Nov year (November and the forward record: that period); two-sided p",
+  "markets": "the post is about the Nifty 50: the BSE Sensex stands in for it and the S&P 500 for the NYSE"
+ },
+ "prices_to": {
+  "spx": "2026-11-27",
+  "sensex": "2026-11-27"
+ },
+ "marked": [
+  "Sensex 27 Nov 2026: 83,339.26 (Yahoo quote close; the daily bar had none)"
+ ],
+ "long": {
+  "spx": {
+   "window": "2000-11-20 to 2026-10-30",
+   "sessions": 6524,
+   "main": {
+    "all": {
+     "n": 1928,
+     "right": 936,
+     "hit": 48.5,
+     "chance": 49.0,
+     "edge": -0.5,
+     "p": 0.6609,
+     "up_calls": 728,
+     "down_calls": 1200
+    },
+    "rule": {
+     "n": 983,
+     "right": 479,
+     "hit": 48.7,
+     "chance": 49.0,
+     "edge": -0.3,
+     "p": 0.8532,
+     "up_calls": 379,
+     "down_calls": 604
+    }
+   },
+   "halves": {
+    "2000-2013": {
+     "all": {
+      "n": 982,
+      "right": 471,
+      "hit": 48.0,
+      "chance": 49.1,
+      "edge": -1.1,
+      "p": 0.4889,
+      "up_calls": 371,
+      "down_calls": 611
+     },
+     "rule": {
+      "n": 533,
+      "right": 257,
+      "hit": 48.2,
+      "chance": 49.3,
+      "edge": -1.0,
+      "p": 0.6321,
+      "up_calls": 196,
+      "down_calls": 337
+     }
+    },
+    "2013-2026": {
+     "all": {
+      "n": 946,
+      "right": 465,
+      "hit": 49.2,
+      "chance": 49.0,
+      "edge": 0.1,
+      "p": 0.9367,
+      "up_calls": 357,
+      "down_calls": 589
+     },
+     "rule": {
+      "n": 450,
+      "right": 222,
+      "hit": 49.3,
+      "chance": 48.7,
+      "edge": 0.6,
+      "p": 0.8111,
+      "up_calls": 183,
+      "down_calls": 267
+     }
+    }
+   },
+   "readings": {
+    "yoga at the open": {
+     "all": {
+      "n": 1932,
+      "right": 930,
+      "hit": 48.1,
+      "chance": 49.0,
+      "edge": -0.9,
+      "p": 0.4404,
+      "up_calls": 720,
+      "down_calls": 1212
+     },
+     "rule": {
+      "n": 989,
+      "right": 471,
+      "hit": 47.6,
+      "chance": 49.0,
+      "edge": -1.4,
+      "p": 0.3781,
+      "up_calls": 374,
+      "down_calls": 615
+     }
+    },
+    "yoga for most of the session": {
+     "all": {
+      "n": 1938,
+      "right": 923,
+      "hit": 47.6,
+      "chance": 49.0,
+      "edge": -1.4,
+      "p": 0.219,
+      "up_calls": 722,
+      "down_calls": 1216
+     },
+     "rule": {
+      "n": 987,
+      "right": 464,
+      "hit": 47.0,
+      "chance": 49.0,
+      "edge": -2.0,
+      "p": 0.2155,
+      "up_calls": 376,
+      "down_calls": 611
+     }
+    },
+    "Indian almanac's yoga (Mumbai sunrise)": {
+     "all": {
+      "n": 1918,
+      "right": 926,
+      "hit": 48.3,
+      "chance": 49.0,
+      "edge": -0.7,
+      "p": 0.5164,
+      "up_calls": 723,
+      "down_calls": 1195
+     },
+     "rule": {
+      "n": 1023,
+      "right": 496,
+      "hit": 48.5,
+      "chance": 48.8,
+      "edge": -0.4,
+      "p": 0.8159,
+      "up_calls": 396,
+      "down_calls": 627
+     }
+    }
+   },
+   "bullish_list": {
+    "all": {
+     "n": 728,
+     "right": 371,
+     "hit": 51.0,
+     "chance": 53.9,
+     "edge": -2.9,
+     "p": 0.1127,
+     "up_calls": 728,
+     "down_calls": 0
+    },
+    "rule": {
+     "n": 379,
+     "right": 201,
+     "hit": 53.0,
+     "chance": 54.4,
+     "edge": -1.4,
+     "p": 0.6041,
+     "up_calls": 379,
+     "down_calls": 0
+    }
+   },
+   "bearish_list": {
+    "all": {
+     "n": 1200,
+     "right": 565,
+     "hit": 47.1,
+     "chance": 46.1,
+     "edge": 1.0,
+     "p": 0.4968,
+     "up_calls": 0,
+     "down_calls": 1200
+    },
+    "rule": {
+     "n": 604,
+     "right": 278,
+     "hit": 46.0,
+     "chance": 45.6,
+     "edge": 0.4,
+     "p": 0.8464,
+     "up_calls": 0,
+     "down_calls": 604
+    }
+   },
+   "mean_move": {
+    "bullish": 0.062,
+    "bearish": 0.028,
+    "no call": 0.03
+   },
+   "yogas": [
+    {
+     "yoga": "Priti",
+     "call": "Bullish",
+     "all": {
+      "n": 249,
+      "right": 115,
+      "hit": 46.2,
+      "chance": 53.9,
+      "edge": -7.7,
+      "p": 0.0153,
+      "up_calls": 249,
+      "down_calls": 0
+     },
+     "rule": {
+      "n": 138,
+      "right": 67,
+      "hit": 48.6,
+      "chance": 54.8,
+      "edge": -6.3,
+      "p": 0.1438,
+      "up_calls": 138,
+      "down_calls": 0
+     },
+     "mean": 0.0,
+     "days": 249,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Saubhagya",
+     "call": "Bullish",
+     "all": {
+      "n": 242,
+      "right": 132,
+      "hit": 54.5,
+      "chance": 53.9,
+      "edge": 0.6,
+      "p": 0.8464,
+      "up_calls": 242,
+      "down_calls": 0
+     },
+     "rule": {
+      "n": 129,
+      "right": 73,
+      "hit": 56.6,
+      "chance": 54.3,
+      "edge": 2.3,
+      "p": 0.6571,
+      "up_calls": 129,
+      "down_calls": 0
+     },
+     "mean": 0.097,
+     "days": 242,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Shiva",
+     "call": "Bullish",
+     "all": {
+      "n": 237,
+      "right": 124,
+      "hit": 52.3,
+      "chance": 53.9,
+      "edge": -1.5,
+      "p": 0.6477,
+      "up_calls": 237,
+      "down_calls": 0
+     },
+     "rule": {
+      "n": 112,
+      "right": 61,
+      "hit": 54.5,
+      "chance": 54.1,
+      "edge": 0.4,
+      "p": 1.0,
+      "up_calls": 112,
+      "down_calls": 0
+     },
+     "mean": 0.089,
+     "days": 238,
+     "q": 1.0
+    },
+    {
+     "yoga": "Atiganda",
+     "call": "Bearish",
+     "all": {
+      "n": 242,
+      "right": 117,
+      "hit": 48.3,
+      "chance": 46.1,
+      "edge": 2.3,
+      "p": 0.4775,
+      "up_calls": 0,
+      "down_calls": 242
+     },
+     "rule": {
+      "n": 136,
+      "right": 66,
+      "hit": 48.5,
+      "chance": 45.0,
+      "edge": 3.5,
+      "p": 0.4356,
+      "up_calls": 0,
+      "down_calls": 136
+     },
+     "mean": -0.012,
+     "days": 242,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Dhriti",
+     "call": "Bearish",
+     "all": {
+      "n": 243,
+      "right": 105,
+      "hit": 43.2,
+      "chance": 46.1,
+      "edge": -2.8,
+      "p": 0.4014,
+      "up_calls": 0,
+      "down_calls": 243
+     },
+     "rule": {
+      "n": 119,
+      "right": 54,
+      "hit": 45.4,
+      "chance": 45.6,
+      "edge": -0.2,
+      "p": 1.0,
+      "up_calls": 0,
+      "down_calls": 119
+     },
+     "mean": 0.034,
+     "days": 244,
+     "q": 1.0
+    },
+    {
+     "yoga": "Vyaghata",
+     "call": "Bearish",
+     "all": {
+      "n": 242,
+      "right": 118,
+      "hit": 48.8,
+      "chance": 46.1,
+      "edge": 2.6,
+      "p": 0.4376,
+      "up_calls": 0,
+      "down_calls": 242
+     },
+     "rule": {
+      "n": 112,
+      "right": 46,
+      "hit": 41.1,
+      "chance": 45.8,
+      "edge": -4.7,
+      "p": 0.3404,
+      "up_calls": 0,
+      "down_calls": 112
+     },
+     "mean": 0.077,
+     "days": 242,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Siddhi",
+     "call": "Bearish",
+     "all": {
+      "n": 230,
+      "right": 109,
+      "hit": 47.4,
+      "chance": 46.1,
+      "edge": 1.3,
+      "p": 0.6912,
+      "up_calls": 0,
+      "down_calls": 230
+     },
+     "rule": {
+      "n": 112,
+      "right": 48,
+      "hit": 42.9,
+      "chance": 46.1,
+      "edge": -3.2,
+      "p": 0.5063,
+      "up_calls": 0,
+      "down_calls": 112
+     },
+     "mean": 0.066,
+     "days": 230,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Shukla",
+     "call": "Bearish",
+     "all": {
+      "n": 243,
+      "right": 116,
+      "hit": 47.7,
+      "chance": 46.2,
+      "edge": 1.5,
+      "p": 0.6515,
+      "up_calls": 0,
+      "down_calls": 243
+     },
+     "rule": {
+      "n": 125,
+      "right": 64,
+      "hit": 51.2,
+      "chance": 45.9,
+      "edge": 5.3,
+      "p": 0.241,
+      "up_calls": 0,
+      "down_calls": 125
+     },
+     "mean": -0.021,
+     "days": 243,
+     "q": 0.9897
+    }
+   ],
+   "months": {
+    "months": 312,
+    "median_calls": 6.0,
+    "at65": 62,
+    "at65_pct": 20,
+    "chance_pct": 24
+   },
+   "years": [
+    {
+     "year": 2000,
+     "right": 4,
+     "n": 8,
+     "hit": 50.0
+    },
+    {
+     "year": 2001,
+     "right": 33,
+     "n": 74,
+     "hit": 44.6
+    },
+    {
+     "year": 2002,
+     "right": 45,
+     "n": 77,
+     "hit": 58.4
+    },
+    {
+     "year": 2003,
+     "right": 36,
+     "n": 71,
+     "hit": 50.7
+    },
+    {
+     "year": 2004,
+     "right": 40,
+     "n": 78,
+     "hit": 51.3
+    },
+    {
+     "year": 2005,
+     "right": 38,
+     "n": 79,
+     "hit": 48.1
+    },
+    {
+     "year": 2006,
+     "right": 40,
+     "n": 73,
+     "hit": 54.8
+    },
+    {
+     "year": 2007,
+     "right": 42,
+     "n": 79,
+     "hit": 53.2
+    },
+    {
+     "year": 2008,
+     "right": 44,
+     "n": 78,
+     "hit": 56.4
+    },
+    {
+     "year": 2009,
+     "right": 30,
+     "n": 76,
+     "hit": 39.5
+    },
+    {
+     "year": 2010,
+     "right": 32,
+     "n": 76,
+     "hit": 42.1
+    },
+    {
+     "year": 2011,
+     "right": 36,
+     "n": 74,
+     "hit": 48.6
+    },
+    {
+     "year": 2012,
+     "right": 29,
+     "n": 73,
+     "hit": 39.7
+    },
+    {
+     "year": 2013,
+     "right": 26,
+     "n": 72,
+     "hit": 36.1
+    },
+    {
+     "year": 2014,
+     "right": 33,
+     "n": 75,
+     "hit": 44.0
+    },
+    {
+     "year": 2015,
+     "right": 40,
+     "n": 74,
+     "hit": 54.1
+    },
+    {
+     "year": 2016,
+     "right": 35,
+     "n": 71,
+     "hit": 49.3
+    },
+    {
+     "year": 2017,
+     "right": 40,
+     "n": 72,
+     "hit": 55.6
+    },
+    {
+     "year": 2018,
+     "right": 30,
+     "n": 70,
+     "hit": 42.9
+    },
+    {
+     "year": 2019,
+     "right": 30,
+     "n": 72,
+     "hit": 41.7
+    },
+    {
+     "year": 2020,
+     "right": 34,
+     "n": 70,
+     "hit": 48.6
+    },
+    {
+     "year": 2021,
+     "right": 46,
+     "n": 79,
+     "hit": 58.2
+    },
+    {
+     "year": 2022,
+     "right": 41,
+     "n": 77,
+     "hit": 53.2
+    },
+    {
+     "year": 2023,
+     "right": 31,
+     "n": 74,
+     "hit": 41.9
+    },
+    {
+     "year": 2024,
+     "right": 35,
+     "n": 73,
+     "hit": 47.9
+    },
+    {
+     "year": 2025,
+     "right": 33,
+     "n": 70,
+     "hit": 47.1
+    },
+    {
+     "year": 2026,
+     "right": 33,
+     "n": 63,
+     "hit": 52.4
+    }
+   ],
+   "rolling12": {
+    "best": 63.6,
+    "best_end": "2022-07-26",
+    "best_calls": 77,
+    "worst": 32.9,
+    "worst_end": "2013-09-17",
+    "windows": 1854,
+    "at65": 0,
+    "chance_best_median": 64.4,
+    "chance_reach_pct": 61.6
+   },
+   "random_lists": {
+    "draws": 20000,
+    "claim_edge": -0.3,
+    "as_good_pct": 57.3,
+    "range95": [
+     -3.2,
+     3.2
+    ]
+   },
+   "ceiling": {
+    "bullish": [
+     "Dhruva",
+     "Harshana",
+     "Vajra"
+    ],
+    "bearish": [
+     "Vishkambha",
+     "Priti",
+     "Sadhya",
+     "Shubha",
+     "Shukla"
+    ],
+    "right": 570,
+    "n": 1019,
+    "hit": 55.9,
+    "chance": 49.0
+   },
+   "walk_forward": {
+    "bullish": [
+     "Dhruva",
+     "Vyaghata",
+     "Harshana"
+    ],
+    "bearish": [
+     "Vishkambha",
+     "Priti",
+     "Atiganda",
+     "Parigha",
+     "Sadhya"
+    ],
+    "fitted": {
+     "hit": 60.4,
+     "chance": 49.4,
+     "n": 541
+    },
+    "after": {
+     "right": 230,
+     "n": 475,
+     "hit": 48.4,
+     "chance": 47.9,
+     "p": 0.8286
+    }
+   },
+   "recent": {
+    "window": "2025-11-01 to 2026-10-31",
+    "last12": {
+     "all": {
+      "n": 73,
+      "right": 39,
+      "hit": 53.4,
+      "chance": 49.5,
+      "edge": 3.9,
+      "p": 0.5584,
+      "up_calls": 30,
+      "down_calls": 43
+     },
+     "rule": {
+      "n": 41,
+      "right": 23,
+      "hit": 56.1,
+      "chance": 47.8,
+      "edge": 8.3,
+      "p": 0.3394,
+      "up_calls": 16,
+      "down_calls": 25
+     }
+    },
+    "before": {
+     "all": {
+      "n": 1855,
+      "right": 897,
+      "hit": 48.4,
+      "chance": 49.0,
+      "edge": -0.7,
+      "p": 0.5615,
+      "up_calls": 698,
+      "down_calls": 1157
+     },
+     "rule": {
+      "n": 942,
+      "right": 456,
+      "hit": 48.4,
+      "chance": 49.1,
+      "edge": -0.7,
+      "p": 0.6807,
+      "up_calls": 363,
+      "down_calls": 579
+     }
+    },
+    "readings": {
+     "yoga at the open": {
+      "all": {
+       "n": 68,
+       "right": 37,
+       "hit": 54.4,
+       "chance": 49.5,
+       "edge": 4.9,
+       "p": 0.4668,
+       "up_calls": 28,
+       "down_calls": 40
+      },
+      "rule": {
+       "n": 40,
+       "right": 23,
+       "hit": 57.5,
+       "chance": 47.5,
+       "edge": 10.0,
+       "p": 0.2586,
+       "up_calls": 15,
+       "down_calls": 25
+      }
+     },
+     "yoga for most of the session": {
+      "all": {
+       "n": 68,
+       "right": 40,
+       "hit": 58.8,
+       "chance": 49.5,
+       "edge": 9.4,
+       "p": 0.1446,
+       "up_calls": 26,
+       "down_calls": 42
+      },
+      "rule": {
+       "n": 41,
+       "right": 25,
+       "hit": 61.0,
+       "chance": 46.9,
+       "edge": 14.1,
+       "p": 0.0792,
+       "up_calls": 14,
+       "down_calls": 27
+      }
+     },
+     "Indian almanac's yoga (Mumbai sunrise)": {
+      "all": {
+       "n": 78,
+       "right": 33,
+       "hit": 42.3,
+       "chance": 49.4,
+       "edge": -7.1,
+       "p": 0.2145,
+       "up_calls": 29,
+       "down_calls": 49
+      },
+      "rule": {
+       "n": 36,
+       "right": 16,
+       "hit": 44.4,
+       "chance": 47.8,
+       "edge": -3.3,
+       "p": 0.7357,
+       "up_calls": 14,
+       "down_calls": 22
+      }
+     }
+    },
+    "as_good_pct": 21.93,
+    "at65_pct": 0.1,
+    "best": {
+     "bullish": [
+      "Priti",
+      "Ganda",
+      "Brahma"
+     ],
+     "bearish": [
+      "Ayushman",
+      "Atiganda",
+      "Sukarma",
+      "Shiva",
+      "Indra"
+     ],
+     "right": 56,
+     "n": 80,
+     "hit": 70.0
+    },
+    "by_yoga": [
+     {
+      "yoga": "Priti",
+      "call": "Bullish",
+      "up": 6,
+      "n": 9
+     },
+     {
+      "yoga": "Saubhagya",
+      "call": "Bullish",
+      "up": 6,
+      "n": 10
+     },
+     {
+      "yoga": "Shiva",
+      "call": "Bullish",
+      "up": 4,
+      "n": 11
+     },
+     {
+      "yoga": "Atiganda",
+      "call": "Bearish",
+      "up": 4,
+      "n": 11
+     },
+     {
+      "yoga": "Dhriti",
+      "call": "Bearish",
+      "up": 5,
+      "n": 9
+     },
+     {
+      "yoga": "Vyaghata",
+      "call": "Bearish",
+      "up": 4,
+      "n": 7
+     },
+     {
+      "yoga": "Siddhi",
+      "call": "Bearish",
+      "up": 4,
+      "n": 9
+     },
+     {
+      "yoga": "Shukla",
+      "call": "Bearish",
+      "up": 3,
+      "n": 7
+     }
+    ]
+   },
+   "fit_next": {
+    "fits": [
+     {
+      "fit": "Nov 2000-Oct 2001",
+      "fitted": 78.1,
+      "next": 53.1,
+      "right": 43,
+      "n": 81
+     },
+     {
+      "fit": "Nov 2001-Oct 2002",
+      "fitted": 74.7,
+      "next": 53.2,
+      "right": 41,
+      "n": 77
+     },
+     {
+      "fit": "Nov 2002-Oct 2003",
+      "fitted": 77.0,
+      "next": 55.3,
+      "right": 42,
+      "n": 76
+     },
+     {
+      "fit": "Nov 2003-Oct 2004",
+      "fitted": 72.6,
+      "next": 52.6,
+      "right": 40,
+      "n": 76
+     },
+     {
+      "fit": "Nov 2004-Oct 2005",
+      "fitted": 77.5,
+      "next": 48.0,
+      "right": 36,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2005-Oct 2006",
+      "fitted": 75.3,
+      "next": 48.7,
+      "right": 37,
+      "n": 76
+     },
+     {
+      "fit": "Nov 2006-Oct 2007",
+      "fitted": 69.7,
+      "next": 46.6,
+      "right": 34,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2007-Oct 2008",
+      "fitted": 76.3,
+      "next": 46.7,
+      "right": 35,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2008-Oct 2009",
+      "fitted": 78.7,
+      "next": 51.4,
+      "right": 37,
+      "n": 72
+     },
+     {
+      "fit": "Nov 2009-Oct 2010",
+      "fitted": 66.7,
+      "next": 44.3,
+      "right": 35,
+      "n": 79
+     },
+     {
+      "fit": "Nov 2010-Oct 2011",
+      "fitted": 70.8,
+      "next": 45.8,
+      "right": 33,
+      "n": 72
+     },
+     {
+      "fit": "Nov 2011-Oct 2012",
+      "fitted": 77.9,
+      "next": 54.8,
+      "right": 40,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2012-Oct 2013",
+      "fitted": 73.7,
+      "next": 51.3,
+      "right": 39,
+      "n": 76
+     },
+     {
+      "fit": "Nov 2013-Oct 2014",
+      "fitted": 74.3,
+      "next": 48.7,
+      "right": 37,
+      "n": 76
+     },
+     {
+      "fit": "Nov 2014-Oct 2015",
+      "fitted": 77.1,
+      "next": 52.8,
+      "right": 38,
+      "n": 72
+     },
+     {
+      "fit": "Nov 2015-Oct 2016",
+      "fitted": 73.1,
+      "next": 43.6,
+      "right": 34,
+      "n": 78
+     },
+     {
+      "fit": "Nov 2016-Oct 2017",
+      "fitted": 70.1,
+      "next": 60.0,
+      "right": 45,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2017-Oct 2018",
+      "fitted": 75.0,
+      "next": 50.0,
+      "right": 37,
+      "n": 74
+     },
+     {
+      "fit": "Nov 2018-Oct 2019",
+      "fitted": 74.6,
+      "next": 43.6,
+      "right": 34,
+      "n": 78
+     },
+     {
+      "fit": "Nov 2019-Oct 2020",
+      "fitted": 68.0,
+      "next": 45.2,
+      "right": 33,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2020-Oct 2021",
+      "fitted": 75.3,
+      "next": 52.2,
+      "right": 35,
+      "n": 67
+     },
+     {
+      "fit": "Nov 2021-Oct 2022",
+      "fitted": 75.0,
+      "next": 41.6,
+      "right": 32,
+      "n": 77
+     },
+     {
+      "fit": "Nov 2022-Oct 2023",
+      "fitted": 77.6,
+      "next": 42.7,
+      "right": 32,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2023-Oct 2024",
+      "fitted": 67.1,
+      "next": 49.3,
+      "right": 34,
+      "n": 69
+     },
+     {
+      "fit": "Nov 2024-Oct 2025",
+      "fitted": 70.7,
+      "next": 51.3,
+      "right": 39,
+      "n": 76
+     }
+    ],
+    "fitted_median": 74.7,
+    "fitted_range": [
+     66.7,
+     78.7
+    ],
+    "next_median": 49.3,
+    "next_range": [
+     41.6,
+     60.0
+    ],
+    "next_pooled": 49.3,
+    "next_at65": 0
+   }
+  },
+  "sensex": {
+   "window": "2000-11-20 to 2026-10-30",
+   "sessions": 6393,
+   "main": {
+    "all": {
+     "n": 1883,
+     "right": 921,
+     "hit": 48.9,
+     "chance": 49.2,
+     "edge": -0.2,
+     "p": 0.8277,
+     "up_calls": 705,
+     "down_calls": 1178
+    },
+    "rule": {
+     "n": 1124,
+     "right": 551,
+     "hit": 49.0,
+     "chance": 48.8,
+     "edge": 0.2,
+     "p": 0.8899,
+     "up_calls": 418,
+     "down_calls": 706
+    }
+   },
+   "halves": {
+    "2000-2013": {
+     "all": {
+      "n": 937,
+      "right": 467,
+      "hit": 49.8,
+      "chance": 49.1,
+      "edge": 0.7,
+      "p": 0.6456,
+      "up_calls": 351,
+      "down_calls": 586
+     },
+     "rule": {
+      "n": 652,
+      "right": 319,
+      "hit": 48.9,
+      "chance": 49.1,
+      "edge": -0.2,
+      "p": 0.9266,
+      "up_calls": 245,
+      "down_calls": 407
+     }
+    },
+    "2013-2026": {
+     "all": {
+      "n": 946,
+      "right": 454,
+      "hit": 48.0,
+      "chance": 49.2,
+      "edge": -1.2,
+      "p": 0.4453,
+      "up_calls": 354,
+      "down_calls": 592
+     },
+     "rule": {
+      "n": 472,
+      "right": 232,
+      "hit": 49.2,
+      "chance": 48.4,
+      "edge": 0.7,
+      "p": 0.7804,
+      "up_calls": 173,
+      "down_calls": 299
+     }
+    }
+   },
+   "readings": {
+    "yoga at the open": {
+     "all": {
+      "n": 1880,
+      "right": 932,
+      "hit": 49.6,
+      "chance": 49.2,
+      "edge": 0.4,
+      "p": 0.714,
+      "up_calls": 703,
+      "down_calls": 1177
+     },
+     "rule": {
+      "n": 1126,
+      "right": 561,
+      "hit": 49.8,
+      "chance": 48.8,
+      "edge": 1.1,
+      "p": 0.4697,
+      "up_calls": 411,
+      "down_calls": 715
+     }
+    },
+    "yoga for most of the session": {
+     "all": {
+      "n": 1884,
+      "right": 899,
+      "hit": 47.7,
+      "chance": 49.1,
+      "edge": -1.4,
+      "p": 0.2188,
+      "up_calls": 706,
+      "down_calls": 1178
+     },
+     "rule": {
+      "n": 1110,
+      "right": 535,
+      "hit": 48.2,
+      "chance": 48.8,
+      "edge": -0.6,
+      "p": 0.708,
+      "up_calls": 410,
+      "down_calls": 700
+     }
+    }
+   },
+   "session_only": {
+    "all": {
+     "n": 1883,
+     "right": 937,
+     "hit": 49.8,
+     "chance": 50.6,
+     "edge": -0.9,
+     "p": 0.44,
+     "up_calls": 705,
+     "down_calls": 1178
+    },
+    "rule": {
+     "n": 1018,
+     "right": 510,
+     "hit": 50.1,
+     "chance": 50.8,
+     "edge": -0.7,
+     "p": 0.6656,
+     "up_calls": 385,
+     "down_calls": 633
+    }
+   },
+   "bullish_list": {
+    "all": {
+     "n": 705,
+     "right": 370,
+     "hit": 52.5,
+     "chance": 53.3,
+     "edge": -0.8,
+     "p": 0.6515,
+     "up_calls": 705,
+     "down_calls": 0
+    },
+    "rule": {
+     "n": 418,
+     "right": 229,
+     "hit": 54.8,
+     "chance": 54.7,
+     "edge": 0.1,
+     "p": 1.0,
+     "up_calls": 418,
+     "down_calls": 0
+    }
+   },
+   "bearish_list": {
+    "all": {
+     "n": 1178,
+     "right": 551,
+     "hit": 46.8,
+     "chance": 46.7,
+     "edge": 0.1,
+     "p": 0.9409,
+     "up_calls": 0,
+     "down_calls": 1178
+    },
+    "rule": {
+     "n": 706,
+     "right": 322,
+     "hit": 45.6,
+     "chance": 45.3,
+     "edge": 0.3,
+     "p": 0.8799,
+     "up_calls": 0,
+     "down_calls": 706
+    }
+   },
+   "mean_move": {
+    "bullish": 0.111,
+    "bearish": 0.05,
+    "no call": 0.048
+   },
+   "yogas": [
+    {
+     "yoga": "Priti",
+     "call": "Bullish",
+     "all": {
+      "n": 240,
+      "right": 124,
+      "hit": 51.7,
+      "chance": 53.3,
+      "edge": -1.6,
+      "p": 0.6495,
+      "up_calls": 240,
+      "down_calls": 0
+     },
+     "rule": {
+      "n": 139,
+      "right": 75,
+      "hit": 54.0,
+      "chance": 54.7,
+      "edge": -0.8,
+      "p": 0.8642,
+      "up_calls": 139,
+      "down_calls": 0
+     },
+     "mean": 0.112,
+     "days": 240,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Saubhagya",
+     "call": "Bullish",
+     "all": {
+      "n": 232,
+      "right": 119,
+      "hit": 51.3,
+      "chance": 53.3,
+      "edge": -2.0,
+      "p": 0.5526,
+      "up_calls": 232,
+      "down_calls": 0
+     },
+     "rule": {
+      "n": 129,
+      "right": 74,
+      "hit": 57.4,
+      "chance": 54.4,
+      "edge": 3.0,
+      "p": 0.5339,
+      "up_calls": 129,
+      "down_calls": 0
+     },
+     "mean": 0.13,
+     "days": 232,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Shiva",
+     "call": "Bullish",
+     "all": {
+      "n": 233,
+      "right": 127,
+      "hit": 54.5,
+      "chance": 53.4,
+      "edge": 1.2,
+      "p": 0.7421,
+      "up_calls": 233,
+      "down_calls": 0
+     },
+     "rule": {
+      "n": 150,
+      "right": 80,
+      "hit": 53.3,
+      "chance": 55.0,
+      "edge": -1.7,
+      "p": 0.6807,
+      "up_calls": 150,
+      "down_calls": 0
+     },
+     "mean": 0.09,
+     "days": 233,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Atiganda",
+     "call": "Bearish",
+     "all": {
+      "n": 239,
+      "right": 110,
+      "hit": 46.0,
+      "chance": 46.8,
+      "edge": -0.8,
+      "p": 0.8454,
+      "up_calls": 0,
+      "down_calls": 239
+     },
+     "rule": {
+      "n": 136,
+      "right": 55,
+      "hit": 40.4,
+      "chance": 45.5,
+      "edge": -5.0,
+      "p": 0.26,
+      "up_calls": 0,
+      "down_calls": 136
+     },
+     "mean": 0.099,
+     "days": 239,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Dhriti",
+     "call": "Bearish",
+     "all": {
+      "n": 233,
+      "right": 113,
+      "hit": 48.5,
+      "chance": 46.7,
+      "edge": 1.8,
+      "p": 0.5983,
+      "up_calls": 0,
+      "down_calls": 233
+     },
+     "rule": {
+      "n": 146,
+      "right": 68,
+      "hit": 46.6,
+      "chance": 45.5,
+      "edge": 1.1,
+      "p": 0.8022,
+      "up_calls": 0,
+      "down_calls": 146
+     },
+     "mean": 0.001,
+     "days": 233,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Vyaghata",
+     "call": "Bearish",
+     "all": {
+      "n": 239,
+      "right": 109,
+      "hit": 45.6,
+      "chance": 46.5,
+      "edge": -0.9,
+      "p": 0.7951,
+      "up_calls": 0,
+      "down_calls": 239
+     },
+     "rule": {
+      "n": 143,
+      "right": 65,
+      "hit": 45.5,
+      "chance": 44.7,
+      "edge": 0.7,
+      "p": 0.866,
+      "up_calls": 0,
+      "down_calls": 143
+     },
+     "mean": 0.121,
+     "days": 239,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Siddhi",
+     "call": "Bearish",
+     "all": {
+      "n": 231,
+      "right": 100,
+      "hit": 43.3,
+      "chance": 46.8,
+      "edge": -3.5,
+      "p": 0.2905,
+      "up_calls": 0,
+      "down_calls": 231
+     },
+     "rule": {
+      "n": 144,
+      "right": 64,
+      "hit": 44.4,
+      "chance": 45.6,
+      "edge": -1.1,
+      "p": 0.8012,
+      "up_calls": 0,
+      "down_calls": 144
+     },
+     "mean": 0.053,
+     "days": 231,
+     "q": 0.9897
+    },
+    {
+     "yoga": "Shukla",
+     "call": "Bearish",
+     "all": {
+      "n": 236,
+      "right": 119,
+      "hit": 50.4,
+      "chance": 46.6,
+      "edge": 3.8,
+      "p": 0.2656,
+      "up_calls": 0,
+      "down_calls": 236
+     },
+     "rule": {
+      "n": 137,
+      "right": 70,
+      "hit": 51.1,
+      "chance": 45.4,
+      "edge": 5.7,
+      "p": 0.1953,
+      "up_calls": 0,
+      "down_calls": 137
+     },
+     "mean": -0.027,
+     "days": 236,
+     "q": 0.9897
+    }
+   ],
+   "months": {
+    "months": 312,
+    "median_calls": 6.0,
+    "at65": 72,
+    "at65_pct": 23,
+    "chance_pct": 25
+   },
+   "years": [
+    {
+     "year": 2000,
+     "right": 1,
+     "n": 7,
+     "hit": 14.3
+    },
+    {
+     "year": 2001,
+     "right": 34,
+     "n": 76,
+     "hit": 44.7
+    },
+    {
+     "year": 2002,
+     "right": 36,
+     "n": 75,
+     "hit": 48.0
+    },
+    {
+     "year": 2003,
+     "right": 38,
+     "n": 69,
+     "hit": 55.1
+    },
+    {
+     "year": 2004,
+     "right": 38,
+     "n": 75,
+     "hit": 50.7
+    },
+    {
+     "year": 2005,
+     "right": 39,
+     "n": 75,
+     "hit": 52.0
+    },
+    {
+     "year": 2006,
+     "right": 31,
+     "n": 71,
+     "hit": 43.7
+    },
+    {
+     "year": 2007,
+     "right": 33,
+     "n": 70,
+     "hit": 47.1
+    },
+    {
+     "year": 2008,
+     "right": 41,
+     "n": 71,
+     "hit": 57.7
+    },
+    {
+     "year": 2009,
+     "right": 30,
+     "n": 68,
+     "hit": 44.1
+    },
+    {
+     "year": 2010,
+     "right": 35,
+     "n": 77,
+     "hit": 45.5
+    },
+    {
+     "year": 2011,
+     "right": 38,
+     "n": 68,
+     "hit": 55.9
+    },
+    {
+     "year": 2012,
+     "right": 39,
+     "n": 69,
+     "hit": 56.5
+    },
+    {
+     "year": 2013,
+     "right": 38,
+     "n": 73,
+     "hit": 52.1
+    },
+    {
+     "year": 2014,
+     "right": 31,
+     "n": 73,
+     "hit": 42.5
+    },
+    {
+     "year": 2015,
+     "right": 41,
+     "n": 76,
+     "hit": 53.9
+    },
+    {
+     "year": 2016,
+     "right": 31,
+     "n": 69,
+     "hit": 44.9
+    },
+    {
+     "year": 2017,
+     "right": 30,
+     "n": 71,
+     "hit": 42.3
+    },
+    {
+     "year": 2018,
+     "right": 33,
+     "n": 67,
+     "hit": 49.3
+    },
+    {
+     "year": 2019,
+     "right": 32,
+     "n": 73,
+     "hit": 43.8
+    },
+    {
+     "year": 2020,
+     "right": 36,
+     "n": 78,
+     "hit": 46.2
+    },
+    {
+     "year": 2021,
+     "right": 37,
+     "n": 74,
+     "hit": 50.0
+    },
+    {
+     "year": 2022,
+     "right": 39,
+     "n": 73,
+     "hit": 53.4
+    },
+    {
+     "year": 2023,
+     "right": 30,
+     "n": 75,
+     "hit": 40.0
+    },
+    {
+     "year": 2024,
+     "right": 26,
+     "n": 71,
+     "hit": 36.6
+    },
+    {
+     "year": 2025,
+     "right": 41,
+     "n": 75,
+     "hit": 54.7
+    },
+    {
+     "year": 2026,
+     "right": 43,
+     "n": 64,
+     "hit": 67.2
+    }
+   ],
+   "rolling12": {
+    "best": 70.7,
+    "best_end": "2026-10-30",
+    "best_calls": 75,
+    "worst": 33.3,
+    "worst_end": "2017-08-16",
+    "windows": 1807,
+    "at65": 5,
+    "chance_best_median": 64.6,
+    "chance_reach_pct": 3.1
+   },
+   "random_lists": {
+    "draws": 20000,
+    "claim_edge": 0.2,
+    "as_good_pct": 44.4,
+    "range95": [
+     -2.9,
+     2.9
+    ]
+   },
+   "ceiling": {
+    "bullish": [
+     "Dhruva",
+     "Variyana",
+     "Vaidhriti"
+    ],
+    "bearish": [
+     "Vajra",
+     "Sadhya",
+     "Shubha",
+     "Shukla",
+     "Brahma"
+    ],
+    "right": 629,
+    "n": 1142,
+    "hit": 55.1,
+    "chance": 48.8
+   },
+   "walk_forward": {
+    "bullish": [
+     "Harshana",
+     "Parigha",
+     "Vaidhriti"
+    ],
+    "bearish": [
+     "Ayushman",
+     "Shobhana",
+     "Sukarma",
+     "Vajra",
+     "Shubha"
+    ],
+    "fitted": {
+     "hit": 56.2,
+     "chance": 48.6,
+     "n": 626
+    },
+    "after": {
+     "right": 247,
+     "n": 498,
+     "hit": 49.6,
+     "chance": 48.7,
+     "p": 0.6704
+    }
+   },
+   "recent": {
+    "window": "2025-11-01 to 2026-10-31",
+    "last12": {
+     "all": {
+      "n": 75,
+      "right": 53,
+      "hit": 70.7,
+      "chance": 51.1,
+      "edge": 19.6,
+      "p": 0.0007,
+      "up_calls": 29,
+      "down_calls": 46
+     },
+     "rule": {
+      "n": 41,
+      "right": 33,
+      "hit": 80.5,
+      "chance": 50.4,
+      "edge": 30.1,
+      "p": 0.0001,
+      "up_calls": 16,
+      "down_calls": 25
+     }
+    },
+    "before": {
+     "all": {
+      "n": 1808,
+      "right": 868,
+      "hit": 48.0,
+      "chance": 49.1,
+      "edge": -1.1,
+      "p": 0.3592,
+      "up_calls": 676,
+      "down_calls": 1132
+     },
+     "rule": {
+      "n": 1083,
+      "right": 518,
+      "hit": 47.8,
+      "chance": 48.8,
+      "edge": -0.9,
+      "p": 0.5366,
+      "up_calls": 402,
+      "down_calls": 681
+     }
+    },
+    "readings": {
+     "yoga at the open": {
+      "all": {
+       "n": 71,
+       "right": 52,
+       "hit": 73.2,
+       "chance": 51.0,
+       "edge": 22.2,
+       "p": 0.0002,
+       "up_calls": 28,
+       "down_calls": 43
+      },
+      "rule": {
+       "n": 37,
+       "right": 30,
+       "hit": 81.1,
+       "chance": 50.4,
+       "edge": 30.7,
+       "p": 0.0002,
+       "up_calls": 14,
+       "down_calls": 23
+      }
+     },
+     "yoga for most of the session": {
+      "all": {
+       "n": 70,
+       "right": 44,
+       "hit": 62.9,
+       "chance": 50.8,
+       "edge": 12.1,
+       "p": 0.0541,
+       "up_calls": 29,
+       "down_calls": 41
+      },
+      "rule": {
+       "n": 36,
+       "right": 26,
+       "hit": 72.2,
+       "chance": 50.3,
+       "edge": 21.9,
+       "p": 0.0113,
+       "up_calls": 15,
+       "down_calls": 21
+      }
+     }
+    },
+    "as_good_pct": 0.04,
+    "at65_pct": 1.2,
+    "best": {
+     "bullish": [
+      "Saubhagya",
+      "Dhruva",
+      "Shiva"
+     ],
+     "bearish": [
+      "Ganda",
+      "Vyaghata",
+      "Siddhi",
+      "Vyatipata",
+      "Shubha"
+     ],
+     "right": 56,
+     "n": 73,
+     "hit": 76.7
+    },
+    "by_yoga": [
+     {
+      "yoga": "Priti",
+      "call": "Bullish",
+      "up": 7,
+      "n": 11
+     },
+     {
+      "yoga": "Saubhagya",
+      "call": "Bullish",
+      "up": 6,
+      "n": 8
+     },
+     {
+      "yoga": "Shiva",
+      "call": "Bullish",
+      "up": 7,
+      "n": 10
+     },
+     {
+      "yoga": "Atiganda",
+      "call": "Bearish",
+      "up": 3,
+      "n": 10
+     },
+     {
+      "yoga": "Dhriti",
+      "call": "Bearish",
+      "up": 3,
+      "n": 10
+     },
+     {
+      "yoga": "Vyaghata",
+      "call": "Bearish",
+      "up": 1,
+      "n": 8
+     },
+     {
+      "yoga": "Siddhi",
+      "call": "Bearish",
+      "up": 2,
+      "n": 9
+     },
+     {
+      "yoga": "Shukla",
+      "call": "Bearish",
+      "up": 4,
+      "n": 9
+     }
+    ]
+   },
+   "fit_next": {
+    "fits": [
+     {
+      "fit": "Nov 2000-Oct 2001",
+      "fitted": 74.2,
+      "next": 56.0,
+      "right": 42,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2001-Oct 2002",
+      "fitted": 77.8,
+      "next": 45.2,
+      "right": 33,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2002-Oct 2003",
+      "fitted": 70.3,
+      "next": 50.7,
+      "right": 36,
+      "n": 71
+     },
+     {
+      "fit": "Nov 2003-Oct 2004",
+      "fitted": 70.7,
+      "next": 47.9,
+      "right": 35,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2004-Oct 2005",
+      "fitted": 66.7,
+      "next": 42.5,
+      "right": 31,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2005-Oct 2006",
+      "fitted": 67.6,
+      "next": 38.6,
+      "right": 27,
+      "n": 70
+     },
+     {
+      "fit": "Nov 2006-Oct 2007",
+      "fitted": 70.4,
+      "next": 49.3,
+      "right": 36,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2007-Oct 2008",
+      "fitted": 72.9,
+      "next": 49.3,
+      "right": 36,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2008-Oct 2009",
+      "fitted": 73.5,
+      "next": 53.6,
+      "right": 37,
+      "n": 69
+     },
+     {
+      "fit": "Nov 2009-Oct 2010",
+      "fitted": 75.7,
+      "next": 55.6,
+      "right": 40,
+      "n": 72
+     },
+     {
+      "fit": "Nov 2010-Oct 2011",
+      "fitted": 78.5,
+      "next": 43.5,
+      "right": 30,
+      "n": 69
+     },
+     {
+      "fit": "Nov 2011-Oct 2012",
+      "fitted": 78.7,
+      "next": 45.3,
+      "right": 34,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2012-Oct 2013",
+      "fitted": 70.3,
+      "next": 54.2,
+      "right": 39,
+      "n": 72
+     },
+     {
+      "fit": "Nov 2013-Oct 2014",
+      "fitted": 68.5,
+      "next": 50.0,
+      "right": 38,
+      "n": 76
+     },
+     {
+      "fit": "Nov 2014-Oct 2015",
+      "fitted": 70.0,
+      "next": 56.3,
+      "right": 40,
+      "n": 71
+     },
+     {
+      "fit": "Nov 2015-Oct 2016",
+      "fitted": 71.6,
+      "next": 48.0,
+      "right": 36,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2016-Oct 2017",
+      "fitted": 74.3,
+      "next": 48.6,
+      "right": 36,
+      "n": 74
+     },
+     {
+      "fit": "Nov 2017-Oct 2018",
+      "fitted": 71.4,
+      "next": 49.3,
+      "right": 36,
+      "n": 73
+     },
+     {
+      "fit": "Nov 2018-Oct 2019",
+      "fitted": 69.1,
+      "next": 44.0,
+      "right": 33,
+      "n": 75
+     },
+     {
+      "fit": "Nov 2019-Oct 2020",
+      "fitted": 71.4,
+      "next": 45.1,
+      "right": 32,
+      "n": 71
+     },
+     {
+      "fit": "Nov 2020-Oct 2021",
+      "fitted": 69.9,
+      "next": 47.3,
+      "right": 35,
+      "n": 74
+     },
+     {
+      "fit": "Nov 2021-Oct 2022",
+      "fitted": 70.8,
+      "next": 47.4,
+      "right": 36,
+      "n": 76
+     },
+     {
+      "fit": "Nov 2022-Oct 2023",
+      "fitted": 81.2,
+      "next": 49.4,
+      "right": 38,
+      "n": 77
+     },
+     {
+      "fit": "Nov 2023-Oct 2024",
+      "fitted": 75.4,
+      "next": 54.5,
+      "right": 42,
+      "n": 77
+     },
+     {
+      "fit": "Nov 2024-Oct 2025",
+      "fitted": 83.3,
+      "next": 43.7,
+      "right": 31,
+      "n": 71
+     }
+    ],
+    "fitted_median": 71.4,
+    "fitted_range": [
+     66.7,
+     83.3
+    ],
+    "next_median": 48.6,
+    "next_range": [
+     38.6,
+     56.3
+    ],
+    "next_pooled": 48.6,
+    "next_at65": 0
+   }
+  },
+  "spx_1928": {
+   "window": "1928-11-20 to 2000-11-17",
+   "sessions": 18079,
+   "main": {
+    "all": {
+     "n": 5247,
+     "right": 2606,
+     "hit": 49.7,
+     "chance": 49.3,
+     "edge": 0.4,
+     "p": 0.5827,
+     "up_calls": 1965,
+     "down_calls": 3282
+    },
+    "rule": {
+     "n": 2635,
+     "right": 1294,
+     "hit": 49.1,
+     "chance": 49.3,
+     "edge": -0.2,
+     "p": 0.8502,
+     "up_calls": 994,
+     "down_calls": 1641
+    }
+   }
+  }
+ },
+ "november": {
+  "days": [
+   {
+    "date": "2026-11-02",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Shukla",
+     "sunrise": "06:32 ET",
+     "call": "Bearish",
+     "span": "02 Nov 01:36 \u2013 02 Nov 23:24 ET",
+     "span_et": "02 Nov 01:36 \u2013 02 Nov 23:24 ET",
+     "ends_et": "2026-11-02T23:24:08-05:00",
+     "open": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "move": -0.51,
+     "close": 7541.4,
+     "result": "right",
+     "result_rule": "right"
+    },
+    "sensex": {
+     "yoga": "Shubha",
+     "sunrise": "06:42 IST",
+     "call": "no call",
+     "span": "01 Nov 14:39 \u2013 02 Nov 12:06 IST",
+     "span_et": "01 Nov 04:09 \u2013 02 Nov 01:36 ET",
+     "ends_et": "2026-11-02T01:36:47-05:00",
+     "open": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "move": 1.66,
+     "close": 75692.78,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-03",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Brahma",
+     "sunrise": "06:33 ET",
+     "call": "no call",
+     "span": "02 Nov 23:24 \u2013 03 Nov 21:31 ET",
+     "span_et": "02 Nov 23:24 \u2013 03 Nov 21:31 ET",
+     "ends_et": "2026-11-03T21:31:03-05:00",
+     "open": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "move": 0.36,
+     "close": 7568.92,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Shukla",
+     "sunrise": "06:43 IST",
+     "call": "Bearish",
+     "span": "02 Nov 12:06 \u2013 03 Nov 09:54 IST",
+     "span_et": "02 Nov 01:36 \u2013 02 Nov 23:24 ET",
+     "ends_et": "2026-11-02T23:24:08-05:00",
+     "open": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "move": 1.62,
+     "close": 76917.85,
+     "result": "wrong",
+     "result_rule": "wrong"
+    }
+   },
+   {
+    "date": "2026-11-04",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Indra",
+     "sunrise": "06:34 ET",
+     "call": "no call",
+     "span": "03 Nov 21:31 \u2013 04 Nov 19:56 ET",
+     "span_et": "03 Nov 21:31 \u2013 04 Nov 19:56 ET",
+     "ends_et": "2026-11-04T19:56:34-05:00",
+     "open": {
+      "yoga": "Indra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Indra",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "move": 1.58,
+     "close": 7688.62,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Brahma",
+     "sunrise": "06:43 IST",
+     "call": "no call",
+     "span": "03 Nov 09:54 \u2013 04 Nov 08:01 IST",
+     "span_et": "02 Nov 23:24 \u2013 03 Nov 21:31 ET",
+     "ends_et": "2026-11-03T21:31:03-05:00",
+     "open": {
+      "yoga": "Indra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Indra",
+      "call": "no call"
+     },
+     "move": 0.5,
+     "close": 77301.4,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-05",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Vaidhriti",
+     "sunrise": "06:35 ET",
+     "call": "no call",
+     "span": "04 Nov 19:56 \u2013 05 Nov 18:39 ET",
+     "span_et": "04 Nov 19:56 \u2013 05 Nov 18:39 ET",
+     "ends_et": "2026-11-05T18:39:46-05:00",
+     "open": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "move": -4.36,
+     "close": 7353.73,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Vaidhriti",
+     "sunrise": "06:44 IST",
+     "call": "no call",
+     "span": "05 Nov 06:26 \u2013 06 Nov 05:09 IST",
+     "span_et": "04 Nov 19:56 \u2013 05 Nov 18:39 ET",
+     "ends_et": "2026-11-05T18:39:46-05:00",
+     "open": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "move": 2.6,
+     "close": 79310.01,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-06",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Vishkambha",
+     "sunrise": "06:37 ET",
+     "call": "no call",
+     "span": "05 Nov 18:39 \u2013 06 Nov 17:40 ET",
+     "span_et": "05 Nov 18:39 \u2013 06 Nov 17:40 ET",
+     "ends_et": "2026-11-06T17:40:08-05:00",
+     "open": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "move": 0.31,
+     "close": 7376.86,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Vishkambha",
+     "sunrise": "06:44 IST",
+     "call": "no call",
+     "span": "06 Nov 05:09 \u2013 07 Nov 04:10 IST",
+     "span_et": "05 Nov 18:39 \u2013 06 Nov 17:40 ET",
+     "ends_et": "2026-11-06T17:40:08-05:00",
+     "open": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "move": 2.17,
+     "close": 81028.02,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-09",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Saubhagya",
+     "sunrise": "06:40 ET",
+     "call": "Bullish",
+     "span": "08 Nov 16:33 \u2013 09 Nov 16:27 ET",
+     "span_et": "08 Nov 16:33 \u2013 09 Nov 16:27 ET",
+     "ends_et": "2026-11-09T16:27:10-05:00",
+     "open": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "india": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "move": 2.35,
+     "close": 7549.94,
+     "result": "right",
+     "result_rule": "right"
+    },
+    "sensex": {
+     "yoga": "Saubhagya",
+     "sunrise": "06:46 IST",
+     "call": "Bullish",
+     "span": "09 Nov 03:03 \u2013 10 Nov 02:57 IST",
+     "span_et": "08 Nov 16:33 \u2013 09 Nov 16:27 ET",
+     "ends_et": "2026-11-09T16:27:10-05:00",
+     "open": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "move": 0.1,
+     "close": 81106.65,
+     "result": "right",
+     "result_rule": "too small"
+    }
+   },
+   {
+    "date": "2026-11-10",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Shobhana",
+     "sunrise": "06:41 ET",
+     "call": "no call",
+     "span": "09 Nov 16:27 \u2013 10 Nov 16:39 ET",
+     "span_et": "09 Nov 16:27 \u2013 10 Nov 16:39 ET",
+     "ends_et": "2026-11-10T16:39:53-05:00",
+     "open": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "move": -0.38,
+     "close": 7520.93,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": null
+   },
+   {
+    "date": "2026-11-11",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Atiganda",
+     "sunrise": "06:43 ET",
+     "call": "Bearish",
+     "span": "10 Nov 16:39 \u2013 11 Nov 17:10 ET",
+     "span_et": "10 Nov 16:39 \u2013 11 Nov 17:10 ET",
+     "ends_et": "2026-11-11T17:10:32-05:00",
+     "open": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "move": 1.31,
+     "close": 7619.38,
+     "result": "wrong",
+     "result_rule": "wrong"
+    },
+    "sensex": {
+     "yoga": "Atiganda",
+     "sunrise": "06:47 IST",
+     "call": "Bearish",
+     "span": "11 Nov 03:09 \u2013 12 Nov 03:40 IST",
+     "span_et": "10 Nov 16:39 \u2013 11 Nov 17:10 ET",
+     "ends_et": "2026-11-11T17:10:32-05:00",
+     "open": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "move": 0.95,
+     "close": 81879.4,
+     "result": "wrong",
+     "result_rule": "wrong"
+    }
+   },
+   {
+    "date": "2026-11-12",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Sukarma",
+     "sunrise": "06:44 ET",
+     "call": "no call",
+     "span": "11 Nov 17:10 \u2013 12 Nov 17:56 ET",
+     "span_et": "11 Nov 17:10 \u2013 12 Nov 17:56 ET",
+     "ends_et": "2026-11-12T17:56:31-05:00",
+     "open": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "move": -0.35,
+     "close": 7592.4,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Sukarma",
+     "sunrise": "06:47 IST",
+     "call": "no call",
+     "span": "12 Nov 03:40 \u2013 13 Nov 04:26 IST",
+     "span_et": "11 Nov 17:10 \u2013 12 Nov 17:56 ET",
+     "ends_et": "2026-11-12T17:56:31-05:00",
+     "open": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "move": 0.04,
+     "close": 81911.01,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-13",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Dhriti",
+     "sunrise": "06:45 ET",
+     "call": "Bearish",
+     "span": "12 Nov 17:56 \u2013 13 Nov 18:52 ET",
+     "span_et": "12 Nov 17:56 \u2013 13 Nov 18:52 ET",
+     "ends_et": "2026-11-13T18:52:59-05:00",
+     "open": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "move": -0.4,
+     "close": 7561.67,
+     "result": "right",
+     "result_rule": "too small"
+    },
+    "sensex": {
+     "yoga": "Dhriti",
+     "sunrise": "06:48 IST",
+     "call": "Bearish",
+     "span": "13 Nov 04:26 \u2013 14 Nov 05:22 IST",
+     "span_et": "12 Nov 17:56 \u2013 13 Nov 18:52 ET",
+     "ends_et": "2026-11-13T18:52:59-05:00",
+     "open": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "move": -0.39,
+     "close": 81592.45,
+     "result": "right",
+     "result_rule": "too small"
+    }
+   },
+   {
+    "date": "2026-11-16",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Vriddhi",
+     "sunrise": "06:48 ET",
+     "call": "no call",
+     "span": "15 Nov 20:46 \u2013 16 Nov 21:24 ET",
+     "span_et": "15 Nov 20:46 \u2013 16 Nov 21:24 ET",
+     "ends_et": "2026-11-16T21:24:05-05:00",
+     "open": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "move": -1.92,
+     "close": 7416.59,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Ganda",
+     "sunrise": "06:50 IST",
+     "call": "no call",
+     "span": "15 Nov 06:22 \u2013 16 Nov 07:16 IST",
+     "span_et": "14 Nov 19:52 \u2013 15 Nov 20:46 ET",
+     "ends_et": "2026-11-15T20:46:29-05:00",
+     "open": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "move": 0.63,
+     "close": 82104.79,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-17",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Dhruva",
+     "sunrise": "06:50 ET",
+     "call": "no call",
+     "span": "16 Nov 21:24 \u2013 17 Nov 21:35 ET",
+     "span_et": "16 Nov 21:24 \u2013 17 Nov 21:35 ET",
+     "ends_et": "2026-11-17T21:35:36-05:00",
+     "open": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "move": -1.03,
+     "close": 7340.53,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Vriddhi",
+     "sunrise": "06:50 IST",
+     "call": "no call",
+     "span": "16 Nov 07:16 \u2013 17 Nov 07:54 IST",
+     "span_et": "15 Nov 20:46 \u2013 16 Nov 21:24 ET",
+     "ends_et": "2026-11-16T21:24:05-05:00",
+     "open": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "move": 0.52,
+     "close": 82532.19,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-18",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Vyaghata",
+     "sunrise": "06:51 ET",
+     "call": "Bearish",
+     "span": "17 Nov 21:35 \u2013 18 Nov 21:12 ET",
+     "span_et": "17 Nov 21:35 \u2013 18 Nov 21:12 ET",
+     "ends_et": "2026-11-18T21:12:47-05:00",
+     "open": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "move": -0.23,
+     "close": 7323.63,
+     "result": "right",
+     "result_rule": "too small"
+    },
+    "sensex": {
+     "yoga": "Dhruva",
+     "sunrise": "06:51 IST",
+     "call": "no call",
+     "span": "17 Nov 07:54 \u2013 18 Nov 08:05 IST",
+     "span_et": "16 Nov 21:24 \u2013 17 Nov 21:35 ET",
+     "ends_et": "2026-11-17T21:35:36-05:00",
+     "open": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "move": -0.61,
+     "close": 82031.81,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-19",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Harshana",
+     "sunrise": "06:52 ET",
+     "call": "no call",
+     "span": "18 Nov 21:12 \u2013 19 Nov 20:10 ET",
+     "span_et": "18 Nov 21:12 \u2013 19 Nov 20:10 ET",
+     "ends_et": "2026-11-19T20:10:14-05:00",
+     "open": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "move": -2.02,
+     "close": 7175.83,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Vyaghata",
+     "sunrise": "06:51 IST",
+     "call": "Bearish",
+     "span": "18 Nov 08:05 \u2013 19 Nov 07:42 IST",
+     "span_et": "17 Nov 21:35 \u2013 18 Nov 21:12 ET",
+     "ends_et": "2026-11-18T21:12:47-05:00",
+     "open": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "move": 1.21,
+     "close": 83021.75,
+     "result": "wrong",
+     "result_rule": "wrong"
+    }
+   },
+   {
+    "date": "2026-11-20",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Vajra",
+     "sunrise": "06:53 ET",
+     "call": "no call",
+     "span": "19 Nov 20:10 \u2013 20 Nov 18:25 ET",
+     "span_et": "19 Nov 20:10 \u2013 20 Nov 18:25 ET",
+     "ends_et": "2026-11-20T18:25:51-05:00",
+     "open": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "move": -3.7,
+     "close": 6910.39,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Vajra",
+     "sunrise": "06:52 IST",
+     "call": "no call",
+     "span": "20 Nov 06:40 \u2013 21 Nov 04:55 IST",
+     "span_et": "19 Nov 20:10 \u2013 20 Nov 18:25 ET",
+     "ends_et": "2026-11-20T18:25:51-05:00",
+     "open": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "move": 1.08,
+     "close": 83919.71,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-23",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Variyana",
+     "sunrise": "06:57 ET",
+     "call": "no call",
+     "span": "22 Nov 12:59 \u2013 23 Nov 09:28 ET",
+     "span_et": "22 Nov 12:59 \u2013 23 Nov 09:28 ET",
+     "ends_et": "2026-11-23T09:28:44-05:00",
+     "open": {
+      "yoga": "Parigha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Parigha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "move": 4.73,
+     "close": 7237.17,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Variyana",
+     "sunrise": "06:54 IST",
+     "call": "no call",
+     "span": "22 Nov 23:29 \u2013 23 Nov 19:58 IST",
+     "span_et": "22 Nov 12:59 \u2013 23 Nov 09:28 ET",
+     "ends_et": "2026-11-23T09:28:44-05:00",
+     "open": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "move": -1.77,
+     "close": 82435.99,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-24",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Shiva",
+     "sunrise": "06:58 ET",
+     "call": "Bullish",
+     "span": "24 Nov 05:35 \u2013 25 Nov 01:29 ET",
+     "span_et": "24 Nov 05:35 \u2013 25 Nov 01:29 ET",
+     "ends_et": "2026-11-25T01:29:56-05:00",
+     "open": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     },
+     "india": {
+      "yoga": "Parigha",
+      "call": "no call"
+     },
+     "move": -0.5,
+     "close": 7201.09,
+     "result": "wrong",
+     "result_rule": "too small"
+    },
+    "sensex": null
+   },
+   {
+    "date": "2026-11-25",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Siddha",
+     "sunrise": "06:59 ET",
+     "call": "no call",
+     "span": "25 Nov 01:29 \u2013 25 Nov 21:19 ET",
+     "span_et": "25 Nov 01:29 \u2013 25 Nov 21:19 ET",
+     "ends_et": "2026-11-25T21:19:56-05:00",
+     "open": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     },
+     "move": -0.25,
+     "close": 7182.78,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Shiva",
+     "sunrise": "06:55 IST",
+     "call": "Bullish",
+     "span": "24 Nov 16:05 \u2013 25 Nov 11:59 IST",
+     "span_et": "24 Nov 05:35 \u2013 25 Nov 01:29 ET",
+     "ends_et": "2026-11-25T01:29:56-05:00",
+     "open": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "move": 1.82,
+     "close": 83938.28,
+     "result": "right",
+     "result_rule": "right"
+    }
+   },
+   {
+    "date": "2026-11-26",
+    "weekday": "Thu",
+    "spx": null,
+    "sensex": {
+     "yoga": "Siddha",
+     "sunrise": "06:56 IST",
+     "call": "no call",
+     "span": "25 Nov 11:59 \u2013 26 Nov 07:49 IST",
+     "span_et": "25 Nov 01:29 \u2013 25 Nov 21:19 ET",
+     "ends_et": "2026-11-25T21:19:56-05:00",
+     "open": {
+      "yoga": "Sadhya",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Sadhya",
+      "call": "no call"
+     },
+     "move": 0.46,
+     "close": 84328.59,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   },
+   {
+    "date": "2026-11-27",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Shubha",
+     "sunrise": "07:01 ET",
+     "call": "no call",
+     "span": "26 Nov 17:14 \u2013 27 Nov 13:21 ET",
+     "span_et": "26 Nov 17:14 \u2013 27 Nov 13:21 ET",
+     "ends_et": "2026-11-27T13:21:44-05:00",
+     "open": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "move": 1.6,
+     "close": 7297.49,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    },
+    "sensex": {
+     "yoga": "Shubha",
+     "sunrise": "06:56 IST",
+     "call": "no call",
+     "span": "27 Nov 03:44 \u2013 27 Nov 23:51 IST",
+     "span_et": "26 Nov 17:14 \u2013 27 Nov 13:21 ET",
+     "ends_et": "2026-11-27T13:21:44-05:00",
+     "open": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "move": -1.17,
+     "close": 83339.26,
+     "result": "\u2013",
+     "result_rule": "\u2013"
+    }
+   }
+  ],
+  "markets": {
+   "spx": {
+    "score": {
+     "yoga at sunrise": {
+      "all": {
+       "n": 6,
+       "right": 4,
+       "hit": 66.7,
+       "chance": 54.4,
+       "edge": 12.3,
+       "p": 0.6836,
+       "up_calls": 2,
+       "down_calls": 4
+      },
+      "rule": {
+       "n": 3,
+       "right": 2,
+       "hit": 66.7,
+       "chance": 51.5,
+       "edge": 15.2,
+       "p": 1.0,
+       "up_calls": 1,
+       "down_calls": 2
+      }
+     },
+     "yoga at the open": {
+      "all": {
+       "n": 6,
+       "right": 4,
+       "hit": 66.7,
+       "chance": 54.4,
+       "edge": 12.3,
+       "p": 0.6836,
+       "up_calls": 2,
+       "down_calls": 4
+      },
+      "rule": {
+       "n": 3,
+       "right": 2,
+       "hit": 66.7,
+       "chance": 51.5,
+       "edge": 15.2,
+       "p": 1.0,
+       "up_calls": 1,
+       "down_calls": 2
+      }
+     },
+     "yoga for most of the session": {
+      "all": {
+       "n": 6,
+       "right": 4,
+       "hit": 66.7,
+       "chance": 54.4,
+       "edge": 12.3,
+       "p": 0.6836,
+       "up_calls": 2,
+       "down_calls": 4
+      },
+      "rule": {
+       "n": 3,
+       "right": 2,
+       "hit": 66.7,
+       "chance": 51.5,
+       "edge": 15.2,
+       "p": 1.0,
+       "up_calls": 1,
+       "down_calls": 2
+      }
+     },
+     "Indian almanac's yoga (Mumbai sunrise)": {
+      "all": {
+       "n": 6,
+       "right": 3,
+       "hit": 50.0,
+       "chance": 54.4,
+       "edge": -4.4,
+       "p": 1.0,
+       "up_calls": 2,
+       "down_calls": 4
+      },
+      "rule": {
+       "n": 3,
+       "right": 2,
+       "hit": 66.7,
+       "chance": 51.5,
+       "edge": 15.2,
+       "p": 1.0,
+       "up_calls": 1,
+       "down_calls": 2
+      }
+     }
+    },
+    "up_share": {
+     "all": 36.8,
+     "rule": 45.5
+    },
+    "main": {
+     "all": {
+      "n": 6,
+      "right": 4,
+      "hit": 66.7,
+      "chance": 54.4,
+      "edge": 12.3,
+      "p": 0.6836,
+      "up_calls": 2,
+      "down_calls": 4
+     },
+     "rule": {
+      "n": 3,
+      "right": 2,
+      "hit": 66.7,
+      "chance": 51.5,
+      "edge": 15.2,
+      "p": 1.0,
+      "up_calls": 1,
+      "down_calls": 2
+     }
+    }
+   },
+   "sensex": {
+    "score": {
+     "yoga at sunrise": {
+      "all": {
+       "n": 6,
+       "right": 3,
+       "hit": 50.0,
+       "chance": 40.7,
+       "edge": 9.3,
+       "p": 0.6252,
+       "up_calls": 2,
+       "down_calls": 4
+      },
+      "rule": {
+       "n": 4,
+       "right": 1,
+       "hit": 25.0,
+       "chance": 36.5,
+       "edge": -11.5,
+       "p": 1.0,
+       "up_calls": 1,
+       "down_calls": 3
+      }
+     },
+     "yoga at the open": {
+      "all": {
+       "n": 6,
+       "right": 4,
+       "hit": 66.7,
+       "chance": 40.7,
+       "edge": 25.9,
+       "p": 0.1614,
+       "up_calls": 2,
+       "down_calls": 4
+      },
+      "rule": {
+       "n": 4,
+       "right": 2,
+       "hit": 50.0,
+       "chance": 36.5,
+       "edge": 13.5,
+       "p": 0.5553,
+       "up_calls": 1,
+       "down_calls": 3
+      }
+     },
+     "yoga for most of the session": {
+      "all": {
+       "n": 5,
+       "right": 3,
+       "hit": 60.0,
+       "chance": 33.3,
+       "edge": 26.7,
+       "p": 0.2573,
+       "up_calls": 1,
+       "down_calls": 4
+      },
+      "rule": {
+       "n": 3,
+       "right": 1,
+       "hit": 33.3,
+       "chance": 23.1,
+       "edge": 10.3,
+       "p": 0.5448,
+       "up_calls": 0,
+       "down_calls": 3
+      }
+     }
+    },
+    "up_share": {
+     "all": 77.8,
+     "rule": 76.9
+    },
+    "main": {
+     "all": {
+      "n": 6,
+      "right": 3,
+      "hit": 50.0,
+      "chance": 40.7,
+      "edge": 9.3,
+      "p": 0.6252,
+      "up_calls": 2,
+      "down_calls": 4
+     },
+     "rule": {
+      "n": 4,
+      "right": 1,
+      "hit": 25.0,
+      "chance": 36.5,
+      "edge": -11.5,
+      "p": 1.0,
+      "up_calls": 1,
+      "down_calls": 3
+     }
+    }
+   }
+  }
+ },
+ "forward": {
+  "start": "2026-11-30",
+  "calls": [
+   {
+    "date": "2026-11-30",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Vaidhriti",
+     "sunrise": "07:04 ET",
+     "call": "no call",
+     "span": "30 Nov 03:57 \u2013 01 Dec 01:45 ET",
+     "span_et": "30 Nov 03:57 \u2013 01 Dec 01:45 ET",
+     "ends_et": "2026-12-01T01:45:14-05:00",
+     "open": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Indra",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Indra",
+     "sunrise": "06:58 IST",
+     "call": "no call",
+     "span": "29 Nov 17:08 \u2013 30 Nov 14:27 IST",
+     "span_et": "29 Nov 06:38 \u2013 30 Nov 03:57 ET",
+     "ends_et": "2026-11-30T03:57:30-05:00",
+     "open": {
+      "yoga": "Indra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Indra",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-01",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Vishkambha",
+     "sunrise": "07:05 ET",
+     "call": "no call",
+     "span": "01 Dec 01:45 \u2013 02 Dec 00:01 ET",
+     "span_et": "01 Dec 01:45 \u2013 02 Dec 00:01 ET",
+     "ends_et": "2026-12-02T00:01:49-05:00",
+     "open": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vaidhriti",
+     "sunrise": "06:59 IST",
+     "call": "no call",
+     "span": "30 Nov 14:27 \u2013 01 Dec 12:15 IST",
+     "span_et": "30 Nov 03:57 \u2013 01 Dec 01:45 ET",
+     "ends_et": "2026-12-01T01:45:14-05:00",
+     "open": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-02",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Priti",
+     "sunrise": "07:06 ET",
+     "call": "Bullish",
+     "span": "02 Dec 00:01 \u2013 02 Dec 22:45 ET",
+     "span_et": "02 Dec 00:01 \u2013 02 Dec 22:45 ET",
+     "ends_et": "2026-12-02T22:45:29-05:00",
+     "open": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     },
+     "india": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vishkambha",
+     "sunrise": "06:59 IST",
+     "call": "no call",
+     "span": "01 Dec 12:15 \u2013 02 Dec 10:31 IST",
+     "span_et": "01 Dec 01:45 \u2013 02 Dec 00:01 ET",
+     "ends_et": "2026-12-02T00:01:49-05:00",
+     "open": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-03",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Ayushman",
+     "sunrise": "07:07 ET",
+     "call": "no call",
+     "span": "02 Dec 22:45 \u2013 03 Dec 21:53 ET",
+     "span_et": "02 Dec 22:45 \u2013 03 Dec 21:53 ET",
+     "ends_et": "2026-12-03T21:53:36-05:00",
+     "open": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     }
+    },
+    "sensex": {
+     "yoga": "Priti",
+     "sunrise": "07:00 IST",
+     "call": "Bullish",
+     "span": "02 Dec 10:31 \u2013 03 Dec 09:15 IST",
+     "span_et": "02 Dec 00:01 \u2013 02 Dec 22:45 ET",
+     "ends_et": "2026-12-02T22:45:29-05:00",
+     "open": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-04",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Saubhagya",
+     "sunrise": "07:08 ET",
+     "call": "Bullish",
+     "span": "03 Dec 21:53 \u2013 04 Dec 21:23 ET",
+     "span_et": "03 Dec 21:53 \u2013 04 Dec 21:23 ET",
+     "ends_et": "2026-12-04T21:23:16-05:00",
+     "open": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "india": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Ayushman",
+     "sunrise": "07:00 IST",
+     "call": "no call",
+     "span": "03 Dec 09:15 \u2013 04 Dec 08:23 IST",
+     "span_et": "02 Dec 22:45 \u2013 03 Dec 21:53 ET",
+     "ends_et": "2026-12-03T21:53:36-05:00",
+     "open": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-07",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Sukarma",
+     "sunrise": "07:11 ET",
+     "call": "no call",
+     "span": "06 Dec 21:16 \u2013 07 Dec 21:36 ET",
+     "span_et": "06 Dec 21:16 \u2013 07 Dec 21:36 ET",
+     "ends_et": "2026-12-07T21:36:44-05:00",
+     "open": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Atiganda",
+     "sunrise": "07:02 IST",
+     "call": "Bearish",
+     "span": "06 Dec 07:41 \u2013 07 Dec 07:46 IST",
+     "span_et": "05 Dec 21:11 \u2013 06 Dec 21:16 ET",
+     "ends_et": "2026-12-06T21:16:49-05:00",
+     "open": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-08",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Dhriti",
+     "sunrise": "07:12 ET",
+     "call": "Bearish",
+     "span": "07 Dec 21:36 \u2013 08 Dec 22:09 ET",
+     "span_et": "07 Dec 21:36 \u2013 08 Dec 22:09 ET",
+     "ends_et": "2026-12-08T22:09:59-05:00",
+     "open": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Sukarma",
+     "sunrise": "07:03 IST",
+     "call": "no call",
+     "span": "07 Dec 07:46 \u2013 08 Dec 08:06 IST",
+     "span_et": "06 Dec 21:16 \u2013 07 Dec 21:36 ET",
+     "ends_et": "2026-12-07T21:36:44-05:00",
+     "open": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-09",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Shula",
+     "sunrise": "07:13 ET",
+     "call": "no call",
+     "span": "08 Dec 22:09 \u2013 09 Dec 22:54 ET",
+     "span_et": "08 Dec 22:09 \u2013 09 Dec 22:54 ET",
+     "ends_et": "2026-12-09T22:54:46-05:00",
+     "open": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Dhriti",
+     "sunrise": "07:04 IST",
+     "call": "Bearish",
+     "span": "08 Dec 08:06 \u2013 09 Dec 08:39 IST",
+     "span_et": "07 Dec 21:36 \u2013 08 Dec 22:09 ET",
+     "ends_et": "2026-12-08T22:09:59-05:00",
+     "open": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shula",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-10",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Ganda",
+     "sunrise": "07:14 ET",
+     "call": "no call",
+     "span": "09 Dec 22:54 \u2013 10 Dec 23:48 ET",
+     "span_et": "09 Dec 22:54 \u2013 10 Dec 23:48 ET",
+     "ends_et": "2026-12-10T23:48:27-05:00",
+     "open": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shula",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Shula",
+     "sunrise": "07:04 IST",
+     "call": "no call",
+     "span": "09 Dec 08:39 \u2013 10 Dec 09:24 IST",
+     "span_et": "08 Dec 22:09 \u2013 09 Dec 22:54 ET",
+     "ends_et": "2026-12-09T22:54:46-05:00",
+     "open": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ganda",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-11",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Vriddhi",
+     "sunrise": "07:15 ET",
+     "call": "no call",
+     "span": "10 Dec 23:48 \u2013 12 Dec 00:47 ET",
+     "span_et": "10 Dec 23:48 \u2013 12 Dec 00:47 ET",
+     "ends_et": "2026-12-12T00:47:03-05:00",
+     "open": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Ganda",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Ganda",
+     "sunrise": "07:05 IST",
+     "call": "no call",
+     "span": "10 Dec 09:24 \u2013 11 Dec 10:18 IST",
+     "span_et": "09 Dec 22:54 \u2013 10 Dec 23:48 ET",
+     "ends_et": "2026-12-10T23:48:27-05:00",
+     "open": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-14",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Harshana",
+     "sunrise": "07:17 ET",
+     "call": "no call",
+     "span": "14 Dec 02:34 \u2013 15 Dec 03:08 ET",
+     "span_et": "14 Dec 02:34 \u2013 15 Dec 03:08 ET",
+     "ends_et": "2026-12-15T03:08:00-05:00",
+     "open": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Vyaghata",
+     "sunrise": "07:07 IST",
+     "call": "Bearish",
+     "span": "13 Dec 12:14 \u2013 14 Dec 13:04 IST",
+     "span_et": "13 Dec 01:44 \u2013 14 Dec 02:34 ET",
+     "ends_et": "2026-12-14T02:34:40-05:00",
+     "open": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-15",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Vajra",
+     "sunrise": "07:18 ET",
+     "call": "no call",
+     "span": "15 Dec 03:08 \u2013 16 Dec 03:16 ET",
+     "span_et": "15 Dec 03:08 \u2013 16 Dec 03:16 ET",
+     "ends_et": "2026-12-16T03:16:16-05:00",
+     "open": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Harshana",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Harshana",
+     "sunrise": "07:07 IST",
+     "call": "no call",
+     "span": "14 Dec 13:04 \u2013 15 Dec 13:38 IST",
+     "span_et": "14 Dec 02:34 \u2013 15 Dec 03:08 ET",
+     "ends_et": "2026-12-15T03:08:00-05:00",
+     "open": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Harshana",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-16",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Siddhi",
+     "sunrise": "07:18 ET",
+     "call": "Bearish",
+     "span": "16 Dec 03:16 \u2013 17 Dec 02:51 ET",
+     "span_et": "16 Dec 03:16 \u2013 17 Dec 02:51 ET",
+     "ends_et": "2026-12-17T02:51:50-05:00",
+     "open": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Vajra",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vajra",
+     "sunrise": "07:08 IST",
+     "call": "no call",
+     "span": "15 Dec 13:38 \u2013 16 Dec 13:46 IST",
+     "span_et": "15 Dec 03:08 \u2013 16 Dec 03:16 ET",
+     "ends_et": "2026-12-16T03:16:16-05:00",
+     "open": {
+      "yoga": "Vajra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vajra",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-17",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Vyatipata",
+     "sunrise": "07:19 ET",
+     "call": "no call",
+     "span": "17 Dec 02:51 \u2013 18 Dec 01:49 ET",
+     "span_et": "17 Dec 02:51 \u2013 18 Dec 01:49 ET",
+     "ends_et": "2026-12-18T01:49:04-05:00",
+     "open": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Siddhi",
+     "sunrise": "07:08 IST",
+     "call": "Bearish",
+     "span": "16 Dec 13:46 \u2013 17 Dec 13:21 IST",
+     "span_et": "16 Dec 03:16 \u2013 17 Dec 02:51 ET",
+     "ends_et": "2026-12-17T02:51:50-05:00",
+     "open": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Variyana",
+     "sunrise": "07:20 ET",
+     "call": "no call",
+     "span": "18 Dec 01:49 \u2013 19 Dec 00:05 ET",
+     "span_et": "18 Dec 01:49 \u2013 19 Dec 00:05 ET",
+     "ends_et": "2026-12-19T00:05:08-05:00",
+     "open": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vyatipata",
+     "sunrise": "07:09 IST",
+     "call": "no call",
+     "span": "17 Dec 13:21 \u2013 18 Dec 12:19 IST",
+     "span_et": "17 Dec 02:51 \u2013 18 Dec 01:49 ET",
+     "ends_et": "2026-12-18T01:49:04-05:00",
+     "open": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Variyana",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-21",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Siddha",
+     "sunrise": "07:21 ET",
+     "call": "no call",
+     "span": "20 Dec 18:37 \u2013 21 Dec 15:02 ET",
+     "span_et": "20 Dec 18:37 \u2013 21 Dec 15:02 ET",
+     "ends_et": "2026-12-21T15:02:23-05:00",
+     "open": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Siddha",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Siddha",
+     "sunrise": "07:10 IST",
+     "call": "no call",
+     "span": "21 Dec 05:07 \u2013 22 Dec 01:32 IST",
+     "span_et": "20 Dec 18:37 \u2013 21 Dec 15:02 ET",
+     "ends_et": "2026-12-21T15:02:23-05:00",
+     "open": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Siddha",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-22",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Sadhya",
+     "sunrise": "07:22 ET",
+     "call": "no call",
+     "span": "21 Dec 15:02 \u2013 22 Dec 11:02 ET",
+     "span_et": "21 Dec 15:02 \u2013 22 Dec 11:02 ET",
+     "ends_et": "2026-12-22T11:02:17-05:00",
+     "open": {
+      "yoga": "Sadhya",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Sadhya",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Sadhya",
+     "sunrise": "07:11 IST",
+     "call": "no call",
+     "span": "22 Dec 01:32 \u2013 22 Dec 21:32 IST",
+     "span_et": "21 Dec 15:02 \u2013 22 Dec 11:02 ET",
+     "ends_et": "2026-12-22T11:02:17-05:00",
+     "open": {
+      "yoga": "Sadhya",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Sadhya",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-23",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Shukla",
+     "sunrise": "07:22 ET",
+     "call": "Bearish",
+     "span": "23 Dec 06:45 \u2013 24 Dec 02:21 ET",
+     "span_et": "23 Dec 06:45 \u2013 24 Dec 02:21 ET",
+     "ends_et": "2026-12-24T02:21:27-05:00",
+     "open": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Shubha",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Shubha",
+     "sunrise": "07:11 IST",
+     "call": "no call",
+     "span": "22 Dec 21:32 \u2013 23 Dec 17:15 IST",
+     "span_et": "22 Dec 11:02 \u2013 23 Dec 06:45 ET",
+     "ends_et": "2026-12-23T06:45:38-05:00",
+     "open": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shubha",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-24",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Brahma",
+     "sunrise": "07:23 ET",
+     "call": "no call",
+     "span": "24 Dec 02:21 \u2013 24 Dec 21:58 ET",
+     "span_et": "24 Dec 02:21 \u2013 24 Dec 21:58 ET",
+     "ends_et": "2026-12-24T21:58:50-05:00",
+     "open": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Shukla",
+     "sunrise": "07:12 IST",
+     "call": "Bearish",
+     "span": "23 Dec 17:15 \u2013 24 Dec 12:51 IST",
+     "span_et": "23 Dec 06:45 \u2013 24 Dec 02:21 ET",
+     "ends_et": "2026-12-24T02:21:27-05:00",
+     "open": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "weekday": "Fri",
+    "spx": {
+     "closed": "Christmas"
+    },
+    "sensex": {
+     "closed": "Christmas"
+    }
+   },
+   {
+    "date": "2026-12-28",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Priti",
+     "sunrise": "07:24 ET",
+     "call": "Bullish",
+     "span": "27 Dec 10:23 \u2013 28 Dec 07:25 ET",
+     "span_et": "27 Dec 10:23 \u2013 28 Dec 07:25 ET",
+     "ends_et": "2026-12-28T07:25:23-05:00",
+     "open": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     }
+    },
+    "sensex": {
+     "yoga": "Priti",
+     "sunrise": "07:14 IST",
+     "call": "Bullish",
+     "span": "27 Dec 20:53 \u2013 28 Dec 17:55 IST",
+     "span_et": "27 Dec 10:23 \u2013 28 Dec 07:25 ET",
+     "ends_et": "2026-12-28T07:25:23-05:00",
+     "open": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-29",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Saubhagya",
+     "sunrise": "07:24 ET",
+     "call": "Bullish",
+     "span": "29 Dec 05:00 \u2013 30 Dec 03:11 ET",
+     "span_et": "29 Dec 05:00 \u2013 30 Dec 03:11 ET",
+     "ends_et": "2026-12-30T03:11:32-05:00",
+     "open": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "india": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Ayushman",
+     "sunrise": "07:14 IST",
+     "call": "no call",
+     "span": "28 Dec 17:55 \u2013 29 Dec 15:30 IST",
+     "span_et": "28 Dec 07:25 \u2013 29 Dec 05:00 ET",
+     "ends_et": "2026-12-29T05:00:51-05:00",
+     "open": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ayushman",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2026-12-30",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Shobhana",
+     "sunrise": "07:24 ET",
+     "call": "no call",
+     "span": "30 Dec 03:11 \u2013 31 Dec 01:56 ET",
+     "span_et": "30 Dec 03:11 \u2013 31 Dec 01:56 ET",
+     "ends_et": "2026-12-31T01:56:44-05:00",
+     "open": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     }
+    },
+    "sensex": {
+     "yoga": "Saubhagya",
+     "sunrise": "07:14 IST",
+     "call": "Bullish",
+     "span": "29 Dec 15:30 \u2013 30 Dec 13:41 IST",
+     "span_et": "29 Dec 05:00 \u2013 30 Dec 03:11 ET",
+     "ends_et": "2026-12-30T03:11:32-05:00",
+     "open": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Saubhagya",
+      "call": "Bullish"
+     }
+    }
+   },
+   {
+    "date": "2026-12-31",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Atiganda",
+     "sunrise": "07:25 ET",
+     "call": "Bearish",
+     "span": "31 Dec 01:56 \u2013 01 Jan 01:13 ET",
+     "span_et": "31 Dec 01:56 \u2013 01 Jan 01:13 ET",
+     "ends_et": "2027-01-01T01:13:52-05:00",
+     "open": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Shobhana",
+     "sunrise": "07:15 IST",
+     "call": "no call",
+     "span": "30 Dec 13:41 \u2013 31 Dec 12:26 IST",
+     "span_et": "30 Dec 03:11 \u2013 31 Dec 01:56 ET",
+     "ends_et": "2026-12-31T01:56:44-05:00",
+     "open": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-01",
+    "weekday": "Fri",
+    "spx": {
+     "closed": "New Year's Day"
+    },
+    "sensex": {
+     "yoga": "Atiganda",
+     "sunrise": "07:15 IST",
+     "call": "Bearish",
+     "span": "31 Dec 12:26 \u2013 01 Jan 11:43 IST",
+     "span_et": "31 Dec 01:56 \u2013 01 Jan 01:13 ET",
+     "ends_et": "2027-01-01T01:13:52-05:00",
+     "open": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-04",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Ganda",
+     "sunrise": "07:25 ET",
+     "call": "no call",
+     "span": "04 Jan 01:33 \u2013 05 Jan 02:13 ET",
+     "span_et": "04 Jan 01:33 \u2013 05 Jan 02:13 ET",
+     "ends_et": "2027-01-05T02:13:18-05:00",
+     "open": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shula",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Shula",
+     "sunrise": "07:16 IST",
+     "call": "no call",
+     "span": "03 Jan 11:37 \u2013 04 Jan 12:03 IST",
+     "span_et": "03 Jan 01:07 \u2013 04 Jan 01:33 ET",
+     "ends_et": "2027-01-04T01:33:32-05:00",
+     "open": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ganda",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-05",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Vriddhi",
+     "sunrise": "07:25 ET",
+     "call": "no call",
+     "span": "05 Jan 02:13 \u2013 06 Jan 03:02 ET",
+     "span_et": "05 Jan 02:13 \u2013 06 Jan 03:02 ET",
+     "ends_et": "2027-01-06T03:02:10-05:00",
+     "open": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Ganda",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Ganda",
+     "sunrise": "07:16 IST",
+     "call": "no call",
+     "span": "04 Jan 12:03 \u2013 05 Jan 12:43 IST",
+     "span_et": "04 Jan 01:33 \u2013 05 Jan 02:13 ET",
+     "ends_et": "2027-01-05T02:13:18-05:00",
+     "open": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ganda",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-06",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Dhruva",
+     "sunrise": "07:25 ET",
+     "call": "no call",
+     "span": "06 Jan 03:02 \u2013 07 Jan 03:56 ET",
+     "span_et": "06 Jan 03:02 \u2013 07 Jan 03:56 ET",
+     "ends_et": "2027-01-07T03:56:19-05:00",
+     "open": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vriddhi",
+     "sunrise": "07:17 IST",
+     "call": "no call",
+     "span": "05 Jan 12:43 \u2013 06 Jan 13:32 IST",
+     "span_et": "05 Jan 02:13 \u2013 06 Jan 03:02 ET",
+     "ends_et": "2027-01-06T03:02:10-05:00",
+     "open": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vriddhi",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-07",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Vyaghata",
+     "sunrise": "07:25 ET",
+     "call": "Bearish",
+     "span": "07 Jan 03:56 \u2013 08 Jan 04:52 ET",
+     "span_et": "07 Jan 03:56 \u2013 08 Jan 04:52 ET",
+     "ends_et": "2027-01-08T04:52:05-05:00",
+     "open": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Dhruva",
+     "sunrise": "07:17 IST",
+     "call": "no call",
+     "span": "06 Jan 13:32 \u2013 07 Jan 14:26 IST",
+     "span_et": "06 Jan 03:02 \u2013 07 Jan 03:56 ET",
+     "ends_et": "2027-01-07T03:56:19-05:00",
+     "open": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Dhruva",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-08",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Harshana",
+     "sunrise": "07:25 ET",
+     "call": "no call",
+     "span": "08 Jan 04:52 \u2013 09 Jan 05:45 ET",
+     "span_et": "08 Jan 04:52 \u2013 09 Jan 05:45 ET",
+     "ends_et": "2027-01-09T05:45:42-05:00",
+     "open": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Harshana",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Vyaghata",
+     "sunrise": "07:17 IST",
+     "call": "Bearish",
+     "span": "07 Jan 14:26 \u2013 08 Jan 15:22 IST",
+     "span_et": "07 Jan 03:56 \u2013 08 Jan 04:52 ET",
+     "ends_et": "2027-01-08T04:52:05-05:00",
+     "open": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Vyaghata",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2027-01-11",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Vyatipata",
+     "sunrise": "07:24 ET",
+     "call": "no call",
+     "span": "11 Jan 07:08 \u2013 12 Jan 07:27 ET",
+     "span_et": "11 Jan 07:08 \u2013 12 Jan 07:27 ET",
+     "ends_et": "2027-01-12T07:27:45-05:00",
+     "open": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Siddhi",
+     "sunrise": "07:18 IST",
+     "call": "Bearish",
+     "span": "10 Jan 17:02 \u2013 11 Jan 17:38 IST",
+     "span_et": "10 Jan 06:32 \u2013 11 Jan 07:08 ET",
+     "ends_et": "2027-01-11T07:08:45-05:00",
+     "open": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Siddhi",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2027-01-12",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Vyatipata",
+     "sunrise": "07:24 ET",
+     "call": "no call",
+     "span": "11 Jan 07:08 \u2013 12 Jan 07:27 ET",
+     "span_et": "11 Jan 07:08 \u2013 12 Jan 07:27 ET",
+     "ends_et": "2027-01-12T07:27:45-05:00",
+     "open": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vyatipata",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "11 Jan 17:38 \u2013 12 Jan 17:57 IST",
+     "span_et": "11 Jan 07:08 \u2013 12 Jan 07:27 ET",
+     "ends_et": "2027-01-12T07:27:45-05:00",
+     "open": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vyatipata",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-13",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Variyana",
+     "sunrise": "07:23 ET",
+     "call": "no call",
+     "span": "12 Jan 07:27 \u2013 13 Jan 07:24 ET",
+     "span_et": "12 Jan 07:27 \u2013 13 Jan 07:24 ET",
+     "ends_et": "2027-01-13T07:24:08-05:00",
+     "open": {
+      "yoga": "Parigha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Parigha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Variyana",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Variyana",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "12 Jan 17:57 \u2013 13 Jan 17:54 IST",
+     "span_et": "12 Jan 07:27 \u2013 13 Jan 07:24 ET",
+     "ends_et": "2027-01-13T07:24:08-05:00",
+     "open": {
+      "yoga": "Variyana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Variyana",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-14",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Shiva",
+     "sunrise": "07:23 ET",
+     "call": "Bullish",
+     "span": "14 Jan 06:52 \u2013 15 Jan 05:48 ET",
+     "span_et": "14 Jan 06:52 \u2013 15 Jan 05:48 ET",
+     "ends_et": "2027-01-15T05:48:18-05:00",
+     "open": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     },
+     "india": {
+      "yoga": "Parigha",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Parigha",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "13 Jan 17:54 \u2013 14 Jan 17:22 IST",
+     "span_et": "13 Jan 07:24 \u2013 14 Jan 06:52 ET",
+     "ends_et": "2027-01-14T06:52:27-05:00",
+     "open": {
+      "yoga": "Parigha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Parigha",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-15",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Siddha",
+     "sunrise": "07:22 ET",
+     "call": "no call",
+     "span": "15 Jan 05:48 \u2013 16 Jan 04:08 ET",
+     "span_et": "15 Jan 05:48 \u2013 16 Jan 04:08 ET",
+     "ends_et": "2027-01-16T04:08:54-05:00",
+     "open": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Siddha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     }
+    },
+    "sensex": {
+     "yoga": "Shiva",
+     "sunrise": "07:18 IST",
+     "call": "Bullish",
+     "span": "14 Jan 17:22 \u2013 15 Jan 16:18 IST",
+     "span_et": "14 Jan 06:52 \u2013 15 Jan 05:48 ET",
+     "ends_et": "2027-01-15T05:48:18-05:00",
+     "open": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Shiva",
+      "call": "Bullish"
+     }
+    }
+   },
+   {
+    "date": "2027-01-18",
+    "weekday": "Mon",
+    "spx": {
+     "closed": "Martin Luther King Jr. Day"
+    },
+    "sensex": {
+     "yoga": "Shubha",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "17 Jan 12:23 \u2013 18 Jan 09:33 IST",
+     "span_et": "17 Jan 01:53 \u2013 17 Jan 23:03 ET",
+     "ends_et": "2027-01-17T23:03:54-05:00",
+     "open": {
+      "yoga": "Shubha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shukla",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2027-01-19",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Brahma",
+     "sunrise": "07:21 ET",
+     "call": "no call",
+     "span": "18 Jan 19:43 \u2013 19 Jan 15:57 ET",
+     "span_et": "18 Jan 19:43 \u2013 19 Jan 15:57 ET",
+     "ends_et": "2027-01-19T15:57:47-05:00",
+     "open": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Brahma",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Brahma",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "19 Jan 06:13 \u2013 20 Jan 02:27 IST",
+     "span_et": "18 Jan 19:43 \u2013 19 Jan 15:57 ET",
+     "ends_et": "2027-01-19T15:57:47-05:00",
+     "open": {
+      "yoga": "Brahma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Brahma",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-20",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Indra",
+     "sunrise": "07:20 ET",
+     "call": "no call",
+     "span": "19 Jan 15:57 \u2013 20 Jan 11:53 ET",
+     "span_et": "19 Jan 15:57 \u2013 20 Jan 11:53 ET",
+     "ends_et": "2027-01-20T11:53:32-05:00",
+     "open": {
+      "yoga": "Indra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Indra",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Indra",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "20 Jan 02:27 \u2013 20 Jan 22:23 IST",
+     "span_et": "19 Jan 15:57 \u2013 20 Jan 11:53 ET",
+     "ends_et": "2027-01-20T11:53:32-05:00",
+     "open": {
+      "yoga": "Indra",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Indra",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-21",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Vaidhriti",
+     "sunrise": "07:19 ET",
+     "call": "no call",
+     "span": "20 Jan 11:53 \u2013 21 Jan 07:38 ET",
+     "span_et": "20 Jan 11:53 \u2013 21 Jan 07:38 ET",
+     "ends_et": "2027-01-21T07:38:25-05:00",
+     "open": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vaidhriti",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "20 Jan 22:23 \u2013 21 Jan 18:08 IST",
+     "span_et": "20 Jan 11:53 \u2013 21 Jan 07:38 ET",
+     "ends_et": "2027-01-21T07:38:25-05:00",
+     "open": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vaidhriti",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-22",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Priti",
+     "sunrise": "07:19 ET",
+     "call": "Bullish",
+     "span": "22 Jan 03:20 \u2013 22 Jan 23:08 ET",
+     "span_et": "22 Jan 03:20 \u2013 22 Jan 23:08 ET",
+     "ends_et": "2027-01-22T23:08:32-05:00",
+     "open": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     },
+     "most": {
+      "yoga": "Priti",
+      "call": "Bullish"
+     },
+     "india": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Vishkambha",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "21 Jan 18:08 \u2013 22 Jan 13:50 IST",
+     "span_et": "21 Jan 07:38 \u2013 22 Jan 03:20 ET",
+     "ends_et": "2027-01-22T03:20:38-05:00",
+     "open": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Vishkambha",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-25",
+    "weekday": "Mon",
+    "spx": {
+     "yoga": "Shobhana",
+     "sunrise": "07:17 ET",
+     "call": "no call",
+     "span": "24 Jan 15:33 \u2013 25 Jan 12:24 ET",
+     "span_et": "24 Jan 15:33 \u2013 25 Jan 12:24 ET",
+     "ends_et": "2027-01-25T12:24:16-05:00",
+     "open": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Shobhana",
+     "sunrise": "07:18 IST",
+     "call": "no call",
+     "span": "25 Jan 02:03 \u2013 25 Jan 22:54 IST",
+     "span_et": "24 Jan 15:33 \u2013 25 Jan 12:24 ET",
+     "ends_et": "2027-01-25T12:24:16-05:00",
+     "open": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shobhana",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-26",
+    "weekday": "Tue",
+    "spx": {
+     "yoga": "Atiganda",
+     "sunrise": "07:16 ET",
+     "call": "Bearish",
+     "span": "25 Jan 12:24 \u2013 26 Jan 09:48 ET",
+     "span_et": "25 Jan 12:24 \u2013 26 Jan 09:48 ET",
+     "ends_et": "2027-01-26T09:48:28-05:00",
+     "open": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Atiganda",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "closed": "Republic Day"
+    }
+   },
+   {
+    "date": "2027-01-27",
+    "weekday": "Wed",
+    "spx": {
+     "yoga": "Sukarma",
+     "sunrise": "07:15 ET",
+     "call": "no call",
+     "span": "26 Jan 09:48 \u2013 27 Jan 07:49 ET",
+     "span_et": "26 Jan 09:48 \u2013 27 Jan 07:49 ET",
+     "ends_et": "2027-01-27T07:49:17-05:00",
+     "open": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "india": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Sukarma",
+     "sunrise": "07:17 IST",
+     "call": "no call",
+     "span": "26 Jan 20:18 \u2013 27 Jan 18:19 IST",
+     "span_et": "26 Jan 09:48 \u2013 27 Jan 07:49 ET",
+     "ends_et": "2027-01-27T07:49:17-05:00",
+     "open": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Sukarma",
+      "call": "no call"
+     }
+    }
+   },
+   {
+    "date": "2027-01-28",
+    "weekday": "Thu",
+    "spx": {
+     "yoga": "Shula",
+     "sunrise": "07:14 ET",
+     "call": "no call",
+     "span": "28 Jan 06:28 \u2013 29 Jan 05:43 ET",
+     "span_et": "28 Jan 06:28 \u2013 29 Jan 05:43 ET",
+     "ends_et": "2027-01-29T05:43:29-05:00",
+     "open": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     }
+    },
+    "sensex": {
+     "yoga": "Dhriti",
+     "sunrise": "07:17 IST",
+     "call": "Bearish",
+     "span": "27 Jan 18:19 \u2013 28 Jan 16:58 IST",
+     "span_et": "27 Jan 07:49 \u2013 28 Jan 06:28 ET",
+     "ends_et": "2027-01-28T06:28:00-05:00",
+     "open": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     },
+     "most": {
+      "yoga": "Dhriti",
+      "call": "Bearish"
+     }
+    }
+   },
+   {
+    "date": "2027-01-29",
+    "weekday": "Fri",
+    "spx": {
+     "yoga": "Ganda",
+     "sunrise": "07:13 ET",
+     "call": "no call",
+     "span": "29 Jan 05:43 \u2013 30 Jan 05:32 ET",
+     "span_et": "29 Jan 05:43 \u2013 30 Jan 05:32 ET",
+     "ends_et": "2027-01-30T05:32:16-05:00",
+     "open": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Ganda",
+      "call": "no call"
+     },
+     "india": {
+      "yoga": "Shula",
+      "call": "no call"
+     }
+    },
+    "sensex": {
+     "yoga": "Shula",
+     "sunrise": "07:17 IST",
+     "call": "no call",
+     "span": "28 Jan 16:58 \u2013 29 Jan 16:13 IST",
+     "span_et": "28 Jan 06:28 \u2013 29 Jan 05:43 ET",
+     "ends_et": "2027-01-29T05:43:29-05:00",
+     "open": {
+      "yoga": "Shula",
+      "call": "no call"
+     },
+     "most": {
+      "yoga": "Shula",
+      "call": "no call"
+     }
+    }
+   }
+  ],
+  "score": {
+   "spx": {
+    "all": {
+     "n": 0,
+     "right": 0,
+     "hit": null,
+     "chance": null,
+     "edge": null,
+     "p": null,
+     "up_calls": 0,
+     "down_calls": 0
+    },
+    "rule": {
+     "n": 0,
+     "right": 0,
+     "hit": null,
+     "chance": null,
+     "edge": null,
+     "p": null,
+     "up_calls": 0,
+     "down_calls": 0
+    }
+   },
+   "sensex": {
+    "all": {
+     "n": 0,
+     "right": 0,
+     "hit": null,
+     "chance": null,
+     "edge": null,
+     "p": null,
+     "up_calls": 0,
+     "down_calls": 0
+    },
+    "rule": {
+     "n": 0,
+     "right": 0,
+     "hit": null,
+     "chance": null,
+     "edge": null,
+     "p": null,
+     "up_calls": 0,
+     "down_calls": 0
+    }
+   }
+  }
+ },
+ "checks": [
+  {
+   "name": "Yoga names",
+   "ok": true,
+   "detail": "the eight yogas map to their panchang numbers; Shukla is the 24th yoga, not Shula (9th)"
+  },
+  {
+   "name": "Sunrise yogas recomputed directly",
+   "ok": true,
+   "detail": "84 of 84 November and forward sunrise yogas agree with a direct Swiss Ephemeris computation"
+  },
+  {
+   "name": "November sessions vs holidays",
+   "ok": true,
+   "detail": "S&P 19 sessions (expected 19), Sensex 18 sessions (expected 18)"
+  },
+  {
+   "name": "Not a rule",
+   "ok": true,
+   "detail": "the claim is not in the rule catalogue"
+  }
+ ],
+ "verdict": [
+  "November 2026 (sessions to 27 Nov; yoga at sunrise): S&P right on 4 of 6 calls (67%; chance 54%), Sensex 3 of 6 (50%; chance 41%). Counting only moves of 0.5% or more: S&P 2 of 3, Sensex 1 of 4. A month gives too few calls to separate skill from luck (p 0.68 and 0.63): over 26 years, 24% (S&P) and 25% (Sensex) of months would reach 65% by chance alone (a median of 6 calls a month).",
+  "Long run (20 Nov 2000 \u2013 31 Oct 2026): S&P right 48.5% of 1,928 calls (chance 49.0%), Sensex 48.9% of 1,883 (chance 49.2%); with the 0.5% rule 48.7% vs 49.0% and 49.0% vs 48.8%. No edge, and nothing near 65\u201374%. The same holds on the S&P 1928\u20132000 (49.7% vs 49.3%), in both halves, with the yoga at the open or for most of the session, and with the Indian almanac's yoga on the S&P. No single yoga passes the correction (lowest q 0.9897), and the claimed list does no better than random lists of 3 bullish and 5 bearish yogas (57% and 44% of them do as well).",
+  "Where 65\u201374% comes from: on the Sensex the list was right 70.7% over the last 12 months (Nov 2025 \u2013 Oct 2026; 73.2% with the yoga at the open), the best 12-month stretch in 26 years and higher than 99.96% of random lists of 3 bullish and 5 bearish yogas on the same days. In the 25 years before, the same list was right 48.0% (chance 49.1%), and the S&P showed nothing even in the last 12 months (53.4%, chance 49.5%). That is how a list fitted to the last year looks: picking the best 3 bullish and 5 bearish yogas on any one year gave 67\u201383% that year on the Sensex and 48.6% the year after (25 tries, never 65% in a following year); on the S&P 67\u201379% and 49.3%.",
+  "Forward record: calls from 30 Nov 2026 (the first session after the post) are listed and will be scored as prices arrive; none scored yet.",
+  "Status: an outside forecast, checked and scored; not added to the rules."
+ ]
+}

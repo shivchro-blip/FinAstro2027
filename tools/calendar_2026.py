@@ -139,6 +139,8 @@ def gather(a, b):
     kart = json.load(open(OUT / "kartari_test_ET.json"))
     sr["jan"] = json.load(open(OUT / "kartari_jan2027_ET.json"))
     sr["gp"] = json.load(open(OUT / "global_predictions_ET.json"))
+    yp = OUT / "yoga_claim_ET.json"                              # FinAstrology11 yoga claim (tools/yoga_claim.py), an outside forecast
+    sr["yoga"] = json.load(open(yp)) if yp.exists() else None
     sr["engine"] = json.load(open(OUT / "solar_return_engine_ET.json"))
     sr["gjc"] = json.load(open(OUT / "gold_jupiter_crash_ET.json"))
     sr["turns"] = json.load(open(OUT / "gold_turns_ET.json"))
@@ -242,6 +244,11 @@ def verify(res, sr, a, b):
             ", ".join(f"{SHORT[mk]} {'yes' if v else 'no'} ({len(bcj['markets'][mk]['full']['factors'])} factors)" for mk, v in rep.items()) + f"; test period {bcj['test']}")
     its = sr["nsl"]["calendar"]["items"]
     add("New-source layer loaded, every item carries its test result", its and all(i.get("verdict") for i in its), f"{len(its)} items (BS Iyer, Tajika Nilakanthi, Hayanaratna); none used in the signals")
+    yc = sr.get("yoga")
+    if yc:
+        miss = [x["date"] for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and not yc_on(yc, dt.date.fromisoformat(x["date"]))]
+        add("FinAstrology11 yoga claim (outside forecast): its checks pass and every S&P / Sensex session has its call", all(c["ok"] for c in yc["checks"]) and not miss,
+            "; ".join(c["detail"] for c in yc["checks"]) + (f"; no call listed for {', '.join(miss)}" if miss else ""))
     add("Every day present", ds == [a + dt.timedelta(days=i) for i in range((b - a).days + 1)], f"{len(ds)} days, {ds[0]} – {ds[-1]}")
     bad = []
     for x in days:
@@ -655,7 +662,9 @@ def page(res, sr, track, checks, a, b, generated):
     o = [f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
          f"<title>FinAstro Calendar 2026</title><style>{CSS}</style></head><body>"]
     o.append("<div class='top'><nav><b>FinAstro calendar</b><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
-             "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a><a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
+             "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a>"
+             + ("<a href='#yoga'>Yoga claim</a>" if sr.get("yoga") else "")
+             + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
              "<span style='flex:1'></span><button onclick='theme()'>Light / dark</button></nav></div><main>")
     o.append(f"<h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
              f"<p class='mut'>S&amp;P 500, BSE Sensex, gold and silver. Dates and times US Eastern (IST also shown for changes). Sidereal Lahiri, mean node, whole-sign drishti; "
@@ -677,7 +686,8 @@ def page(res, sr, track, checks, a, b, generated):
              "<li><b>Paap Kartari:</b> Jupiter is hemmed by Ketu and Mars (2026 document B117) from 16 Nov to 31 Jan 2027, and Mercury enters Paap Kartari "
              "(B116) on 1 Jan 2027. Their 2000–2026 records are in each day's notes, and January is checked market by market in the January 2027 section: Mercury's version held up as bearish on the Sensex only; Jupiter's showed more big days, "
              "not significant. Shubh Kartari is in none of our sources; tested anyway, it did not work and is not used.</li>"
-             "<li><b>Not used:</b> dashas (tested, no edge; parked at your request), news and fundamentals.</li></ul></div>")
+             "<li><b>Not used:</b> dashas (tested, no edge; parked at your request), news and fundamentals. Outside forecasts (Global Predictions"
+             + (", the <a href='#yoga'>FinAstrology11 yoga claim</a>" if sr.get("yoga") else "") + ") are scored, not used.</li></ul></div>")
     o.append(nov_html(sr))
     # key dates
     o.append("<h2 id='keys'>Key dates</h2><div class='wrap'><table><thead><tr><th>Date</th><th>What happens</th><th>Markets</th></tr></thead><tbody>")
@@ -836,6 +846,8 @@ def page(res, sr, track, checks, a, b, generated):
         for dd in sr["dds"]:
             o.append(dd_html(dd))
     o.append(gp_html(sr["gp"]))
+    if sr.get("yoga"):
+        o.append(yc_html(sr["yoga"], b))
     o.append(doc_html(sr["doc"]))
     o.append(jan_html(sr["jan"], sr.get("jan_outlook")))
     # day by day
@@ -960,6 +972,9 @@ def day_html(x, sr, res):
         o.append("<h3>2026 document, December table</h3><ul>" + "".join(dl) + "</ul>")
     for f in gp_on(sr["gp"], d):
         sr_lines.append(f"<b>Global Predictions</b> (outside forecast, {E(f['period'])}): {E(f['text'])} <span class='s'>status: {E(f['score']['status'])}</span>")
+    yrow = yc_on(sr.get("yoga"), d)
+    if yrow:
+        sr_lines.append(yc_line(sr["yoga"], yrow))
     o.append("<h3>Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
     # sky
     rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{'R' if p['retro'] else ''}</td>"
@@ -1513,6 +1528,153 @@ def gp_on(g, d):
         if dt.date.fromisoformat(f["start"]) <= d <= dt.date.fromisoformat(f["end"]) + dt.timedelta(days=1) and f["kind"] != "fade":
             out.append(f)
     return out
+
+
+# ------------------------------------------------------------------ FinAstrology11 yoga claim (tools/yoga_claim.py), an outside forecast
+YC_CITY = {"spx": "New York", "sensex": "Mumbai"}
+
+
+def yc_on(y, d):
+    """The yoga claim's row for date d (November score or forward calls), or None."""
+    if not y:
+        return None
+    k = str(d)
+    return next((r for r in y["november"]["days"] + y["forward"]["calls"] if r["date"] == k), None)
+
+
+def yc_result(c):
+    if not c or "move" not in c:
+        return ""
+    if c["result"] == "–":
+        return f"{c['move']:+.2f}%"
+    return f"{c['move']:+.2f}% → {c['result']}" + (" (under 0.5%)" if c["result_rule"] == "too small" else "")
+
+
+def yc_line(y, row):
+    """One day's line in the day card's outside-forecast list."""
+    bits = []
+    for mk in ("spx", "sensex"):
+        c = row.get(mk)
+        if not c:
+            continue
+        if c.get("closed"):
+            bits.append(f"{E(SHORT[mk])} closed ({E(c['closed'])})")
+            continue
+        res = yc_result(c)
+        bits.append(f"{E(SHORT[mk])}: {E(c['yoga'])} at {YC_CITY[mk]} sunrise → {chip(c['call'], tone(c['call']))}" + (f" <span class='s'>{E(res)}</span>" if res else ""))
+    L = y["long"]
+    rec = (f"2000–2026: right {L['spx']['main']['all']['hit']}% (S&amp;P) and {L['sensex']['main']['all']['hit']}% (Sensex) of calls, chance "
+           f"{L['spx']['main']['all']['chance']}% and {L['sensex']['main']['all']['chance']}%")
+    return f"<b>FinAstrology11 yoga</b> (outside forecast): {'; '.join(bits)} <span class='s'>{rec} (<a href='#yoga'>details</a>)</span>"
+
+
+def yc_html(y, b):
+    L, N, F = y["long"], y["november"], y["forward"]
+    cl = y["claim"]
+
+    def call_cells(c):
+        if not c:
+            return "<td colspan='4' class='s'>closed</td>"
+        if c.get("closed"):
+            return f"<td colspan='4' class='s'>closed ({E(c['closed'])})</td>"
+        res = c.get("result", "")
+        if res and res != "–" and c.get("result_rule") == "too small":
+            res += " · under 0.5%"
+        mv = f"{c['move']:+.2f}%" if "move" in c else ""
+        return (f"<td>{E(c['yoga'])}<div class='s'>{E(c['span'])}</div></td><td>{chip(c['call'], tone(c['call']))}</td><td class='n'>{mv}</td>"
+                f"<td class='{'t-up' if c.get('result') == 'right' else 't-dn' if c.get('result') == 'wrong' else 's'}'>{E(res or '')}</td>")
+
+    def sc(s, p=True):
+        if not s or not s["n"]:
+            return "<td class='n'>–</td><td class='n'>–</td>" + ("<td class='n'>–</td>" if p else "")
+        return (f"<td class='n'>{s['right']}/{s['n']} = {s['hit']}%</td><td class='n'>{s['chance']}%</td>" + (f"<td class='n'>{s['p']}</td>" if p else ""))
+
+    o = ["<h2 id='yoga'>FinAstrology11 yoga claim (outside forecast)</h2>",
+         f"<p class='s'>An X post ({E(cl['handle'])}, {dt.date.fromisoformat(cl['posted']).day} {dt.date.fromisoformat(cl['posted']):%b %Y}, “{E(cl['note'].rstrip('.'))}”, about the {E(cl['market'])}): bullish yogas "
+         f"{E(', '.join(cl['bullish']))}; bearish {E(', '.join(cl['bearish']))}; “accuracy {E(cl['accuracy'])}”. It names no source, so it is scored as an outside "
+         "forecast and not added to our rules. A day's yoga is the one in force at local sunrise (New York for the S&amp;P, Mumbai for the Sensex, which stands in for the Nifty), "
+         "as a panchang reads it; a call is that session's close against the previous close. Chance is the share of sessions that went the call's way in the same period, "
+         "so calls are not credited with the market's trend. Shukla here is the 24th yoga, not Shula (9th).</p>",
+         "<div class='callout'><ul>" + "".join(f"<li>{E(v)}</li>" for v in y["verdict"]) + "</ul></div>"]
+    # November day by day
+    o.append("<h3>November 2026, day by day</h3><div class='wrap'><table><thead><tr><th>Date</th><th>S&amp;P: yoga at New York sunrise</th><th>Call</th><th class='n'>Move</th>"
+             "<th>Result</th><th>Sensex: yoga at Mumbai sunrise</th><th>Call</th><th class='n'>Move</th><th>Result</th></tr></thead><tbody>")
+    for r in N["days"]:
+        d = dt.date.fromisoformat(r["date"])
+        o.append(f"<tr><td class='n'>{d:%a %d %b}</td>{call_cells(r.get('spx'))}{call_cells(r.get('sensex'))}</tr>")
+    o.append("</tbody></table></div><div class='wrap'><table><thead><tr><th>November 2026</th><th class='n'>Every call: right</th><th class='n'>Chance</th><th class='n'>p</th>"
+             "<th class='n'>Moves of 0.5%+: right</th><th class='n'>Chance</th><th class='n'>p</th></tr></thead><tbody>")
+    for mk in ("spx", "sensex"):
+        for lab, s in N["markets"][mk]["score"].items():
+            o.append(f"<tr><td>{E(SHORT[mk])}, {E(lab)}</td>{sc(s['all'])}{sc(s['rule'])}</tr>")
+    o.append(f"</tbody></table></div><p class='s'>Sessions with prices to {E(max(y['prices_to'].values()))}"
+             + (f"; {E('; '.join(y['marked']))}" if y["marked"] else "") + ". The market rose on "
+             f"{N['markets']['spx']['up_share']['all']:.0f}% of S&amp;P sessions and {N['markets']['sensex']['up_share']['all']:.0f}% of Sensex sessions in November, "
+             "which sets each market's chance figure.</p>")
+    # long records
+    o.append("<h3>The long records</h3><div class='wrap'><table><thead><tr><th>Test (yoga at sunrise unless stated)</th><th class='n'>Every call: right</th><th class='n'>Chance</th>"
+             "<th class='n'>p</th><th class='n'>Moves of 0.5%+: right</th><th class='n'>Chance</th><th class='n'>p</th></tr></thead><tbody>")
+    rows = [("S&amp;P, " + E(L["spx"]["window"]), L["spx"]["main"]), ("Sensex, " + E(L["sensex"]["window"]), L["sensex"]["main"]),
+            ("S&amp;P, " + E(L["spx_1928"]["window"]), L["spx_1928"]["main"])]
+    for mk in ("spx", "sensex"):
+        rows += [(f"{E(SHORT[mk])}, {E(k)}", v) for k, v in L[mk]["halves"].items()]
+        rows += [(f"{E(SHORT[mk])}, {E(k)}", v) for k, v in L[mk]["readings"].items()]
+        if "session_only" in L[mk]:
+            rows.append((f"{E(SHORT[mk])}, the session only (open to close)", L[mk]["session_only"]))
+        rows += [(f"{E(SHORT[mk])}, bullish yogas only", L[mk]["bullish_list"]), (f"{E(SHORT[mk])}, bearish yogas only", L[mk]["bearish_list"])]
+    for lab, s in rows:
+        o.append(f"<tr><td>{lab}</td>{sc(s['all'])}{sc(s['rule'])}</tr>")
+    o.append("</tbody></table></div><div class='wrap'><table><thead><tr><th>Yoga (2000–2026)</th><th>Call</th><th class='n'>S&amp;P: right, moves of 0.5%+</th><th class='n'>Chance</th>"
+             "<th class='n'>q</th><th class='n'>Sensex: right</th><th class='n'>Chance</th><th class='n'>q</th></tr></thead><tbody>")
+    for ys, yx in zip(L["spx"]["yogas"], L["sensex"]["yogas"]):
+        o.append(f"<tr><td>{E(ys['yoga'])}</td><td>{chip(ys['call'], tone(ys['call']))}</td>{sc(ys['rule'], False)}<td class='n'>{ys['q']}</td>"
+                 f"{sc(yx['rule'], False)}<td class='n'>{yx['q']}</td></tr>")
+    o.append("</tbody></table></div><p class='s'>q: Benjamini–Hochberg over the 16 yoga–market tests. No yoga comes close to passing.</p>")
+    # where 65-74% comes from
+    s, x = L["spx"], L["sensex"]
+    o.append("<h3>Where “65 to 74%” comes from</h3><div class='wrap'><table><thead><tr><th>Check</th><th>S&amp;P</th><th>Sensex</th></tr></thead><tbody>")
+
+    def pc(r):
+        return f"{r['all']['hit']}% vs {r['all']['chance']}% (p {r['all']['p']}); 0.5%+ moves {r['rule']['hit']}% vs {r['rule']['chance']}%"
+    o.append(f"<tr><td>Last 12 months ({E(x['recent']['window'])})</td><td class='s'>{pc(s['recent']['last12'])}</td><td class='s'><b>{pc(x['recent']['last12'])}</b></td></tr>")
+    o.append(f"<tr><td>Same 12 months, yoga at the open</td><td class='s'>{pc(s['recent']['readings']['yoga at the open'])}</td><td class='s'>{pc(x['recent']['readings']['yoga at the open'])}</td></tr>")
+    o.append(f"<tr><td>The 25 years before</td><td class='s'>{pc(s['recent']['before'])}</td><td class='s'>{pc(x['recent']['before'])}</td></tr>")
+    o.append(f"<tr><td>Random lists of 3 bullish + 5 bearish yogas scoring as high in those 12 months</td><td class='n'>{s['recent']['as_good_pct']}%</td><td class='n'>{x['recent']['as_good_pct']}%</td></tr>")
+    o.append(f"<tr><td>Best possible list on those 12 months, picked afterwards</td><td class='s'>{s['recent']['best']['hit']}% ({E(', '.join(s['recent']['best']['bullish']))} / "
+             f"{E(', '.join(s['recent']['best']['bearish']))})</td><td class='s'>{x['recent']['best']['hit']}% ({E(', '.join(x['recent']['best']['bullish']))} / {E(', '.join(x['recent']['best']['bearish']))})</td></tr>")
+
+    def roll(r):
+        return (f"best {r['best']}% (to {r['best_end']}), worst {r['worst']}%; {r['at65']} of {r['windows']} stretches at 65%+; chance alone gives a best stretch this high in "
+                f"{r['chance_reach_pct']}% of 2,000 runs")
+    o.append(f"<tr><td>Rolling 12-month stretches, 2000–2026</td><td class='s'>{roll(s['rolling12'])}</td><td class='s'>{roll(x['rolling12'])}</td></tr>")
+    o.append(f"<tr><td>Months at 65%+ (median {s['months']['median_calls']:.0f} calls a month)</td><td class='s'>{s['months']['at65_pct']}% of {s['months']['months']} (chance "
+             f"{s['months']['chance_pct']}%)</td><td class='s'>{x['months']['at65_pct']}% of {x['months']['months']} (chance {x['months']['chance_pct']}%)</td></tr>")
+
+    def fit(f):
+        return (f"fitted year {f['fitted_range'][0]}–{f['fitted_range'][1]}% (median {f['fitted_median']}%); next year {f['next_pooled']}% pooled "
+                f"(range {f['next_range'][0]}–{f['next_range'][1]}%, {f['next_at65']} of {len(f['fits'])} at 65%+)")
+    o.append(f"<tr><td>Best list fitted on one year, traded the next (25 times)</td><td class='s'>{fit(s['fit_next'])}</td><td class='s'>{fit(x['fit_next'])}</td></tr>")
+
+    def wf(w):
+        return f"{w['fitted']['hit']}% on 2000–2013 → {w['after']['hit']}% vs {w['after']['chance']}% on 2013–2026 (p {w['after']['p']})"
+    o.append(f"<tr><td>Best list picked on 2000–2013, scored on 2013–2026 (0.5%+ moves)</td><td class='s'>{wf(s['walk_forward'])}</td><td class='s'>{wf(x['walk_forward'])}</td></tr>")
+    o.append(f"<tr><td>The claimed list among {s['random_lists']['draws']:,} random lists, 2000–2026</td><td class='s'>{s['random_lists']['as_good_pct']}% do as well</td>"
+             f"<td class='s'>{x['random_lists']['as_good_pct']}% do as well</td></tr>")
+    o.append("</tbody></table></div>")
+    # forward calls
+    fw = [r for r in F["calls"] if dt.date.fromisoformat(r["date"]) <= b and any((r.get(mk) or {}).get("call") in ("Bullish", "Bearish") or (r.get(mk) or {}).get("closed")
+                                                                             for mk in ("spx", "sensex"))]
+    o.append(f"<h3>Calls from {dt.date.fromisoformat(F['start']):%d %b} (after the post), to {b:%d %b}</h3><div class='wrap'><table><thead><tr><th>Date</th>"
+             "<th>S&amp;P: yoga at New York sunrise</th><th>Call</th><th class='n'>Move</th><th>Result</th><th>Sensex: yoga at Mumbai sunrise</th><th>Call</th>"
+             "<th class='n'>Move</th><th>Result</th></tr></thead><tbody>")
+    for r in fw:
+        d = dt.date.fromisoformat(r["date"])
+        o.append(f"<tr><td class='n'>{d:%a %d %b}</td>{call_cells(r.get('spx'))}{call_cells(r.get('sensex'))}</tr>")
+    fs = F["score"]
+    o.append("</tbody></table></div><p class='s'>Only days with a call (or a holiday) in either market are listed; other yogas make no call. Scored so far: "
+             + "; ".join(f"{E(SHORT[mk])} {fs[mk]['all']['right']} of {fs[mk]['all']['n']}" for mk in ("spx", "sensex"))
+             + ". Each day's card shows that day's calls. Full detail in yoga_claim_ET.json.</p>")
+    return "".join(o)
 
 
 def trust_html(track, sx, review=None):
