@@ -1,7 +1,7 @@
 {
  "start": "2026-11-24",
  "end": "2026-12-31",
- "generated": "01 Dec 2026 19:37 ET",
+ "generated": "01 Dec 2026 21:44 ET",
  "checks": [
   {
    "name": "Deep dive: every week's double checks pass (event times, counts, independent recount, coverage)",
@@ -97,6 +97,11 @@
    "name": "FinAstrology11 yoga claim (outside forecast): its checks pass and every S&P / Sensex session has its call",
    "ok": true,
    "detail": "the eight yogas map to their panchang numbers; Shukla is the 24th yoga, not Shula (9th); 84 of 84 November and forward sunrise yogas agree with a direct Swiss Ephemeris computation; S&P 19 sessions (expected 19), Sensex 18 sessions (expected 18); the claim is not in the rule catalogue"
+  },
+  {
+   "name": "Bhadra: every December window listed with a consistent tone and length",
+   "ok": true,
+   "detail": "8 windows (03 Dec Positive, 07 Dec Positive, 13 Dec Neutral, 16 Dec Neutral, 20 Dec Positive, 23 Dec Neutral, 26 Dec Neutral, 29 Dec Negative)"
   },
   {
    "name": "Tithi: every tithi tested and every S&P / Sensex session has its sunrise tithi",

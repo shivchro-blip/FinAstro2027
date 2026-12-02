@@ -170,6 +170,7 @@ def gather(a, b):
     set_tuning(sr["nov"])
     sr["fit_end"], sr["prices_to"] = FD.FIT_END, prices_to()
     sr["doc"] = doc_rows(json.load(open(OUT / "doc_dec2026_check_ET.json")), res)
+    sr["bhadra"] = bhadra_windows(sr["doc"], res["days"])
     sr["kartari"] = [dict(key=r["key"], title=r["title"], tone=r["tone"], basis=r["basis"], record=r["record"],
                           spans=[(dt.datetime.fromisoformat(u["frm_iso"]), dt.datetime.fromisoformat(u["to_iso"]), u["pair"]) for u in r["upcoming"]])
                      for r in kart["rules"] if r["key"] in ("b116", "b117")]
@@ -255,6 +256,11 @@ def verify(res, sr, a, b):
         miss = [x["date"] for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and not yc_on(yc, dt.date.fromisoformat(x["date"]))]
         add("FinAstrology11 yoga claim (outside forecast): its checks pass and every S&P / Sensex session has its call", all(c["ok"] for c in yc["checks"]) and not miss,
             "; ".join(c["detail"] for c in yc["checks"]) + (f"; no call listed for {', '.join(miss)}" if miss else ""))
+    bw = sr.get("bhadra", [])
+    bad = [str(w["start"]) for w in bw if not (dt.timedelta(hours=8) <= w["end"] - w["start"] <= dt.timedelta(hours=16)) or w["tone"] not in ("Positive", "Negative", "Neutral")
+           or (w["tone"] != "Neutral" and w["tone"] != w["r1"]) or (w["tone"] == "Neutral" and w["r1"] == w["r2"])]
+    add("Bhadra: every December window listed with a consistent tone and length", len(bw) >= 7 and not bad,
+        f"{len(bw)} windows (" + ", ".join(f"{w['start']:%d %b} {w['tone']}" for w in bw) + ")" + (f"; check {', '.join(bad)}" if bad else ""))
     T = sr.get("tithi")
     if T:
         miss = [str(x["date"]) for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and x["date"] not in T["sunrise_tithi"]]
@@ -729,7 +735,7 @@ def page(res, sr, track, checks, a, b, generated):
     o.append("<div class='top'><nav><b>FinAstro calendar</b><div class='links'><a href='#all'>All findings</a><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
              "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a>"
              + ("<a href='#yoga'>Yoga claim</a>" if sr.get("yoga") else "")
-             + ("<a href='#tithi'>Tithi</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
+             + ("<a href='#tithi'>Tithi &amp; Bhadra</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
              + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
              "</div><button onclick='theme()' title='Switch light / dark'>Light / dark</button></nav></div><button id='totop' title='Back to top'>↑</button><main>")
     o.append(f"<div class='hero'><h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
@@ -919,6 +925,7 @@ def page(res, sr, track, checks, a, b, generated):
         o.append(yc_html(sr["yoga"], b))
     if sr.get("tithi"):
         o.append(tithi_html(sr["tithi"], today, b, {(mk, x["date"]): v for x in days for mk, v in x["closed"].items()}))
+        o.append(bhadra_html(sr["doc"], sr["bhadra"]))
     if sr.get("yf"):
         o.append(yf_html(sr["yf"], sr.get("yoga")))
     if sr.get("wt"):
@@ -1054,10 +1061,13 @@ def day_html(x, sr, res):
         tl = ti_line(sr["tithi"], d)
         if tl:
             sr_lines.insert(0, tl)
+    bl = bh_line(sr["doc"], sr.get("bhadra", []), d)
+    if bl:
+        sr_lines.insert(1 if sr_lines and sr_lines[0].startswith("<b>Tithi</b>") else 0, bl)
     wl = wt_line(sr.get("wt"), d)
     if wl:
         sr_lines.append(wl)
-    o.append("<h3>Tithi, Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
+    o.append("<h3>Tithi, Bhadra, Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
     # sky
     rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{'R' if p['retro'] else ''}</td>"
                    f"<td>{E(p['dignity'])}{' combust' if p['combust'] else ''}</td><td class='n'>{p['speed']}</td></tr>" for p in x["positions"])
@@ -1846,7 +1856,7 @@ def ti_cell(r):
 def tithi_html(T, a, b, closed=None):
     closed = closed or {}
     m = T["markets"]
-    o = ["<h2 id='tithi'>Tithi: every tithi tested</h2>",
+    o = ["<h2 id='tithi'>Panchang: tithi and Bhadra</h2><h3>Tithi: every tithi tested</h3>",
          f"<p class='s'>The tithi in force at local sunrise (New York for the S&amp;P, Mumbai for the Sensex), as a panchang reads it; {E(T['window'][0])} – {E(T['window'][1])}. "
          "A session counts as up when it closed above the previous close; chance is the share of sessions that rose in the same years, so a tithi is not credited with the "
          "market's trend. The catalogue's tithi rules (Ekadashi on Friday, Kshay and Vriddhi tithi, Shukla Trayodashi on Tuesday or Saturday) keep their own records in the "
@@ -1895,6 +1905,95 @@ def tithi_html(T, a, b, closed=None):
                  f"<td class='s'>{E(ti_rec(T, 'spx', x['tithi'], True))}; {E(ti_rec(T, 'sensex', x['tithi'], True))}</td></tr>")
     o.append("</tbody></table></div><p class='s'>A session takes the tithi in force at its city's sunrise, so a tithi that begins after sunrise rules the next day's session. "
              "On a market holiday the day is marked closed.</p>")
+    return "".join(o)
+
+
+# ------------------------------------------------------------------ Bhadra (Vishti karana), December 2026 (user, 2 Dec 2026)
+BH_TEST = {"Positive": "Bhadra, positive by the document's rule", "Negative": "Bhadra, negative by the document's rule"}
+BH_CLOSE = {"spx": (dt.time(16, 0), ET), "sensex": (dt.time(15, 30), IST_TZ)}
+BH_OPEN = {"spx": dt.time(9, 30), "sensex": dt.time(9, 15)}
+
+
+def bhadra_windows(doc, days):
+    """December's Bhadra windows from the 2026-document check (tools/doc_dec2026_check.py), with ET times, the document's
+    sec-142 tone parts, the market hours each touches, and the session its record is scored from."""
+    open_days = {mk: sorted(dt.date.fromisoformat(x["date"]) for x in days if mk in x["prob"]) for mk in ("spx", "sensex")}
+    out = []
+    for r in doc["bhadra_dec"]:
+        s_ = dt.datetime.strptime(f"2026 {r['start']}", "%Y %d %b %H:%M").replace(tzinfo=IST_TZ)
+        e_ = dt.datetime.strptime(f"2026 {r['end']}", "%Y %d %b %H:%M").replace(tzinfo=IST_TZ)
+        if e_ < s_:
+            e_ = e_.replace(year=2027)
+        r1 = "Positive" if (r["kind"] == "Day") != (r["opens"] == "day") else "Negative"
+        r2 = "Negative" if r["loka"] == "Earth" else "Positive"
+        touch, scored = [], {}
+        for mk in ("spx", "sensex"):
+            close_t, tz = BH_CLOSE[mk]
+            for d in open_days[mk]:
+                a_ = dt.datetime.combine(d, BH_OPEN[mk], tz)
+                b_ = dt.datetime.combine(d, close_t, tz)
+                if s_ < b_ and e_ > a_:
+                    touch.append(f"{SHORT[mk]} {d:%a %d %b}")
+            x = s_.astimezone(tz)
+            sd = x.date() + (dt.timedelta(days=1) if x.time() >= close_t else dt.timedelta(0))
+            nxt = next((d for d in open_days[mk] if d >= sd), None)
+            if nxt:
+                scored[mk] = nxt
+        out.append(dict(start=s_, end=e_, kind=r["kind"], opens=r["opens"], sign=r["sign"], loka=r["loka"], r1=r1, r2=r2, tone=r["overall"], touch=touch, scored=scored))
+    return out
+
+
+def bh_rec(doc, tone, mk=None, short=False):
+    """The 2000-2026 record of Bhadra with this tone (5 sessions from the session it starts in)."""
+    if tone not in BH_TEST:
+        return "no direction to test" if short else "Neutral: no direction to test (Bhadra overall brings no extra big days)"
+    t = doc["tests"][BH_TEST[tone]]
+    bits = []
+    for m in ((mk,) if mk else ("spx", "sensex")):
+        a = t[m]["all"]
+        bits.append(f"{SHORT[m]} {a['hit_rate']}% vs {a['base_rate']}%" + ("" if short else f" (p {a['p_value']})"))
+    if short:
+        return "; ".join(bits)
+    return f"{tone} ({'bullish' if tone == 'Positive' else 'bearish'}): " + "; ".join(bits)
+
+
+def bh_weight(w):
+    return "Lean: bearish for the Sensex (the one nominal pass)" if w["tone"] == "Negative" else "Information (at chance)" if w["tone"] == "Positive" else "Information (no direction)"
+
+
+def bh_line(doc, wins, d):
+    """The day card's Bhadra line for every window touching date d (ET)."""
+    ws = [w for w in wins if w["start"].astimezone(ET).date() <= d <= w["end"].astimezone(ET).date()]
+    if not ws:
+        return ""
+    bits = []
+    for w in ws:
+        bits.append(f"{w['start'].astimezone(ET):%a %d %b %H:%M} – {w['end'].astimezone(ET):%a %d %b %H:%M} ET {chip(w['tone'], tone({'Positive': 'Bullish', 'Negative': 'Bearish'}.get(w['tone'], '')))}"
+                    f" <span class='s'>touches {E(', '.join(w['touch']) or 'no market hours')}; {E(bh_rec(doc, w['tone']))}</span>")
+    return "<b>Bhadra</b>: " + "; ".join(bits) + " <span class='s'>(<a href='#bhadra'>details</a>)</span>"
+
+
+def bhadra_html(doc, wins):
+    v = doc["validation"]
+    o = ["<h3 id='bhadra'>Bhadra (Vishti karana), December 2026</h3>",
+         "<p class='s'>Bhadra is the Vishti karana: a 6° step of Moon–Sun elongation, eight times a lunar month, each about half a day. Its tone follows the 2026 document's "
+         "sec-142 rule, in two parts: (1) a day-type Bhadra opening at night, or a night-type opening by day (Mumbai sunrise and sunset), is positive, otherwise negative; "
+         "(2) the Moon's sign gives its loka: Swarg (Aries, Taurus, Gemini, Scorpio) and Patal (Virgo, Libra, Sagittarius, Capricorn) are positive, Earth (the rest) negative. "
+         f"When the two agree that is the tone; when they differ it is neutral. Our implementation agrees with the document's 2026 Bhadra table on {v['agree']} of {v['matched']} rows. "
+         "The document prints only the Bhadras inside Indian market hours; all eight December windows are listed here.</p>",
+         "<div class='callout'><b>How it is used:</b> each Bhadra is shown with its tone and its 2000–2026 record (5 sessions from the session it starts in). "
+         "<b>Positive</b> Bhadras are at chance on both markets. <b>Negative</b> Bhadras were bearish on the Sensex (" + E(bh_rec(doc, "Negative", "sensex").split(": ", 1)[1])
+         + ", in both halves) but not on the S&amp;P; that is 1 of about 18 tests of the document's December rows, so a pass by chance is expected. "
+         "Bhadra therefore stays out of the signal tables: a lean for the Sensex on negative Bhadras, information otherwise.</div>",
+         "<div class='wrap'><table><thead><tr><th>Bhadra (ET)</th><th>IST</th><th>Type / opens</th><th>Moon (loka)</th><th>Tone</th><th>Touches market hours</th>"
+         "<th>Record from</th><th>Right vs chance, 2000–2026</th></tr></thead><tbody>"]
+    for w in wins:
+        o.append(f"<tr><td class='n'>{w['start'].astimezone(ET):%a %d %b %H:%M} –<br>{w['end'].astimezone(ET):%a %d %b %H:%M}</td>"
+                 f"<td class='n s'>{w['start']:%d %b %H:%M} –<br>{w['end']:%d %b %H:%M}</td>"
+                 f"<td class='s'>{w['kind']}, opens by {w['opens']} → {w['r1'].lower()}</td><td class='s'>{E(w['sign'])}, {E(w['loka'])} → {w['r2'].lower()}</td>"
+                 f"<td>{chip(w['tone'], tone({'Positive': 'Bullish', 'Negative': 'Bearish'}.get(w['tone'], '')))}</td><td class='s'>{E(', '.join(w['touch']) or 'none')}</td>"
+                 f"<td class='s'>{E(', '.join(f'{SHORT[mk]} {d:%a %d %b}' for mk, d in w['scored'].items()))}</td><td class='s'>{E(bh_rec(doc, w['tone'], short=True))}</td></tr>")
+    o.append("</tbody></table></div>")
     return "".join(o)
 
 
@@ -2135,6 +2234,9 @@ def watch_rows(days, sr, today, b):
             bits = [f"{SHORT[mk]} {r[mk]['call']} ({r[mk]['yoga']})" for mk in ("spx", "sensex") if r.get(mk) and r[mk].get("call") not in (None, "no call")]
             if bits:
                 add(dt.date.fromisoformat(r["date"]), "Yoga claim: " + ", ".join(bits), "Outside forecast", "at chance over 2000–2026", "Scored, not used")
+    for w in sr.get("bhadra", []):
+        add(w["start"].astimezone(ET).date(), f"Bhadra {w['start'].astimezone(ET):%H:%M} – {w['end'].astimezone(ET):%a %H:%M ET}, {w['tone'].lower()} (touches {', '.join(w['touch']) or 'no market hours'})",
+            "Bhadra (2026 document)", bh_rec(sr["doc"], w["tone"]), bh_weight(w))
     T = sr.get("tithi")
     if T:
         for x in T["spans"]:
@@ -2208,6 +2310,11 @@ def findings_html(sr, track, days, today, b):
             f"60 tests, lowest BH q {T['lowest_q']['q']}; {c['consistent']} tithis lean the same way on both markets in both halves vs {c['shuffled_mean']} by luck; "
             "walk-forward: " + "; ".join(f"{SHORT[mk]} {s['hit']}% vs {s['chance']}%" for mk, s in T["walk_forward"]["scores"].items() if s.get("n")),
             "Shown with records (information)", "tithi")
+    ng = sr["doc"]["tests"][BH_TEST["Negative"]]
+    row("Bhadra (Vishti karana), the 2026 document's sec-142 tone rule", "2026 document",
+        f"tone rule reproduces the document's table ({sr['doc']['validation']['agree']}/{sr['doc']['validation']['matched']}); positive Bhadra at chance; negative Bhadra "
+        f"Sensex {ng['sensex']['all']['hit_rate']}% vs {ng['sensex']['all']['base_rate']}% (p {ng['sensex']['all']['p_value']}, both halves), S&amp;P at chance; no extra big days",
+        "Lean (Sensex, negative only); shown in every day card", "bhadra")
     if sr.get("yf"):
         row("Yoga claim follow-ups (consistency, Sun and Moon, November pairs, 60-day windows, fine positions, Vedic combinations)", "Our tests of the claim",
             "nothing crosses 60% out of sample; Saubhagya on Fridays is the one cell still above it (66.7% of 24, p 0.41)", "Watch only", "yf")

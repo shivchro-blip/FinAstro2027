@@ -1974,6 +1974,10 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
     - Vargottam Mars.
     - Mars ahead of Jupiter.
 - **This December:** the only nominal pass is the negative Bhadra on 29 Dec (13:25 IST – 00:55), a bearish lean for the Sensex.
+- **In the 2026 calendar (2 Dec 2026):** all eight December Bhadras are listed in the Panchang section (`#bhadra`), with ET and IST times, both parts of the tone rule, the market hours each touches, the session its record is scored from, and the record. This includes the three the document omits (13, 20, 26 Dec). Each also appears in its day card and in the dated items.
+  - 3 positive: 3, 7 and 20 Dec.
+  - 4 neutral: 13, 16, 23 and 26 Dec.
+  - 1 negative: 29 Dec, 02:55–14:25 ET.
 
 **Mercury Paap Kartari in January 2027, S&P and Sensex** (`kartari_jan2027_ET.html`; merged into the 2026 calendar as its "January 2027" section; user request 24 Nov 2026)
 

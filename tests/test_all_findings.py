@@ -108,3 +108,15 @@ def test_tithi_at_matches_panchang():
     t = dt.datetime(2026, 12, 3, 12, tzinfo=dt.timezone.utc)
     assert ts.tithi_at(t) == panchang.at(t).tithi_num
     assert ts.tname(15) == "Purnima" and ts.tname(30) == "Amavasya" and ts.tname(26) == "Krishna Ekadashi"
+
+
+def test_bhadra_december():
+    """Bhadra (2 Dec 2026): every December window in the calendar with its sec-142 tone, in the Panchang section, the day
+    cards, the dated items and the findings table."""
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='bhadra'" in h and "<b>Bhadra</b>: Tue 29 Dec 02:55" in h
+    sec = h[h.index("id='bhadra'"):]
+    sec = sec[:sec.index("</table>")]
+    assert sec.count("<tr><td class='n'>") == 8 and len(re.findall(r"class='chip dn'[^>]*>Negative<", sec)) == 1
+    top = h[h.index("id='all'"):h.index("id='read'")]
+    assert "Bhadra (Vishti karana)" in top and "Bhadra 02:55" in top
