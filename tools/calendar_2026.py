@@ -171,6 +171,8 @@ def gather(a, b):
     sr["fit_end"], sr["prices_to"] = FD.FIT_END, prices_to()
     sr["doc"] = doc_rows(json.load(open(OUT / "doc_dec2026_check_ET.json")), res)
     sr["bhadra"] = bhadra_windows(sr["doc"], res["days"])
+    cp = OUT / "doc_dec2026_coverage_ET.json"                    # every December entry of the 2026 document (tools/doc_dec2026_coverage.py)
+    sr["cov"] = json.load(open(cp)) if cp.exists() else None
     sr["kartari"] = [dict(key=r["key"], title=r["title"], tone=r["tone"], basis=r["basis"], record=r["record"],
                           spans=[(dt.datetime.fromisoformat(u["frm_iso"]), dt.datetime.fromisoformat(u["to_iso"]), u["pair"]) for u in r["upcoming"]])
                      for r in kart["rules"] if r["key"] in ("b116", "b117")]
@@ -256,6 +258,11 @@ def verify(res, sr, a, b):
         miss = [x["date"] for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and not yc_on(yc, dt.date.fromisoformat(x["date"]))]
         add("FinAstrology11 yoga claim (outside forecast): its checks pass and every S&P / Sensex session has its call", all(c["ok"] for c in yc["checks"]) and not miss,
             "; ".join(c["detail"] for c in yc["checks"]) + (f"; no call listed for {', '.join(miss)}" if miss else ""))
+    cv = sr.get("cov")
+    if cv:
+        miss = [f"{r['section'][:30]}: {' '.join(r['cells'])[:40]}" for r in cv["rows"] if r["status"] == "missing"]
+        add("2026 document: every December row of every table is in the calendar", not miss,
+            f"{sum(cv['totals'].values())} rows; " + ", ".join(f"{k} {v}" for k, v in cv["totals"].items()) + (f"; missing: {'; '.join(miss)}" if miss else ""))
     bw = sr.get("bhadra", [])
     bad = [str(w["start"]) for w in bw if not (dt.timedelta(hours=8) <= w["end"] - w["start"] <= dt.timedelta(hours=16)) or w["tone"] not in ("Positive", "Negative", "Neutral")
            or (w["tone"] != "Neutral" and w["tone"] != w["r1"]) or (w["tone"] == "Neutral" and w["r1"] == w["r2"])]
@@ -736,7 +743,7 @@ def page(res, sr, track, checks, a, b, generated):
              "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a>"
              + ("<a href='#yoga'>Yoga claim</a>" if sr.get("yoga") else "")
              + ("<a href='#tithi'>Tithi &amp; Bhadra</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
-             + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
+             + ("<a href='#doc26all'>2026 document</a>" if sr.get("cov") else "") + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
              "</div><button onclick='theme()' title='Switch light / dark'>Light / dark</button></nav></div><button id='totop' title='Back to top'>↑</button><main>")
     o.append(f"<div class='hero'><h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
              f"<p class='mut'>S&amp;P 500, BSE Sensex, gold and silver. Dates and times US Eastern (IST also shown for changes). Sidereal Lahiri, mean node, whole-sign drishti; "
@@ -931,6 +938,8 @@ def page(res, sr, track, checks, a, b, generated):
     if sr.get("wt"):
         o.append(wt_html(sr["wt"]))
     o.append(doc_html(sr["doc"]))
+    if sr.get("cov"):
+        o.append(cov_html(sr["cov"]))
     o.append(jan_html(sr["jan"], sr.get("jan_outlook")))
     # day by day
     o.append("<h2 id='days'>Day by day</h2><div class='tool' style='display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px'>"
@@ -1052,6 +1061,9 @@ def day_html(x, sr, res):
                   f"{(' — tone by its rule: ' + E(r['bhadra'])) if r['bhadra'] else ''} <span class='s'>{E(tm)}{' · ' if tm else ''}record 2000–2026: {E(recs)}</span></li>")
     if dl:
         o.append("<h3>2026 document, December table</h3><ul>" + "".join(dl) + "</ul>")
+    cl = cov_lines(sr.get("cov"), d)
+    if cl:
+        o.append("<h3>2026 document, other tables</h3><ul>" + "".join(cl) + "</ul>")
     for f in gp_on(sr["gp"], d):
         sr_lines.append(f"<b>Global Predictions</b> (outside forecast, {E(f['period'])}): {E(f['text'])} <span class='s'>status: {E(f['score']['status'])}</span>")
     yrow = yc_on(sr.get("yoga"), d)
@@ -1069,12 +1081,12 @@ def day_html(x, sr, res):
         sr_lines.append(wl)
     o.append("<h3>Tithi, Bhadra, Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
     # sky
-    rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{'R' if p['retro'] else ''}</td>"
+    rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{E(navamsa_of(p))}</td><td>{'R' if p['retro'] else ''}</td>"
                    f"<td>{E(p['dignity'])}{' combust' if p['combust'] else ''}</td><td class='n'>{p['speed']}</td></tr>" for p in x["positions"])
     grp = "; ".join(f"{k}: {', '.join(v)}" for k, v in pan["groups"].items())
     o.append(f"<details class='sub'><summary>Sky at 12:00 ET and panchang</summary><p class='s'>{E(pan['weekday'])} (day lord {E(pan['day_lord'])}) · tithi {E(tithi_txt(pan['tithi']))} · "
              f"Moon in {E(pan['moon_nakshatra'])} · yoga {E(YOGA_NAMES[pan['yoga'] - 1])} · together: {E(grp) or '–'}</p><div class='wrap'><table><thead><tr><th>Body</th><th>Sidereal position</th>"
-             f"<th>Nakshatra-pada</th><th>R</th><th>Dignity</th><th class='n'>°/day</th></tr></thead><tbody>{rows}</tbody></table></div></details>")
+             f"<th>Nakshatra-pada</th><th>D9</th><th>R</th><th>Dignity</th><th class='n'>°/day</th></tr></thead><tbody>{rows}</tbody></table></div></details>")
     ch = "".join(change_row(c) for c in x["changes"])
     approx = any(c.get("exact") is False for c in x["changes"])
     o.append(f"<details class='sub'><summary>Every planetary change today ({len(x['changes'])})</summary><div class='wrap'><table><thead><tr><th>ET</th><th>IST</th><th>Kind</th>"
@@ -1997,6 +2009,102 @@ def bhadra_html(doc, wins):
     return "".join(o)
 
 
+# ------------------------------------------------------------------ 2026 document: every December entry (tools/doc_dec2026_coverage.py; user, 2 Dec 2026)
+SIGNS12 = ("Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces")
+COV_LABEL = {"rule": "In the day cards with its record", "sky": "Shown as a planetary change or in the daily sky table",
+             "document": "Added from the document (no rule we can test, or blocked)", "not tracked": "Not tracked", "missing": "Missing"}
+
+
+def navamsa_of(p):
+    """D9 sign from a position row (sign + degree text)."""
+    m = re.match(r"(\d+)°(\d+)", p["deg"])
+    lon = SIGNS12.index(p["sign"]) * 30 + (int(m.group(1)) + int(m.group(2)) / 60 if m else 0)
+    return SIGNS12[int(lon // (30 / 9)) % 12]
+
+
+def cov_row_text(r):
+    c = [x for x in r["cells"] if x]
+    return " · ".join(c)
+
+
+def cov_check_text(r):
+    k = r.get("check")
+    if not k:
+        return ""
+    if k.get("agree"):
+        return f"matches our ephemeris ({k['ours']})"
+    if k.get("starts_later_by_hours"):
+        return f"our ephemeris starts this {k['starts_later_by_hours']} h later ({k['ours']})"
+    return f"differs: ours {k['ours']}; printed {k['printed']}"
+
+
+def cov_rec(cov):
+    cr = cov["chandra_rahu"]["record"]
+    return "; ".join(f"{SHORT[mk]} {cr[mk]['all']['hit_rate']}% vs {cr[mk]['all']['base_rate']}% (p {cr[mk]['all']['p_value']})" for mk in ("spx", "sensex"))
+
+
+def cov_on(cov, d):
+    return [r for r in cov["rows"] if r["status"] == "document" and str(d) in r["days"]] if cov else []
+
+
+def cov_lines(cov, d):
+    """Entries that begin or end on d (or last three days or less) in full; the rest are counted as still running."""
+    out, running = [], 0
+    for r in cov_on(cov, d):
+        ds = r["days"]
+        if not (str(d) in (ds[0], ds[-1]) and not (str(d) == ds[-1] == "2026-12-31" and len(ds) > 3) or len(ds) <= 3):
+            running += 1
+            continue
+        extra = f" <span class='s'>record 2000–2026 (bullish): {E(cov_rec(cov))}</span>" if r["section"].startswith("Chandra Rahu") else ""
+        chk = cov_check_text(r)
+        out.append(f"<li><b>{E(r['section'].split(' p.')[0].split(' pp.')[0])}</b>: {E(cov_row_text(r))}{extra}"
+                   + (f" <span class='s'>— {E(chk)}</span>" if chk else "") + "</li>")
+    if running:
+        out.append(f"<li class='s'>{running} more document entries running through today (speed classes and nakshatra vedh): see <a href='#doc26all'>2026 document</a></li>")
+    return out
+
+
+def cov_html(cov):
+    t = cov["totals"]
+    n = sum(t.values())
+    o = ["<h2 id='doc26all'>2026 document: every December entry</h2>",
+         f"<p class='s'>Every table of the 2026 document ({E(cov['source'])}), not only the monthly December table: {n} rows fall in December or run into it. "
+         "Each was looked for in this calendar on its own dates (one day either side, for IST against ET). Built by tools/doc_dec2026_coverage.py.</p>",
+         "<div class='stats' style='margin-bottom:10px'>" + "".join(f"<div class='stat' style='background:var(--card);color:var(--fg);border-color:var(--line)'><b style='color:var(--fg)'>{t.get(k, 0)}</b>{E(COV_LABEL[k])}</div>"
+                                                            for k in ("rule", "sky", "document", "not tracked", "missing")) + "</div>",
+         "<div class='callout'><b>What was missing, and what is done about it:</b><ul>"
+         "<li><b>Nakshatra Vedh of Mars, Mercury, Venus, Jupiter, Saturn, Herschel, Neptune and Pluto</b> and their <b>Speed and Vedh</b> classes were not in the calendar: "
+         "the rule layer keeps them out because their speed thresholds cannot be calibrated from the document (Mercury aside), so they cannot be tested. They are now shown on "
+         "their days as the document's entries, each checked against our own Sarvatobhadra computation.</li>"
+         f"<li><b>Chandra Rahu Vedh (bullish)</b>: now computed (the Moon in one of the three nakshatras Rahu vedhas), shown and backtested: {E(cov_rec(cov))}, at chance.</li>"
+         "<li><b>Big Volatile – Major Turning Days</b> (9 and 23 Dec): the document gives the dates but not its method, so they are shown as its dates and cannot be tested.</li>"
+         "<li><b>Navamsa (D9) positions</b> of every planet are now in each day's sky table, so the document's D9 tables can be read off it.</li>"
+         "<li>“Mercury and Venus both retrograde” (November table, to 11 Dec) is not true in December: the document's own station tables put Mercury direct on 13 Nov and Venus on 14 Nov.</li>"
+         "</ul></div>"]
+    doc_rows = [r for r in cov["rows"] if r["status"] == "document"]
+    o.append("<h3>Added from the document</h3><div class='wrap'><table><thead><tr><th>Table</th><th>Entry</th><th>December dates</th><th>Our check</th></tr></thead><tbody>")
+    for r in doc_rows:
+        ds = r["days"]
+        span = ds[0][5:] + ("" if len(ds) == 1 else " – " + ds[-1][5:]) if len(ds) < 32 else "all month"
+        o.append(f"<tr><td class='s'>{E(r['section'])}</td><td>{E(cov_row_text(r))}</td><td class='n'>{E(span)}</td><td class='s'>{E(cov_check_text(r) or r['found'])}</td></tr>")
+    o.append("</tbody></table></div>")
+    o.append(f"<h3>Chandra Rahu Vedh in December (ET)</h3><div class='wrap'><table><thead><tr><th>Moon in</th><th>Rahu in</th><th>Side</th><th>ET</th><th>IST</th></tr></thead><tbody>")
+    for w in cov["chandra_rahu"]["december"]:
+        s_, e_ = dt.datetime.fromisoformat(w["start_et"]), dt.datetime.fromisoformat(w["end_et"])
+        if e_.date() < dt.date(2026, 12, 1):
+            continue
+        o.append(f"<tr><td>{E(w['moon'])}</td><td>{E(w['rahu'])}</td><td>{E(w['side'])}</td><td class='n'>{s_:%a %d %b %H:%M} – {e_:%a %d %b %H:%M}</td>"
+                 f"<td class='n s'>{E(w['start_ist'])} – {E(w['end_ist'])}</td></tr>")
+    o.append("</tbody></table></div>")
+    o.append("<details class='sub'><summary>All rows with where each one is shown</summary><div class='wrap'><table><thead><tr><th>Table</th><th>Entry</th><th>Status</th><th>Shown as</th></tr></thead><tbody>")
+    order = {"document": 0, "rule": 1, "sky": 2, "not tracked": 3, "missing": -1}
+    for r in sorted(cov["rows"], key=lambda r: (order.get(r["status"], 9), r["section"])):
+        o.append(f"<tr><td class='s'>{E(r['section'])}</td><td class='s'>{E(cov_row_text(r))}</td><td class='s'>{E(COV_LABEL.get(r['status'], r['status']))}</td>"
+                 f"<td class='s'>{E(r.get('found') or '')}</td></tr>")
+    o.append("</tbody></table></div></details>")
+    return "".join(o)
+
+
 # ------------------------------------------------------------------ all findings in one place (user, 29 Nov 2026)
 YF_KEYS = ("market_consistency", "sun_moon", "november_positions", "60day", "fine_positions", "vedic_combos")
 WT_PIVOT = "4 stations / ingresses -> swing high or low within +-2 sessions"
@@ -2310,6 +2418,13 @@ def findings_html(sr, track, days, today, b):
             f"60 tests, lowest BH q {T['lowest_q']['q']}; {c['consistent']} tithis lean the same way on both markets in both halves vs {c['shuffled_mean']} by luck; "
             "walk-forward: " + "; ".join(f"{SHORT[mk]} {s['hit']}% vs {s['chance']}%" for mk, s in T["walk_forward"]["scores"].items() if s.get("n")),
             "Shown with records (information)", "tithi")
+    cv = sr.get("cov")
+    if cv:
+        tt = cv["totals"]
+        row("2026 document: every December entry (all tables)", "Vedic source",
+            f"{sum(tt.values())} rows: {tt.get('rule', 0)} in the day cards with records, {tt.get('sky', 0)} as sky changes, {tt.get('document', 0)} added from the document "
+            f"(vedh tables, Chandra Rahu Vedh, turning days; {cv['checks']['agree']} of {cv['checks']['compared']} match our ephemeris), {tt.get('missing', 0)} missing; "
+            f"Chandra Rahu Vedh {cov_rec(cv)}", "Shown on their days", "doc26all")
     ng = sr["doc"]["tests"][BH_TEST["Negative"]]
     row("Bhadra (Vishti karana), the 2026 document's sec-142 tone rule", "2026 document",
         f"tone rule reproduces the document's table ({sr['doc']['validation']['agree']}/{sr['doc']['validation']['matched']}); positive Bhadra at chance; negative Bhadra "

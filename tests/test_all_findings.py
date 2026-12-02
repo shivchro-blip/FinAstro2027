@@ -120,3 +120,16 @@ def test_bhadra_december():
     assert sec.count("<tr><td class='n'>") == 8 and len(re.findall(r"class='chip dn'[^>]*>Negative<", sec)) == 1
     top = h[h.index("id='all'"):h.index("id='read'")]
     assert "Bhadra (Vishti karana)" in top and "Bhadra 02:55" in top
+
+
+def test_doc_december_coverage():
+    """Every December row of every 2026-document table is accounted for in the calendar (2 Dec 2026), the added vedh rows
+    are checked against our ephemeris, and the day cards show D9 positions."""
+    cov = json.loads((ROOT / "build" / "pdfref" / "doc_dec2026_coverage_ET.json").read_text())
+    assert cov["totals"].get("missing", 0) == 0 and sum(cov["totals"].values()) >= 190
+    assert cov["checks"]["compared"] >= 30 and cov["checks"]["agree"] >= cov["checks"]["compared"] - 3
+    cr = [r for r in cov["rows"] if r["section"].startswith("Chandra Rahu")]
+    assert len(cr) == 3 and all(r["check"]["agree"] for r in cr)
+    assert all(cov["chandra_rahu"]["record"][mk]["all"]["p_value"] > 0.05 for mk in ("spx", "sensex"))
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='doc26all'" in h and "href='#doc26all'" in h and "<h3>2026 document, other tables</h3>" in h and "<th>D9</th>" in h

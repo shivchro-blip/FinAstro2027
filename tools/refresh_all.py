@@ -84,7 +84,10 @@ STEPS = [
                                                        # November day data and review), long records, forward calls; read by the 2026 calendar
     ["tools/month_outlook.py"],                        # each 2027 month with day data: calls with their evidence; freezes each month's calls until the month starts
     ["tools/build_pdf_calendar.py", "--html-only"],   # re-render the 2027 calendar with the deep dives (and the November review's changes)
+    ["tools/tithi_study.py"],                          # every tithi on the S&P and Sensex, tithi spans and sunrise tithis (read by the 2026 calendar)
+    ["tools/western_timing_rules.py"],                 # the five traditional timing rules (outside forecast; read by the 2026 calendar)
     ["tools/calendar_2026.py"],
+    ["tools/doc_dec2026_coverage.py"],                 # every December entry of the 2026 document against the calendar (re-runs the calendar if it changed)
     ["tools/rule_tally.py", "2026-11-20", "2026-11-23"],
 ]
 
@@ -106,7 +109,11 @@ def main():
     for s in STEPS:
         if s == ["tools/backtest_market.py"] and not (ROOT / "build/pdfref/backtest/market_events_2000-2026.json.gz").exists():
             run(["tools/market_events.py"])
+        cov = ROOT / "build/pdfref/doc_dec2026_coverage_ET.json"
+        before = cov.read_bytes() if s == ["tools/doc_dec2026_coverage.py"] and cov.exists() else None
         run(s)
+        if s == ["tools/doc_dec2026_coverage.py"] and cov.read_bytes() != before:
+            run(["tools/calendar_2026.py"])                # the calendar shows the coverage rows, so rebuild it once with the new file
     run(["-m", "pytest", "-q", "tests/"])                  # every test file, the script harnesses (tests/conftest.py) and the audit regressions
     run(["tools/publish_reports.py"])
     print("all steps done")

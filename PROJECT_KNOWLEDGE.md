@@ -112,6 +112,7 @@ Known data problems:
 | `tools/yoga_60day.py` | Yoga ideas scored on the last 60 days (30 Sep – 27 Nov 2026) and in every 60-day window since Nov 2001, each candidate fixed from earlier data only (claimed list, recent-fit and history-fit lists, bearish in Shukla paksha, SMA50 trend, claimed + trend, always up). Writes `yoga_60day_ET.json` |
 | `tools/yoga_fine_positions.py` | Success vs failure within the same yoga: 621 (yoga, detail, value) cells of small positional details at sunrise (yoga third, Moon nakshatra and sign, Sun and planet signs, retrogrades, combustion, paksha, weekday) found on 2000–2013, re-scored on 2013–2026, against 200 shuffled-outcome repeats. Writes `yoga_fine_positions_ET.json` |
 | `tools/yoga_vedic_combos.py` | A classical Moon-strength rule fixed before testing (bullish yoga only with a supported Moon, bearish only with an afflicted Moon: exaltation/own/debility, paksha, Jupiter/Venus vs Saturn/Mars/nodes by whole-sign drishti), plus a held-out search of yoga × nakshatra, sign, weekday, Moon strength and aspects to the Moon for 60%+ cells. Writes `yoga_vedic_combos_ET.json` |
+| `tools/doc_dec2026_coverage.py` | Every table of the 2026 document: rows dated in or running into December 2026, looked for in the 2026 calendar (rule with record / sky change / added from the document / not tracked). Added rows (Nakshatra Vedh and Speed-and-Vedh of eight planets, Chandra Rahu Vedh, Big Volatile days) are checked against our Sarvatobhadra computation; Chandra Rahu Vedh is backtested 2000–2026. Read by the calendar (`#doc26all`, day cards); `refresh_all.py` runs it after the calendar and rebuilds the calendar if it changed. Writes `doc_dec2026_coverage_ET.json` |
 | `tools/tithi_study.py` | Every tithi (1–30, at New York / Mumbai sunrise), the classical groups (Nanda, Bhadra, Jaya, Rikta, Purna), special tithis and paksha on the S&P and Sensex 2000–2026, with BH, halves, consistency vs shuffles and a walk-forward; plus the tithi spans (ET) and each session's sunrise tithi from 1 Nov 2026 to 31 Jan 2027, read by the 2026 calendar (`#tithi`, day cards, dated items). Writes `tithi_study_ET.json` |
 | `tools/western_timing_rules.py` | Five traditional (Western-style) short-term timing rules pasted by the user (lunar cycle and void-of-course Moon, Mercury retrograde/stations, Mars hard aspects to Saturn/Uranus, Mercury/Venus/Mars stations and ingresses as pivots), scored on the S&P and Sensex 2000–2026 and as filters on the yoga calls; also lists these events for late 2026. Writes `western_timing_rules_ET.json` |
 | `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
@@ -929,6 +930,26 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**2026 document: every December entry, all tables (2 Dec 2026)** (`tools/doc_dec2026_coverage.py`; user: "lot of combinations are missing")
+
+- **Why the gap:** until now only the monthly December table (pp.292–293) was checked row by row. The document's other tables reach the calendar only through the rule layer, which keeps out sections it cannot recompute or calibrate.
+- **Count:** 202 rows across all tables fall in December or run into it.
+  - 127 were already in the day cards with records.
+  - 32 appear only as sky changes or in the daily sky table. D9 positions have been added to that table.
+  - 36 are now added from the document.
+  - 7 are not tracked (sugar, errata).
+  - 0 are missing.
+- **What the added rows are:**
+  - Nakshatra Vedh, and Speed and Vedh, for Mars, Mercury, Venus, Jupiter, Saturn, Herschel, Neptune and Pluto. These are blocked in the rule layer because their speed levels cannot be calibrated (see `finastro/rules/vedha.py`).
+  - Chandra Rahu Vedh (blocked: the Moon's speed class).
+  - Big Volatile turning days, 9 and 23 Dec. The method is unstated, so they cannot be tested.
+- **Checked against our Sarvatobhadra computation:** 32 of 34 added rows match. The two that do not:
+  - Venus enters Vishakha on 22 Dec 03:50 IST in the document but 10.2 h later by ours.
+  - "Mercury and Venus both retrograde to 11 Dec" (November table) contradicts the document's own station tables.
+- **Chandra Rahu Vedh, "Bullish":** the Moon in one of the three nakshatras Rahu vedhas.
+  - December windows match the document's within 1–17 min.
+  - 2000–2026 record: S&P 60% vs 59% (p 0.3402); Sensex 59% vs 58% (p 0.3033). At chance.
 
 **Tithi on the S&P and Sensex (2 Dec 2026)** (`tools/tithi_study.py`; user: "we are missing Tithi")
 
