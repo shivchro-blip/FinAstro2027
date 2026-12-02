@@ -1298,6 +1298,20 @@
     "tests/test_audit_calendar_2026.py",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-12-02",
+   "pr": "90",
+   "topic": "Tithi: all 30 tithis, the classical groups, special tithis and paksha on the S&P and Sensex (2000-2026), and tithi in the 2026 calendar",
+   "analysis": "Tithi at local sunrise (New York for the S&P, Mumbai for the Sensex); next-session up share vs the same year's up share, halves split 20 Nov 2013, BH across 60 tests; size of moves; consistency across market-half cells vs 200 shuffles; walk-forward (picked 2000-2013, called 2013-2026).",
+   "result": "Every tithi on both markets (60 tests): the lowest Benjamini-Hochberg q is 0.8836 (Shukla Pratipada, Sensex). Strongest nominal: Shukla Shashthi on the S&P up 46.8% vs 54.2% (p 0.0292); Shukla Dashami on the S&P up 46.8% vs 53.9% (p 0.0347); Shukla Ashtami on the S&P up 59.6% vs 54.0% (p 0.097). Same direction in all four market-half cells: 6 tithis (Shukla Chaturthi (down), Shukla Panchami (down), Shukla Dwadashi (down), Krishna Saptami (up), Krishna Navami (up), Krishna Chaturdashi (up)), against 3.71 on shuffled outcomes (17% of shuffles find as many). Picked on 2000-2013 and called on 2013-2026: Krishna Trayodashi up; S&P 32/57 = 56.1% vs 53.3% (p 0.6913); Sensex 22/49 = 44.9% vs 52.7% (p 0.3155). Groups (Nanda, Bhadra, Jaya, Rikta, Purna) and special tithis (Ekadashi, Purnima, Amavasya, Ashtami, Chaturdashi): Rikta (4, 9, 14) S&P 54.4% vs 53.9%; Rikta (4, 9, 14) Sensex 54.6% vs 53.4%; Ekadashi S&P 55.1% vs 53.6%; Ekadashi Sensex 51.9% vs 53.4%; Purnima S&P 57.1% vs 54.2%; Purnima Sensex 51.8% vs 53.4%; Amavasya S&P 56.2% vs 54.1%; Amavasya Sensex 55.9% vs 53.4%. No tithi holds; shown for information with its record, not added to the signals.",
+   "files": [
+    "tools/tithi_study.py",
+    "build/pdfref/tithi_study_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_all_findings.py",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }

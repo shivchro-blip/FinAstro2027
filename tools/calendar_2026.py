@@ -37,6 +37,7 @@ from model_check_60d import load, table_rows  # noqa: E402
 from finastro.panchang import YOGA_NAMES, tithi_name  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
+IST_TZ = ZoneInfo("Asia/Kolkata")
 MKS = ("spx", "sensex", "gold", "silver")
 NAME = {"spx": "S&P 500", "sensex": "BSE Sensex", "gold": "Gold", "silver": "Silver"}
 SHORT = {"spx": "S&P", "sensex": "Sensex", "gold": "Gold", "silver": "Silver"}
@@ -141,6 +142,8 @@ def gather(a, b):
     sr["gp"] = json.load(open(OUT / "global_predictions_ET.json"))
     yp = OUT / "yoga_claim_ET.json"                              # FinAstrology11 yoga claim (tools/yoga_claim.py), an outside forecast
     sr["yoga"] = json.load(open(yp)) if yp.exists() else None
+    tp = OUT / "tithi_study_ET.json"                              # every tithi tested (tools/tithi_study.py)
+    sr["tithi"] = json.load(open(tp)) if tp.exists() else None
     wp = OUT / "western_timing_rules_ET.json"                    # five traditional timing rules (tools/western_timing_rules.py), an outside forecast
     sr["wt"] = json.load(open(wp)) if wp.exists() else None
     sr["yf"] = {k: json.load(open(OUT / f"yoga_{k}_ET.json")) for k in YF_KEYS if (OUT / f"yoga_{k}_ET.json").exists()}   # yoga claim follow-ups
@@ -252,6 +255,11 @@ def verify(res, sr, a, b):
         miss = [x["date"] for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and not yc_on(yc, dt.date.fromisoformat(x["date"]))]
         add("FinAstrology11 yoga claim (outside forecast): its checks pass and every S&P / Sensex session has its call", all(c["ok"] for c in yc["checks"]) and not miss,
             "; ".join(c["detail"] for c in yc["checks"]) + (f"; no call listed for {', '.join(miss)}" if miss else ""))
+    T = sr.get("tithi")
+    if T:
+        miss = [str(x["date"]) for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and x["date"] not in T["sunrise_tithi"]]
+        add("Tithi: every tithi tested and every S&P / Sensex session has its sunrise tithi", len(T["markets"]["spx"]["tithis"]) == 30 and not miss,
+            f"60 tests, lowest BH q {T['lowest_q']['q']}" + (f"; missing {', '.join(miss)}" if miss else ""))
     if sr.get("wt") or sr.get("yf"):
         miss = [k for k in YF_KEYS if k not in sr.get("yf", {})]
         add("All findings: yoga follow-ups and the five traditional timing rules loaded", not miss and bool(sr.get("wt")),
@@ -515,7 +523,7 @@ def lab_short(sig):
 
 
 def tithi_txt(n):
-    return f"{'Shukla' if n <= 15 else 'Krishna'} {tithi_name(n)}"
+    return tithi_name(n) if n in (15, 30) else f"{'Shukla' if n <= 15 else 'Krishna'} {tithi_name(n)}"
 
 
 def key_events(x):
@@ -721,7 +729,7 @@ def page(res, sr, track, checks, a, b, generated):
     o.append("<div class='top'><nav><b>FinAstro calendar</b><div class='links'><a href='#all'>All findings</a><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
              "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a>"
              + ("<a href='#yoga'>Yoga claim</a>" if sr.get("yoga") else "")
-             + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
+             + ("<a href='#tithi'>Tithi</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
              + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
              "</div><button onclick='theme()' title='Switch light / dark'>Light / dark</button></nav></div><button id='totop' title='Back to top'>↑</button><main>")
     o.append(f"<div class='hero'><h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
@@ -909,6 +917,8 @@ def page(res, sr, track, checks, a, b, generated):
     o.append(gp_html(sr["gp"]))
     if sr.get("yoga"):
         o.append(yc_html(sr["yoga"], b))
+    if sr.get("tithi"):
+        o.append(tithi_html(sr["tithi"], today, b, {(mk, x["date"]): v for x in days for mk, v in x["closed"].items()}))
     if sr.get("yf"):
         o.append(yf_html(sr["yf"], sr.get("yoga")))
     if sr.get("wt"):
@@ -1040,10 +1050,14 @@ def day_html(x, sr, res):
     yrow = yc_on(sr.get("yoga"), d)
     if yrow:
         sr_lines.append(yc_line(sr["yoga"], yrow))
+    if sr.get("tithi"):
+        tl = ti_line(sr["tithi"], d)
+        if tl:
+            sr_lines.insert(0, tl)
     wl = wt_line(sr.get("wt"), d)
     if wl:
         sr_lines.append(wl)
-    o.append("<h3>Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
+    o.append("<h3>Tithi, Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
     # sky
     rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{'R' if p['retro'] else ''}</td>"
                    f"<td>{E(p['dignity'])}{' combust' if p['combust'] else ''}</td><td class='n'>{p['speed']}</td></tr>" for p in x["positions"])
@@ -1793,6 +1807,97 @@ def yc_html(y, b):
 
 
 
+# ------------------------------------------------------------------ tithi (tools/tithi_study.py; user, 2 Dec 2026)
+TITHI_SPECIAL = ("Ekadashi", "Purnima", "Amavasya")
+
+
+def ti_rec(T, mk, n, short=False):
+    """The record of tithi n (1..30) at sunrise on market mk."""
+    r = T["markets"][mk]["tithis"][n - 1]["all"]
+    if short:
+        return f"{SHORT[mk]} {r['up']}% vs {r['chance']}%"
+    return f"{SHORT[mk]} up {r['up']}% vs {r['chance']}% (p {r['p']})"
+
+
+def ti_line(T, d):
+    """The day card's tithi line: the tithi at each market's sunrise and its record."""
+    s = T["sunrise_tithi"].get(str(d))
+    if not s:
+        return ""
+    bits = []
+    for mk, city in (("spx", "New York"), ("sensex", "Mumbai")):
+        if mk in s:
+            bits.append(f"at {city} sunrise {E(tithi_txt(s[mk]))} <span class='s'>({E(ti_rec(T, mk, s[mk]))} since 2000)</span>")
+    return "<b>Tithi</b>: " + "; ".join(bits) + " <span class='s'>(<a href='#tithi'>details</a>; at chance)</span>"
+
+
+def ti_span_text(x):
+    s_ = dt.datetime.fromisoformat(x["start"])
+    e_ = dt.datetime.fromisoformat(x["end"]) if x["end"] else None
+    return (("before " if x["started_before"] else "") + f"{s_:%a %d %b %H:%M}" + (f" – {e_:%a %d %b %H:%M}" if e_ else " –"))
+
+
+def ti_cell(r):
+    if not r.get("n"):
+        return "–"
+    return f"{r['up']}% vs {r['chance']}% <span class='s'>(p {r['p']})</span>"
+
+
+def tithi_html(T, a, b, closed=None):
+    closed = closed or {}
+    m = T["markets"]
+    o = ["<h2 id='tithi'>Tithi: every tithi tested</h2>",
+         f"<p class='s'>The tithi in force at local sunrise (New York for the S&amp;P, Mumbai for the Sensex), as a panchang reads it; {E(T['window'][0])} – {E(T['window'][1])}. "
+         "A session counts as up when it closed above the previous close; chance is the share of sessions that rose in the same years, so a tithi is not credited with the "
+         "market's trend. The catalogue's tithi rules (Ekadashi on Friday, Kshay and Vriddhi tithi, Shukla Trayodashi on Tuesday or Saturday) keep their own records in the "
+         "day cards. Built by tools/tithi_study.py.</p>",
+         "<div class='callout'><b>Reading:</b><ul>" + "".join(f"<li>{E(v)}</li>" for v in T["verdict"]) + "<li><b>No tithi holds after correction</b>, so tithi is shown for "
+         "information with its record and is not added to the signals.</li></ul></div>",
+         "<div class='wrap'><table><thead><tr><th>Tithi</th><th>Group</th><th class='n'>S&amp;P: up vs chance</th><th class='n'>2000–13 / 2013–26</th>"
+         "<th class='n'>Sensex: up vs chance</th><th class='n'>2000–13 / 2013–26</th><th class='n'>Size of moves S&amp;P / Sensex</th><th class='n'>BH q (best)</th></tr></thead><tbody>"]
+    for i in range(30):
+        s, x = m["spx"]["tithis"][i], m["sensex"]["tithis"][i]
+
+        def halves(r):
+            return f"{r['first'].get('edge', 0):+.1f} / {r['second'].get('edge', 0):+.1f}"
+        q = min(s["all"].get("q", 1), x["all"].get("q", 1))
+        o.append(f"<tr><td><b>{E(s['name'])}</b></td><td class='s'>{E(s['group'].split(' (')[0])}</td><td class='n'>{ti_cell(s['all'])}</td><td class='n s'>{halves(s)}</td>"
+                 f"<td class='n'>{ti_cell(x['all'])}</td><td class='n s'>{halves(x)}</td><td class='n'>{s['vol']['size']}× / {x['vol']['size']}×</td><td class='n'>{q:.2f}</td></tr>")
+    o.append("</tbody></table></div><p class='s'>Halves are points above (+) or below (−) chance in each half. Size of moves: the day's move against that year's average day (1.00× = normal).</p>")
+    o.append("<h3>Groups, special tithis and paksha</h3><div class='wrap'><table><thead><tr><th>Set</th><th class='n'>S&amp;P: up vs chance</th><th class='n'>Sensex: up vs chance</th>"
+             "<th class='n'>Size of moves S&amp;P / Sensex</th></tr></thead><tbody>")
+    for kind in ("groups", "special"):
+        for k in m["spx"][kind]:
+            s, x = m["spx"][kind][k], m["sensex"][kind][k]
+            o.append(f"<tr><td>{E(k)}</td><td class='n'>{ti_cell(s['all'])}</td><td class='n'>{ti_cell(x['all'])}</td><td class='n'>{s['vol']['size']}× / {x['vol']['size']}×</td></tr>")
+    for p in ("Shukla", "Krishna"):
+        o.append(f"<tr><td>{p} paksha (all 15 tithis)</td><td class='n'>{ti_cell(m['spx']['paksha'][p]['all'])}</td><td class='n'>{ti_cell(m['sensex']['paksha'][p]['all'])}</td><td class='n'>–</td></tr>")
+    c, w = T["consistency"], T["walk_forward"]
+    o.append(f"</tbody></table></div><p class='s'>{c['consistent']} tithis leaned the same way on both markets in both halves, against {c['shuffled_mean']} on shuffled outcomes. "
+             "Walk-forward (picked on 2000–2013, called on 2013–2026): " + (E(", ".join(f"{k} {v}" for k, v in w["picked"].items())) or "nothing qualified") + "; "
+             + "; ".join(f"{SHORT[mk]} {s['hit']}% vs {s['chance']}% of {s['n']}" for mk, s in w["scores"].items() if s.get("n")) + ".</p>")
+    o.append(f"<h3>Tithis, {a:%d %b} – {b:%d %b %Y} (ET)</h3><div class='wrap'><table><thead><tr><th>From – to (ET)</th><th>IST</th><th>Tithi</th><th>Rules these sessions (sunrise)</th>"
+             "<th>Record</th></tr></thead><tbody>")
+    sess = T["sunrise_tithi"]
+    for x in T["spans"]:
+        s_ = dt.datetime.fromisoformat(x["start"])
+        e_ = dt.datetime.fromisoformat(x["end"]) if x["end"] else None
+        if (e_ and e_.date() < a) or s_.date() > b:
+            continue
+        ist = f"{s_.astimezone(IST_TZ):%d %b %H:%M}" + (f" – {e_.astimezone(IST_TZ):%d %b %H:%M}" if e_ else "")
+        rule = []
+        for d_, v in sess.items():
+            dd = dt.date.fromisoformat(d_)
+            for mk in ("spx", "sensex"):
+                if v.get(mk) == x["tithi"] and s_.date() - dt.timedelta(days=1) <= dd <= (e_.date() if e_ else s_.date()) + dt.timedelta(days=1) and dd <= b:
+                    rule.append(f"{SHORT[mk]} {dd:%a %d %b}" + (f" (closed: {closed[(mk, d_)]})" if (mk, d_) in closed else ""))
+        o.append(f"<tr><td class='n'>{E(ti_span_text(x))}</td><td class='n s'>{E(ist)}</td><td><b>{E(x['name'])}</b></td><td class='s'>{E(', '.join(rule) or 'no session')}</td>"
+                 f"<td class='s'>{E(ti_rec(T, 'spx', x['tithi'], True))}; {E(ti_rec(T, 'sensex', x['tithi'], True))}</td></tr>")
+    o.append("</tbody></table></div><p class='s'>A session takes the tithi in force at its city's sunrise, so a tithi that begins after sunrise rules the next day's session. "
+             "On a market holiday the day is marked closed.</p>")
+    return "".join(o)
+
+
 # ------------------------------------------------------------------ all findings in one place (user, 29 Nov 2026)
 YF_KEYS = ("market_consistency", "sun_moon", "november_positions", "60day", "fine_positions", "vedic_combos")
 WT_PIVOT = "4 stations / ingresses -> swing high or low within +-2 sessions"
@@ -2030,6 +2135,13 @@ def watch_rows(days, sr, today, b):
             bits = [f"{SHORT[mk]} {r[mk]['call']} ({r[mk]['yoga']})" for mk in ("spx", "sensex") if r.get(mk) and r[mk].get("call") not in (None, "no call")]
             if bits:
                 add(dt.date.fromisoformat(r["date"]), "Yoga claim: " + ", ".join(bits), "Outside forecast", "at chance over 2000–2026", "Scored, not used")
+    T = sr.get("tithi")
+    if T:
+        for x in T["spans"]:
+            nm = x["name"].split(" ")[-1]
+            if nm in TITHI_SPECIAL:
+                s_ = dt.datetime.fromisoformat(x["start"])
+                add(s_.date(), f"{x['name']} begins {s_:%H:%M ET}", "Tithi", f"{ti_rec(T, 'spx', x['tithi'], True)}; {ti_rec(T, 'sensex', x['tithi'], True)}", "Information (at chance)")
     w = sr.get("wt")
     if w:
         for x in w["sky_now"]:
@@ -2089,6 +2201,13 @@ def findings_html(sr, track, days, today, b):
         row("FinAstrology11 yoga claim (65–74%)", "Outside forecast (X post)",
             f"2000–2026: S&amp;P {_hv(L['spx']['main']['all'])} of {L['spx']['main']['all']['n']}, Sensex {_hv(L['sensex']['main']['all'])} of {L['sensex']['main']['all']['n']}; "
             "65–74% only in the Sensex's last 12 months", "Scored, not used", "yoga")
+    T = sr.get("tithi")
+    if T:
+        c = T["consistency"]
+        row("Tithi (all 30, at local sunrise; groups, Ekadashi, Purnima, Amavasya, paksha)", "Panchang element, tested by us",
+            f"60 tests, lowest BH q {T['lowest_q']['q']}; {c['consistent']} tithis lean the same way on both markets in both halves vs {c['shuffled_mean']} by luck; "
+            "walk-forward: " + "; ".join(f"{SHORT[mk]} {s['hit']}% vs {s['chance']}%" for mk, s in T["walk_forward"]["scores"].items() if s.get("n")),
+            "Shown with records (information)", "tithi")
     if sr.get("yf"):
         row("Yoga claim follow-ups (consistency, Sun and Moon, November pairs, 60-day windows, fine positions, Vedic combinations)", "Our tests of the claim",
             "nothing crosses 60% out of sample; Saubhagya on Fridays is the one cell still above it (66.7% of 24, p 0.41)", "Watch only", "yf")

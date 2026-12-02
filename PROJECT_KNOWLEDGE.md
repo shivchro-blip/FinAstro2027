@@ -112,6 +112,7 @@ Known data problems:
 | `tools/yoga_60day.py` | Yoga ideas scored on the last 60 days (30 Sep – 27 Nov 2026) and in every 60-day window since Nov 2001, each candidate fixed from earlier data only (claimed list, recent-fit and history-fit lists, bearish in Shukla paksha, SMA50 trend, claimed + trend, always up). Writes `yoga_60day_ET.json` |
 | `tools/yoga_fine_positions.py` | Success vs failure within the same yoga: 621 (yoga, detail, value) cells of small positional details at sunrise (yoga third, Moon nakshatra and sign, Sun and planet signs, retrogrades, combustion, paksha, weekday) found on 2000–2013, re-scored on 2013–2026, against 200 shuffled-outcome repeats. Writes `yoga_fine_positions_ET.json` |
 | `tools/yoga_vedic_combos.py` | A classical Moon-strength rule fixed before testing (bullish yoga only with a supported Moon, bearish only with an afflicted Moon: exaltation/own/debility, paksha, Jupiter/Venus vs Saturn/Mars/nodes by whole-sign drishti), plus a held-out search of yoga × nakshatra, sign, weekday, Moon strength and aspects to the Moon for 60%+ cells. Writes `yoga_vedic_combos_ET.json` |
+| `tools/tithi_study.py` | Every tithi (1–30, at New York / Mumbai sunrise), the classical groups (Nanda, Bhadra, Jaya, Rikta, Purna), special tithis and paksha on the S&P and Sensex 2000–2026, with BH, halves, consistency vs shuffles and a walk-forward; plus the tithi spans (ET) and each session's sunrise tithi from 1 Nov 2026 to 31 Jan 2027, read by the 2026 calendar (`#tithi`, day cards, dated items). Writes `tithi_study_ET.json` |
 | `tools/western_timing_rules.py` | Five traditional (Western-style) short-term timing rules pasted by the user (lunar cycle and void-of-course Moon, Mercury retrograde/stations, Mars hard aspects to Saturn/Uranus, Mercury/Venus/Mars stations and ingresses as pivots), scored on the S&P and Sensex 2000–2026 and as filters on the yoga calls; also lists these events for late 2026. Writes `western_timing_rules_ET.json` |
 | `nitya_yoga/` | Nitya Yoga Research Engine (independent subproject, `python -m nitya_yoga`): versioned configs and frozen classification, exact transitions with independent validation, market-data importers and quality checks, COMEX/NYSE sessions, look-ahead-free alignment, accuracy and statistics, regimes, costs, comparison models, immutable reproducible runs, exports and a static dashboard (`reports/nitya_yoga_dashboard.html`). Documentation in `nitya_yoga/documentation/` |
 | `tools/solar_return_engine.py` | Solar return in four models: A tropical and B sidereal monthly degree returns, C/D annual return ÷ 12. Natal: NYSE 10:10 LMT, with alternative birth times as sensitivity. Placidus and whole-sign houses, mean and true node. Applies an orb-weighted aspect rubric (the user's 24 Nov spec), tests it on the S&P 1928–2026 against an always-bullish baseline, verifies the given 2027 timestamps and casts charts to Dec 2027 |
@@ -928,6 +929,18 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**Tithi on the S&P and Sensex (2 Dec 2026)** (`tools/tithi_study.py`; user: "we are missing Tithi")
+
+- **Method:** the tithi at local sunrise (New York for the S&P, Mumbai for the Sensex). The session's close is compared with the previous close, and chance is the same year's up share. 20 Nov 2000 – 31 Oct 2026; Benjamini–Hochberg across all 60 tests.
+- **Every tithi:** lowest q 0.8836. The strongest nominal results are all on the S&P:
+  - Shukla Shashthi 46.8% up vs 54.2% (p 0.03);
+  - Shukla Dashami 46.8% vs 53.9% (p 0.03);
+  - Shukla Ashtami 59.6% vs 54.0% (p 0.10).
+- **Consistency:** 6 tithis lean the same way on both markets in both halves, against 3.71 on shuffled outcomes (17% of shuffles find as many). They follow the general paksha pattern: three Shukla tithis down, three Krishna up.
+- **Walk-forward:** only Krishna Trayodashi qualified on 2000–2013 (up). On 2013–2026: S&P 56.1% vs 53.3%, Sensex 44.9% vs 52.7%.
+- **Groups and special tithis:** Nanda, Bhadra, Jaya, Rikta, Purna, Ekadashi, Purnima, Amavasya, Ashtami and Chaturdashi all score within about 3 points of chance.
+- **Verdict:** no tithi predicts direction or move size. The calendar shows each session's sunrise tithi with its record, for information only.
 
 **Five traditional short-term timing rules (29 Nov 2026)** (`tools/western_timing_rules.py`)
 

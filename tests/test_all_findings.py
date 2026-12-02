@@ -78,3 +78,33 @@ def test_page_layout_and_script():
     assert js.count("(function(){") == js.count(";(function(){") >= 3
     p27 = (ROOT / "reports" / "calendar_2027_NY_master.html").read_text(encoding="utf-8")
     assert 'class="hero"' in p27 and '<tbody id="t">' in p27 and 'id="cnt"' in p27
+
+
+def test_tithi_study_and_page():
+    """Tithi (tools/tithi_study.py): all 30 tithis on both markets, spans that tile the period, a sunrise tithi for every
+    weekday, and its place in the 2026 calendar (section, day cards, findings row)."""
+    T = json.loads((ROOT / "build" / "pdfref" / "tithi_study_ET.json").read_text())
+    for mk in ("spx", "sensex"):
+        rows = T["markets"][mk]["tithis"]
+        assert [r["tithi"] for r in rows] == list(range(1, 31)) and all(r["all"]["n"] > 100 for r in rows)
+    assert T["lowest_q"]["q"] > 0.05
+    sp = T["spans"]
+    assert all(a["end"] == b["start"] for a, b in zip(sp, sp[1:]))
+    assert all((b["tithi"] - a["tithi"]) % 30 in (1, 2) for a, b in zip(sp, sp[1:]))     # 2 = a kshaya tithi skipped
+    assert {"spx", "sensex"} <= set(T["sunrise_tithi"]["2026-12-03"])
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='tithi'" in h and "href='#tithi'" in h and "<b>Tithi</b>: at New York sunrise" in h
+    sec = h[h.index("id='all'"):h.index("id='read'")]
+    assert "Tithi (all 30" in sec
+
+
+def test_tithi_at_matches_panchang():
+    import sys
+    sys.path.insert(0, str(ROOT))
+    spec = importlib.util.spec_from_file_location("tithi_t", ROOT / "tools" / "tithi_study.py")
+    ts = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ts)
+    from finastro import panchang
+    t = dt.datetime(2026, 12, 3, 12, tzinfo=dt.timezone.utc)
+    assert ts.tithi_at(t) == panchang.at(t).tithi_num
+    assert ts.tname(15) == "Purnima" and ts.tname(30) == "Amavasya" and ts.tname(26) == "Krishna Ekadashi"
