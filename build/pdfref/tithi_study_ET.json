@@ -1,0 +1,4194 @@
+{
+ "window": [
+  "2000-11-20",
+  "2026-10-31"
+ ],
+ "split": "2013-11-20",
+ "reading": "tithi at local sunrise (New York for the S&P, Mumbai for the Sensex)",
+ "markets": {
+  "spx": {
+   "sessions": 6524,
+   "tithis": [
+    {
+     "tithi": 1,
+     "name": "Shukla Pratipada",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 210,
+      "up": 53.8,
+      "chance": 54.0,
+      "edge": -0.2,
+      "p": 1.0,
+      "q": 1.0
+     },
+     "first": {
+      "n": 109,
+      "up": 50.5,
+      "chance": 54.0,
+      "edge": -3.5,
+      "p": 0.5004
+     },
+     "second": {
+      "n": 101,
+      "up": 57.4,
+      "chance": 54.1,
+      "edge": 3.3,
+      "p": 0.548
+     },
+     "rule": {
+      "n": 108,
+      "up": 53.7,
+      "chance": 53.4,
+      "edge": 0.3,
+      "p": 1.0
+     },
+     "vol": {
+      "sessions": 210,
+      "size": 0.99,
+      "big": 6.2,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 2,
+     "name": "Shukla Dwitiya",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 222,
+      "up": 56.3,
+      "chance": 53.8,
+      "edge": 2.5,
+      "p": 0.4583,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 113,
+      "up": 57.5,
+      "chance": 53.6,
+      "edge": 3.9,
+      "p": 0.4494
+     },
+     "second": {
+      "n": 109,
+      "up": 55.0,
+      "chance": 53.9,
+      "edge": 1.1,
+      "p": 0.8474
+     },
+     "rule": {
+      "n": 117,
+      "up": 60.7,
+      "chance": 53.0,
+      "edge": 7.7,
+      "p": 0.1136
+     },
+     "vol": {
+      "sessions": 222,
+      "size": 0.91,
+      "big": 6.3,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 3,
+     "name": "Shukla Tritiya",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 216,
+      "up": 50.5,
+      "chance": 53.8,
+      "edge": -3.4,
+      "p": 0.338,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 108,
+      "up": 53.7,
+      "chance": 53.6,
+      "edge": 0.1,
+      "p": 1.0
+     },
+     "second": {
+      "n": 108,
+      "up": 47.2,
+      "chance": 54.0,
+      "edge": -6.8,
+      "p": 0.1746
+     },
+     "rule": {
+      "n": 102,
+      "up": 52.9,
+      "chance": 52.6,
+      "edge": 0.4,
+      "p": 1.0
+     },
+     "vol": {
+      "sessions": 216,
+      "size": 0.83,
+      "big": 4.6,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 4,
+     "name": "Shukla Chaturthi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 211,
+      "up": 48.3,
+      "chance": 53.6,
+      "edge": -5.3,
+      "p": 0.1278,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 108,
+      "up": 46.3,
+      "chance": 53.6,
+      "edge": -7.3,
+      "p": 0.1464
+     },
+     "second": {
+      "n": 103,
+      "up": 50.5,
+      "chance": 53.7,
+      "edge": -3.2,
+      "p": 0.5522
+     },
+     "rule": {
+      "n": 113,
+      "up": 47.8,
+      "chance": 52.9,
+      "edge": -5.1,
+      "p": 0.2982
+     },
+     "vol": {
+      "sessions": 211,
+      "size": 1.07,
+      "big": 11.4,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 5,
+     "name": "Shukla Panchami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 220,
+      "up": 50.5,
+      "chance": 53.8,
+      "edge": -3.4,
+      "p": 0.3422,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 110,
+      "up": 53.6,
+      "chance": 53.8,
+      "edge": -0.2,
+      "p": 1.0
+     },
+     "second": {
+      "n": 110,
+      "up": 47.3,
+      "chance": 53.8,
+      "edge": -6.5,
+      "p": 0.1793
+     },
+     "rule": {
+      "n": 127,
+      "up": 48.8,
+      "chance": 53.5,
+      "edge": -4.6,
+      "p": 0.326
+     },
+     "vol": {
+      "sessions": 220,
+      "size": 1.05,
+      "big": 7.3,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 6,
+     "name": "Shukla Shashthi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 218,
+      "up": 46.8,
+      "chance": 54.2,
+      "edge": -7.4,
+      "p": 0.0292,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 110,
+      "up": 49.1,
+      "chance": 54.0,
+      "edge": -4.9,
+      "p": 0.3374
+     },
+     "second": {
+      "n": 108,
+      "up": 44.4,
+      "chance": 54.3,
+      "edge": -9.8,
+      "p": 0.0418
+     },
+     "rule": {
+      "n": 115,
+      "up": 45.2,
+      "chance": 54.0,
+      "edge": -8.8,
+      "p": 0.0605
+     },
+     "vol": {
+      "sessions": 218,
+      "size": 1.05,
+      "big": 8.3,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 7,
+     "name": "Shukla Saptami",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 224,
+      "up": 53.1,
+      "chance": 53.9,
+      "edge": -0.8,
+      "p": 0.8402,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 113,
+      "up": 48.7,
+      "chance": 53.8,
+      "edge": -5.1,
+      "p": 0.2983
+     },
+     "second": {
+      "n": 111,
+      "up": 57.7,
+      "chance": 54.0,
+      "edge": 3.6,
+      "p": 0.4464
+     },
+     "rule": {
+      "n": 111,
+      "up": 49.5,
+      "chance": 54.0,
+      "edge": -4.5,
+      "p": 0.3898
+     },
+     "vol": {
+      "sessions": 224,
+      "size": 1.01,
+      "big": 9.4,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 8,
+     "name": "Shukla Ashtami",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 230,
+      "up": 59.6,
+      "chance": 54.0,
+      "edge": 5.6,
+      "p": 0.097,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 113,
+      "up": 63.7,
+      "chance": 53.8,
+      "edge": 9.9,
+      "p": 0.0372
+     },
+     "second": {
+      "n": 117,
+      "up": 55.6,
+      "chance": 54.2,
+      "edge": 1.4,
+      "p": 0.7809
+     },
+     "rule": {
+      "n": 126,
+      "up": 65.9,
+      "chance": 53.6,
+      "edge": 12.2,
+      "p": 0.0069
+     },
+     "vol": {
+      "sessions": 231,
+      "size": 1.03,
+      "big": 9.1,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 9,
+     "name": "Shukla Navami",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 220,
+      "up": 56.4,
+      "chance": 54.1,
+      "edge": 2.2,
+      "p": 0.5415,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 108,
+      "up": 54.6,
+      "chance": 53.9,
+      "edge": 0.8,
+      "p": 0.923
+     },
+     "second": {
+      "n": 112,
+      "up": 58.0,
+      "chance": 54.4,
+      "edge": 3.6,
+      "p": 0.4484
+     },
+     "rule": {
+      "n": 112,
+      "up": 56.2,
+      "chance": 53.7,
+      "edge": 2.5,
+      "p": 0.6348
+     },
+     "vol": {
+      "sessions": 220,
+      "size": 0.95,
+      "big": 5.5,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 10,
+     "name": "Shukla Dashami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 218,
+      "up": 46.8,
+      "chance": 53.9,
+      "edge": -7.1,
+      "p": 0.0347,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 108,
+      "up": 44.4,
+      "chance": 53.7,
+      "edge": -9.2,
+      "p": 0.0654
+     },
+     "second": {
+      "n": 110,
+      "up": 49.1,
+      "chance": 54.2,
+      "edge": -5.1,
+      "p": 0.2921
+     },
+     "rule": {
+      "n": 121,
+      "up": 45.5,
+      "chance": 53.3,
+      "edge": -7.9,
+      "p": 0.083
+     },
+     "vol": {
+      "sessions": 218,
+      "size": 1.1,
+      "big": 7.3,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 11,
+     "name": "Shukla Ekadashi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 225,
+      "up": 53.3,
+      "chance": 53.5,
+      "edge": -0.2,
+      "p": 1.0,
+      "q": 1.0
+     },
+     "first": {
+      "n": 113,
+      "up": 52.2,
+      "chance": 53.6,
+      "edge": -1.4,
+      "p": 0.7773
+     },
+     "second": {
+      "n": 112,
+      "up": 54.5,
+      "chance": 53.5,
+      "edge": 1.0,
+      "p": 0.8497
+     },
+     "rule": {
+      "n": 124,
+      "up": 51.6,
+      "chance": 53.4,
+      "edge": -1.8,
+      "p": 0.7182
+     },
+     "vol": {
+      "sessions": 225,
+      "size": 0.96,
+      "big": 5.8,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 12,
+     "name": "Shukla Dwadashi",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 225,
+      "up": 52.0,
+      "chance": 54.0,
+      "edge": -2.0,
+      "p": 0.5467,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 115,
+      "up": 50.4,
+      "chance": 53.7,
+      "edge": -3.3,
+      "p": 0.5119
+     },
+     "second": {
+      "n": 110,
+      "up": 53.6,
+      "chance": 54.3,
+      "edge": -0.7,
+      "p": 0.9236
+     },
+     "rule": {
+      "n": 119,
+      "up": 50.4,
+      "chance": 53.0,
+      "edge": -2.6,
+      "p": 0.5811
+     },
+     "vol": {
+      "sessions": 225,
+      "size": 1.07,
+      "big": 8.4,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 13,
+     "name": "Shukla Trayodashi",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 207,
+      "up": 51.2,
+      "chance": 53.9,
+      "edge": -2.7,
+      "p": 0.4425,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 103,
+      "up": 57.3,
+      "chance": 53.9,
+      "edge": 3.4,
+      "p": 0.5522
+     },
+     "second": {
+      "n": 104,
+      "up": 45.2,
+      "chance": 53.9,
+      "edge": -8.7,
+      "p": 0.0761
+     },
+     "rule": {
+      "n": 102,
+      "up": 52.9,
+      "chance": 53.1,
+      "edge": -0.2,
+      "p": 1.0
+     },
+     "vol": {
+      "sessions": 208,
+      "size": 0.96,
+      "big": 7.7,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 14,
+     "name": "Shukla Chaturdashi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 212,
+      "up": 56.1,
+      "chance": 53.9,
+      "edge": 2.2,
+      "p": 0.5344,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 105,
+      "up": 48.6,
+      "chance": 53.8,
+      "edge": -5.2,
+      "p": 0.3263
+     },
+     "second": {
+      "n": 107,
+      "up": 63.6,
+      "chance": 54.1,
+      "edge": 9.5,
+      "p": 0.0516
+     },
+     "rule": {
+      "n": 110,
+      "up": 53.6,
+      "chance": 53.5,
+      "edge": 0.1,
+      "p": 1.0
+     },
+     "vol": {
+      "sessions": 212,
+      "size": 1.04,
+      "big": 10.4,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 15,
+     "name": "Purnima",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 212,
+      "up": 57.1,
+      "chance": 54.2,
+      "edge": 2.8,
+      "p": 0.4078,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 107,
+      "up": 57.0,
+      "chance": 53.9,
+      "edge": 3.1,
+      "p": 0.5601
+     },
+     "second": {
+      "n": 105,
+      "up": 57.1,
+      "chance": 54.5,
+      "edge": 2.6,
+      "p": 0.6237
+     },
+     "rule": {
+      "n": 102,
+      "up": 59.8,
+      "chance": 54.0,
+      "edge": 5.8,
+      "p": 0.2732
+     },
+     "vol": {
+      "sessions": 212,
+      "size": 0.94,
+      "big": 6.1,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 16,
+     "name": "Krishna Pratipada",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 204,
+      "up": 57.8,
+      "chance": 54.0,
+      "edge": 3.8,
+      "p": 0.2908,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 101,
+      "up": 62.4,
+      "chance": 53.9,
+      "edge": 8.5,
+      "p": 0.0897
+     },
+     "second": {
+      "n": 103,
+      "up": 53.4,
+      "chance": 54.2,
+      "edge": -0.8,
+      "p": 0.921
+     },
+     "rule": {
+      "n": 100,
+      "up": 59.0,
+      "chance": 53.1,
+      "edge": 5.9,
+      "p": 0.2686
+     },
+     "vol": {
+      "sessions": 204,
+      "size": 1.0,
+      "big": 7.8,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 17,
+     "name": "Krishna Dwitiya",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 224,
+      "up": 53.6,
+      "chance": 53.8,
+      "edge": -0.2,
+      "p": 0.9465,
+      "q": 0.9966
+     },
+     "first": {
+      "n": 110,
+      "up": 52.7,
+      "chance": 53.5,
+      "edge": -0.8,
+      "p": 0.9237
+     },
+     "second": {
+      "n": 114,
+      "up": 54.4,
+      "chance": 54.1,
+      "edge": 0.3,
+      "p": 1.0
+     },
+     "rule": {
+      "n": 126,
+      "up": 54.8,
+      "chance": 53.0,
+      "edge": 1.8,
+      "p": 0.7206
+     },
+     "vol": {
+      "sessions": 224,
+      "size": 1.02,
+      "big": 5.8,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 18,
+     "name": "Krishna Tritiya",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 209,
+      "up": 53.1,
+      "chance": 53.9,
+      "edge": -0.8,
+      "p": 0.8348,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 103,
+      "up": 57.3,
+      "chance": 53.7,
+      "edge": 3.6,
+      "p": 0.4892
+     },
+     "second": {
+      "n": 106,
+      "up": 49.1,
+      "chance": 54.1,
+      "edge": -5.0,
+      "p": 0.3282
+     },
+     "rule": {
+      "n": 111,
+      "up": 57.7,
+      "chance": 53.4,
+      "edge": 4.3,
+      "p": 0.3907
+     },
+     "vol": {
+      "sessions": 209,
+      "size": 1.03,
+      "big": 6.7,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 19,
+     "name": "Krishna Chaturthi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 212,
+      "up": 54.7,
+      "chance": 53.6,
+      "edge": 1.2,
+      "p": 0.7823,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 104,
+      "up": 51.0,
+      "chance": 53.4,
+      "edge": -2.5,
+      "p": 0.6234
+     },
+     "second": {
+      "n": 108,
+      "up": 58.3,
+      "chance": 53.7,
+      "edge": 4.6,
+      "p": 0.3833
+     },
+     "rule": {
+      "n": 114,
+      "up": 50.0,
+      "chance": 53.1,
+      "edge": -3.1,
+      "p": 0.5114
+     },
+     "vol": {
+      "sessions": 212,
+      "size": 1.03,
+      "big": 9.0,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 20,
+     "name": "Krishna Panchami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 221,
+      "up": 56.6,
+      "chance": 53.8,
+      "edge": 2.7,
+      "p": 0.4566,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 117,
+      "up": 52.1,
+      "chance": 53.7,
+      "edge": -1.5,
+      "p": 0.7806
+     },
+     "second": {
+      "n": 104,
+      "up": 61.5,
+      "chance": 54.0,
+      "edge": 7.5,
+      "p": 0.1385
+     },
+     "rule": {
+      "n": 106,
+      "up": 58.5,
+      "chance": 53.5,
+      "edge": 5.0,
+      "p": 0.329
+     },
+     "vol": {
+      "sessions": 221,
+      "size": 1.03,
+      "big": 7.2,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 21,
+     "name": "Krishna Shashthi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 215,
+      "up": 56.3,
+      "chance": 54.1,
+      "edge": 2.2,
+      "p": 0.5372,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 106,
+      "up": 54.7,
+      "chance": 54.1,
+      "edge": 0.7,
+      "p": 0.9224
+     },
+     "second": {
+      "n": 109,
+      "up": 57.8,
+      "chance": 54.2,
+      "edge": 3.6,
+      "p": 0.4997
+     },
+     "rule": {
+      "n": 116,
+      "up": 58.6,
+      "chance": 53.5,
+      "edge": 5.1,
+      "p": 0.3042
+     },
+     "vol": {
+      "sessions": 215,
+      "size": 1.09,
+      "big": 7.4,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 22,
+     "name": "Krishna Saptami",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 223,
+      "up": 54.7,
+      "chance": 54.1,
+      "edge": 0.6,
+      "p": 0.8928,
+      "q": 0.992
+     },
+     "first": {
+      "n": 111,
+      "up": 54.1,
+      "chance": 53.7,
+      "edge": 0.3,
+      "p": 1.0
+     },
+     "second": {
+      "n": 112,
+      "up": 55.4,
+      "chance": 54.4,
+      "edge": 0.9,
+      "p": 0.9242
+     },
+     "rule": {
+      "n": 118,
+      "up": 50.0,
+      "chance": 53.2,
+      "edge": -3.2,
+      "p": 0.5174
+     },
+     "vol": {
+      "sessions": 223,
+      "size": 0.97,
+      "big": 8.5,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 23,
+     "name": "Krishna Ashtami",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 220,
+      "up": 49.1,
+      "chance": 53.9,
+      "edge": -4.8,
+      "p": 0.1548,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 108,
+      "up": 52.8,
+      "chance": 53.6,
+      "edge": -0.9,
+      "p": 0.923
+     },
+     "second": {
+      "n": 112,
+      "up": 45.5,
+      "chance": 54.1,
+      "edge": -8.6,
+      "p": 0.0709
+     },
+     "rule": {
+      "n": 113,
+      "up": 49.6,
+      "chance": 52.8,
+      "edge": -3.3,
+      "p": 0.5085
+     },
+     "vol": {
+      "sessions": 220,
+      "size": 1.06,
+      "big": 12.3,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 24,
+     "name": "Krishna Navami",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 223,
+      "up": 56.1,
+      "chance": 54.0,
+      "edge": 2.1,
+      "p": 0.5449,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 115,
+      "up": 54.8,
+      "chance": 53.8,
+      "edge": 1.0,
+      "p": 0.8517
+     },
+     "second": {
+      "n": 108,
+      "up": 57.4,
+      "chance": 54.2,
+      "edge": 3.2,
+      "p": 0.561
+     },
+     "rule": {
+      "n": 106,
+      "up": 55.7,
+      "chance": 53.6,
+      "edge": 2.0,
+      "p": 0.6969
+     },
+     "vol": {
+      "sessions": 223,
+      "size": 0.98,
+      "big": 6.3,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 25,
+     "name": "Krishna Dashami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 223,
+      "up": 55.2,
+      "chance": 53.9,
+      "edge": 1.3,
+      "p": 0.7363,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 111,
+      "up": 49.5,
+      "chance": 53.7,
+      "edge": -4.2,
+      "p": 0.3913
+     },
+     "second": {
+      "n": 112,
+      "up": 60.7,
+      "chance": 54.1,
+      "edge": 6.7,
+      "p": 0.1824
+     },
+     "rule": {
+      "n": 125,
+      "up": 58.4,
+      "chance": 53.1,
+      "edge": 5.3,
+      "p": 0.2432
+     },
+     "vol": {
+      "sessions": 223,
+      "size": 0.98,
+      "big": 4.0,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 26,
+     "name": "Krishna Ekadashi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 207,
+      "up": 57.0,
+      "chance": 53.7,
+      "edge": 3.3,
+      "p": 0.3636,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 107,
+      "up": 57.0,
+      "chance": 53.9,
+      "edge": 3.1,
+      "p": 0.5602
+     },
+     "second": {
+      "n": 100,
+      "up": 57.0,
+      "chance": 53.5,
+      "edge": 3.5,
+      "p": 0.5461
+     },
+     "rule": {
+      "n": 107,
+      "up": 57.0,
+      "chance": 52.7,
+      "edge": 4.3,
+      "p": 0.3837
+     },
+     "vol": {
+      "sessions": 208,
+      "size": 0.99,
+      "big": 8.7,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 27,
+     "name": "Krishna Dwadashi",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 227,
+      "up": 53.7,
+      "chance": 54.0,
+      "edge": -0.3,
+      "p": 0.9468,
+      "q": 0.9966
+     },
+     "first": {
+      "n": 110,
+      "up": 54.5,
+      "chance": 53.6,
+      "edge": 1.0,
+      "p": 0.8486
+     },
+     "second": {
+      "n": 117,
+      "up": 53.0,
+      "chance": 54.4,
+      "edge": -1.4,
+      "p": 0.7803
+     },
+     "rule": {
+      "n": 119,
+      "up": 56.3,
+      "chance": 53.7,
+      "edge": 2.6,
+      "p": 0.5811
+     },
+     "vol": {
+      "sessions": 227,
+      "size": 0.98,
+      "big": 6.2,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 28,
+     "name": "Krishna Trayodashi",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 212,
+      "up": 57.1,
+      "chance": 53.9,
+      "edge": 3.2,
+      "p": 0.3692,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 103,
+      "up": 62.1,
+      "chance": 53.8,
+      "edge": 8.3,
+      "p": 0.0929
+     },
+     "second": {
+      "n": 109,
+      "up": 52.3,
+      "chance": 53.9,
+      "edge": -1.6,
+      "p": 0.7726
+     },
+     "rule": {
+      "n": 107,
+      "up": 62.6,
+      "chance": 53.4,
+      "edge": 9.2,
+      "p": 0.0642
+     },
+     "vol": {
+      "sessions": 212,
+      "size": 0.92,
+      "big": 6.6,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 29,
+     "name": "Krishna Chaturdashi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 214,
+      "up": 54.7,
+      "chance": 54.0,
+      "edge": 0.7,
+      "p": 0.8906,
+      "q": 0.992
+     },
+     "first": {
+      "n": 110,
+      "up": 54.5,
+      "chance": 53.9,
+      "edge": 0.7,
+      "p": 0.9237
+     },
+     "second": {
+      "n": 104,
+      "up": 54.8,
+      "chance": 54.1,
+      "edge": 0.7,
+      "p": 0.9215
+     },
+     "rule": {
+      "n": 122,
+      "up": 55.7,
+      "chance": 53.6,
+      "edge": 2.1,
+      "p": 0.6499
+     },
+     "vol": {
+      "sessions": 214,
+      "size": 1.02,
+      "big": 7.0,
+      "big_all": 7.4
+     }
+    },
+    {
+     "tithi": 30,
+     "name": "Amavasya",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 217,
+      "up": 56.2,
+      "chance": 54.1,
+      "edge": 2.1,
+      "p": 0.5392,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 108,
+      "up": 56.5,
+      "chance": 53.5,
+      "edge": 2.9,
+      "p": 0.5627
+     },
+     "second": {
+      "n": 109,
+      "up": 56.0,
+      "chance": 54.6,
+      "edge": 1.3,
+      "p": 0.847
+     },
+     "rule": {
+      "n": 106,
+      "up": 55.7,
+      "chance": 53.2,
+      "edge": 2.5,
+      "p": 0.6264
+     },
+     "vol": {
+      "sessions": 217,
+      "size": 0.93,
+      "big": 6.0,
+      "big_all": 7.4
+     }
+    }
+   ],
+   "groups": {
+    "Nanda (1, 6, 11)": {
+     "all": {
+      "n": 1279,
+      "up": 54.1,
+      "chance": 53.9,
+      "edge": 0.2,
+      "p": 0.9012
+     },
+     "first": {
+      "n": 646,
+      "up": 54.2,
+      "chance": 53.9,
+      "edge": 0.3,
+      "p": 0.891
+     },
+     "second": {
+      "n": 633,
+      "up": 54.0,
+      "chance": 54.0,
+      "edge": 0.1,
+      "p": 0.9697
+     },
+     "vol": {
+      "sessions": 1280,
+      "size": 1.01,
+      "big": 7.3,
+      "big_all": 7.4
+     }
+    },
+    "Bhadra (2, 7, 12)": {
+     "all": {
+      "n": 1345,
+      "up": 53.9,
+      "chance": 53.9,
+      "edge": -0.0,
+      "p": 0.9853
+     },
+     "first": {
+      "n": 672,
+      "up": 53.0,
+      "chance": 53.7,
+      "edge": -0.7,
+      "p": 0.723
+     },
+     "second": {
+      "n": 673,
+      "up": 54.8,
+      "chance": 54.2,
+      "edge": 0.6,
+      "p": 0.7424
+     },
+     "vol": {
+      "sessions": 1345,
+      "size": 0.99,
+      "big": 7.4,
+      "big_all": 7.4
+     }
+    },
+    "Jaya (3, 8, 13)": {
+     "all": {
+      "n": 1294,
+      "up": 53.5,
+      "chance": 53.9,
+      "edge": -0.4,
+      "p": 0.7626
+     },
+     "first": {
+      "n": 638,
+      "up": 57.8,
+      "chance": 53.7,
+      "edge": 4.1,
+      "p": 0.0374
+     },
+     "second": {
+      "n": 656,
+      "up": 49.2,
+      "chance": 54.0,
+      "edge": -4.8,
+      "p": 0.0131
+     },
+     "vol": {
+      "sessions": 1296,
+      "size": 0.97,
+      "big": 7.9,
+      "big_all": 7.4
+     }
+    },
+    "Rikta (4, 9, 14)": {
+     "all": {
+      "n": 1292,
+      "up": 54.4,
+      "chance": 53.9,
+      "edge": 0.5,
+      "p": 0.6962
+     },
+     "first": {
+      "n": 650,
+      "up": 51.7,
+      "chance": 53.7,
+      "edge": -2.0,
+      "p": 0.2995
+     },
+     "second": {
+      "n": 642,
+      "up": 57.2,
+      "chance": 54.0,
+      "edge": 3.1,
+      "p": 0.1097
+     },
+     "vol": {
+      "sessions": 1292,
+      "size": 1.01,
+      "big": 8.2,
+      "big_all": 7.4
+     }
+    },
+    "Purna (5, 10, 15)": {
+     "all": {
+      "n": 1311,
+      "up": 53.7,
+      "chance": 54.0,
+      "edge": -0.3,
+      "p": 0.8481
+     },
+     "first": {
+      "n": 661,
+      "up": 52.2,
+      "chance": 53.7,
+      "edge": -1.5,
+      "p": 0.4271
+     },
+     "second": {
+      "n": 650,
+      "up": 55.2,
+      "chance": 54.2,
+      "edge": 1.0,
+      "p": 0.5962
+     },
+     "vol": {
+      "sessions": 1311,
+      "size": 1.01,
+      "big": 6.3,
+      "big_all": 7.4
+     }
+    }
+   },
+   "special": {
+    "Ekadashi": {
+     "all": {
+      "n": 432,
+      "up": 55.1,
+      "chance": 53.6,
+      "edge": 1.5,
+      "p": 0.5614
+     },
+     "first": {
+      "n": 220,
+      "up": 54.5,
+      "chance": 53.7,
+      "edge": 0.8,
+      "p": 0.839
+     },
+     "second": {
+      "n": 212,
+      "up": 55.7,
+      "chance": 53.5,
+      "edge": 2.1,
+      "p": 0.5348
+     },
+     "vol": {
+      "sessions": 433,
+      "size": 0.98,
+      "big": 7.2,
+      "big_all": 7.4
+     }
+    },
+    "Purnima": {
+     "all": {
+      "n": 212,
+      "up": 57.1,
+      "chance": 54.2,
+      "edge": 2.8,
+      "p": 0.4078
+     },
+     "first": {
+      "n": 107,
+      "up": 57.0,
+      "chance": 53.9,
+      "edge": 3.1,
+      "p": 0.5601
+     },
+     "second": {
+      "n": 105,
+      "up": 57.1,
+      "chance": 54.5,
+      "edge": 2.6,
+      "p": 0.6237
+     },
+     "vol": {
+      "sessions": 212,
+      "size": 0.94,
+      "big": 6.1,
+      "big_all": 7.4
+     }
+    },
+    "Amavasya": {
+     "all": {
+      "n": 217,
+      "up": 56.2,
+      "chance": 54.1,
+      "edge": 2.1,
+      "p": 0.5392
+     },
+     "first": {
+      "n": 108,
+      "up": 56.5,
+      "chance": 53.5,
+      "edge": 2.9,
+      "p": 0.5627
+     },
+     "second": {
+      "n": 109,
+      "up": 56.0,
+      "chance": 54.6,
+      "edge": 1.3,
+      "p": 0.847
+     },
+     "vol": {
+      "sessions": 217,
+      "size": 0.93,
+      "big": 6.0,
+      "big_all": 7.4
+     }
+    },
+    "Ashtami": {
+     "all": {
+      "n": 450,
+      "up": 54.4,
+      "chance": 53.9,
+      "edge": 0.5,
+      "p": 0.8496
+     },
+     "first": {
+      "n": 221,
+      "up": 58.4,
+      "chance": 53.7,
+      "edge": 4.7,
+      "p": 0.1761
+     },
+     "second": {
+      "n": 229,
+      "up": 50.7,
+      "chance": 54.2,
+      "edge": -3.5,
+      "p": 0.2878
+     },
+     "vol": {
+      "sessions": 451,
+      "size": 1.04,
+      "big": 10.6,
+      "big_all": 7.4
+     }
+    },
+    "Chaturdashi": {
+     "all": {
+      "n": 426,
+      "up": 55.4,
+      "chance": 53.9,
+      "edge": 1.5,
+      "p": 0.5587
+     },
+     "first": {
+      "n": 215,
+      "up": 51.6,
+      "chance": 53.8,
+      "edge": -2.2,
+      "p": 0.5373
+     },
+     "second": {
+      "n": 211,
+      "up": 59.2,
+      "chance": 54.1,
+      "edge": 5.2,
+      "p": 0.1453
+     },
+     "vol": {
+      "sessions": 426,
+      "size": 1.03,
+      "big": 8.7,
+      "big_all": 7.4
+     }
+    },
+    "Chaturthi": {
+     "all": {
+      "n": 423,
+      "up": 51.5,
+      "chance": 53.6,
+      "edge": -2.1,
+      "p": 0.4058
+     },
+     "first": {
+      "n": 212,
+      "up": 48.6,
+      "chance": 53.5,
+      "edge": -4.9,
+      "p": 0.1671
+     },
+     "second": {
+      "n": 211,
+      "up": 54.5,
+      "chance": 53.7,
+      "edge": 0.8,
+      "p": 0.8355
+     },
+     "vol": {
+      "sessions": 423,
+      "size": 1.05,
+      "big": 10.2,
+      "big_all": 7.4
+     }
+    },
+    "Pratipada": {
+     "all": {
+      "n": 414,
+      "up": 55.8,
+      "chance": 54.0,
+      "edge": 1.8,
+      "p": 0.4887
+     },
+     "first": {
+      "n": 210,
+      "up": 56.2,
+      "chance": 53.9,
+      "edge": 2.2,
+      "p": 0.5326
+     },
+     "second": {
+      "n": 204,
+      "up": 55.4,
+      "chance": 54.1,
+      "edge": 1.3,
+      "p": 0.725
+     },
+     "vol": {
+      "sessions": 414,
+      "size": 1.0,
+      "big": 7.0,
+      "big_all": 7.4
+     }
+    }
+   },
+   "paksha": {
+    "Shukla": {
+     "all": {
+      "n": 3270,
+      "up": 52.8,
+      "chance": 53.9,
+      "edge": -1.1,
+      "p": 0.2049
+     },
+     "first": {
+      "n": 1643,
+      "up": 52.5,
+      "chance": 53.8,
+      "edge": -1.2,
+      "p": 0.3109
+     },
+     "second": {
+      "n": 1627,
+      "up": 53.1,
+      "chance": 54.1,
+      "edge": -1.0,
+      "p": 0.436
+     }
+    },
+    "Krishna": {
+     "all": {
+      "n": 3251,
+      "up": 55.0,
+      "chance": 53.9,
+      "edge": 1.1,
+      "p": 0.2035
+     },
+     "first": {
+      "n": 1624,
+      "up": 55.0,
+      "chance": 53.7,
+      "edge": 1.3,
+      "p": 0.3081
+     },
+     "second": {
+      "n": 1627,
+      "up": 55.1,
+      "chance": 54.1,
+      "edge": 1.0,
+      "p": 0.436
+     }
+    }
+   }
+  },
+  "sensex": {
+   "sessions": 6393,
+   "tithis": [
+    {
+     "tithi": 1,
+     "name": "Shukla Pratipada",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 197,
+      "up": 56.3,
+      "chance": 53.5,
+      "edge": 2.8,
+      "p": 0.4315,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 101,
+      "up": 59.4,
+      "chance": 53.6,
+      "edge": 5.8,
+      "p": 0.2705
+     },
+     "second": {
+      "n": 96,
+      "up": 53.1,
+      "chance": 53.4,
+      "edge": -0.3,
+      "p": 1.0
+     },
+     "rule": {
+      "n": 109,
+      "up": 57.8,
+      "chance": 53.6,
+      "edge": 4.2,
+      "p": 0.3877
+     },
+     "vol": {
+      "sessions": 197,
+      "size": 0.97,
+      "big": 7.6,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 2,
+     "name": "Shukla Dwitiya",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 211,
+      "up": 53.6,
+      "chance": 53.1,
+      "edge": 0.4,
+      "p": 0.9448,
+      "q": 0.9966
+     },
+     "first": {
+      "n": 108,
+      "up": 59.3,
+      "chance": 53.6,
+      "edge": 5.7,
+      "p": 0.2458
+     },
+     "second": {
+      "n": 103,
+      "up": 47.6,
+      "chance": 52.7,
+      "edge": -5.1,
+      "p": 0.323
+     },
+     "rule": {
+      "n": 122,
+      "up": 57.4,
+      "chance": 52.6,
+      "edge": 4.7,
+      "p": 0.3169
+     },
+     "vol": {
+      "sessions": 211,
+      "size": 0.91,
+      "big": 6.2,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 3,
+     "name": "Shukla Tritiya",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 204,
+      "up": 47.5,
+      "chance": 53.2,
+      "edge": -5.7,
+      "p": 0.1058,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 99,
+      "up": 41.4,
+      "chance": 53.5,
+      "edge": -12.1,
+      "p": 0.0195
+     },
+     "second": {
+      "n": 105,
+      "up": 53.3,
+      "chance": 52.9,
+      "edge": 0.4,
+      "p": 1.0
+     },
+     "rule": {
+      "n": 128,
+      "up": 46.9,
+      "chance": 53.1,
+      "edge": -6.2,
+      "p": 0.1823
+     },
+     "vol": {
+      "sessions": 204,
+      "size": 1.02,
+      "big": 6.9,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 4,
+     "name": "Shukla Chaturthi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 208,
+      "up": 49.5,
+      "chance": 53.6,
+      "edge": -4.1,
+      "p": 0.2643,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 107,
+      "up": 51.4,
+      "chance": 53.8,
+      "edge": -2.4,
+      "p": 0.6275
+     },
+     "second": {
+      "n": 101,
+      "up": 47.5,
+      "chance": 53.3,
+      "edge": -5.8,
+      "p": 0.2714
+     },
+     "rule": {
+      "n": 116,
+      "up": 46.6,
+      "chance": 53.8,
+      "edge": -7.2,
+      "p": 0.1348
+     },
+     "vol": {
+      "sessions": 208,
+      "size": 0.91,
+      "big": 7.7,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 5,
+     "name": "Shukla Panchami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 221,
+      "up": 49.8,
+      "chance": 53.2,
+      "edge": -3.4,
+      "p": 0.3109,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 110,
+      "up": 50.9,
+      "chance": 53.4,
+      "edge": -2.5,
+      "p": 0.6317
+     },
+     "second": {
+      "n": 111,
+      "up": 48.6,
+      "chance": 53.0,
+      "edge": -4.3,
+      "p": 0.391
+     },
+     "rule": {
+      "n": 145,
+      "up": 51.7,
+      "chance": 52.9,
+      "edge": -1.2,
+      "p": 0.8024
+     },
+     "vol": {
+      "sessions": 221,
+      "size": 1.14,
+      "big": 11.8,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 6,
+     "name": "Shukla Shashthi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 223,
+      "up": 56.5,
+      "chance": 53.4,
+      "edge": 3.1,
+      "p": 0.3812,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 111,
+      "up": 58.6,
+      "chance": 53.6,
+      "edge": 5.0,
+      "p": 0.3391
+     },
+     "second": {
+      "n": 112,
+      "up": 54.5,
+      "chance": 53.1,
+      "edge": 1.3,
+      "p": 0.8495
+     },
+     "rule": {
+      "n": 119,
+      "up": 57.1,
+      "chance": 53.1,
+      "edge": 4.0,
+      "p": 0.407
+     },
+     "vol": {
+      "sessions": 223,
+      "size": 0.96,
+      "big": 11.2,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 7,
+     "name": "Shukla Saptami",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 222,
+      "up": 51.4,
+      "chance": 53.7,
+      "edge": -2.3,
+      "p": 0.4998,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 111,
+      "up": 50.5,
+      "chance": 53.9,
+      "edge": -3.4,
+      "p": 0.5037
+     },
+     "second": {
+      "n": 111,
+      "up": 52.3,
+      "chance": 53.5,
+      "edge": -1.3,
+      "p": 0.8488
+     },
+     "rule": {
+      "n": 133,
+      "up": 51.1,
+      "chance": 53.7,
+      "edge": -2.6,
+      "p": 0.6007
+     },
+     "vol": {
+      "sessions": 222,
+      "size": 1.07,
+      "big": 12.6,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 8,
+     "name": "Shukla Ashtami",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 219,
+      "up": 51.1,
+      "chance": 53.1,
+      "edge": -2.0,
+      "p": 0.5867,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 110,
+      "up": 50.9,
+      "chance": 53.2,
+      "edge": -2.3,
+      "p": 0.6325
+     },
+     "second": {
+      "n": 109,
+      "up": 51.4,
+      "chance": 53.0,
+      "edge": -1.7,
+      "p": 0.7731
+     },
+     "rule": {
+      "n": 121,
+      "up": 53.7,
+      "chance": 52.8,
+      "edge": 0.9,
+      "p": 0.8553
+     },
+     "vol": {
+      "sessions": 219,
+      "size": 0.9,
+      "big": 6.8,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 9,
+     "name": "Shukla Navami",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 210,
+      "up": 55.7,
+      "chance": 53.1,
+      "edge": 2.6,
+      "p": 0.4877,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 106,
+      "up": 51.9,
+      "chance": 53.3,
+      "edge": -1.4,
+      "p": 0.7702
+     },
+     "second": {
+      "n": 104,
+      "up": 59.6,
+      "chance": 52.9,
+      "edge": 6.7,
+      "p": 0.2001
+     },
+     "rule": {
+      "n": 133,
+      "up": 54.9,
+      "chance": 53.3,
+      "edge": 1.6,
+      "p": 0.728
+     },
+     "vol": {
+      "sessions": 210,
+      "size": 0.99,
+      "big": 9.0,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 10,
+     "name": "Shukla Dashami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 216,
+      "up": 56.5,
+      "chance": 53.5,
+      "edge": 3.0,
+      "p": 0.3747,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 108,
+      "up": 55.6,
+      "chance": 53.7,
+      "edge": 1.8,
+      "p": 0.7714
+     },
+     "second": {
+      "n": 108,
+      "up": 57.4,
+      "chance": 53.2,
+      "edge": 4.2,
+      "p": 0.3863
+     },
+     "rule": {
+      "n": 131,
+      "up": 63.4,
+      "chance": 53.2,
+      "edge": 10.2,
+      "p": 0.022
+     },
+     "vol": {
+      "sessions": 216,
+      "size": 1.05,
+      "big": 10.6,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 11,
+     "name": "Shukla Ekadashi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 207,
+      "up": 49.3,
+      "chance": 53.4,
+      "edge": -4.1,
+      "p": 0.2632,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 101,
+      "up": 52.5,
+      "chance": 53.9,
+      "edge": -1.4,
+      "p": 0.8412
+     },
+     "second": {
+      "n": 106,
+      "up": 46.2,
+      "chance": 52.9,
+      "edge": -6.6,
+      "p": 0.1734
+     },
+     "rule": {
+      "n": 120,
+      "up": 49.2,
+      "chance": 52.9,
+      "edge": -3.7,
+      "p": 0.4106
+     },
+     "vol": {
+      "sessions": 207,
+      "size": 1.0,
+      "big": 9.7,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 12,
+     "name": "Shukla Dwadashi",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 198,
+      "up": 48.5,
+      "chance": 53.1,
+      "edge": -4.6,
+      "p": 0.199,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 102,
+      "up": 51.0,
+      "chance": 53.2,
+      "edge": -2.3,
+      "p": 0.6904
+     },
+     "second": {
+      "n": 96,
+      "up": 45.8,
+      "chance": 52.9,
+      "edge": -7.0,
+      "p": 0.1828
+     },
+     "rule": {
+      "n": 110,
+      "up": 45.5,
+      "chance": 53.3,
+      "edge": -7.9,
+      "p": 0.1032
+     },
+     "vol": {
+      "sessions": 198,
+      "size": 0.93,
+      "big": 7.1,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 13,
+     "name": "Shukla Trayodashi",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 201,
+      "up": 55.7,
+      "chance": 53.7,
+      "edge": 2.0,
+      "p": 0.571,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 102,
+      "up": 55.9,
+      "chance": 53.9,
+      "edge": 2.0,
+      "p": 0.765
+     },
+     "second": {
+      "n": 99,
+      "up": 55.6,
+      "chance": 53.4,
+      "edge": 2.1,
+      "p": 0.6875
+     },
+     "rule": {
+      "n": 110,
+      "up": 50.0,
+      "chance": 53.8,
+      "edge": -3.8,
+      "p": 0.4434
+     },
+     "vol": {
+      "sessions": 201,
+      "size": 0.95,
+      "big": 6.0,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 14,
+     "name": "Shukla Chaturdashi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 205,
+      "up": 51.7,
+      "chance": 53.4,
+      "edge": -1.7,
+      "p": 0.6734,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 98,
+      "up": 52.0,
+      "chance": 53.5,
+      "edge": -1.4,
+      "p": 0.8389
+     },
+     "second": {
+      "n": 107,
+      "up": 51.4,
+      "chance": 53.3,
+      "edge": -1.9,
+      "p": 0.6988
+     },
+     "rule": {
+      "n": 116,
+      "up": 56.9,
+      "chance": 53.2,
+      "edge": 3.7,
+      "p": 0.4552
+     },
+     "vol": {
+      "sessions": 205,
+      "size": 1.02,
+      "big": 7.3,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 15,
+     "name": "Purnima",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 191,
+      "up": 51.8,
+      "chance": 53.4,
+      "edge": -1.5,
+      "p": 0.7159,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 100,
+      "up": 53.0,
+      "chance": 53.5,
+      "edge": -0.5,
+      "p": 0.9202
+     },
+     "second": {
+      "n": 91,
+      "up": 50.5,
+      "chance": 53.3,
+      "edge": -2.7,
+      "p": 0.6005
+     },
+     "rule": {
+      "n": 109,
+      "up": 56.0,
+      "chance": 53.4,
+      "edge": 2.5,
+      "p": 0.6304
+     },
+     "vol": {
+      "sessions": 191,
+      "size": 0.95,
+      "big": 9.4,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 16,
+     "name": "Krishna Pratipada",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 195,
+      "up": 50.3,
+      "chance": 53.2,
+      "edge": -3.0,
+      "p": 0.4283,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 102,
+      "up": 52.9,
+      "chance": 53.3,
+      "edge": -0.4,
+      "p": 1.0
+     },
+     "second": {
+      "n": 93,
+      "up": 47.3,
+      "chance": 53.2,
+      "edge": -5.8,
+      "p": 0.2973
+     },
+     "rule": {
+      "n": 110,
+      "up": 50.0,
+      "chance": 53.4,
+      "edge": -3.4,
+      "p": 0.5025
+     },
+     "vol": {
+      "sessions": 195,
+      "size": 0.99,
+      "big": 10.8,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 17,
+     "name": "Krishna Dwitiya",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 217,
+      "up": 52.1,
+      "chance": 53.3,
+      "edge": -1.2,
+      "p": 0.7331,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 103,
+      "up": 57.3,
+      "chance": 53.6,
+      "edge": 3.6,
+      "p": 0.488
+     },
+     "second": {
+      "n": 114,
+      "up": 47.4,
+      "chance": 53.0,
+      "edge": -5.6,
+      "p": 0.2589
+     },
+     "rule": {
+      "n": 134,
+      "up": 54.5,
+      "chance": 53.3,
+      "edge": 1.2,
+      "p": 0.7949
+     },
+     "vol": {
+      "sessions": 217,
+      "size": 1.06,
+      "big": 12.4,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 18,
+     "name": "Krishna Tritiya",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 223,
+      "up": 56.1,
+      "chance": 53.0,
+      "edge": 3.0,
+      "p": 0.3816,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 115,
+      "up": 57.4,
+      "chance": 53.4,
+      "edge": 4.0,
+      "p": 0.3995
+     },
+     "second": {
+      "n": 108,
+      "up": 54.6,
+      "chance": 52.6,
+      "edge": 2.0,
+      "p": 0.7
+     },
+     "rule": {
+      "n": 122,
+      "up": 54.1,
+      "chance": 52.9,
+      "edge": 1.2,
+      "p": 0.8556
+     },
+     "vol": {
+      "sessions": 223,
+      "size": 1.0,
+      "big": 9.0,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 19,
+     "name": "Krishna Chaturthi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 216,
+      "up": 54.2,
+      "chance": 53.3,
+      "edge": 0.9,
+      "p": 0.8374,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 109,
+      "up": 50.5,
+      "chance": 53.4,
+      "edge": -2.9,
+      "p": 0.5634
+     },
+     "second": {
+      "n": 107,
+      "up": 57.9,
+      "chance": 53.2,
+      "edge": 4.7,
+      "p": 0.3332
+     },
+     "rule": {
+      "n": 128,
+      "up": 57.0,
+      "chance": 52.9,
+      "edge": 4.2,
+      "p": 0.3743
+     },
+     "vol": {
+      "sessions": 216,
+      "size": 1.03,
+      "big": 8.8,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 20,
+     "name": "Krishna Panchami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 220,
+      "up": 54.1,
+      "chance": 53.3,
+      "edge": 0.8,
+      "p": 0.8389,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 112,
+      "up": 53.6,
+      "chance": 53.5,
+      "edge": 0.0,
+      "p": 1.0
+     },
+     "second": {
+      "n": 108,
+      "up": 54.6,
+      "chance": 53.0,
+      "edge": 1.6,
+      "p": 0.7723
+     },
+     "rule": {
+      "n": 129,
+      "up": 58.1,
+      "chance": 53.2,
+      "edge": 5.0,
+      "p": 0.2877
+     },
+     "vol": {
+      "sessions": 220,
+      "size": 1.02,
+      "big": 9.1,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 21,
+     "name": "Krishna Shashthi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 220,
+      "up": 52.3,
+      "chance": 53.4,
+      "edge": -1.1,
+      "p": 0.7863,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 108,
+      "up": 55.6,
+      "chance": 53.6,
+      "edge": 2.0,
+      "p": 0.6992
+     },
+     "second": {
+      "n": 112,
+      "up": 49.1,
+      "chance": 53.2,
+      "edge": -4.0,
+      "p": 0.3946
+     },
+     "rule": {
+      "n": 128,
+      "up": 53.9,
+      "chance": 53.0,
+      "edge": 0.9,
+      "p": 0.8592
+     },
+     "vol": {
+      "sessions": 220,
+      "size": 0.98,
+      "big": 9.5,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 22,
+     "name": "Krishna Saptami",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 221,
+      "up": 55.2,
+      "chance": 53.4,
+      "edge": 1.8,
+      "p": 0.5891,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 109,
+      "up": 56.0,
+      "chance": 53.4,
+      "edge": 2.6,
+      "p": 0.63
+     },
+     "second": {
+      "n": 112,
+      "up": 54.5,
+      "chance": 53.4,
+      "edge": 1.1,
+      "p": 0.8497
+     },
+     "rule": {
+      "n": 130,
+      "up": 61.5,
+      "chance": 53.6,
+      "edge": 7.9,
+      "p": 0.0772
+     },
+     "vol": {
+      "sessions": 221,
+      "size": 1.04,
+      "big": 12.7,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 23,
+     "name": "Krishna Ashtami",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 221,
+      "up": 53.4,
+      "chance": 53.4,
+      "edge": 0.0,
+      "p": 1.0,
+      "q": 1.0
+     },
+     "first": {
+      "n": 112,
+      "up": 54.5,
+      "chance": 53.8,
+      "edge": 0.7,
+      "p": 0.9243
+     },
+     "second": {
+      "n": 109,
+      "up": 52.3,
+      "chance": 52.9,
+      "edge": -0.6,
+      "p": 0.9235
+     },
+     "rule": {
+      "n": 131,
+      "up": 55.7,
+      "chance": 53.2,
+      "edge": 2.5,
+      "p": 0.5983
+     },
+     "vol": {
+      "sessions": 221,
+      "size": 1.0,
+      "big": 9.5,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 24,
+     "name": "Krishna Navami",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 226,
+      "up": 57.5,
+      "chance": 53.3,
+      "edge": 4.2,
+      "p": 0.2284,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 117,
+      "up": 53.8,
+      "chance": 53.5,
+      "edge": 0.4,
+      "p": 1.0
+     },
+     "second": {
+      "n": 109,
+      "up": 61.5,
+      "chance": 53.2,
+      "edge": 8.2,
+      "p": 0.1014
+     },
+     "rule": {
+      "n": 132,
+      "up": 59.8,
+      "chance": 53.0,
+      "edge": 6.8,
+      "p": 0.1362
+     },
+     "vol": {
+      "sessions": 226,
+      "size": 1.02,
+      "big": 11.5,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 25,
+     "name": "Krishna Dashami",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 219,
+      "up": 52.1,
+      "chance": 53.3,
+      "edge": -1.3,
+      "p": 0.7342,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 110,
+      "up": 51.8,
+      "chance": 53.4,
+      "edge": -1.5,
+      "p": 0.7737
+     },
+     "second": {
+      "n": 109,
+      "up": 52.3,
+      "chance": 53.3,
+      "edge": -1.0,
+      "p": 0.848
+     },
+     "rule": {
+      "n": 125,
+      "up": 55.2,
+      "chance": 52.8,
+      "edge": 2.4,
+      "p": 0.653
+     },
+     "vol": {
+      "sessions": 219,
+      "size": 1.01,
+      "big": 10.0,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 26,
+     "name": "Krishna Ekadashi",
+     "group": "Nanda (1, 6, 11)",
+     "all": {
+      "n": 221,
+      "up": 54.3,
+      "chance": 53.4,
+      "edge": 0.9,
+      "p": 0.8392,
+      "q": 0.9695
+     },
+     "first": {
+      "n": 110,
+      "up": 50.0,
+      "chance": 53.8,
+      "edge": -3.8,
+      "p": 0.4433
+     },
+     "second": {
+      "n": 111,
+      "up": 58.6,
+      "chance": 53.1,
+      "edge": 5.5,
+      "p": 0.2541
+     },
+     "rule": {
+      "n": 141,
+      "up": 54.6,
+      "chance": 53.4,
+      "edge": 1.2,
+      "p": 0.7997
+     },
+     "vol": {
+      "sessions": 221,
+      "size": 1.02,
+      "big": 8.1,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 27,
+     "name": "Krishna Dwadashi",
+     "group": "Bhadra (2, 7, 12)",
+     "all": {
+      "n": 227,
+      "up": 57.3,
+      "chance": 53.3,
+      "edge": 4.0,
+      "p": 0.2305,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 114,
+      "up": 52.6,
+      "chance": 53.5,
+      "edge": -0.9,
+      "p": 0.851
+     },
+     "second": {
+      "n": 113,
+      "up": 61.9,
+      "chance": 53.1,
+      "edge": 8.9,
+      "p": 0.0593
+     },
+     "rule": {
+      "n": 136,
+      "up": 56.6,
+      "chance": 52.9,
+      "edge": 3.8,
+      "p": 0.3897
+     },
+     "vol": {
+      "sessions": 227,
+      "size": 0.95,
+      "big": 9.3,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 28,
+     "name": "Krishna Trayodashi",
+     "group": "Jaya (3, 8, 13)",
+     "all": {
+      "n": 215,
+      "up": 50.7,
+      "chance": 53.5,
+      "edge": -2.8,
+      "p": 0.411,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 112,
+      "up": 54.5,
+      "chance": 53.8,
+      "edge": 0.7,
+      "p": 0.9243
+     },
+     "second": {
+      "n": 103,
+      "up": 46.6,
+      "chance": 53.3,
+      "edge": -6.7,
+      "p": 0.1979
+     },
+     "rule": {
+      "n": 127,
+      "up": 53.5,
+      "chance": 53.8,
+      "edge": -0.2,
+      "p": 1.0
+     },
+     "vol": {
+      "sessions": 215,
+      "size": 1.06,
+      "big": 10.7,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 29,
+     "name": "Krishna Chaturdashi",
+     "group": "Rikta (4, 9, 14)",
+     "all": {
+      "n": 199,
+      "up": 58.8,
+      "chance": 53.5,
+      "edge": 5.3,
+      "p": 0.1346,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 99,
+      "up": 60.6,
+      "chance": 53.9,
+      "edge": 6.7,
+      "p": 0.1891
+     },
+     "second": {
+      "n": 100,
+      "up": 57.0,
+      "chance": 53.0,
+      "edge": 4.0,
+      "p": 0.482
+     },
+     "rule": {
+      "n": 123,
+      "up": 60.2,
+      "chance": 53.7,
+      "edge": 6.5,
+      "p": 0.1731
+     },
+     "vol": {
+      "sessions": 199,
+      "size": 1.04,
+      "big": 10.6,
+      "big_all": 9.4
+     }
+    },
+    {
+     "tithi": 30,
+     "name": "Amavasya",
+     "group": "Purna (5, 10, 15)",
+     "all": {
+      "n": 220,
+      "up": 55.9,
+      "chance": 53.4,
+      "edge": 2.6,
+      "p": 0.4564,
+      "q": 0.8836
+     },
+     "first": {
+      "n": 107,
+      "up": 51.4,
+      "chance": 53.4,
+      "edge": -2.0,
+      "p": 0.6976
+     },
+     "second": {
+      "n": 113,
+      "up": 60.2,
+      "chance": 53.3,
+      "edge": 6.9,
+      "p": 0.1562
+     },
+     "rule": {
+      "n": 134,
+      "up": 56.7,
+      "chance": 53.1,
+      "edge": 3.7,
+      "p": 0.4344
+     },
+     "vol": {
+      "sessions": 220,
+      "size": 0.98,
+      "big": 10.0,
+      "big_all": 9.4
+     }
+    }
+   ],
+   "groups": {
+    "Nanda (1, 6, 11)": {
+     "all": {
+      "n": 1263,
+      "up": 53.2,
+      "chance": 53.4,
+      "edge": -0.2,
+      "p": 0.8999
+     },
+     "first": {
+      "n": 633,
+      "up": 54.8,
+      "chance": 53.6,
+      "edge": 1.2,
+      "p": 0.5474
+     },
+     "second": {
+      "n": 630,
+      "up": 51.6,
+      "chance": 53.1,
+      "edge": -1.5,
+      "p": 0.4357
+     },
+     "vol": {
+      "sessions": 1263,
+      "size": 0.99,
+      "big": 9.5,
+      "big_all": 9.4
+     }
+    },
+    "Bhadra (2, 7, 12)": {
+     "all": {
+      "n": 1296,
+      "up": 53.1,
+      "chance": 53.3,
+      "edge": -0.2,
+      "p": 0.8714
+     },
+     "first": {
+      "n": 647,
+      "up": 54.4,
+      "chance": 53.5,
+      "edge": 0.9,
+      "p": 0.6575
+     },
+     "second": {
+      "n": 649,
+      "up": 51.8,
+      "chance": 53.1,
+      "edge": -1.3,
+      "p": 0.5029
+     },
+     "vol": {
+      "sessions": 1296,
+      "size": 1.0,
+      "big": 10.1,
+      "big_all": 9.4
+     }
+    },
+    "Jaya (3, 8, 13)": {
+     "all": {
+      "n": 1283,
+      "up": 52.5,
+      "chance": 53.3,
+      "edge": -0.9,
+      "p": 0.5355
+     },
+     "first": {
+      "n": 650,
+      "up": 52.6,
+      "chance": 53.6,
+      "edge": -1.0,
+      "p": 0.6131
+     },
+     "second": {
+      "n": 633,
+      "up": 52.3,
+      "chance": 53.0,
+      "edge": -0.7,
+      "p": 0.7114
+     },
+     "vol": {
+      "sessions": 1283,
+      "size": 0.99,
+      "big": 8.2,
+      "big_all": 9.4
+     }
+    },
+    "Rikta (4, 9, 14)": {
+     "all": {
+      "n": 1264,
+      "up": 54.6,
+      "chance": 53.4,
+      "edge": 1.2,
+      "p": 0.3804
+     },
+     "first": {
+      "n": 636,
+      "up": 53.3,
+      "chance": 53.6,
+      "edge": -0.3,
+      "p": 0.8949
+     },
+     "second": {
+      "n": 628,
+      "up": 55.9,
+      "chance": 53.2,
+      "edge": 2.7,
+      "p": 0.1689
+     },
+     "vol": {
+      "sessions": 1264,
+      "size": 1.0,
+      "big": 9.2,
+      "big_all": 9.4
+     }
+    },
+    "Purna (5, 10, 15)": {
+     "all": {
+      "n": 1287,
+      "up": 53.4,
+      "chance": 53.3,
+      "edge": 0.1,
+      "p": 0.9709
+     },
+     "first": {
+      "n": 647,
+      "up": 52.7,
+      "chance": 53.5,
+      "edge": -0.8,
+      "p": 0.6887
+     },
+     "second": {
+      "n": 640,
+      "up": 54.1,
+      "chance": 53.2,
+      "edge": 0.9,
+      "p": 0.6502
+     },
+     "vol": {
+      "sessions": 1287,
+      "size": 1.03,
+      "big": 10.2,
+      "big_all": 9.4
+     }
+    }
+   },
+   "special": {
+    "Ekadashi": {
+     "all": {
+      "n": 428,
+      "up": 51.9,
+      "chance": 53.4,
+      "edge": -1.5,
+      "p": 0.5277
+     },
+     "first": {
+      "n": 211,
+      "up": 51.2,
+      "chance": 53.8,
+      "edge": -2.7,
+      "p": 0.4462
+     },
+     "second": {
+      "n": 217,
+      "up": 52.5,
+      "chance": 53.0,
+      "edge": -0.4,
+      "p": 0.9456
+     },
+     "vol": {
+      "sessions": 428,
+      "size": 1.01,
+      "big": 8.9,
+      "big_all": 9.4
+     }
+    },
+    "Purnima": {
+     "all": {
+      "n": 191,
+      "up": 51.8,
+      "chance": 53.4,
+      "edge": -1.5,
+      "p": 0.7159
+     },
+     "first": {
+      "n": 100,
+      "up": 53.0,
+      "chance": 53.5,
+      "edge": -0.5,
+      "p": 0.9202
+     },
+     "second": {
+      "n": 91,
+      "up": 50.5,
+      "chance": 53.3,
+      "edge": -2.7,
+      "p": 0.6005
+     },
+     "vol": {
+      "sessions": 191,
+      "size": 0.95,
+      "big": 9.4,
+      "big_all": 9.4
+     }
+    },
+    "Amavasya": {
+     "all": {
+      "n": 220,
+      "up": 55.9,
+      "chance": 53.4,
+      "edge": 2.6,
+      "p": 0.4564
+     },
+     "first": {
+      "n": 107,
+      "up": 51.4,
+      "chance": 53.4,
+      "edge": -2.0,
+      "p": 0.6976
+     },
+     "second": {
+      "n": 113,
+      "up": 60.2,
+      "chance": 53.3,
+      "edge": 6.9,
+      "p": 0.1562
+     },
+     "vol": {
+      "sessions": 220,
+      "size": 0.98,
+      "big": 10.0,
+      "big_all": 9.4
+     }
+    },
+    "Ashtami": {
+     "all": {
+      "n": 440,
+      "up": 52.3,
+      "chance": 53.2,
+      "edge": -1.0,
+      "p": 0.7013
+     },
+     "first": {
+      "n": 222,
+      "up": 52.7,
+      "chance": 53.5,
+      "edge": -0.8,
+      "p": 0.8393
+     },
+     "second": {
+      "n": 218,
+      "up": 51.8,
+      "chance": 53.0,
+      "edge": -1.1,
+      "p": 0.7343
+     },
+     "vol": {
+      "sessions": 440,
+      "size": 0.95,
+      "big": 8.2,
+      "big_all": 9.4
+     }
+    },
+    "Chaturdashi": {
+     "all": {
+      "n": 404,
+      "up": 55.2,
+      "chance": 53.4,
+      "edge": 1.8,
+      "p": 0.4837
+     },
+     "first": {
+      "n": 197,
+      "up": 56.3,
+      "chance": 53.7,
+      "edge": 2.7,
+      "p": 0.4733
+     },
+     "second": {
+      "n": 207,
+      "up": 54.1,
+      "chance": 53.2,
+      "edge": 1.0,
+      "p": 0.8341
+     },
+     "vol": {
+      "sessions": 404,
+      "size": 1.03,
+      "big": 8.9,
+      "big_all": 9.4
+     }
+    },
+    "Chaturthi": {
+     "all": {
+      "n": 424,
+      "up": 51.9,
+      "chance": 53.4,
+      "edge": -1.6,
+      "p": 0.5257
+     },
+     "first": {
+      "n": 216,
+      "up": 50.9,
+      "chance": 53.6,
+      "edge": -2.7,
+      "p": 0.4512
+     },
+     "second": {
+      "n": 208,
+      "up": 52.9,
+      "chance": 53.3,
+      "edge": -0.4,
+      "p": 0.9445
+     },
+     "vol": {
+      "sessions": 424,
+      "size": 0.97,
+      "big": 8.3,
+      "big_all": 9.4
+     }
+    },
+    "Pratipada": {
+     "all": {
+      "n": 392,
+      "up": 53.3,
+      "chance": 53.4,
+      "edge": -0.1,
+      "p": 1.0
+     },
+     "first": {
+      "n": 203,
+      "up": 56.2,
+      "chance": 53.5,
+      "edge": 2.7,
+      "p": 0.4798
+     },
+     "second": {
+      "n": 189,
+      "up": 50.3,
+      "chance": 53.3,
+      "edge": -3.0,
+      "p": 0.4217
+     },
+     "vol": {
+      "sessions": 392,
+      "size": 0.98,
+      "big": 9.2,
+      "big_all": 9.4
+     }
+    }
+   },
+   "paksha": {
+    "Shukla": {
+     "all": {
+      "n": 3133,
+      "up": 52.3,
+      "chance": 53.4,
+      "edge": -1.0,
+      "p": 0.2581
+     },
+     "first": {
+      "n": 1574,
+      "up": 53.0,
+      "chance": 53.6,
+      "edge": -0.6,
+      "p": 0.6352
+     },
+     "second": {
+      "n": 1559,
+      "up": 51.7,
+      "chance": 53.1,
+      "edge": -1.4,
+      "p": 0.2602
+     }
+    },
+    "Krishna": {
+     "all": {
+      "n": 3260,
+      "up": 54.3,
+      "chance": 53.3,
+      "edge": 1.0,
+      "p": 0.2675
+     },
+     "first": {
+      "n": 1639,
+      "up": 54.1,
+      "chance": 53.5,
+      "edge": 0.6,
+      "p": 0.642
+     },
+     "second": {
+      "n": 1621,
+      "up": 54.5,
+      "chance": 53.1,
+      "edge": 1.4,
+      "p": 0.2696
+     }
+    }
+   }
+  }
+ },
+ "lowest_q": {
+  "q": 0.8836,
+  "market": "sensex",
+  "tithi": "Shukla Pratipada"
+ },
+ "consistency": {
+  "consistent": 6,
+  "tithis": [
+   "Shukla Chaturthi (down)",
+   "Shukla Panchami (down)",
+   "Shukla Dwadashi (down)",
+   "Krishna Saptami (up)",
+   "Krishna Navami (up)",
+   "Krishna Chaturdashi (up)"
+  ],
+  "shuffled_mean": 3.71,
+  "share_shuffles_at_least": 0.17
+ },
+ "walk_forward": {
+  "picked": {
+   "Krishna Trayodashi": "up"
+  },
+  "scores": {
+   "spx": {
+    "n": 57,
+    "right": 32,
+    "hit": 56.1,
+    "chance": 53.3,
+    "p": 0.6913
+   },
+   "sensex": {
+    "n": 49,
+    "right": 22,
+    "hit": 44.9,
+    "chance": 52.7,
+    "p": 0.3155
+   }
+  }
+ },
+ "spans": [
+  {
+   "tithi": 22,
+   "name": "Krishna Saptami",
+   "start": "2026-11-01T00:00-04:00",
+   "end": "2026-11-01T04:22-05:00",
+   "started_before": true
+  },
+  {
+   "tithi": 23,
+   "name": "Krishna Ashtami",
+   "start": "2026-11-01T04:22-05:00",
+   "end": "2026-11-02T02:41-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 24,
+   "name": "Krishna Navami",
+   "start": "2026-11-02T02:41-05:00",
+   "end": "2026-11-03T01:25-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 25,
+   "name": "Krishna Dashami",
+   "start": "2026-11-03T01:25-05:00",
+   "end": "2026-11-04T00:33-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 26,
+   "name": "Krishna Ekadashi",
+   "start": "2026-11-04T00:33-05:00",
+   "end": "2026-11-05T00:06-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 27,
+   "name": "Krishna Dwadashi",
+   "start": "2026-11-05T00:06-05:00",
+   "end": "2026-11-06T00:01-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 28,
+   "name": "Krishna Trayodashi",
+   "start": "2026-11-06T00:01-05:00",
+   "end": "2026-11-07T00:18-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 29,
+   "name": "Krishna Chaturdashi",
+   "start": "2026-11-07T00:18-05:00",
+   "end": "2026-11-08T00:58-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 30,
+   "name": "Amavasya",
+   "start": "2026-11-08T00:58-05:00",
+   "end": "2026-11-09T02:02-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 1,
+   "name": "Shukla Pratipada",
+   "start": "2026-11-09T02:02-05:00",
+   "end": "2026-11-10T03:30-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 2,
+   "name": "Shukla Dwitiya",
+   "start": "2026-11-10T03:30-05:00",
+   "end": "2026-11-11T05:23-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 3,
+   "name": "Shukla Tritiya",
+   "start": "2026-11-11T05:23-05:00",
+   "end": "2026-11-12T07:39-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 4,
+   "name": "Shukla Chaturthi",
+   "start": "2026-11-12T07:39-05:00",
+   "end": "2026-11-13T10:13-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 5,
+   "name": "Shukla Panchami",
+   "start": "2026-11-13T10:13-05:00",
+   "end": "2026-11-14T12:54-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 6,
+   "name": "Shukla Shashthi",
+   "start": "2026-11-14T12:54-05:00",
+   "end": "2026-11-15T15:31-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 7,
+   "name": "Shukla Saptami",
+   "start": "2026-11-15T15:31-05:00",
+   "end": "2026-11-16T17:50-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 8,
+   "name": "Shukla Ashtami",
+   "start": "2026-11-16T17:50-05:00",
+   "end": "2026-11-17T19:35-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 9,
+   "name": "Shukla Navami",
+   "start": "2026-11-17T19:35-05:00",
+   "end": "2026-11-18T20:36-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 10,
+   "name": "Shukla Dashami",
+   "start": "2026-11-18T20:36-05:00",
+   "end": "2026-11-19T20:46-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 11,
+   "name": "Shukla Ekadashi",
+   "start": "2026-11-19T20:46-05:00",
+   "end": "2026-11-20T20:02-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 12,
+   "name": "Shukla Dwadashi",
+   "start": "2026-11-20T20:02-05:00",
+   "end": "2026-11-21T18:27-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 13,
+   "name": "Shukla Trayodashi",
+   "start": "2026-11-21T18:27-05:00",
+   "end": "2026-11-22T16:07-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 14,
+   "name": "Shukla Chaturdashi",
+   "start": "2026-11-22T16:07-05:00",
+   "end": "2026-11-23T13:12-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 15,
+   "name": "Purnima",
+   "start": "2026-11-23T13:12-05:00",
+   "end": "2026-11-24T09:53-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 16,
+   "name": "Krishna Pratipada",
+   "start": "2026-11-24T09:53-05:00",
+   "end": "2026-11-25T06:20-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 17,
+   "name": "Krishna Dwitiya",
+   "start": "2026-11-25T06:20-05:00",
+   "end": "2026-11-26T02:45-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 18,
+   "name": "Krishna Tritiya",
+   "start": "2026-11-26T02:45-05:00",
+   "end": "2026-11-26T23:19-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 19,
+   "name": "Krishna Chaturthi",
+   "start": "2026-11-26T23:19-05:00",
+   "end": "2026-11-27T20:10-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 20,
+   "name": "Krishna Panchami",
+   "start": "2026-11-27T20:10-05:00",
+   "end": "2026-11-28T17:27-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 21,
+   "name": "Krishna Shashthi",
+   "start": "2026-11-28T17:27-05:00",
+   "end": "2026-11-29T15:17-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 22,
+   "name": "Krishna Saptami",
+   "start": "2026-11-29T15:17-05:00",
+   "end": "2026-11-30T13:42-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 23,
+   "name": "Krishna Ashtami",
+   "start": "2026-11-30T13:42-05:00",
+   "end": "2026-12-01T12:44-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 24,
+   "name": "Krishna Navami",
+   "start": "2026-12-01T12:44-05:00",
+   "end": "2026-12-02T12:22-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 25,
+   "name": "Krishna Dashami",
+   "start": "2026-12-02T12:22-05:00",
+   "end": "2026-12-03T12:34-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 26,
+   "name": "Krishna Ekadashi",
+   "start": "2026-12-03T12:34-05:00",
+   "end": "2026-12-04T13:15-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 27,
+   "name": "Krishna Dwadashi",
+   "start": "2026-12-04T13:15-05:00",
+   "end": "2026-12-05T14:22-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 28,
+   "name": "Krishna Trayodashi",
+   "start": "2026-12-05T14:22-05:00",
+   "end": "2026-12-06T15:52-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 29,
+   "name": "Krishna Chaturdashi",
+   "start": "2026-12-06T15:52-05:00",
+   "end": "2026-12-07T17:43-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 30,
+   "name": "Amavasya",
+   "start": "2026-12-07T17:43-05:00",
+   "end": "2026-12-08T19:51-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 1,
+   "name": "Shukla Pratipada",
+   "start": "2026-12-08T19:51-05:00",
+   "end": "2026-12-09T22:16-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 2,
+   "name": "Shukla Dwitiya",
+   "start": "2026-12-09T22:16-05:00",
+   "end": "2026-12-11T00:53-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 3,
+   "name": "Shukla Tritiya",
+   "start": "2026-12-11T00:53-05:00",
+   "end": "2026-12-12T03:36-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 4,
+   "name": "Shukla Chaturthi",
+   "start": "2026-12-12T03:36-05:00",
+   "end": "2026-12-13T06:18-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 5,
+   "name": "Shukla Panchami",
+   "start": "2026-12-13T06:18-05:00",
+   "end": "2026-12-14T08:46-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 6,
+   "name": "Shukla Shashthi",
+   "start": "2026-12-14T08:46-05:00",
+   "end": "2026-12-15T10:49-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 7,
+   "name": "Shukla Saptami",
+   "start": "2026-12-15T10:49-05:00",
+   "end": "2026-12-16T12:16-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 8,
+   "name": "Shukla Ashtami",
+   "start": "2026-12-16T12:16-05:00",
+   "end": "2026-12-17T12:56-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 9,
+   "name": "Shukla Navami",
+   "start": "2026-12-17T12:56-05:00",
+   "end": "2026-12-18T12:44-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 10,
+   "name": "Shukla Dashami",
+   "start": "2026-12-18T12:44-05:00",
+   "end": "2026-12-19T11:39-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 11,
+   "name": "Shukla Ekadashi",
+   "start": "2026-12-19T11:39-05:00",
+   "end": "2026-12-20T09:45-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 12,
+   "name": "Shukla Dwadashi",
+   "start": "2026-12-20T09:45-05:00",
+   "end": "2026-12-21T07:06-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 13,
+   "name": "Shukla Trayodashi",
+   "start": "2026-12-21T07:06-05:00",
+   "end": "2026-12-22T03:54-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 14,
+   "name": "Shukla Chaturdashi",
+   "start": "2026-12-22T03:54-05:00",
+   "end": "2026-12-23T00:17-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 15,
+   "name": "Purnima",
+   "start": "2026-12-23T00:17-05:00",
+   "end": "2026-12-23T20:28-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 16,
+   "name": "Krishna Pratipada",
+   "start": "2026-12-23T20:28-05:00",
+   "end": "2026-12-24T16:37-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 17,
+   "name": "Krishna Dwitiya",
+   "start": "2026-12-24T16:37-05:00",
+   "end": "2026-12-25T12:56-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 18,
+   "name": "Krishna Tritiya",
+   "start": "2026-12-25T12:56-05:00",
+   "end": "2026-12-26T09:35-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 19,
+   "name": "Krishna Chaturthi",
+   "start": "2026-12-26T09:35-05:00",
+   "end": "2026-12-27T06:43-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 20,
+   "name": "Krishna Panchami",
+   "start": "2026-12-27T06:43-05:00",
+   "end": "2026-12-28T04:28-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 21,
+   "name": "Krishna Shashthi",
+   "start": "2026-12-28T04:28-05:00",
+   "end": "2026-12-29T02:55-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 22,
+   "name": "Krishna Saptami",
+   "start": "2026-12-29T02:55-05:00",
+   "end": "2026-12-30T02:06-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 23,
+   "name": "Krishna Ashtami",
+   "start": "2026-12-30T02:06-05:00",
+   "end": "2026-12-31T02:02-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 24,
+   "name": "Krishna Navami",
+   "start": "2026-12-31T02:02-05:00",
+   "end": "2027-01-01T02:40-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 25,
+   "name": "Krishna Dashami",
+   "start": "2027-01-01T02:40-05:00",
+   "end": "2027-01-02T03:54-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 26,
+   "name": "Krishna Ekadashi",
+   "start": "2027-01-02T03:54-05:00",
+   "end": "2027-01-03T05:38-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 27,
+   "name": "Krishna Dwadashi",
+   "start": "2027-01-03T05:38-05:00",
+   "end": "2027-01-04T07:46-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 28,
+   "name": "Krishna Trayodashi",
+   "start": "2027-01-04T07:46-05:00",
+   "end": "2027-01-05T10:10-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 29,
+   "name": "Krishna Chaturdashi",
+   "start": "2027-01-05T10:10-05:00",
+   "end": "2027-01-06T12:44-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 30,
+   "name": "Amavasya",
+   "start": "2027-01-06T12:44-05:00",
+   "end": "2027-01-07T15:24-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 1,
+   "name": "Shukla Pratipada",
+   "start": "2027-01-07T15:24-05:00",
+   "end": "2027-01-08T18:04-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 2,
+   "name": "Shukla Dwitiya",
+   "start": "2027-01-08T18:04-05:00",
+   "end": "2027-01-09T20:37-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 3,
+   "name": "Shukla Tritiya",
+   "start": "2027-01-09T20:37-05:00",
+   "end": "2027-01-10T22:58-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 4,
+   "name": "Shukla Chaturthi",
+   "start": "2027-01-10T22:58-05:00",
+   "end": "2027-01-12T00:59-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 5,
+   "name": "Shukla Panchami",
+   "start": "2027-01-12T00:59-05:00",
+   "end": "2027-01-13T02:32-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 6,
+   "name": "Shukla Shashthi",
+   "start": "2027-01-13T02:32-05:00",
+   "end": "2027-01-14T03:29-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 7,
+   "name": "Shukla Saptami",
+   "start": "2027-01-14T03:29-05:00",
+   "end": "2027-01-15T03:43-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 8,
+   "name": "Shukla Ashtami",
+   "start": "2027-01-15T03:43-05:00",
+   "end": "2027-01-16T03:13-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 9,
+   "name": "Shukla Navami",
+   "start": "2027-01-16T03:13-05:00",
+   "end": "2027-01-17T01:57-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 10,
+   "name": "Shukla Dashami",
+   "start": "2027-01-17T01:57-05:00",
+   "end": "2027-01-17T23:57-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 11,
+   "name": "Shukla Ekadashi",
+   "start": "2027-01-17T23:57-05:00",
+   "end": "2027-01-18T21:20-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 12,
+   "name": "Shukla Dwadashi",
+   "start": "2027-01-18T21:20-05:00",
+   "end": "2027-01-19T18:11-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 13,
+   "name": "Shukla Trayodashi",
+   "start": "2027-01-19T18:11-05:00",
+   "end": "2027-01-20T14:42-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 14,
+   "name": "Shukla Chaturdashi",
+   "start": "2027-01-20T14:42-05:00",
+   "end": "2027-01-21T11:00-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 15,
+   "name": "Purnima",
+   "start": "2027-01-21T11:00-05:00",
+   "end": "2027-01-22T07:17-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 16,
+   "name": "Krishna Pratipada",
+   "start": "2027-01-22T07:17-05:00",
+   "end": "2027-01-23T03:43-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 17,
+   "name": "Krishna Dwitiya",
+   "start": "2027-01-23T03:43-05:00",
+   "end": "2027-01-24T00:27-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 18,
+   "name": "Krishna Tritiya",
+   "start": "2027-01-24T00:27-05:00",
+   "end": "2027-01-24T21:40-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 19,
+   "name": "Krishna Chaturthi",
+   "start": "2027-01-24T21:40-05:00",
+   "end": "2027-01-25T19:30-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 20,
+   "name": "Krishna Panchami",
+   "start": "2027-01-25T19:30-05:00",
+   "end": "2027-01-26T18:03-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 21,
+   "name": "Krishna Shashthi",
+   "start": "2027-01-26T18:03-05:00",
+   "end": "2027-01-27T17:24-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 22,
+   "name": "Krishna Saptami",
+   "start": "2027-01-27T17:24-05:00",
+   "end": "2027-01-28T17:33-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 23,
+   "name": "Krishna Ashtami",
+   "start": "2027-01-28T17:33-05:00",
+   "end": "2027-01-29T18:28-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 24,
+   "name": "Krishna Navami",
+   "start": "2027-01-29T18:28-05:00",
+   "end": "2027-01-30T20:04-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 25,
+   "name": "Krishna Dashami",
+   "start": "2027-01-30T20:04-05:00",
+   "end": "2027-01-31T22:11-05:00",
+   "started_before": false
+  },
+  {
+   "tithi": 26,
+   "name": "Krishna Ekadashi",
+   "start": "2027-01-31T22:11-05:00",
+   "end": null,
+   "started_before": false
+  }
+ ],
+ "sunrise_tithi": {
+  "2026-11-02": {
+   "spx": 24,
+   "sensex": 23
+  },
+  "2026-11-03": {
+   "spx": 25,
+   "sensex": 24
+  },
+  "2026-11-04": {
+   "spx": 26,
+   "sensex": 25
+  },
+  "2026-11-05": {
+   "spx": 27,
+   "sensex": 26
+  },
+  "2026-11-06": {
+   "spx": 28,
+   "sensex": 27
+  },
+  "2026-11-09": {
+   "spx": 1,
+   "sensex": 30
+  },
+  "2026-11-10": {
+   "spx": 2,
+   "sensex": 1
+  },
+  "2026-11-11": {
+   "spx": 3,
+   "sensex": 2
+  },
+  "2026-11-12": {
+   "spx": 3,
+   "sensex": 3
+  },
+  "2026-11-13": {
+   "spx": 4,
+   "sensex": 4
+  },
+  "2026-11-16": {
+   "spx": 7,
+   "sensex": 7
+  },
+  "2026-11-17": {
+   "spx": 8,
+   "sensex": 8
+  },
+  "2026-11-18": {
+   "spx": 9,
+   "sensex": 9
+  },
+  "2026-11-19": {
+   "spx": 10,
+   "sensex": 9
+  },
+  "2026-11-20": {
+   "spx": 11,
+   "sensex": 10
+  },
+  "2026-11-23": {
+   "spx": 14,
+   "sensex": 14
+  },
+  "2026-11-24": {
+   "spx": 15,
+   "sensex": 15
+  },
+  "2026-11-25": {
+   "spx": 17,
+   "sensex": 16
+  },
+  "2026-11-26": {
+   "spx": 18,
+   "sensex": 17
+  },
+  "2026-11-27": {
+   "spx": 19,
+   "sensex": 18
+  },
+  "2026-11-30": {
+   "spx": 22,
+   "sensex": 22
+  },
+  "2026-12-01": {
+   "spx": 23,
+   "sensex": 23
+  },
+  "2026-12-02": {
+   "spx": 24,
+   "sensex": 24
+  },
+  "2026-12-03": {
+   "spx": 25,
+   "sensex": 25
+  },
+  "2026-12-04": {
+   "spx": 26,
+   "sensex": 26
+  },
+  "2026-12-07": {
+   "spx": 29,
+   "sensex": 29
+  },
+  "2026-12-08": {
+   "spx": 30,
+   "sensex": 30
+  },
+  "2026-12-09": {
+   "spx": 1,
+   "sensex": 1
+  },
+  "2026-12-10": {
+   "spx": 2,
+   "sensex": 1
+  },
+  "2026-12-11": {
+   "spx": 3,
+   "sensex": 2
+  },
+  "2026-12-14": {
+   "spx": 5,
+   "sensex": 5
+  },
+  "2026-12-15": {
+   "spx": 6,
+   "sensex": 6
+  },
+  "2026-12-16": {
+   "spx": 7,
+   "sensex": 7
+  },
+  "2026-12-17": {
+   "spx": 8,
+   "sensex": 8
+  },
+  "2026-12-18": {
+   "spx": 9,
+   "sensex": 9
+  },
+  "2026-12-21": {
+   "spx": 13,
+   "sensex": 12
+  },
+  "2026-12-22": {
+   "spx": 14,
+   "sensex": 13
+  },
+  "2026-12-23": {
+   "spx": 15,
+   "sensex": 14
+  },
+  "2026-12-24": {
+   "spx": 16,
+   "sensex": 16
+  },
+  "2026-12-25": {
+   "spx": 17,
+   "sensex": 17
+  },
+  "2026-12-28": {
+   "spx": 21,
+   "sensex": 20
+  },
+  "2026-12-29": {
+   "spx": 22,
+   "sensex": 21
+  },
+  "2026-12-30": {
+   "spx": 23,
+   "sensex": 22
+  },
+  "2026-12-31": {
+   "spx": 24,
+   "sensex": 23
+  },
+  "2027-01-01": {
+   "spx": 25,
+   "sensex": 24
+  },
+  "2027-01-04": {
+   "spx": 27,
+   "sensex": 27
+  },
+  "2027-01-05": {
+   "spx": 28,
+   "sensex": 28
+  },
+  "2027-01-06": {
+   "spx": 29,
+   "sensex": 29
+  },
+  "2027-01-07": {
+   "spx": 30,
+   "sensex": 30
+  },
+  "2027-01-08": {
+   "spx": 1,
+   "sensex": 1
+  },
+  "2027-01-11": {
+   "spx": 4,
+   "sensex": 3
+  },
+  "2027-01-12": {
+   "spx": 5,
+   "sensex": 4
+  },
+  "2027-01-13": {
+   "spx": 6,
+   "sensex": 5
+  },
+  "2027-01-14": {
+   "spx": 7,
+   "sensex": 6
+  },
+  "2027-01-15": {
+   "spx": 8,
+   "sensex": 7
+  },
+  "2027-01-18": {
+   "spx": 11,
+   "sensex": 10
+  },
+  "2027-01-19": {
+   "spx": 12,
+   "sensex": 11
+  },
+  "2027-01-20": {
+   "spx": 13,
+   "sensex": 13
+  },
+  "2027-01-21": {
+   "spx": 14,
+   "sensex": 14
+  },
+  "2027-01-22": {
+   "spx": 16,
+   "sensex": 15
+  },
+  "2027-01-25": {
+   "spx": 19,
+   "sensex": 18
+  },
+  "2027-01-26": {
+   "spx": 20,
+   "sensex": 20
+  },
+  "2027-01-27": {
+   "spx": 21,
+   "sensex": 21
+  },
+  "2027-01-28": {
+   "spx": 22,
+   "sensex": 22
+  },
+  "2027-01-29": {
+   "spx": 23,
+   "sensex": 23
+  }
+ },
+ "verdict": [
+  "Every tithi on both markets (60 tests): the lowest Benjamini-Hochberg q is 0.8836 (Shukla Pratipada, Sensex). Strongest nominal: Shukla Shashthi on the S&P up 46.8% vs 54.2% (p 0.0292); Shukla Dashami on the S&P up 46.8% vs 53.9% (p 0.0347); Shukla Ashtami on the S&P up 59.6% vs 54.0% (p 0.097).",
+  "Same direction in all four market-half cells: 6 tithis (Shukla Chaturthi (down), Shukla Panchami (down), Shukla Dwadashi (down), Krishna Saptami (up), Krishna Navami (up), Krishna Chaturdashi (up)), against 3.71 on shuffled outcomes (17% of shuffles find as many).",
+  "Picked on 2000-2013 and called on 2013-2026: Krishna Trayodashi up; S&P 32/57 = 56.1% vs 53.3% (p 0.6913); Sensex 22/49 = 44.9% vs 52.7% (p 0.3155).",
+  "Groups (Nanda, Bhadra, Jaya, Rikta, Purna) and special tithis (Ekadashi, Purnima, Amavasya, Ashtami, Chaturdashi): Rikta (4, 9, 14) S&P 54.4% vs 53.9%; Rikta (4, 9, 14) Sensex 54.6% vs 53.4%; Ekadashi S&P 55.1% vs 53.6%; Ekadashi Sensex 51.9% vs 53.4%; Purnima S&P 57.1% vs 54.2%; Purnima Sensex 51.8% vs 53.4%; Amavasya S&P 56.2% vs 54.1%; Amavasya Sensex 55.9% vs 53.4%."
+ ]
+}

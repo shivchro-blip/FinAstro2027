@@ -67,3 +67,69 @@ def test_follow_up_rows():
     rows = CAL.yf_rows(yf, json.loads((ROOT / "build" / "pdfref" / "yoga_claim_ET.json").read_text()))
     assert len(rows) == len(CAL.YF_KEYS)
     assert any("Saubhagya" in r[1] and "Next:" in r[1] for r in rows)
+
+
+def test_page_layout_and_script():
+    """The restyled page keeps its hero, sticky menu and back-to-top button, and each script block starts its own statement
+    (a missing semicolon once made the previous line call it, which silently disabled the 'today' highlight)."""
+    h = PAGE.read_text(encoding="utf-8")
+    assert "class='hero'" in h and "class='links'" in h and "id='totop'" in h
+    js = h[h.rindex("<script>"):]
+    assert js.count("(function(){") == js.count(";(function(){") >= 3
+    p27 = (ROOT / "reports" / "calendar_2027_NY_master.html").read_text(encoding="utf-8")
+    assert 'class="hero"' in p27 and '<tbody id="t">' in p27 and 'id="cnt"' in p27
+
+
+def test_tithi_study_and_page():
+    """Tithi (tools/tithi_study.py): all 30 tithis on both markets, spans that tile the period, a sunrise tithi for every
+    weekday, and its place in the 2026 calendar (section, day cards, findings row)."""
+    T = json.loads((ROOT / "build" / "pdfref" / "tithi_study_ET.json").read_text())
+    for mk in ("spx", "sensex"):
+        rows = T["markets"][mk]["tithis"]
+        assert [r["tithi"] for r in rows] == list(range(1, 31)) and all(r["all"]["n"] > 100 for r in rows)
+    assert T["lowest_q"]["q"] > 0.05
+    sp = T["spans"]
+    assert all(a["end"] == b["start"] for a, b in zip(sp, sp[1:]))
+    assert all((b["tithi"] - a["tithi"]) % 30 in (1, 2) for a, b in zip(sp, sp[1:]))     # 2 = a kshaya tithi skipped
+    assert {"spx", "sensex"} <= set(T["sunrise_tithi"]["2026-12-03"])
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='tithi'" in h and "href='#tithi'" in h and "<b>Tithi</b>: at New York sunrise" in h
+    sec = h[h.index("id='all'"):h.index("id='read'")]
+    assert "Tithi (all 30" in sec
+
+
+def test_tithi_at_matches_panchang():
+    import sys
+    sys.path.insert(0, str(ROOT))
+    spec = importlib.util.spec_from_file_location("tithi_t", ROOT / "tools" / "tithi_study.py")
+    ts = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(ts)
+    from finastro import panchang
+    t = dt.datetime(2026, 12, 3, 12, tzinfo=dt.timezone.utc)
+    assert ts.tithi_at(t) == panchang.at(t).tithi_num
+    assert ts.tname(15) == "Purnima" and ts.tname(30) == "Amavasya" and ts.tname(26) == "Krishna Ekadashi"
+
+
+def test_bhadra_december():
+    """Bhadra (2 Dec 2026): every December window in the calendar with its sec-142 tone, in the Panchang section, the day
+    cards, the dated items and the findings table."""
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='bhadra'" in h and "<b>Bhadra</b>: Tue 29 Dec 02:55" in h
+    sec = h[h.index("id='bhadra'"):]
+    sec = sec[:sec.index("</table>")]
+    assert sec.count("<tr><td class='n'>") == 8 and len(re.findall(r"class='chip dn'[^>]*>Negative<", sec)) == 1
+    top = h[h.index("id='all'"):h.index("id='read'")]
+    assert "Bhadra (Vishti karana)" in top and "Bhadra 02:55" in top
+
+
+def test_doc_december_coverage():
+    """Every December row of every 2026-document table is accounted for in the calendar (2 Dec 2026), the added vedh rows
+    are checked against our ephemeris, and the day cards show D9 positions."""
+    cov = json.loads((ROOT / "build" / "pdfref" / "doc_dec2026_coverage_ET.json").read_text())
+    assert cov["totals"].get("missing", 0) == 0 and sum(cov["totals"].values()) >= 190
+    assert cov["checks"]["compared"] >= 30 and cov["checks"]["agree"] >= cov["checks"]["compared"] - 3
+    cr = [r for r in cov["rows"] if r["section"].startswith("Chandra Rahu")]
+    assert len(cr) == 3 and all(r["check"]["agree"] for r in cr)
+    assert all(cov["chandra_rahu"]["record"][mk]["all"]["p_value"] > 0.05 for mk in ("spx", "sensex"))
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='doc26all'" in h and "href='#doc26all'" in h and "<h3>2026 document, other tables</h3>" in h and "<th>D9</th>" in h

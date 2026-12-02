@@ -37,6 +37,7 @@ from model_check_60d import load, table_rows  # noqa: E402
 from finastro.panchang import YOGA_NAMES, tithi_name  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
+IST_TZ = ZoneInfo("Asia/Kolkata")
 MKS = ("spx", "sensex", "gold", "silver")
 NAME = {"spx": "S&P 500", "sensex": "BSE Sensex", "gold": "Gold", "silver": "Silver"}
 SHORT = {"spx": "S&P", "sensex": "Sensex", "gold": "Gold", "silver": "Silver"}
@@ -141,6 +142,8 @@ def gather(a, b):
     sr["gp"] = json.load(open(OUT / "global_predictions_ET.json"))
     yp = OUT / "yoga_claim_ET.json"                              # FinAstrology11 yoga claim (tools/yoga_claim.py), an outside forecast
     sr["yoga"] = json.load(open(yp)) if yp.exists() else None
+    tp = OUT / "tithi_study_ET.json"                              # every tithi tested (tools/tithi_study.py)
+    sr["tithi"] = json.load(open(tp)) if tp.exists() else None
     wp = OUT / "western_timing_rules_ET.json"                    # five traditional timing rules (tools/western_timing_rules.py), an outside forecast
     sr["wt"] = json.load(open(wp)) if wp.exists() else None
     sr["yf"] = {k: json.load(open(OUT / f"yoga_{k}_ET.json")) for k in YF_KEYS if (OUT / f"yoga_{k}_ET.json").exists()}   # yoga claim follow-ups
@@ -167,6 +170,9 @@ def gather(a, b):
     set_tuning(sr["nov"])
     sr["fit_end"], sr["prices_to"] = FD.FIT_END, prices_to()
     sr["doc"] = doc_rows(json.load(open(OUT / "doc_dec2026_check_ET.json")), res)
+    sr["bhadra"] = bhadra_windows(sr["doc"], res["days"])
+    cp = OUT / "doc_dec2026_coverage_ET.json"                    # every December entry of the 2026 document (tools/doc_dec2026_coverage.py)
+    sr["cov"] = json.load(open(cp)) if cp.exists() else None
     sr["kartari"] = [dict(key=r["key"], title=r["title"], tone=r["tone"], basis=r["basis"], record=r["record"],
                           spans=[(dt.datetime.fromisoformat(u["frm_iso"]), dt.datetime.fromisoformat(u["to_iso"]), u["pair"]) for u in r["upcoming"]])
                      for r in kart["rules"] if r["key"] in ("b116", "b117")]
@@ -252,6 +258,21 @@ def verify(res, sr, a, b):
         miss = [x["date"] for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and not yc_on(yc, dt.date.fromisoformat(x["date"]))]
         add("FinAstrology11 yoga claim (outside forecast): its checks pass and every S&P / Sensex session has its call", all(c["ok"] for c in yc["checks"]) and not miss,
             "; ".join(c["detail"] for c in yc["checks"]) + (f"; no call listed for {', '.join(miss)}" if miss else ""))
+    cv = sr.get("cov")
+    if cv:
+        miss = [f"{r['section'][:30]}: {' '.join(r['cells'])[:40]}" for r in cv["rows"] if r["status"] == "missing"]
+        add("2026 document: every December row of every table is in the calendar", not miss,
+            f"{sum(cv['totals'].values())} rows; " + ", ".join(f"{k} {v}" for k, v in cv["totals"].items()) + (f"; missing: {'; '.join(miss)}" if miss else ""))
+    bw = sr.get("bhadra", [])
+    bad = [str(w["start"]) for w in bw if not (dt.timedelta(hours=8) <= w["end"] - w["start"] <= dt.timedelta(hours=16)) or w["tone"] not in ("Positive", "Negative", "Neutral")
+           or (w["tone"] != "Neutral" and w["tone"] != w["r1"]) or (w["tone"] == "Neutral" and w["r1"] == w["r2"])]
+    add("Bhadra: every December window listed with a consistent tone and length", len(bw) >= 7 and not bad,
+        f"{len(bw)} windows (" + ", ".join(f"{w['start']:%d %b} {w['tone']}" for w in bw) + ")" + (f"; check {', '.join(bad)}" if bad else ""))
+    T = sr.get("tithi")
+    if T:
+        miss = [str(x["date"]) for x in days if any(mk in x["prob"] for mk in ("spx", "sensex")) and x["date"] not in T["sunrise_tithi"]]
+        add("Tithi: every tithi tested and every S&P / Sensex session has its sunrise tithi", len(T["markets"]["spx"]["tithis"]) == 30 and not miss,
+            f"60 tests, lowest BH q {T['lowest_q']['q']}" + (f"; missing {', '.join(miss)}" if miss else ""))
     if sr.get("wt") or sr.get("yf"):
         miss = [k for k in YF_KEYS if k not in sr.get("yf", {})]
         add("All findings: yoga follow-ups and the five traditional timing rules loaded", not miss and bool(sr.get("wt")),
@@ -515,7 +536,7 @@ def lab_short(sig):
 
 
 def tithi_txt(n):
-    return f"{'Shukla' if n <= 15 else 'Krishna'} {tithi_name(n)}"
+    return tithi_name(n) if n in (15, 30) else f"{'Shukla' if n <= 15 else 'Krishna'} {tithi_name(n)}"
 
 
 def key_events(x):
@@ -548,46 +569,87 @@ def icon(x):
 
 # ------------------------------------------------------------------ page
 CSS = """
-:root{--bg:#ffffff;--fg:#1f2328;--mut:#59636e;--line:#d1d9e0;--soft:#f6f8fa;--card:#ffffff;--up:#1a7f37;--upbg:#dafbe1;--dn:#cf222e;--dnbg:#ffebe9;
---vo:#9a6700;--vobg:#fff8c5;--nt:#59636e;--ntbg:#eff2f5;--acc:#0969da;--we:#f6f8fa;--hol:#fff1e5}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0d1117;--fg:#e6edf3;--mut:#9198a1;--line:#30363d;--soft:#161b22;--card:#0d1117;
---up:#3fb950;--upbg:#12261e;--dn:#f85149;--dnbg:#2d1215;--vo:#d29922;--vobg:#2e2410;--nt:#9198a1;--ntbg:#1c2128;--acc:#4493f8;--we:#11161d;--hol:#2a1c10}}
-:root[data-theme="dark"]{--bg:#0d1117;--fg:#e6edf3;--mut:#9198a1;--line:#30363d;--soft:#161b22;--card:#0d1117;--up:#3fb950;--upbg:#12261e;--dn:#f85149;--dnbg:#2d1215;
---vo:#d29922;--vobg:#2e2410;--nt:#9198a1;--ntbg:#1c2128;--acc:#4493f8;--we:#11161d;--hol:#2a1c10}
-*{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{max-width:1280px;margin:0 auto;padding:16px}
-h1{font-size:22px;margin:4px 0 4px} h2{font-size:18px;margin:30px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)} h3{font-size:15px;margin:16px 0 6px}
+:root{--bg:#f5f7fa;--fg:#1b2330;--mut:#5d6878;--line:#e1e6ee;--soft:#f0f3f7;--card:#ffffff;--up:#167a3a;--upbg:#e3f6e8;--dn:#c72a33;--dnbg:#fde9ea;
+--vo:#9a6200;--vobg:#fff4d1;--nt:#5d6878;--ntbg:#edf0f4;--acc:#2f5bd3;--accbg:#e8eefc;--we:#f7f9fb;--hol:#fff3e6;--shadow:0 1px 2px rgba(20,30,50,.06),0 2px 8px rgba(20,30,50,.05);
+--hero1:#1e3a8a;--hero2:#4f46e5;--today:#f59e0b;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#0b0f17;--fg:#e4e9f1;--mut:#97a2b3;--line:#232b38;--soft:#141a24;--card:#111722;
+--up:#4ccb73;--upbg:#13291c;--dn:#ff6b70;--dnbg:#341619;--vo:#e3ad3c;--vobg:#30250f;--nt:#97a2b3;--ntbg:#1a212c;--acc:#7c9cff;--accbg:#1a2340;--we:#0e131c;--hol:#2a1d10;
+--shadow:0 1px 2px rgba(0,0,0,.4),0 2px 10px rgba(0,0,0,.25);--hero1:#172554;--hero2:#3730a3;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b0f17;--fg:#e4e9f1;--mut:#97a2b3;--line:#232b38;--soft:#141a24;--card:#111722;--up:#4ccb73;--upbg:#13291c;--dn:#ff6b70;--dnbg:#341619;
+--vo:#e3ad3c;--vobg:#30250f;--nt:#97a2b3;--ntbg:#1a212c;--acc:#7c9cff;--accbg:#1a2340;--we:#0e131c;--hol:#2a1d10;--shadow:0 1px 2px rgba(0,0,0,.4),0 2px 10px rgba(0,0,0,.25);
+--hero1:#172554;--hero2:#3730a3;color-scheme:dark}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:14.5px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+main{max-width:1280px;margin:0 auto;padding:20px 20px 60px}
+h1{font-size:26px;line-height:1.25;margin:0 0 8px;letter-spacing:-.01em}
+h2{font-size:19px;margin:44px 0 14px;padding:0 0 0 12px;border-left:4px solid var(--acc);letter-spacing:-.005em;scroll-margin-top:64px}
+h3{font-size:15.5px;margin:22px 0 8px;scroll-margin-top:64px} [id]{scroll-margin-top:64px}
 p{margin:6px 0} a{color:var(--acc);text-decoration:none} a:hover{text-decoration:underline}
 .mut{color:var(--mut)} .s{font-size:12.5px;color:var(--mut)}
-.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-.top nav{max-width:1280px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;flex-wrap:wrap;align-items:center;font-size:13px}
-.top nav b{margin-right:6px} .top button,.tool button{font:inherit;font-size:12.5px;padding:3px 10px;border:1px solid var(--line);background:var(--soft);color:var(--fg);border-radius:6px;cursor:pointer}
-.stats{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}
-.stat{border:1px solid var(--line);border-radius:8px;padding:8px 12px;background:var(--soft);min-width:150px} .stat b{display:block;font-size:18px}
-.callout{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:6px;padding:10px 14px;background:var(--soft);margin:10px 0}
-.chip{display:inline-block;padding:0 7px;border-radius:10px;font-size:12px;line-height:19px;margin:1px 2px 1px 0;white-space:nowrap;font-weight:600}
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--card) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);
+border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+.top nav{max-width:1280px;margin:0 auto;padding:8px 20px;display:flex;gap:10px;align-items:center;font-size:13px}
+.top nav>b{white-space:nowrap;font-size:14px;padding-right:10px;border-right:1px solid var(--line)}
+.top nav>b::before{content:"☉ ";color:var(--acc)}
+.top .links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent);mask-image:linear-gradient(90deg,#000 92%,transparent)}
+.top .links::-webkit-scrollbar{display:none}
+.top .links a{white-space:nowrap;padding:5px 10px;border-radius:999px;color:var(--mut);font-weight:500}
+.top .links a:hover{background:var(--soft);color:var(--fg);text-decoration:none} .top .links a.on{background:var(--accbg);color:var(--acc)}
+.top button,.tool button{font:inherit;font-size:12.5px;padding:5px 12px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:999px;cursor:pointer;white-space:nowrap}
+.top button:hover,.tool button:hover{border-color:var(--acc);color:var(--acc)}
+.hero{margin:4px 0 8px;padding:24px 26px;border-radius:16px;color:#fff;background:linear-gradient(120deg,var(--hero1),var(--hero2));box-shadow:var(--shadow)}
+.hero h1{color:#fff} .hero .mut{color:rgba(255,255,255,.82);max-width:980px} .hero a{color:#fff;text-decoration:underline}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:18px 0 0}
+.stat{border-radius:12px;padding:10px 14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);font-size:12.5px;color:rgba(255,255,255,.85)}
+.stat b{display:block;font-size:22px;color:#fff;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.callout{border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:12px;padding:12px 18px;background:var(--card);margin:12px 0;box-shadow:var(--shadow)}
+.callout ul{margin:6px 0} .callout li{margin:5px 0}
+.chip{display:inline-block;padding:0 8px;border-radius:999px;font-size:11.5px;line-height:20px;margin:1px 2px 1px 0;white-space:nowrap;font-weight:600;letter-spacing:.01em}
 .up{color:var(--up);background:var(--upbg)} .dn{color:var(--dn);background:var(--dnbg)} .vo{color:var(--vo);background:var(--vobg)} .nt{color:var(--nt);background:var(--ntbg)}
 .t-up{color:var(--up);font-weight:600} .t-dn{color:var(--dn);font-weight:600} .t-vo{color:var(--vo);font-weight:600}
-.wrap{overflow-x:auto;-webkit-overflow-scrolling:touch} table{border-collapse:collapse;width:100%;margin:6px 0 12px}
-th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top} th{background:var(--soft);font-weight:600;font-size:13px}
+.wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0 14px;box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;margin:0}
+.wrap table{margin:0} th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--soft);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);white-space:nowrap}
+tbody tr:last-child td{border-bottom:0} tbody tr:hover td{background:color-mix(in srgb,var(--acc) 5%,transparent)}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
-.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:8px 0 6px}
-.cal .hd{font-size:12px;color:var(--mut);text-align:center;font-weight:600}
-.cell{border:1px solid var(--line);border-radius:8px;padding:6px;min-height:118px;background:var(--card);font-size:12px;overflow:hidden}
-.cell.we{background:var(--we)} .cell.hol{background:var(--hol)} .cell.out{visibility:hidden}
-.cell .dt{display:flex;justify-content:space-between;font-weight:700;font-size:13px} .cell .dt a{color:var(--fg)} .cell .ic{color:var(--acc);font-weight:700}
-.cell .mn{color:var(--mut);font-size:11.5px;margin-bottom:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.cell .row{display:flex;justify-content:space-between;gap:4px;align-items:center} .cell .row span.k{color:var(--mut);font-size:11px}
-details.day{border:1px solid var(--line);border-radius:8px;margin:10px 0;background:var(--card)}
-details.day>summary{cursor:pointer;padding:10px 14px;list-style:none} details.day>summary::-webkit-details-marker{display:none}
-details.day>summary .h{font-weight:700} details.day[open]>summary{border-bottom:1px solid var(--line)}
-details.day .body{padding:6px 14px 12px} details.sub{margin:6px 0} details.sub>summary{cursor:pointer;color:var(--acc);font-size:13.5px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px} ul{margin:6px 0;padding-left:20px} li{margin:2px 0}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--mut);margin:8px 0;align-items:center}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;margin:8px 0 10px}
+.cal .hd{font-size:11px;color:var(--mut);text-align:center;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:2px 0}
+.cell{border:1px solid var(--line);border-radius:12px;padding:8px 9px;min-height:122px;background:var(--card);font-size:12px;overflow:hidden;box-shadow:var(--shadow);
+transition:transform .12s ease,box-shadow .12s ease,border-color .12s ease}
+.cell:not(.out):hover{transform:translateY(-2px);border-color:var(--acc);box-shadow:0 6px 18px rgba(20,30,60,.12)}
+.cell.we{background:var(--we);box-shadow:none} .cell.hol{background:var(--hol)} .cell.out{visibility:hidden}
+.cell.today{border:2px solid var(--today);box-shadow:0 0 0 3px color-mix(in srgb,var(--today) 22%,transparent)}
+.cell.today .dt a::after{content:" · today";color:var(--today);font-size:11px;font-weight:700}
+.cell.past{opacity:.62}
+.cell .dt{display:flex;justify-content:space-between;font-weight:700;font-size:13.5px;margin-bottom:1px} .cell .dt a{color:var(--fg)} .cell .ic{color:var(--acc);font-weight:700}
+.cell .mn{color:var(--mut);font-size:11px;margin-bottom:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cell .row{display:flex;justify-content:space-between;gap:4px;align-items:center;padding:1px 0} .cell .row span.k{color:var(--mut);font-size:11px;min-width:44px}
+.cell .row>span:last-child{font-variant-numeric:tabular-nums}
+details.day{border:1px solid var(--line);border-radius:12px;margin:10px 0;background:var(--card);box-shadow:var(--shadow);overflow:hidden}
+details.day>summary{cursor:pointer;padding:12px 16px 12px 40px;list-style:none;position:relative}
+details.day>summary::-webkit-details-marker{display:none}
+details.day>summary::before{content:"";position:absolute;left:17px;top:19px;width:7px;height:7px;border-right:2px solid var(--mut);border-bottom:2px solid var(--mut);transform:rotate(-45deg);transition:transform .15s}
+details.day[open]>summary::before{transform:rotate(45deg);top:16px}
+details.day>summary:hover{background:var(--soft)}
+details.day>summary .h{font-weight:700} details.day[open]>summary{border-bottom:1px solid var(--line);background:var(--soft)}
+details.day.today{border:2px solid var(--today)}
+details.day .body{padding:8px 18px 14px} details.day .wrap{box-shadow:none}
+details.sub{margin:8px 0} details.sub>summary{cursor:pointer;color:var(--acc);font-size:13.5px;font-weight:500}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px} ul{margin:6px 0;padding-left:20px} li{margin:3px 0}
 .ok{color:var(--up);font-weight:700} .bad{color:var(--dn);font-weight:700}
-.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--mut);margin:6px 0}
-@media (max-width:860px){.top{position:static}.cal{grid-template-columns:1fr}.cal .hd{display:none}.cell{min-height:0}.cell.out{display:none}.grid2{grid-template-columns:1fr}
-.top nav{gap:8px}.stat{min-width:120px}}
-@media print{.top,.tool{display:none} details.day{break-inside:avoid}}
+.tool input[type=search]{font:inherit;font-size:13px;padding:7px 12px!important;border-radius:999px!important}
+.tool input[type=search]:focus{outline:2px solid var(--accbg);border-color:var(--acc)!important}
+#totop{position:fixed;right:18px;bottom:18px;z-index:30;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);
+box-shadow:var(--shadow);cursor:pointer;font-size:18px;opacity:0;pointer-events:none;transition:opacity .2s}
+#totop.show{opacity:1;pointer-events:auto} #totop:hover{color:var(--acc);border-color:var(--acc)}
+@media (max-width:860px){main{padding:14px 16px 60px}.hero{padding:18px 16px;border-radius:12px}h1{font-size:21px}h2{font-size:17px;margin-top:34px}
+.top nav{padding:6px 12px;gap:8px}.top nav>b{display:none}
+.cal{grid-template-columns:1fr}.cal .hd{display:none}.cell{min-height:0}.cell.out{display:none}.cell.we:not(.today){display:none}.grid2{grid-template-columns:1fr}
+.stats{grid-template-columns:repeat(2,1fr)}.cell:not(.out):hover{transform:none}}
+@media print{.top,.tool,#totop{display:none}.hero{color:#000;background:none;box-shadow:none;border:1px solid #ccc}.hero h1,.stat b{color:#000}.hero .mut,.stat{color:#333}
+details.day{break-inside:avoid}.wrap,.cell,.callout,details.day{box-shadow:none}}
 """
 
 JS = """
@@ -598,6 +660,14 @@ function filt(v){v=v.toLowerCase();document.querySelectorAll('details.day').forE
 function byHash(h){try{return document.getElementById(decodeURIComponent(h.replace(/^#/,'')))}catch(e){return null}}
 if(location.hash){const el=byHash(location.hash);if(el&&el.tagName==='DETAILS')el.open=true}
 document.querySelectorAll('a[href^="#d"]').forEach(a=>a.addEventListener('click',()=>{const el=byHash(a.getAttribute('href'));if(el)el.open=true}))
+;(function(){const t=new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+document.querySelectorAll('.cell .dt a[href^="#d"]').forEach(a=>{const d=a.getAttribute('href').slice(2);const c=a.closest('.cell');if(d===t)c.classList.add('today');else if(d<t)c.classList.add('past')});
+const dc=document.getElementById('d'+t);if(dc)dc.classList.add('today')})();
+;(function(){const links=[...document.querySelectorAll('.top .links a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const hs=[...map.keys()].map(k=>document.getElementById(k)).filter(Boolean);if(!('IntersectionObserver' in window))return;
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('on'));const a=map.get(e.target.id);if(a){a.classList.add('on');a.scrollIntoView({block:'nearest',inline:'nearest'})}}})},{rootMargin:'-70px 0px -75% 0px'});
+hs.forEach(h=>io.observe(h))})();
+;(function(){const b=document.getElementById('totop');if(!b)return;addEventListener('scroll',()=>b.classList.toggle('show',scrollY>800),{passive:true});b.onclick=()=>scrollTo({top:0})})();
 """
 
 
@@ -669,19 +739,19 @@ def page(res, sr, track, checks, a, b, generated):
     nbusy = {mk: sum(1 for x in days if mk in x["prob"]) for mk in MKS}
     o = [f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
          f"<title>FinAstro Calendar 2026</title><style>{CSS}</style></head><body>"]
-    o.append("<div class='top'><nav><b>FinAstro calendar</b><a href='#all'>All findings</a><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
+    o.append("<div class='top'><nav><b>FinAstro calendar</b><div class='links'><a href='#all'>All findings</a><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
              "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a>"
              + ("<a href='#yoga'>Yoga claim</a>" if sr.get("yoga") else "")
-             + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
-             + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
-             "<span style='flex:1'></span><button onclick='theme()'>Light / dark</button></nav></div><main>")
-    o.append(f"<h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
+             + ("<a href='#tithi'>Tithi &amp; Bhadra</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
+             + ("<a href='#doc26all'>2026 document</a>" if sr.get("cov") else "") + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
+             "</div><button onclick='theme()' title='Switch light / dark'>Light / dark</button></nav></div><button id='totop' title='Back to top'>↑</button><main>")
+    o.append(f"<div class='hero'><h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
              f"<p class='mut'>S&amp;P 500, BSE Sensex, gold and silver. Dates and times US Eastern (IST also shown for changes). Sidereal Lahiri, mean node, whole-sign drishti; "
              f"Solar return uses tropical signs, as its method does. Built {generated}; {price_note(sr.get('fit_end'), sr.get('prices_to', {}))}. Market prices and astrology only.</p>")
     nrules = sum(len(x["rules"]) for x in days)
     o.append("<div class='stats'>" + "".join(f"<div class='stat'><b>{v}</b>{E(k)}</div>" for k, v in (
         ("days", len(days)), ("S&P sessions", nbusy["spx"]), ("Sensex sessions", nbusy["sensex"]), ("gold / silver sessions", nbusy["gold"]),
-        ("rule-days checked", nrules), ("planetary changes", sum(len(x["changes"]) for x in days)))) + "</div>")
+        ("rule-days checked", nrules), ("planetary changes", sum(len(x["changes"]) for x in days)))) + "</div></div>")
     # read first
     cp = track["cp"]["markets"]
     wf = {mk: (cp[mk]["walk_forward"]["up5"]["kept"] or cp[mk]["walk_forward"]["up5"]["all"])["hit"] for mk in MKS}
@@ -860,11 +930,16 @@ def page(res, sr, track, checks, a, b, generated):
     o.append(gp_html(sr["gp"]))
     if sr.get("yoga"):
         o.append(yc_html(sr["yoga"], b))
+    if sr.get("tithi"):
+        o.append(tithi_html(sr["tithi"], today, b, {(mk, x["date"]): v for x in days for mk, v in x["closed"].items()}))
+        o.append(bhadra_html(sr["doc"], sr["bhadra"]))
     if sr.get("yf"):
         o.append(yf_html(sr["yf"], sr.get("yoga")))
     if sr.get("wt"):
         o.append(wt_html(sr["wt"]))
     o.append(doc_html(sr["doc"]))
+    if sr.get("cov"):
+        o.append(cov_html(sr["cov"]))
     o.append(jan_html(sr["jan"], sr.get("jan_outlook")))
     # day by day
     o.append("<h2 id='days'>Day by day</h2><div class='tool' style='display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px'>"
@@ -986,22 +1061,32 @@ def day_html(x, sr, res):
                   f"{(' — tone by its rule: ' + E(r['bhadra'])) if r['bhadra'] else ''} <span class='s'>{E(tm)}{' · ' if tm else ''}record 2000–2026: {E(recs)}</span></li>")
     if dl:
         o.append("<h3>2026 document, December table</h3><ul>" + "".join(dl) + "</ul>")
+    cl = cov_lines(sr.get("cov"), d)
+    if cl:
+        o.append("<h3>2026 document, other tables</h3><ul>" + "".join(cl) + "</ul>")
     for f in gp_on(sr["gp"], d):
         sr_lines.append(f"<b>Global Predictions</b> (outside forecast, {E(f['period'])}): {E(f['text'])} <span class='s'>status: {E(f['score']['status'])}</span>")
     yrow = yc_on(sr.get("yoga"), d)
     if yrow:
         sr_lines.append(yc_line(sr["yoga"], yrow))
+    if sr.get("tithi"):
+        tl = ti_line(sr["tithi"], d)
+        if tl:
+            sr_lines.insert(0, tl)
+    bl = bh_line(sr["doc"], sr.get("bhadra", []), d)
+    if bl:
+        sr_lines.insert(1 if sr_lines and sr_lines[0].startswith("<b>Tithi</b>") else 0, bl)
     wl = wt_line(sr.get("wt"), d)
     if wl:
         sr_lines.append(wl)
-    o.append("<h3>Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
+    o.append("<h3>Tithi, Bhadra, Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
     # sky
-    rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{'R' if p['retro'] else ''}</td>"
+    rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{E(navamsa_of(p))}</td><td>{'R' if p['retro'] else ''}</td>"
                    f"<td>{E(p['dignity'])}{' combust' if p['combust'] else ''}</td><td class='n'>{p['speed']}</td></tr>" for p in x["positions"])
     grp = "; ".join(f"{k}: {', '.join(v)}" for k, v in pan["groups"].items())
     o.append(f"<details class='sub'><summary>Sky at 12:00 ET and panchang</summary><p class='s'>{E(pan['weekday'])} (day lord {E(pan['day_lord'])}) · tithi {E(tithi_txt(pan['tithi']))} · "
              f"Moon in {E(pan['moon_nakshatra'])} · yoga {E(YOGA_NAMES[pan['yoga'] - 1])} · together: {E(grp) or '–'}</p><div class='wrap'><table><thead><tr><th>Body</th><th>Sidereal position</th>"
-             f"<th>Nakshatra-pada</th><th>R</th><th>Dignity</th><th class='n'>°/day</th></tr></thead><tbody>{rows}</tbody></table></div></details>")
+             f"<th>Nakshatra-pada</th><th>D9</th><th>R</th><th>Dignity</th><th class='n'>°/day</th></tr></thead><tbody>{rows}</tbody></table></div></details>")
     ch = "".join(change_row(c) for c in x["changes"])
     approx = any(c.get("exact") is False for c in x["changes"])
     o.append(f"<details class='sub'><summary>Every planetary change today ({len(x['changes'])})</summary><div class='wrap'><table><thead><tr><th>ET</th><th>IST</th><th>Kind</th>"
@@ -1744,6 +1829,282 @@ def yc_html(y, b):
 
 
 
+# ------------------------------------------------------------------ tithi (tools/tithi_study.py; user, 2 Dec 2026)
+TITHI_SPECIAL = ("Ekadashi", "Purnima", "Amavasya")
+
+
+def ti_rec(T, mk, n, short=False):
+    """The record of tithi n (1..30) at sunrise on market mk."""
+    r = T["markets"][mk]["tithis"][n - 1]["all"]
+    if short:
+        return f"{SHORT[mk]} {r['up']}% vs {r['chance']}%"
+    return f"{SHORT[mk]} up {r['up']}% vs {r['chance']}% (p {r['p']})"
+
+
+def ti_line(T, d):
+    """The day card's tithi line: the tithi at each market's sunrise and its record."""
+    s = T["sunrise_tithi"].get(str(d))
+    if not s:
+        return ""
+    bits = []
+    for mk, city in (("spx", "New York"), ("sensex", "Mumbai")):
+        if mk in s:
+            bits.append(f"at {city} sunrise {E(tithi_txt(s[mk]))} <span class='s'>({E(ti_rec(T, mk, s[mk]))} since 2000)</span>")
+    return "<b>Tithi</b>: " + "; ".join(bits) + " <span class='s'>(<a href='#tithi'>details</a>; at chance)</span>"
+
+
+def ti_span_text(x):
+    s_ = dt.datetime.fromisoformat(x["start"])
+    e_ = dt.datetime.fromisoformat(x["end"]) if x["end"] else None
+    return (("before " if x["started_before"] else "") + f"{s_:%a %d %b %H:%M}" + (f" – {e_:%a %d %b %H:%M}" if e_ else " –"))
+
+
+def ti_cell(r):
+    if not r.get("n"):
+        return "–"
+    return f"{r['up']}% vs {r['chance']}% <span class='s'>(p {r['p']})</span>"
+
+
+def tithi_html(T, a, b, closed=None):
+    closed = closed or {}
+    m = T["markets"]
+    o = ["<h2 id='tithi'>Panchang: tithi and Bhadra</h2><h3>Tithi: every tithi tested</h3>",
+         f"<p class='s'>The tithi in force at local sunrise (New York for the S&amp;P, Mumbai for the Sensex), as a panchang reads it; {E(T['window'][0])} – {E(T['window'][1])}. "
+         "A session counts as up when it closed above the previous close; chance is the share of sessions that rose in the same years, so a tithi is not credited with the "
+         "market's trend. The catalogue's tithi rules (Ekadashi on Friday, Kshay and Vriddhi tithi, Shukla Trayodashi on Tuesday or Saturday) keep their own records in the "
+         "day cards. Built by tools/tithi_study.py.</p>",
+         "<div class='callout'><b>Reading:</b><ul>" + "".join(f"<li>{E(v)}</li>" for v in T["verdict"]) + "<li><b>No tithi holds after correction</b>, so tithi is shown for "
+         "information with its record and is not added to the signals.</li></ul></div>",
+         "<div class='wrap'><table><thead><tr><th>Tithi</th><th>Group</th><th class='n'>S&amp;P: up vs chance</th><th class='n'>2000–13 / 2013–26</th>"
+         "<th class='n'>Sensex: up vs chance</th><th class='n'>2000–13 / 2013–26</th><th class='n'>Size of moves S&amp;P / Sensex</th><th class='n'>BH q (best)</th></tr></thead><tbody>"]
+    for i in range(30):
+        s, x = m["spx"]["tithis"][i], m["sensex"]["tithis"][i]
+
+        def halves(r):
+            return f"{r['first'].get('edge', 0):+.1f} / {r['second'].get('edge', 0):+.1f}"
+        q = min(s["all"].get("q", 1), x["all"].get("q", 1))
+        o.append(f"<tr><td><b>{E(s['name'])}</b></td><td class='s'>{E(s['group'].split(' (')[0])}</td><td class='n'>{ti_cell(s['all'])}</td><td class='n s'>{halves(s)}</td>"
+                 f"<td class='n'>{ti_cell(x['all'])}</td><td class='n s'>{halves(x)}</td><td class='n'>{s['vol']['size']}× / {x['vol']['size']}×</td><td class='n'>{q:.2f}</td></tr>")
+    o.append("</tbody></table></div><p class='s'>Halves are points above (+) or below (−) chance in each half. Size of moves: the day's move against that year's average day (1.00× = normal).</p>")
+    o.append("<h3>Groups, special tithis and paksha</h3><div class='wrap'><table><thead><tr><th>Set</th><th class='n'>S&amp;P: up vs chance</th><th class='n'>Sensex: up vs chance</th>"
+             "<th class='n'>Size of moves S&amp;P / Sensex</th></tr></thead><tbody>")
+    for kind in ("groups", "special"):
+        for k in m["spx"][kind]:
+            s, x = m["spx"][kind][k], m["sensex"][kind][k]
+            o.append(f"<tr><td>{E(k)}</td><td class='n'>{ti_cell(s['all'])}</td><td class='n'>{ti_cell(x['all'])}</td><td class='n'>{s['vol']['size']}× / {x['vol']['size']}×</td></tr>")
+    for p in ("Shukla", "Krishna"):
+        o.append(f"<tr><td>{p} paksha (all 15 tithis)</td><td class='n'>{ti_cell(m['spx']['paksha'][p]['all'])}</td><td class='n'>{ti_cell(m['sensex']['paksha'][p]['all'])}</td><td class='n'>–</td></tr>")
+    c, w = T["consistency"], T["walk_forward"]
+    o.append(f"</tbody></table></div><p class='s'>{c['consistent']} tithis leaned the same way on both markets in both halves, against {c['shuffled_mean']} on shuffled outcomes. "
+             "Walk-forward (picked on 2000–2013, called on 2013–2026): " + (E(", ".join(f"{k} {v}" for k, v in w["picked"].items())) or "nothing qualified") + "; "
+             + "; ".join(f"{SHORT[mk]} {s['hit']}% vs {s['chance']}% of {s['n']}" for mk, s in w["scores"].items() if s.get("n")) + ".</p>")
+    o.append(f"<h3>Tithis, {a:%d %b} – {b:%d %b %Y} (ET)</h3><div class='wrap'><table><thead><tr><th>From – to (ET)</th><th>IST</th><th>Tithi</th><th>Rules these sessions (sunrise)</th>"
+             "<th>Record</th></tr></thead><tbody>")
+    sess = T["sunrise_tithi"]
+    for x in T["spans"]:
+        s_ = dt.datetime.fromisoformat(x["start"])
+        e_ = dt.datetime.fromisoformat(x["end"]) if x["end"] else None
+        if (e_ and e_.date() < a) or s_.date() > b:
+            continue
+        ist = f"{s_.astimezone(IST_TZ):%d %b %H:%M}" + (f" – {e_.astimezone(IST_TZ):%d %b %H:%M}" if e_ else "")
+        rule = []
+        for d_, v in sess.items():
+            dd = dt.date.fromisoformat(d_)
+            for mk in ("spx", "sensex"):
+                if v.get(mk) == x["tithi"] and s_.date() - dt.timedelta(days=1) <= dd <= (e_.date() if e_ else s_.date()) + dt.timedelta(days=1) and dd <= b:
+                    rule.append(f"{SHORT[mk]} {dd:%a %d %b}" + (f" (closed: {closed[(mk, d_)]})" if (mk, d_) in closed else ""))
+        o.append(f"<tr><td class='n'>{E(ti_span_text(x))}</td><td class='n s'>{E(ist)}</td><td><b>{E(x['name'])}</b></td><td class='s'>{E(', '.join(rule) or 'no session')}</td>"
+                 f"<td class='s'>{E(ti_rec(T, 'spx', x['tithi'], True))}; {E(ti_rec(T, 'sensex', x['tithi'], True))}</td></tr>")
+    o.append("</tbody></table></div><p class='s'>A session takes the tithi in force at its city's sunrise, so a tithi that begins after sunrise rules the next day's session. "
+             "On a market holiday the day is marked closed.</p>")
+    return "".join(o)
+
+
+# ------------------------------------------------------------------ Bhadra (Vishti karana), December 2026 (user, 2 Dec 2026)
+BH_TEST = {"Positive": "Bhadra, positive by the document's rule", "Negative": "Bhadra, negative by the document's rule"}
+BH_CLOSE = {"spx": (dt.time(16, 0), ET), "sensex": (dt.time(15, 30), IST_TZ)}
+BH_OPEN = {"spx": dt.time(9, 30), "sensex": dt.time(9, 15)}
+
+
+def bhadra_windows(doc, days):
+    """December's Bhadra windows from the 2026-document check (tools/doc_dec2026_check.py), with ET times, the document's
+    sec-142 tone parts, the market hours each touches, and the session its record is scored from."""
+    open_days = {mk: sorted(dt.date.fromisoformat(x["date"]) for x in days if mk in x["prob"]) for mk in ("spx", "sensex")}
+    out = []
+    for r in doc["bhadra_dec"]:
+        s_ = dt.datetime.strptime(f"2026 {r['start']}", "%Y %d %b %H:%M").replace(tzinfo=IST_TZ)
+        e_ = dt.datetime.strptime(f"2026 {r['end']}", "%Y %d %b %H:%M").replace(tzinfo=IST_TZ)
+        if e_ < s_:
+            e_ = e_.replace(year=2027)
+        r1 = "Positive" if (r["kind"] == "Day") != (r["opens"] == "day") else "Negative"
+        r2 = "Negative" if r["loka"] == "Earth" else "Positive"
+        touch, scored = [], {}
+        for mk in ("spx", "sensex"):
+            close_t, tz = BH_CLOSE[mk]
+            for d in open_days[mk]:
+                a_ = dt.datetime.combine(d, BH_OPEN[mk], tz)
+                b_ = dt.datetime.combine(d, close_t, tz)
+                if s_ < b_ and e_ > a_:
+                    touch.append(f"{SHORT[mk]} {d:%a %d %b}")
+            x = s_.astimezone(tz)
+            sd = x.date() + (dt.timedelta(days=1) if x.time() >= close_t else dt.timedelta(0))
+            nxt = next((d for d in open_days[mk] if d >= sd), None)
+            if nxt:
+                scored[mk] = nxt
+        out.append(dict(start=s_, end=e_, kind=r["kind"], opens=r["opens"], sign=r["sign"], loka=r["loka"], r1=r1, r2=r2, tone=r["overall"], touch=touch, scored=scored))
+    return out
+
+
+def bh_rec(doc, tone, mk=None, short=False):
+    """The 2000-2026 record of Bhadra with this tone (5 sessions from the session it starts in)."""
+    if tone not in BH_TEST:
+        return "no direction to test" if short else "Neutral: no direction to test (Bhadra overall brings no extra big days)"
+    t = doc["tests"][BH_TEST[tone]]
+    bits = []
+    for m in ((mk,) if mk else ("spx", "sensex")):
+        a = t[m]["all"]
+        bits.append(f"{SHORT[m]} {a['hit_rate']}% vs {a['base_rate']}%" + ("" if short else f" (p {a['p_value']})"))
+    if short:
+        return "; ".join(bits)
+    return f"{tone} ({'bullish' if tone == 'Positive' else 'bearish'}): " + "; ".join(bits)
+
+
+def bh_weight(w):
+    return "Lean: bearish for the Sensex (the one nominal pass)" if w["tone"] == "Negative" else "Information (at chance)" if w["tone"] == "Positive" else "Information (no direction)"
+
+
+def bh_line(doc, wins, d):
+    """The day card's Bhadra line for every window touching date d (ET)."""
+    ws = [w for w in wins if w["start"].astimezone(ET).date() <= d <= w["end"].astimezone(ET).date()]
+    if not ws:
+        return ""
+    bits = []
+    for w in ws:
+        bits.append(f"{w['start'].astimezone(ET):%a %d %b %H:%M} – {w['end'].astimezone(ET):%a %d %b %H:%M} ET {chip(w['tone'], tone({'Positive': 'Bullish', 'Negative': 'Bearish'}.get(w['tone'], '')))}"
+                    f" <span class='s'>touches {E(', '.join(w['touch']) or 'no market hours')}; {E(bh_rec(doc, w['tone']))}</span>")
+    return "<b>Bhadra</b>: " + "; ".join(bits) + " <span class='s'>(<a href='#bhadra'>details</a>)</span>"
+
+
+def bhadra_html(doc, wins):
+    v = doc["validation"]
+    o = ["<h3 id='bhadra'>Bhadra (Vishti karana), December 2026</h3>",
+         "<p class='s'>Bhadra is the Vishti karana: a 6° step of Moon–Sun elongation, eight times a lunar month, each about half a day. Its tone follows the 2026 document's "
+         "sec-142 rule, in two parts: (1) a day-type Bhadra opening at night, or a night-type opening by day (Mumbai sunrise and sunset), is positive, otherwise negative; "
+         "(2) the Moon's sign gives its loka: Swarg (Aries, Taurus, Gemini, Scorpio) and Patal (Virgo, Libra, Sagittarius, Capricorn) are positive, Earth (the rest) negative. "
+         f"When the two agree that is the tone; when they differ it is neutral. Our implementation agrees with the document's 2026 Bhadra table on {v['agree']} of {v['matched']} rows. "
+         "The document prints only the Bhadras inside Indian market hours; all eight December windows are listed here.</p>",
+         "<div class='callout'><b>How it is used:</b> each Bhadra is shown with its tone and its 2000–2026 record (5 sessions from the session it starts in). "
+         "<b>Positive</b> Bhadras are at chance on both markets. <b>Negative</b> Bhadras were bearish on the Sensex (" + E(bh_rec(doc, "Negative", "sensex").split(": ", 1)[1])
+         + ", in both halves) but not on the S&amp;P; that is 1 of about 18 tests of the document's December rows, so a pass by chance is expected. "
+         "Bhadra therefore stays out of the signal tables: a lean for the Sensex on negative Bhadras, information otherwise.</div>",
+         "<div class='wrap'><table><thead><tr><th>Bhadra (ET)</th><th>IST</th><th>Type / opens</th><th>Moon (loka)</th><th>Tone</th><th>Touches market hours</th>"
+         "<th>Record from</th><th>Right vs chance, 2000–2026</th></tr></thead><tbody>"]
+    for w in wins:
+        o.append(f"<tr><td class='n'>{w['start'].astimezone(ET):%a %d %b %H:%M} –<br>{w['end'].astimezone(ET):%a %d %b %H:%M}</td>"
+                 f"<td class='n s'>{w['start']:%d %b %H:%M} –<br>{w['end']:%d %b %H:%M}</td>"
+                 f"<td class='s'>{w['kind']}, opens by {w['opens']} → {w['r1'].lower()}</td><td class='s'>{E(w['sign'])}, {E(w['loka'])} → {w['r2'].lower()}</td>"
+                 f"<td>{chip(w['tone'], tone({'Positive': 'Bullish', 'Negative': 'Bearish'}.get(w['tone'], '')))}</td><td class='s'>{E(', '.join(w['touch']) or 'none')}</td>"
+                 f"<td class='s'>{E(', '.join(f'{SHORT[mk]} {d:%a %d %b}' for mk, d in w['scored'].items()))}</td><td class='s'>{E(bh_rec(doc, w['tone'], short=True))}</td></tr>")
+    o.append("</tbody></table></div>")
+    return "".join(o)
+
+
+# ------------------------------------------------------------------ 2026 document: every December entry (tools/doc_dec2026_coverage.py; user, 2 Dec 2026)
+SIGNS12 = ("Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces")
+COV_LABEL = {"rule": "In the day cards with its record", "sky": "Shown as a planetary change or in the daily sky table",
+             "document": "Added from the document (no rule we can test, or blocked)", "not tracked": "Not tracked", "missing": "Missing"}
+
+
+def navamsa_of(p):
+    """D9 sign from a position row (sign + degree text)."""
+    m = re.match(r"(\d+)°(\d+)", p["deg"])
+    lon = SIGNS12.index(p["sign"]) * 30 + (int(m.group(1)) + int(m.group(2)) / 60 if m else 0)
+    return SIGNS12[int(lon // (30 / 9)) % 12]
+
+
+def cov_row_text(r):
+    c = [x for x in r["cells"] if x]
+    return " · ".join(c)
+
+
+def cov_check_text(r):
+    k = r.get("check")
+    if not k:
+        return ""
+    if k.get("agree"):
+        return f"matches our ephemeris ({k['ours']})"
+    if k.get("starts_later_by_hours"):
+        return f"our ephemeris starts this {k['starts_later_by_hours']} h later ({k['ours']})"
+    return f"differs: ours {k['ours']}; printed {k['printed']}"
+
+
+def cov_rec(cov):
+    cr = cov["chandra_rahu"]["record"]
+    return "; ".join(f"{SHORT[mk]} {cr[mk]['all']['hit_rate']}% vs {cr[mk]['all']['base_rate']}% (p {cr[mk]['all']['p_value']})" for mk in ("spx", "sensex"))
+
+
+def cov_on(cov, d):
+    return [r for r in cov["rows"] if r["status"] == "document" and str(d) in r["days"]] if cov else []
+
+
+def cov_lines(cov, d):
+    """Entries that begin or end on d (or last three days or less) in full; the rest are counted as still running."""
+    out, running = [], 0
+    for r in cov_on(cov, d):
+        ds = r["days"]
+        if not (str(d) in (ds[0], ds[-1]) and not (str(d) == ds[-1] == "2026-12-31" and len(ds) > 3) or len(ds) <= 3):
+            running += 1
+            continue
+        extra = f" <span class='s'>record 2000–2026 (bullish): {E(cov_rec(cov))}</span>" if r["section"].startswith("Chandra Rahu") else ""
+        chk = cov_check_text(r)
+        out.append(f"<li><b>{E(r['section'].split(' p.')[0].split(' pp.')[0])}</b>: {E(cov_row_text(r))}{extra}"
+                   + (f" <span class='s'>— {E(chk)}</span>" if chk else "") + "</li>")
+    if running:
+        out.append(f"<li class='s'>{running} more document entries running through today (speed classes and nakshatra vedh): see <a href='#doc26all'>2026 document</a></li>")
+    return out
+
+
+def cov_html(cov):
+    t = cov["totals"]
+    n = sum(t.values())
+    o = ["<h2 id='doc26all'>2026 document: every December entry</h2>",
+         f"<p class='s'>Every table of the 2026 document ({E(cov['source'])}), not only the monthly December table: {n} rows fall in December or run into it. "
+         "Each was looked for in this calendar on its own dates (one day either side, for IST against ET). Built by tools/doc_dec2026_coverage.py.</p>",
+         "<div class='stats' style='margin-bottom:10px'>" + "".join(f"<div class='stat' style='background:var(--card);color:var(--fg);border-color:var(--line)'><b style='color:var(--fg)'>{t.get(k, 0)}</b>{E(COV_LABEL[k])}</div>"
+                                                            for k in ("rule", "sky", "document", "not tracked", "missing")) + "</div>",
+         "<div class='callout'><b>What was missing, and what is done about it:</b><ul>"
+         "<li><b>Nakshatra Vedh of Mars, Mercury, Venus, Jupiter, Saturn, Herschel, Neptune and Pluto</b> and their <b>Speed and Vedh</b> classes were not in the calendar: "
+         "the rule layer keeps them out because their speed thresholds cannot be calibrated from the document (Mercury aside), so they cannot be tested. They are now shown on "
+         "their days as the document's entries, each checked against our own Sarvatobhadra computation.</li>"
+         f"<li><b>Chandra Rahu Vedh (bullish)</b>: now computed (the Moon in one of the three nakshatras Rahu vedhas), shown and backtested: {E(cov_rec(cov))}, at chance.</li>"
+         "<li><b>Big Volatile – Major Turning Days</b> (9 and 23 Dec): the document gives the dates but not its method, so they are shown as its dates and cannot be tested.</li>"
+         "<li><b>Navamsa (D9) positions</b> of every planet are now in each day's sky table, so the document's D9 tables can be read off it.</li>"
+         "<li>“Mercury and Venus both retrograde” (November table, to 11 Dec) is not true in December: the document's own station tables put Mercury direct on 13 Nov and Venus on 14 Nov.</li>"
+         "</ul></div>"]
+    doc_rows = [r for r in cov["rows"] if r["status"] == "document"]
+    o.append("<h3>Added from the document</h3><div class='wrap'><table><thead><tr><th>Table</th><th>Entry</th><th>December dates</th><th>Our check</th></tr></thead><tbody>")
+    for r in doc_rows:
+        ds = r["days"]
+        span = ds[0][5:] + ("" if len(ds) == 1 else " – " + ds[-1][5:]) if len(ds) < 32 else "all month"
+        o.append(f"<tr><td class='s'>{E(r['section'])}</td><td>{E(cov_row_text(r))}</td><td class='n'>{E(span)}</td><td class='s'>{E(cov_check_text(r) or r['found'])}</td></tr>")
+    o.append("</tbody></table></div>")
+    o.append(f"<h3>Chandra Rahu Vedh in December (ET)</h3><div class='wrap'><table><thead><tr><th>Moon in</th><th>Rahu in</th><th>Side</th><th>ET</th><th>IST</th></tr></thead><tbody>")
+    for w in cov["chandra_rahu"]["december"]:
+        s_, e_ = dt.datetime.fromisoformat(w["start_et"]), dt.datetime.fromisoformat(w["end_et"])
+        if e_.date() < dt.date(2026, 12, 1):
+            continue
+        o.append(f"<tr><td>{E(w['moon'])}</td><td>{E(w['rahu'])}</td><td>{E(w['side'])}</td><td class='n'>{s_:%a %d %b %H:%M} – {e_:%a %d %b %H:%M}</td>"
+                 f"<td class='n s'>{E(w['start_ist'])} – {E(w['end_ist'])}</td></tr>")
+    o.append("</tbody></table></div>")
+    o.append("<details class='sub'><summary>All rows with where each one is shown</summary><div class='wrap'><table><thead><tr><th>Table</th><th>Entry</th><th>Status</th><th>Shown as</th></tr></thead><tbody>")
+    order = {"document": 0, "rule": 1, "sky": 2, "not tracked": 3, "missing": -1}
+    for r in sorted(cov["rows"], key=lambda r: (order.get(r["status"], 9), r["section"])):
+        o.append(f"<tr><td class='s'>{E(r['section'])}</td><td class='s'>{E(cov_row_text(r))}</td><td class='s'>{E(COV_LABEL.get(r['status'], r['status']))}</td>"
+                 f"<td class='s'>{E(r.get('found') or '')}</td></tr>")
+    o.append("</tbody></table></div></details>")
+    return "".join(o)
+
+
 # ------------------------------------------------------------------ all findings in one place (user, 29 Nov 2026)
 YF_KEYS = ("market_consistency", "sun_moon", "november_positions", "60day", "fine_positions", "vedic_combos")
 WT_PIVOT = "4 stations / ingresses -> swing high or low within +-2 sessions"
@@ -1981,6 +2342,16 @@ def watch_rows(days, sr, today, b):
             bits = [f"{SHORT[mk]} {r[mk]['call']} ({r[mk]['yoga']})" for mk in ("spx", "sensex") if r.get(mk) and r[mk].get("call") not in (None, "no call")]
             if bits:
                 add(dt.date.fromisoformat(r["date"]), "Yoga claim: " + ", ".join(bits), "Outside forecast", "at chance over 2000–2026", "Scored, not used")
+    for w in sr.get("bhadra", []):
+        add(w["start"].astimezone(ET).date(), f"Bhadra {w['start'].astimezone(ET):%H:%M} – {w['end'].astimezone(ET):%a %H:%M ET}, {w['tone'].lower()} (touches {', '.join(w['touch']) or 'no market hours'})",
+            "Bhadra (2026 document)", bh_rec(sr["doc"], w["tone"]), bh_weight(w))
+    T = sr.get("tithi")
+    if T:
+        for x in T["spans"]:
+            nm = x["name"].split(" ")[-1]
+            if nm in TITHI_SPECIAL:
+                s_ = dt.datetime.fromisoformat(x["start"])
+                add(s_.date(), f"{x['name']} begins {s_:%H:%M ET}", "Tithi", f"{ti_rec(T, 'spx', x['tithi'], True)}; {ti_rec(T, 'sensex', x['tithi'], True)}", "Information (at chance)")
     w = sr.get("wt")
     if w:
         for x in w["sky_now"]:
@@ -2040,6 +2411,25 @@ def findings_html(sr, track, days, today, b):
         row("FinAstrology11 yoga claim (65–74%)", "Outside forecast (X post)",
             f"2000–2026: S&amp;P {_hv(L['spx']['main']['all'])} of {L['spx']['main']['all']['n']}, Sensex {_hv(L['sensex']['main']['all'])} of {L['sensex']['main']['all']['n']}; "
             "65–74% only in the Sensex's last 12 months", "Scored, not used", "yoga")
+    T = sr.get("tithi")
+    if T:
+        c = T["consistency"]
+        row("Tithi (all 30, at local sunrise; groups, Ekadashi, Purnima, Amavasya, paksha)", "Panchang element, tested by us",
+            f"60 tests, lowest BH q {T['lowest_q']['q']}; {c['consistent']} tithis lean the same way on both markets in both halves vs {c['shuffled_mean']} by luck; "
+            "walk-forward: " + "; ".join(f"{SHORT[mk]} {s['hit']}% vs {s['chance']}%" for mk, s in T["walk_forward"]["scores"].items() if s.get("n")),
+            "Shown with records (information)", "tithi")
+    cv = sr.get("cov")
+    if cv:
+        tt = cv["totals"]
+        row("2026 document: every December entry (all tables)", "Vedic source",
+            f"{sum(tt.values())} rows: {tt.get('rule', 0)} in the day cards with records, {tt.get('sky', 0)} as sky changes, {tt.get('document', 0)} added from the document "
+            f"(vedh tables, Chandra Rahu Vedh, turning days; {cv['checks']['agree']} of {cv['checks']['compared']} match our ephemeris), {tt.get('missing', 0)} missing; "
+            f"Chandra Rahu Vedh {cov_rec(cv)}", "Shown on their days", "doc26all")
+    ng = sr["doc"]["tests"][BH_TEST["Negative"]]
+    row("Bhadra (Vishti karana), the 2026 document's sec-142 tone rule", "2026 document",
+        f"tone rule reproduces the document's table ({sr['doc']['validation']['agree']}/{sr['doc']['validation']['matched']}); positive Bhadra at chance; negative Bhadra "
+        f"Sensex {ng['sensex']['all']['hit_rate']}% vs {ng['sensex']['all']['base_rate']}% (p {ng['sensex']['all']['p_value']}, both halves), S&amp;P at chance; no extra big days",
+        "Lean (Sensex, negative only); shown in every day card", "bhadra")
     if sr.get("yf"):
         row("Yoga claim follow-ups (consistency, Sun and Moon, November pairs, 60-day windows, fine positions, Vedic combinations)", "Our tests of the claim",
             "nothing crosses 60% out of sample; Saubhagya on Fridays is the one cell still above it (66.7% of 24, p 0.41)", "Watch only", "yf")
