@@ -145,3 +145,34 @@ def test_december_table_regenerated():
     assert all(x["reason"] for x in c["ours_only"]) and sum(x["event"] == "Bhadra" for x in c["ours_only"]) == 3
     h = PAGE.read_text(encoding="utf-8")
     assert "id='doccmp'" in h and "href='#doccmp'" in h and "not printed by the document" in h
+
+
+def test_fetch_prices_live_bar_and_quote_close():
+    """Yahoo's second bar under a futures settlement date (the live next session) is dropped, and a last bar without a
+    close takes the quote's last trade when that came after the session's end (4 Dec 2026 fixes)."""
+    spec = importlib.util.spec_from_file_location("fp_t", ROOT / "tools" / "fetch_prices.py")
+    fp = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(fp)
+    from zoneinfo import ZoneInfo
+    ny, ist = ZoneInfo("America/New_York"), ZoneInfo("Asia/Kolkata")
+    t0 = int(dt.datetime(2026, 12, 3, tzinfo=ny).timestamp())
+    r = dict(timestamp=[t0 - 86400, t0, t0 + 76536], meta={},
+             indicators=dict(quote=[dict(open=[1, 2, 3], high=[1, 2, 3], low=[1, 2, 3], close=[10.0, 11.0, 12.0])]))
+    rows = fp.rows_from(r, ny, now=dt.datetime(2026, 12, 4, 12, tzinfo=ny))
+    assert [x[0] for x in rows] == ["2026-12-02", "2026-12-03"] and rows[-1][4] == 11.0
+    t1 = int(dt.datetime(2026, 12, 3, 9, 15, tzinfo=ist).timestamp())
+    r = dict(timestamp=[t1 - 86400, t1], meta=dict(regularMarketPrice=83367.37, regularMarketTime=int(dt.datetime(2026, 12, 3, 15, 32, tzinfo=ist).timestamp()),
+             regularMarketDayHigh=84176.95, regularMarketDayLow=83001.21),
+             indicators=dict(quote=[dict(open=[1.0, 84133.8], high=[1.0, None], low=[1.0, None], close=[83630.69, None])]))
+    rows = fp.rows_from(r, ist, final=dt.time(16, 0), now=dt.datetime(2026, 12, 4, 9, tzinfo=ist))
+    assert rows[-1][0] == "2026-12-03" and rows[-1][4] == 83367.37
+
+
+def test_december_postmortem():
+    pm = json.loads((ROOT / "build" / "pdfref" / "december_postmortem_ET.json").read_text())
+    sx = [t for t in pm["table"] if t["market"] == "sensex" and t["date"] in ("2026-12-02", "2026-12-03")]
+    assert len(sx) == 2 and all(t["label"] == "Bullish Moderate" and t["move"] < 0 for t in sx)
+    ep = pm["rule"]["markets"]["sensex"]["episodes"]["all"]
+    assert ep["n"] == 585 and ep["right"] == 359          # reproduces the rule's published record
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='decsofar'" in h and "href='#decsofar'" in h

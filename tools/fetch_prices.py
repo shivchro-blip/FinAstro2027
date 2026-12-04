@@ -40,9 +40,25 @@ def rows_from(r, tz, final=None, now=None):
     is left out; bars without a close are left out and reported."""
     q = r["indicators"]["quote"][0]
     now = (now or dt.datetime.now(dt.timezone.utc)).astimezone(tz)
+    meta = r.get("meta", {})
     rows, dropped = [], []
-    for t, o, h, lo, c in zip(r["timestamp"], q["open"], q["high"], q["low"], q["close"]):
+    n = len(r["timestamp"])
+    for i, (t, o, h, lo, c) in enumerate(zip(r["timestamp"], q["open"], q["high"], q["low"], q["close"])):
         d = dt.datetime.fromtimestamp(t, tz).date()
+        if rows and rows[-1][0] == d.isoformat() and t > r["timestamp"][i - 1]:
+            # Yahoo appends the futures' live next session under the settlement's date (a second bar stamped after the
+            # settlement): it is not a final daily bar, so it is left out.
+            dropped.append(f"{d} (second bar, live session)")
+            continue
+        if c is None and i == n - 1 and meta.get("regularMarketPrice") and final:
+            # the day's bar has no close yet, but the quote's last trade came after the session's final time that day:
+            # that last trade is the close (Yahoo fills the bar later)
+            mt = dt.datetime.fromtimestamp(meta.get("regularMarketTime", 0), tz)
+            if mt.date() == d and mt.time() >= dt.time(final.hour - 1, final.minute):
+                c = meta["regularMarketPrice"]
+                h = max(h or c, meta.get("regularMarketDayHigh") or c)
+                lo = min(lo or c, meta.get("regularMarketDayLow") or c)
+                print(f"  {d}: close taken from the quote's last trade at {mt:%H:%M} ({c})", file=sys.stderr)
         if c is None:
             dropped.append(d.isoformat())
             continue

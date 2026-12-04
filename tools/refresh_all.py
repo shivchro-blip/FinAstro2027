@@ -89,6 +89,7 @@ STEPS = [
     ["tools/western_timing_rules.py"],                 # the five traditional timing rules (outside forecast; read by the 2026 calendar)
     ["tools/calendar_2026.py"],
     ["tools/doc_dec2026_coverage.py"],                 # every December entry of the 2026 document against the calendar (re-runs the calendar if it changed)
+    ["tools/december_postmortem.py"],                  # December so far: calendar vs market, and the Sensex 2-3 Dec post-mortem (re-runs the calendar if it changed)
     ["tools/rule_tally.py", "2026-11-20", "2026-11-23"],
 ]
 
@@ -110,11 +111,12 @@ def main():
     for s in STEPS:
         if s == ["tools/backtest_market.py"] and not (ROOT / "build/pdfref/backtest/market_events_2000-2026.json.gz").exists():
             run(["tools/market_events.py"])
-        cov = ROOT / "build/pdfref/doc_dec2026_coverage_ET.json"
-        before = cov.read_bytes() if s == ["tools/doc_dec2026_coverage.py"] and cov.exists() else None
+        feeds = {"tools/doc_dec2026_coverage.py": "doc_dec2026_coverage_ET.json", "tools/december_postmortem.py": "december_postmortem_ET.json"}
+        f = ROOT / "build/pdfref" / feeds[s[0]] if s[0] in feeds else None
+        before = f.read_bytes() if f and f.exists() else None
         run(s)
-        if s == ["tools/doc_dec2026_coverage.py"] and cov.read_bytes() != before:
-            run(["tools/calendar_2026.py"])                # the calendar shows the coverage rows, so rebuild it once with the new file
+        if f and f.read_bytes() != before:
+            run(["tools/calendar_2026.py"])                # the calendar shows these files, so rebuild it once with the new one
     run(["-m", "pytest", "-q", "tests/"])                  # every test file, the script harnesses (tests/conftest.py) and the audit regressions
     run(["tools/publish_reports.py"])
     print("all steps done")
