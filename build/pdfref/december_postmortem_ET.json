@@ -1,5 +1,5 @@
 {
- "made": "2026-12-03T21:28-05:00",
+ "made": "2026-12-05T10:32-05:00",
  "markets": {},
  "table": [
   {
@@ -39,6 +39,18 @@
    "result": "right (under 0.5%)"
   },
   {
+   "market": "spx",
+   "date": "2026-12-04",
+   "label": "Bullish Moderate",
+   "why": "Moon-Rahu 6/8 (Shadashtak)",
+   "up1": 55.9,
+   "base1": 53.6,
+   "close": 7297.07,
+   "move": -1.47,
+   "range": 1.39,
+   "result": "wrong"
+  },
+  {
    "market": "sensex",
    "date": "2026-12-01",
    "label": "No signal",
@@ -73,6 +85,18 @@
    "move": -0.31,
    "range": 1.41,
    "result": "wrong (under 0.5%)"
+  },
+  {
+   "market": "sensex",
+   "date": "2026-12-04",
+   "label": "Bullish Moderate",
+   "why": "Moon-Rahu 6/8 (Shadashtak)",
+   "up1": 55.5,
+   "base1": 53.3,
+   "close": 83796.94,
+   "move": 0.52,
+   "range": 1.46,
+   "result": "right"
   }
  ],
  "rule": {
@@ -217,8 +241,8 @@
   "first_label_day": "2026-12-02",
   "entry_close": 84483.08,
   "entry_date": "2026-12-01",
-  "sessions_so_far": 2,
-  "so_far_pct": -1.32,
+  "sessions_so_far": 3,
+  "so_far_pct": -0.81,
   "scored_on": "the 5th session after the entry",
   "needed_close": 84905.49
  },

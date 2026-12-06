@@ -158,7 +158,19 @@ def score(f, P):
         half = len(rets) // 2 or 1
         up = sum(r for _, r in rets[:half]) > 0
         vol = any(abs(r) >= 2 for _, r in rets[half:]) or sum(r for _, r in rets[half:]) < -1
-        return dict(status="right" if up and vol else "partly right" if up or vol else "wrong", detail=f"{lines}. Early part up: {'yes' if up else 'no'}; instability later: {'yes' if vol else 'no'}.")
+        # how often the same test passes on any window of this length in the last 250 sessions (the honest benchmark)
+        n, hits, D_ = len(rets), 0, [x for x in D if x <= b]
+        wins = 0
+        for j in range(len(D_) - 250, len(D_) - n):
+            rr = [(P[D_[j + k]] / P[D_[j + k - 1]] - 1) * 100 for k in range(1, n + 1)]
+            u = sum(rr[:half]) > 0
+            v = any(abs(r) >= 2 for r in rr[half:]) or sum(rr[half:]) < -1
+            wins += 1
+            hits += u and v
+        base = round(hits / wins * 100) if wins else None
+        return dict(status="right" if up and vol else "partly right" if up or vol else "wrong", base=base,
+                    detail=f"{lines}. Early part up: {'yes' if up else 'no'}; instability later: {'yes' if vol else 'no'} (no 2% day; the last three sessions "
+                           f"{sum(r for _, r in rets[half:]):+.2f}% together). In the last 250 sessions {base}% of windows this long passed the same test.")
     if f["kind"] == "fade":
         ref = dt.date(2026, 11, 23)
         if ref not in P:
