@@ -1,6 +1,6 @@
 # Gold findings tracker
 
-Generated 09 Dec 2026 09:29 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
+Generated 09 Dec 2026 09:34 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
 
 ## Recent findings
 
@@ -136,6 +136,7 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, Su
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
+| 2026-12-09 | #94 | Gold December 2026 calendar updated: day-by-day gold view with the karaka rules, prices to 8 Dec | Gold +3.58% for December to 2026-12-08 (3,665.8 -> 3,797.1); the Bullish Low label (U2, at chance out of sample) was right on all 5 labelled sessions, 2 of them with moves of 0.5% or more. Karaka rules: K-B1, K-B4, K-B5 bullish and K-S4/K-S5 bearish on most days; all at chance. |
 | 2026-12-09 | #94 | User's gold karaka rules (Sun, Jupiter, Mars; 6 bullish, 5 bearish): checked against the project, added to the catalogue and backtested on COMEX gold 2000-2026 | All eleven at chance: daily lowest BH q 0.97; 26-year episodes 39-60% against 42-61% chance (best K-S1 46% vs 42%, p 0.15). K-B1 is on 87.8% of sessions and K-S1 74.0%, so the dignity rules overlap almost always. More retrograde planets did not help. Net score 50.5% vs 50.2%. Shown on every day card with records; none enters the gold signals. Conflicts with U4 (Sun with Rahu), TA S34 A3 and B6/B8 recorded on each rule. |
 | 2026-12-05 | #93 | Global Predictions scored: 30 Nov - 5 Dec (optimism then instability) and the 'rally then equally sharp selling' scenario (S&P) | 30 Nov - 5 Dec: right. Mon 30: +0.65%; Tue 01: +0.81%; Wed 02: -0.04%; Thu 03: +0.06%; Fri 04: -1.47%. Early part up: yes; instability later: yes (no 2% day; the last three sessions -1.45% together). In the last 250 sessions 16% of windows this long passed the same test. The Venus-Mercury aspect it named never formed (24-28 deg apart), so the optimism came without its stated cause. Rally then equally sharp selling: wrong. 23 Nov rally 6,910 → 7,237; latest close 7,297 (-18% of the rally given back). 24-27 Nov volatility call: wrong (no big day, no 1% reversal; 15% default). Record: 1 right (a 16% default event), 2 wrong. |
 | 2026-12-04 | #92 | Post-mortem: Sensex fell on 2-3 Dec 2026 (-1.01%, -0.31%) under a 'Bullish Moderate' label | The label rested on one rule, Moon-Rahu 6/8 (TA p.96): 5-session record 61.4% vs 57.6% (2013-26 59.5% vs 57.8%); day by day 55.7% vs 53.4%, matching the model's 55.5% vs 53.3%: a 2-point lean, so a down day had a 44.5% chance. The Sensex's own strongest bearish rules (Moon-Saturn 6/8; Sun-Saturn D9 conjunction, p 0.035) were active on 2 Dec but did not enter the label because they did not hold on the S&P. The episode is scored over 5 sessions from the 1 Dec close (84,483): -1.32% after two sessions; of past episodes opening with two down sessions, 17 finished up and 99 down. Volatility (Mars square Uranus; Solar return 'Volatile') was the louder signal; ranges 1.07% and 1.41% vs a 0.94% median. Nothing broke: labels are at chance out of sample. Display lessons noted, no rule changed. |

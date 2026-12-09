@@ -1,5 +1,5 @@
 {
- "made": "2026-12-05T10:32-05:00",
+ "made": "2026-12-09T09:33-05:00",
  "markets": {},
  "table": [
   {
@@ -51,6 +51,30 @@
    "result": "wrong"
   },
   {
+   "market": "spx",
+   "date": "2026-12-07",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 52.6,
+   "base1": 53.6,
+   "close": 7222.54,
+   "move": -1.02,
+   "range": 0.89,
+   "result": null
+  },
+  {
+   "market": "spx",
+   "date": "2026-12-08",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 53.7,
+   "base1": 53.6,
+   "close": 7257.08,
+   "move": 0.48,
+   "range": 0.9,
+   "result": null
+  },
+  {
    "market": "sensex",
    "date": "2026-12-01",
    "label": "No signal",
@@ -97,6 +121,186 @@
    "move": 0.52,
    "range": 1.46,
    "result": "right"
+  },
+  {
+   "market": "sensex",
+   "date": "2026-12-07",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 53.2,
+   "base1": 53.3,
+   "close": 84478.13,
+   "move": 0.81,
+   "range": 0.97,
+   "result": null
+  },
+  {
+   "market": "sensex",
+   "date": "2026-12-08",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 53.2,
+   "base1": 53.3,
+   "close": 84406.94,
+   "move": -0.08,
+   "range": 1.07,
+   "result": null
+  },
+  {
+   "market": "sensex",
+   "date": "2026-12-09",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 53.2,
+   "base1": 53.3,
+   "close": 84492.79,
+   "move": 0.1,
+   "range": 0.83,
+   "result": null
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-01",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.7,
+   "close": 3627.7,
+   "move": -1.04,
+   "range": 2.49,
+   "result": null
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-02",
+   "label": "Bullish Low",
+   "why": "Mercury with the Sun",
+   "up1": 53.4,
+   "base1": 52.7,
+   "close": 3679.5,
+   "move": 1.43,
+   "range": 3.07,
+   "result": "right"
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-03",
+   "label": "Bullish Low",
+   "why": "Mercury with the Sun",
+   "up1": 53.4,
+   "base1": 52.7,
+   "close": 3770.9,
+   "move": 2.48,
+   "range": 3.82,
+   "result": "right"
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-04",
+   "label": "Bullish Low",
+   "why": "Mercury with the Sun",
+   "up1": 53.4,
+   "base1": 52.7,
+   "close": 3783.3,
+   "move": 0.33,
+   "range": 4.46,
+   "result": "right (under 0.5%)"
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-07",
+   "label": "Bullish Low",
+   "why": "Mercury with the Sun",
+   "up1": 53.4,
+   "base1": 52.7,
+   "close": 3784.8,
+   "move": 0.04,
+   "range": 2.01,
+   "result": "right (under 0.5%)"
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-08",
+   "label": "Bullish Low",
+   "why": "Mercury with the Sun",
+   "up1": 53.4,
+   "base1": 52.7,
+   "close": 3797.1,
+   "move": 0.32,
+   "range": 1.25,
+   "result": "right (under 0.5%)"
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-01",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.8,
+   "close": 42.8,
+   "move": -0.28,
+   "range": 2.96,
+   "result": null
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-02",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.8,
+   "close": 44.24,
+   "move": 3.36,
+   "range": 5.78,
+   "result": null
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-03",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.8,
+   "close": 45.93,
+   "move": 3.82,
+   "range": 5.55,
+   "result": null
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-04",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.8,
+   "close": 45.68,
+   "move": -0.53,
+   "range": 6.26,
+   "result": null
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-07",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.8,
+   "close": 44.63,
+   "move": -2.3,
+   "range": 3.11,
+   "result": null
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-08",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.8,
+   "close": 44.92,
+   "move": 0.65,
+   "range": 1.01,
+   "result": null
   }
  ],
  "rule": {
@@ -241,9 +445,9 @@
   "first_label_day": "2026-12-02",
   "entry_close": 84483.08,
   "entry_date": "2026-12-01",
-  "sessions_so_far": 3,
-  "so_far_pct": -0.81,
-  "scored_on": "the 5th session after the entry",
+  "sessions_so_far": 5,
+  "so_far_pct": -0.09,
+  "scored_on": "2026-12-08",
   "needed_close": 84905.49
  },
  "active_rules": {

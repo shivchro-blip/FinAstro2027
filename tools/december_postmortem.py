@@ -29,10 +29,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
 BT = OUT / "backtest"
 ET, IST = ZoneInfo("America/New_York"), ZoneInfo("Asia/Kolkata")
-TZ = {"spx": ET, "sensex": IST}
+TZ = {"spx": ET, "sensex": IST, "gold": ET, "silver": ET}
 CLOSE = {"spx": dt.time(16, 0), "sensex": dt.time(15, 30)}
-FILE = {"spx": "spx_GSPC_daily_2000.csv", "sensex": "sensex_BSESN_daily_2000.csv"}
-NAME = {"spx": "S&P 500", "sensex": "BSE Sensex"}
+FILE = {"spx": "spx_GSPC_daily_2000.csv", "sensex": "sensex_BSESN_daily_2000.csv", "gold": "gold_GC_F_daily_2000.csv", "silver": "silver_SI_F_daily_2000.csv"}
+NAME = {"spx": "S&P 500", "sensex": "BSE Sensex", "gold": "Gold", "silver": "Silver"}
 LO, SPLIT, HI = dt.date(2000, 11, 20), dt.date(2013, 11, 20), dt.date(2026, 11, 20)
 RECENT = dt.date(2023, 11, 20)
 FLAT = 0.5
@@ -73,10 +73,10 @@ def main():
     cal = json.load(open(OUT / "calendar_2026-11-24_to_2026-12-31_ET.json"))
     days = {x["date"]: x for x in cal["days"]}
     res = dict(made=dt.datetime.now(ET).isoformat(timespec="minutes"), markets={})
-    P = {mk: prices(mk) for mk in ("spx", "sensex")}
-    # 1. the day table, December so far
+    P = {mk: prices(mk) for mk in ("spx", "sensex", "gold", "silver")}
+    # 1. the day table, December so far (all four markets; gold and silver are COMEX settlements)
     table = []
-    for mk in ("spx", "sensex"):
+    for mk in ("spx", "sensex", "gold", "silver"):
         D, O, H, L, C = P[mk]
         for i, d in enumerate(D):
             if d < DEC0 or str(d) not in days:

@@ -1396,6 +1396,19 @@
     "tools/calendar_2026.py",
     "tests/test_all_findings.py"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "pr": "94",
+   "topic": "Gold December 2026 calendar updated: day-by-day gold view with the karaka rules, prices to 8 Dec",
+   "analysis": "New 'Gold in December' section in the 2026 calendar: each December day's gold label, model chance over 5 sessions, Model v1.0, the karaka rules on, other gold rules with a supported record, dated gold notes (big-move watch, Saturn direct, Jupiter retrograde, BS 42.6 window, gold Jupiter note) and the settled move. December so far now covers gold and silver too.",
+   "result": "Gold +3.58% for December to 2026-12-08 (3,665.8 -> 3,797.1); the Bullish Low label (U2, at chance out of sample) was right on all 5 labelled sessions, 2 of them with moves of 0.5% or more. Karaka rules: K-B1, K-B4, K-B5 bullish and K-S4/K-S5 bearish on most days; all at chance.",
+   "files": [
+    "tools/calendar_2026.py",
+    "tools/december_postmortem.py",
+    "build/pdfref/december_postmortem_ET.json",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
   }
  ]
 }

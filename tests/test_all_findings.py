@@ -198,3 +198,14 @@ def test_gold_karaka_rules():
     assert len(gk["rules"]) == 11 and gk["sessions"] > 6000 and gk["lowest_q"]["q"] > 0.05
     h = PAGE.read_text(encoding="utf-8")
     assert "id='goldk'" in h and "href='#goldk'" in h
+
+
+def test_gold_december_section():
+    """Gold in December (9 Dec 2026): every December day listed with its label, karaka rules and, once settled, its move."""
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='golddec'" in h and "href='#golddec'" in h
+    sec = h[h.index("id='golddec'"):]
+    sec = sec[:sec.index("</table>")]
+    assert sec.count("<tr class=") == 31 and "K-B1" in sec
+    pm = json.loads((ROOT / "build" / "pdfref" / "december_postmortem_ET.json").read_text())
+    assert any(t["market"] == "gold" for t in pm["table"])

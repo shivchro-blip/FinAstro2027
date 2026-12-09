@@ -750,7 +750,7 @@ def page(res, sr, track, checks, a, b, generated):
     nbusy = {mk: sum(1 for x in days if mk in x["prob"]) for mk in MKS}
     o = [f"<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>"
          f"<title>FinAstro Calendar 2026</title><style>{CSS}</style></head><body>"]
-    o.append("<div class='top'><nav><b>FinAstro calendar</b><div class='links'><a href='#all'>All findings</a><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#decsofar'>December so far</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
+    o.append("<div class='top'><nav><b>FinAstro calendar</b><div class='links'><a href='#all'>All findings</a><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#decsofar'>December so far</a><a href='#golddec'>Gold December</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
              "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#goldk'>Gold karakas</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a>"
              + ("<a href='#yoga'>Yoga claim</a>" if sr.get("yoga") else "")
              + ("<a href='#tithi'>Tithi &amp; Bhadra</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
@@ -783,6 +783,7 @@ def page(res, sr, track, checks, a, b, generated):
              + (", the <a href='#wt'>five traditional timing rules</a>" if sr.get("wt") else "") + ") are scored, not used.</li></ul></div>")
     o.append(nov_html(sr))
     o.append(dec_html(sr.get("pm"), sr))
+    o.append(golddec_html(sr, days, b))
     # key dates
     o.append("<h2 id='keys'>Key dates</h2><div class='wrap'><table><thead><tr><th>Date</th><th>What happens</th><th>Markets</th></tr></thead><tbody>")
     for x in days:
@@ -2312,6 +2313,70 @@ def gk_html(gk, days, today, b, recs=None):
             be = [k for k in ks if k.startswith("K-S")]
             o.append(f"<tr><td class='n'>{a_:%a %d %b}" + ("" if a_ == b_ else f" – {b_:%a %d %b}") + f"</td><td>{E(', '.join(bu) or '–')}</td><td>{E(', '.join(be) or '–')}</td></tr>")
         o.append("</tbody></table></div>")
+    return "".join(o)
+
+
+# ------------------------------------------------------------------ gold in December, day by day (user, 9 Dec 2026)
+def golddec_html(sr, days, b):
+    pm = sr.get("pm") or {}
+    moves = {t["date"]: t for t in pm.get("table", []) if t["market"] == "gold"}
+    inv = {v: k for k, v in GK_IDS.items()}
+    gj = sr.get("gjc", {}).get("spans", {})
+    o = ["<h2 id='golddec'>Gold in December 2026, day by day</h2>"]
+    done = [t for t in moves.values() if t["result"]]
+    right = sum(1 for t in done if t["result"].startswith("right"))
+    big = sum(1 for t in done if t["result"] in ("right", "wrong"))
+    rows = [t for t in moves.values()]
+    mtd = ""
+    if rows:
+        first, last = min(rows, key=lambda t: t["date"]), max(rows, key=lambda t: t["date"])
+        start_close = first["close"] / (1 + first["move"] / 100)
+        mtd = (f"Gold (COMEX GC=F settlement) is {((last['close'] / start_close) - 1) * 100:+.2f}% for December to {dt.date.fromisoformat(last['date']):%d %b} "
+               f"({start_close:,.1f} → {last['close']:,.1f}). ")
+    o.append(f"<div class='callout'>{mtd}Labelled sessions so far: {len(done)}, right {right} ({big} with a move of 0.5% or more). "
+             "The gold label from 2 Dec is Bullish Low on one source rule (U2, Mercury with the Sun), which is at chance out of sample, so read it as a lean. "
+             "Each day lists the karaka rules (your 9 Dec note), the other gold rules with a supported record, Model v1.0 and the dated gold notes; every record is 2000–2026.</div>")
+    o.append("<div class='wrap'><table><thead><tr><th>Day</th><th>Label</th><th class='n'>Model: up over 5 sessions</th><th>Model v1.0</th><th>Karaka rules on</th>"
+             "<th>Other gold rules with a record (bull / bear)</th><th>Notes</th><th class='n'>Move</th></tr></thead><tbody>")
+    for x in days:
+        d = dt.date.fromisoformat(x["date"])
+        if d.month != 12 or d > b:
+            continue
+        we = d.weekday() >= 5
+        closed = "gold" in x["closed"]
+        sg = x["signals"]["Gold"][0]
+        pr = x["prob"].get("gold") or {}
+        ks = sorted({inv[r["rule_id"]] for r in x["rules"] if r["rule_id"] in inv})
+        sup = [r for r in x["rules"] if r["rule_id"] not in inv and (r["record"].get("gold") or {}).get("status") in GOOD]
+        bull = [r["title"] for r in sup if r["tone"] == "Bullish"]
+        bear = [r["title"] for r in sup if r["tone"] == "Bearish"]
+        notes = [w["factor"].replace("Event: ", "").replace("Rule: ", "").split(" [")[0] + " (big-move watch)" for w in x["watch"] if w["market"] == "gold" and w["exact"] == x["date"]]
+        if x["date"] == "2026-12-11":
+            notes.append("Saturn stations direct: gold bottom-watch marker")
+        if x["date"] == "2026-12-13":
+            notes.append("Jupiter stations retrograde (K-B4 count rises)")
+        if x["date"] == "2026-12-16":
+            notes.append("Brihat Samhita 42.6 sell window opens (to 14 Jan; eclipse years did worse)")
+        for k_, spans in gj.items():
+            for a_, b_ in spans:
+                if a_ == x["date"]:
+                    notes.append(f"gold Jupiter note begins: {k_}")
+                if b_ == x["date"] and d < b:
+                    notes.append(f"gold Jupiter note ends: {k_}")
+        t = moves.get(x["date"])
+        mv = f"<span class='{'t-up' if t['move'] > 0 else 't-dn'}'>{t['move']:+.2f}%</span><div class='s'>{E(t['result'] or '')}</div>" if t else ("closed" if closed else ("weekend" if we else ""))
+        lab = "–" if we or closed else chip(f"{sg['sig']} {sg['st']}".strip(), lab_cls(sg, "gold"), lab_title(sg, "gold")) + f"<div class='s'>{E(sg['why'])}</div>"
+        p5 = f"{pr['all']['up5']:.0f}% <span class='s'>vs {pr['base']['up5']:.0f}%</span>" if pr and not we else "–"
+        v1 = x.get("v1") or {}
+        bu = ", ".join(k for k in ks if k.startswith("K-B")) or "–"
+        be = ", ".join(k for k in ks if k.startswith("K-S")) or "–"
+        o.append(f"<tr class='{'s' if we else ''}'><td class='n'><a href='#d{x['date']}'>{d:%a %d}</a></td><td>{lab}</td><td class='n'>{p5}</td>"
+                 f"<td class='s'>{E(v1.get('bias', '–'))}</td><td class='s'><span class='t-up'>{E(bu)}</span> / <span class='t-dn'>{E(be)}</span></td>"
+                 f"<td class='s'>{len(bull)} / {len(bear)}" + (f"<div>{E('; '.join(bull[:2] + bear[:2])[:140])}</div>" if bull or bear else "") + "</td>"
+                 f"<td class='s'>{E('; '.join(notes))}</td><td class='n'>{mv}</td></tr>")
+    o.append("</tbody></table></div><p class='s'>Karaka rules: K-B1 good sign, K-B2 Sun aspected by a benefic, K-B3 Sun with Jupiter or Venus in a friendly sign, K-B4 Mars / Saturn / "
+             "Jupiter retrograde, K-B5 Rahu or Saturn watery, K-B6 trine or with Rahu; K-S1 bad sign, K-S2 aspected by Saturn, K-S3 with Saturn or Ketu, K-S4 Ketu watery, K-S5 trine "
+             "or with Ketu. All at chance (<a href='#goldk'>details</a>). Moves are the COMEX settlement against the previous one.</p>")
     return "".join(o)
 
 
