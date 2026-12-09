@@ -1380,6 +1380,22 @@
     "tools/calendar_2026.py",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "pr": "94",
+   "topic": "User's gold karaka rules (Sun, Jupiter, Mars; 6 bullish, 5 bearish): checked against the project, added to the catalogue and backtested on COMEX gold 2000-2026",
+   "analysis": "None of the eleven existed in this form (nearest: TA S34 A1 Mars retrograde, A4 Rahu-Mars together, A12 Rahu in Cancer, user notes U2/U4). Added as K-B1..K-S5 in finastro/pdfref/user_rules.py (BPHS natural friendships for friendly/inimical signs; project dignity table; whole-sign drishti, Ketu without aspect; trine = 5th/9th sign). Scored by the gold report's 26-year episode backtest (tools/backtest_gold.py --years 26) and a daily-factor test (tools/gold_karaka_rules.py: sessions with the rule on vs the same year's up share, halves, BH, retrograde count, net score).",
+   "result": "All eleven at chance: daily lowest BH q 0.97; 26-year episodes 39-60% against 42-61% chance (best K-S1 46% vs 42%, p 0.15). K-B1 is on 87.8% of sessions and K-S1 74.0%, so the dignity rules overlap almost always. More retrograde planets did not help. Net score 50.5% vs 50.2%. Shown on every day card with records; none enters the gold signals. Conflicts with U4 (Sun with Rahu), TA S34 A3 and B6/B8 recorded on each rule.",
+   "files": [
+    "Reference_materials/user_notes_gold_karakas.md",
+    "finastro/pdfref/user_rules.py",
+    "tools/gold_karaka_rules.py",
+    "build/pdfref/gold_karaka_rules_ET.json",
+    "build/pdfref/gold_backtest_2000-11-20_to_2026-11-20_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_all_findings.py"
+   ]
   }
  ]
 }

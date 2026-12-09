@@ -26,7 +26,7 @@ The work is logged entry by entry in `build/pdfref/analysis_log.json`, which is 
 
 1. **Implement rules only when a source states them.** The user declined extrapolations "without having the full picture", for example a Moon-based mirror of the gold Sun rules for silver.
 2. **Bayer and the Western sources are excluded:** McWhirter, Williams, Weingarten, Timing Solutions, and the 'Moon and Silver' guide, which is built on the Timing Solutions / RBS lunar method. They are reviewed in `OTHERS_FINANCIAL_REVIEW.md` but not implemented.
-3. **Vedic sources are implemented:** TA, KD, the 2026 document, the user's Sun notes U1–U4, and Brihat Samhita Ch.41–42 and 10.17.
+3. **Vedic sources are implemented:** TA, KD, the 2026 document, the user's Sun notes U1–U4, the user's gold karaka rules K-B1–K-S5 (9 Dec 2026), and Brihat Samhita Ch.41–42 and 10.17.
 4. **Brihat Samhita 41.9–13** is implemented through **Financial Astrology Model v1.0**, using the methodology the user supplied:
    - "costly and scarce" means scarcity price pressure (bullish);
    - "thrive, fetch good price" means the demand/value index;
@@ -43,6 +43,7 @@ The work is logged entry by entry in `build/pdfref/analysis_log.json`, which is 
 | 2026 document (*Parth Prophecies 2026*) | `data/source_2026.html` | Configuration rules (`finastro/rules/`); gold/silver extras (`doc26_*`) in `tools/build_metal_report.py` |
 | Kindle chapters (Ch.0–20) | `Reference_materials/Kindle_*.html` | Context. Ch.15: Sun → gold and Moon → silver are the only classical metal rulerships; Indian festival-demand dates (`kindle15_*`, not scored) |
 | User's gold notes U1–U4 | `Reference_materials/user_notes_gold.md`, `finastro/pdfref/user_rules.py` | Implemented, with a conflict note on every row |
+| User's gold karaka rules K-B1–K-S5 (9 Dec 2026) | `Reference_materials/user_notes_gold_karakas.md`, `finastro/pdfref/user_rules.py` | Implemented and tested (`tools/gold_karaka_rules.py`); all at chance |
 | `Reference_materials/Others` (45 files) | `extracted/OTHERS_FINANCIAL_REVIEW.md`; OCR of the 3 scanned books in `extracted/ocr/` | Only Brihat Samhita implemented (Section 5); BPHS used for Shadbala |
 | Brihat Samhita, tr. P.S. Sastri 1946 | `Others/jyotish_brihat-samhita…pdf` | 42.14a/b, 10.17, 42.6 in `finastro/pdfref/bs_rules.py`; 41.9–13 in `finastro/pdfref/bs41_model.py` |
 | BPHS, tr. R. Santhanam | `Others/BPHS/BPHS - 1 RSanthanam.pdf` Ch.27 | Shadbala in `finastro/pdfref/shadbala.py` |
@@ -64,7 +65,7 @@ Known data problems:
 | `finastro/pdfref/engine.py`, `detect.py` | Ephemeris snapshot, grid, window/crossing detection, Hit/Ctx |
 | `finastro/pdfref/catalogue.py` | All TA/KD rules, about 734 entries; imports `user_rules` and `bs_rules` at the end |
 | `finastro/pdfref/vedha.py` | TA vedha wheel, 2026 label mapping, Atichari levels |
-| `finastro/pdfref/user_rules.py` | U1–U4 (gold, Sun) |
+| `finastro/pdfref/user_rules.py` | U1–U4 (gold, Sun); K-B1–K-S5 (gold karakas Sun, Jupiter, Mars; 9 Dec 2026) |
 | `finastro/pdfref/bs_rules.py` | Brihat Samhita 42.14a, 42.14b, 10.17, 42.6 |
 | `finastro/pdfref/shadbala.py` | Shadbala (BPHS Ch.27) and Ashtakavarga (BPHS Ch.66); `convention="bphs"` or `"raman"` |
 | `finastro/pdfref/bs41_model.py` | Financial Astrology Model v1.0 (gold) |
@@ -112,6 +113,7 @@ Known data problems:
 | `tools/yoga_60day.py` | Yoga ideas scored on the last 60 days (30 Sep – 27 Nov 2026) and in every 60-day window since Nov 2001, each candidate fixed from earlier data only (claimed list, recent-fit and history-fit lists, bearish in Shukla paksha, SMA50 trend, claimed + trend, always up). Writes `yoga_60day_ET.json` |
 | `tools/yoga_fine_positions.py` | Success vs failure within the same yoga: 621 (yoga, detail, value) cells of small positional details at sunrise (yoga third, Moon nakshatra and sign, Sun and planet signs, retrogrades, combustion, paksha, weekday) found on 2000–2013, re-scored on 2013–2026, against 200 shuffled-outcome repeats. Writes `yoga_fine_positions_ET.json` |
 | `tools/yoga_vedic_combos.py` | A classical Moon-strength rule fixed before testing (bullish yoga only with a supported Moon, bearish only with an afflicted Moon: exaltation/own/debility, paksha, Jupiter/Venus vs Saturn/Mars/nodes by whole-sign drishti), plus a held-out search of yoga × nakshatra, sign, weekday, Moon strength and aspects to the Moon for 60%+ cells. Writes `yoga_vedic_combos_ET.json` |
+| `tools/gold_karaka_rules.py` | The user's gold karaka rules K-B1–K-S5: daily-factor test on COMEX gold 2000–2026 (halves, BH), episodes, retrograde count, net score. Read by the calendar (`#goldk`). Writes `gold_karaka_rules_ET.json` |
 | `tools/december_postmortem.py` | December 2026 so far: each S&P / Sensex session's label, model chance and move. Also the post-mortem of the Sensex's 2–3 Dec fall under a Bullish Moderate label: the Moon–Rahu 6/8 record as scored and day by day, two-down-day openings, conflicting Sensex rules, context, volatility and the other layers. Read by the calendar (`#decsofar`). Writes `december_postmortem_ET.json` |
 | `tools/doc_dec2026_compare.py` | The 2026 document's December events table (pp.292–293) regenerated by us with its own conventions, and matched row by row (times, status). Our rows the table does not print are listed with the reason. Read by the calendar (`#doccmp`, day cards, Key dates). Writes `doc_dec2026_compare_ET.json` |
 | `tools/doc_dec2026_coverage.py` | Every table of the 2026 document: rows dated in or running into December 2026, looked for in the 2026 calendar (rule with record / sky change / added from the document / not tracked). Added rows (Nakshatra Vedh and Speed-and-Vedh of eight planets, Chandra Rahu Vedh, Big Volatile days) are checked against our Sarvatobhadra computation; Chandra Rahu Vedh is backtested 2000–2026. Read by the calendar (`#doc26all`, day cards); `refresh_all.py` runs it after the calendar and rebuilds the calendar if it changed. Writes `doc_dec2026_coverage_ET.json` |
@@ -932,6 +934,30 @@ Results, as the share of calls right:
 
   - This partly matches Solar return's own path (weak into spring, bottom Mar–May), but the rubric itself has no track record.
 - **In the calendar:** shown in the 2026 calendar's Solar return section.
+
+**The user's gold karaka rules (9 Dec 2026)** (`Reference_materials/user_notes_gold_karakas.md`; `finastro/pdfref/user_rules.py` K-B1–K-S5; `tools/gold_karaka_rules.py`; calendar section "Gold karakas")
+
+- **Karakas of gold:** Sun, Jupiter, Mars.
+- **The rules:**
+  - Bullish: own / exaltation / friendly sign; the Sun aspected by a benefic; the Sun with Jupiter or Venus in a friendly sign; Mars, Saturn or Jupiter retrograde; Rahu or Saturn in a watery sign; a karaka in trine with or conjunct Rahu.
+  - Bearish: debilitation / inimical sign; a karaka aspected by Saturn (or Ketu); a karaka conjunct Saturn or Ketu; Ketu in a watery sign; a karaka in trine with or conjunct Ketu.
+- **Already in the project?** Not in this form. The nearest existing rules: Mars retrograde (TA S34 A1), Rahu and Mars together (A4), Rahu in Cancer (A12), U2 and U4.
+- **How they were made computable:**
+  - Friendship: BPHS Ch.3 natural friendships; debilitation overrides friendship.
+  - Aspects: the project's whole-sign drishti. Ketu casts no aspect, so "aspected by Ketu" is its conjunction. Venus cannot aspect the Sun.
+  - Trine: the 5th or 9th sign.
+- **Results on COMEX gold, 2000–2026:**
+  - Every rule is at chance, both day by day (lowest BH q 0.97) and in the 26-year episode backtest.
+    - Range: 39–60% against 42–61% chance.
+    - Best: K-S1 at 46% vs 42% (p 0.15).
+  - K-B1 is on 87.8% of sessions and K-S1 on 74.0%. With three karakas, one is nearly always well placed and another badly, so these two rules cannot tell rising days from falling ones.
+  - More retrograde planets did not add anything.
+  - All eleven combined as one net score: 50.5% vs 50.2%.
+- **Conflicts recorded on each rule:**
+  - with U4: the Sun with Rahu is bullish here, bearish there;
+  - with TA S34 A3 and the 2026 document's gold-bullish #2: the Sun in Libra with malefics is bullish there;
+  - with TA S34 B6 and B8: Jupiter in Aries and in Sagittarius are bearish there.
+- **How they are used:** shown on every day card with their records. None enters the gold signals.
 
 **Post-mortem: the Sensex fell on 2–3 Dec 2026 under "Bullish Moderate" (4 Dec 2026)** (`tools/december_postmortem.py`; calendar section "December so far")
 

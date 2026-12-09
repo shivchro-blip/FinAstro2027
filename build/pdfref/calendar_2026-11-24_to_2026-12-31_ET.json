@@ -1,7 +1,7 @@
 {
  "start": "2026-11-24",
  "end": "2026-12-31",
- "generated": "05 Dec 2026 10:33 ET",
+ "generated": "09 Dec 2026 09:27 ET",
  "checks": [
   {
    "name": "Deep dive: every week's double checks pass (event times, counts, independent recount, coverage)",
@@ -176,7 +176,7 @@
   {
    "name": "Every active rule shown with its record (or marked as having none)",
    "ok": true,
-   "detail": "5486 rule-days; 1594 have no scored record and 1594 are labelled so on the page"
+   "detail": "5707 rule-days; 1594 have no scored record and 1594 are labelled so on the page"
   },
   {
    "name": "Naming: \u201cSolar return\u201d, never \u201cauthor\u201d",
@@ -748,6 +748,96 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Nov (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Nov 20:54 \u2013 24 Nov 09:53",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -3018,7 +3108,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -4058,6 +4150,96 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Nov (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Nov 20:54 \u2013 24 Nov 09:53",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -6501,7 +6683,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -7376,6 +7560,96 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Nov (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Nov 20:54 \u2013 24 Nov 09:53",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -9705,7 +9979,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -10621,6 +10897,96 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Nov (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Nov 20:54 \u2013 24 Nov 09:53",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -13070,7 +13436,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -13946,6 +14314,96 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Nov (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Nov 20:54 \u2013 24 Nov 09:53",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -16154,7 +16612,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -17109,6 +17569,96 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Nov (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Nov 20:54 \u2013 24 Nov 09:53",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -19608,7 +20158,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -20366,6 +20918,81 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -22650,7 +23277,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -23455,6 +24084,81 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -25720,7 +26424,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -27161,6 +27867,81 @@
      "record": {
       "gold": {
        "text": "60/134 (45% vs 43%), p 0.386",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -29812,6 +30593,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -30726,6 +31508,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -32864,6 +33721,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -33895,6 +34753,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -36214,6 +37147,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -37368,6 +38302,96 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "52/118 (44% vs 43%), p 0.485",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Nov 09:48 \u2013 05 Dec 12:02",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -39750,6 +40774,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -40711,6 +41736,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -43093,6 +44193,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -43867,6 +44968,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -46074,6 +47250,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -46953,6 +48130,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -49171,6 +50423,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -50206,6 +51459,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -52501,6 +53829,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -53306,6 +54635,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "26 Jul 15:56 \u2013 10 Dec 18:31",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -55495,6 +56899,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -56504,6 +57909,66 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -58815,6 +60280,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -59734,6 +61200,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -61944,6 +63485,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -62721,6 +64263,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -64925,6 +66542,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -65907,6 +67525,81 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -68272,6 +69965,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -69539,6 +71233,111 @@
      "record": {
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "16 Nov 09:13 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 15 Dec 23:55",
+     "record": {
+      "gold": {
+       "text": "80/185 (43% vs 43%), p 0.478",
        "status": "At chance"
       }
      }
@@ -72083,6 +73882,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -73284,6 +75084,96 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -75721,7 +77611,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -76572,6 +78464,96 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -78831,7 +80813,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -79734,6 +81718,96 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -82083,7 +84157,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -83247,6 +85323,96 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -85772,7 +87938,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -86492,6 +88660,96 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -88837,7 +91095,9 @@
      ]
     },
     "gold": {
-     "bull": [],
+     "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
      "bear": []
     },
     "silver": {
@@ -90107,6 +92367,96 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -92971,6 +95321,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -93984,6 +96335,96 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -96396,6 +98837,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -97611,6 +100053,111 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 23 Dec 07:56",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant today",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 07:56 \u2013 23 Dec 20:28",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -100157,6 +102704,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -101081,6 +103629,111 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Dec (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 07:56 \u2013 23 Dec 20:28",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -103493,6 +106146,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -104672,6 +107326,111 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Dec (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 07:56 \u2013 23 Dec 20:28",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -107248,6 +110007,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -107987,6 +110747,111 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Dec (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 07:56 \u2013 23 Dec 20:28",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -110374,6 +113239,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -111455,6 +114321,111 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Dec (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 07:56 \u2013 23 Dec 20:28",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -114074,6 +117045,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -114857,6 +117829,111 @@
       "gold": {
        "text": "18/27 (67% vs 70%), p 0.708",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Dec (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 07:56 \u2013 23 Dec 20:28",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -117292,6 +120369,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -118360,6 +121438,111 @@
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "instant 23 Dec (5-session horizon)",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 07:56 \u2013 23 Dec 20:28",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -120960,6 +124143,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -121984,6 +125168,96 @@
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -124375,6 +127649,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []
@@ -125459,6 +128734,96 @@
       "gold": {
        "text": "114/205 (56% vs 56%), p 0.592",
        "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "194/336 (58% vs 57%), p 0.37",
+       "status": "Consistent"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "23 Dec 20:28 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "230/399 (58% vs 57%), p 0.36",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "12 Dec 19:56 \u2013 10 Jan 07:59",
+     "record": {
+      "gold": {
+       "text": "49/82 (60% vs 61%), p 0.67",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "31 May 20:00 \u2013 02 Jun 19:58",
+     "record": {
+      "gold": {
+       "text": "11/13 (85% vs 77%), p 0.385",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "15 Dec 23:55 \u2013 14 Jan 10:40",
+     "record": {
+      "gold": {
+       "text": "91/236 (39% vs 42%), p 0.886",
+       "status": "At chance"
+      }
+     }
+    },
+    {
+     "set": "gold",
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "kind": "window",
+     "refs": "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)",
+     "span": "05 Dec 12:02 \u2013 29 Jun 20:00",
+     "record": {
+      "gold": {
+       "text": "1/4 (25% vs 40%), p 0.867",
+       "status": "Too few to judge (1/4, leans wrong)"
       }
      }
     },
@@ -127966,6 +131331,7 @@
     },
     "gold": {
      "bull": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "U2 - Mercury with the Sun"
      ],
      "bear": []

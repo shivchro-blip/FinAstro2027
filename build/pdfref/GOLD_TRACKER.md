@@ -1,6 +1,6 @@
 # Gold findings tracker
 
-Generated 05 Dec 2026 10:33 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
+Generated 09 Dec 2026 09:29 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
 
 ## Recent findings
 
@@ -8,8 +8,9 @@ Generated 05 Dec 2026 10:33 EST by `tools/gold_tracker.py` (`--refresh` re-runs 
 |---|---|---|---|
 | Rule set as a whole | 5 yr: 308 worked / 279 failed (52%); 1 yr: 67 / 67 | No better than chance in total; use individual rules, not the count of rules. | Confirmed (5 yr) |
 | Stacking rules (bullish minus bearish count) | 5 yr: next-5-day move +0.46% on bullish-majority days vs +0.06% on bearish-majority days; corr +0.049 | The net count carries almost no information; the 1-year bearish edge (-1.49%) did not repeat over 5 years. | Did not hold up |
-| Rule set over 26 years (2000-2026) | 26 yr: 1598 worked / 1400 failed (53%) | No rule beat chance at p < 0.05 over 26 years. | Confirmed (26 yr) |
+| Rule set over 26 years (2000-2026) | 26 yr: 2563 worked / 2289 failed (53%) | No rule beat chance at p < 0.05 over 26 years. | Confirmed (26 yr) |
 | Your combined Sun model (U1-U4 together) | 26 yr: 509/939 (54% vs base 53%), p = 0.242, right in 16/26 yrs | Closest thing to an edge in the 5-year data; at chance over 26 years. | At chance |
+| Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | 26 yr: 194/336 (58% vs base 57%), avg +0.74%, p = 0.37, right in 19/26 yrs | Consistent across years; dates below. | Consistent |
 | U2 - Mercury with the Sun | 26 yr: 176/291 (60% vs base 57%), avg +0.62%, p = 0.115, right in 20/26 yrs | Consistent across years; dates below. | Consistent |
 | Mars aspected by Saturn while Jupiter retrograde | 26 yr: 14/17 (82% vs base 62%), avg +2.97%, p = 0.07, right in 12/15 yrs | Consistent across years; dates below. | Strongest |
 | Rise of Jupiter | 26 yr: 6/18 (33% vs base 44%), avg -0.62%, right in 6/18 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
@@ -25,43 +26,72 @@ Generated 05 Dec 2026 10:33 EST by `tools/gold_tracker.py` (`--refresh` re-runs 
 
 ## Best-performing rules: dates 20 Nov 2026 - 31 Dec 2027 (ET)
 
-Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, U2 - Mercury with the Sun.
+Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas), U2 - Mercury with the Sun.
 
 | From (ET) | To (ET) | Days | Rule | Effect | Detail |
 |---|---|---|---|---|---|
+| Fri 20 Nov 2026 00:00 EST | Tue 15 Dec 2026 23:55 EST | 29.6 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Scorpio (friend); Mars in Leo (friend); Jupiter in Leo (friend) |
 | Wed 02 Dec 2026 06:57 EST | Tue 15 Dec 2026 23:55 EST | 13.7 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Tue 15 Dec 2026 23:55 EST | Thu 14 Jan 2027 10:40 EST | 29.4 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Sagittarius (friend); Mars in Leo (friend); Jupiter in Leo (friend) |
 | Mon 21 Dec 2026 21:09 EST | Sat 09 Jan 2027 14:07 EST | 18.7 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Thu 14 Jan 2027 10:40 EST | Sun 24 Jan 2027 15:01 EST | 10.2 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Mars in Leo (friend); Jupiter in Leo (friend) |
 | Thu 14 Jan 2027 10:40 EST | Wed 27 Jan 2027 17:04 EST | 13.3 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Sun 24 Jan 2027 15:01 EST | Tue 09 Mar 2027 13:43 EST | 43.9 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Mars in Leo (friend); Jupiter in Cancer (exalted) |
 | Fri 12 Feb 2027 23:39 EST | Tue 23 Feb 2027 18:10 EST | 10.8 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Tue 09 Mar 2027 13:43 EST | Sun 14 Mar 2027 21:30 EDT | 5.3 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Jupiter in Cancer (exalted) |
 | Thu 11 Mar 2027 18:37 EST | Sun 14 Mar 2027 21:30 EDT | 3.1 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Sun 14 Mar 2027 21:30 EDT | Wed 14 Apr 2027 05:58 EDT | 30.4 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Pisces (friend); Jupiter in Cancer (exalted) |
 | Mon 05 Apr 2027 06:46 EDT | Wed 14 Apr 2027 05:58 EDT | 9.0 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Wed 14 Apr 2027 05:58 EDT | Mon 26 Apr 2027 02:17 EDT | 11.8 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Aries (exalted); Jupiter in Cancer (exalted) |
 | Wed 21 Apr 2027 22:42 EDT | Thu 06 May 2027 03:06 EDT | 14.2 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Mon 26 Apr 2027 02:17 EDT | Sat 15 May 2027 02:50 EDT | 19.0 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Aries (exalted); Mars in Leo (friend); Jupiter in Cancer (exalted) |
+| Sat 15 May 2027 02:50 EDT | Fri 25 Jun 2027 19:49 EDT | 41.7 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Mars in Leo (friend); Jupiter in Cancer (exalted) |
 | Sat 15 May 2027 02:50 EDT | Sun 23 May 2027 09:02 EDT | 8.3 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
 | Tue 15 Jun 2027 09:26 EDT | Fri 16 Jul 2027 20:19 EDT | 31.5 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Fri 25 Jun 2027 19:49 EDT | Sun 04 Jul 2027 19:04 EDT | 9.0 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Mars in Leo (friend); Jupiter in Leo (friend) |
+| Sun 04 Jul 2027 19:04 EDT | Fri 16 Jul 2027 20:19 EDT | 12.1 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Jupiter in Leo (friend) |
+| Fri 16 Jul 2027 20:19 EDT | Tue 17 Aug 2027 04:44 EDT | 31.4 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Cancer (friend); Jupiter in Leo (friend) |
 | Fri 30 Jul 2027 09:01 EDT | Sat 14 Aug 2027 02:23 EDT | 14.7 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Tue 17 Aug 2027 04:44 EDT | Fri 17 Sep 2027 04:40 EDT | 31.0 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Leo (own); Jupiter in Leo (friend) |
 | Tue 17 Aug 2027 04:44 EDT | Mon 30 Aug 2027 16:31 EDT | 13.5 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Fri 17 Sep 2027 04:40 EDT | Thu 07 Oct 2027 15:59 EDT | 20.5 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Jupiter in Leo (friend) |
 | Fri 17 Sep 2027 04:40 EDT | Tue 21 Sep 2027 08:51 EDT | 4.2 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Thu 07 Oct 2027 15:59 EDT | Tue 16 Nov 2027 15:29 EST | 40.0 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Mars in Scorpio (own); Jupiter in Leo (friend) |
 | Sun 17 Oct 2027 16:39 EDT | Wed 20 Oct 2027 22:42 EDT | 3.3 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
 | Fri 05 Nov 2027 07:41 EDT | Tue 16 Nov 2027 15:29 EST | 11.4 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Tue 16 Nov 2027 15:29 EST | Wed 17 Nov 2027 22:15 EST | 1.3 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Scorpio (friend); Mars in Scorpio (own); Jupiter in Leo (friend) |
+| Wed 17 Nov 2027 22:15 EST | Fri 26 Nov 2027 08:15 EST | 8.4 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Scorpio (friend); Mars in Sagittarius (friend); Jupiter in Leo (friend) |
 | Thu 25 Nov 2027 13:59 EST | Tue 14 Dec 2027 15:37 EST | 19.1 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Fri 26 Nov 2027 08:15 EST | Thu 16 Dec 2027 06:09 EST | 19.9 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Scorpio (friend); Mars in Sagittarius (friend) |
+| Thu 16 Dec 2027 06:09 EST | Mon 27 Dec 2027 02:35 EST | 10.9 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Sagittarius (friend); Mars in Sagittarius (friend) |
 | Thu 16 Dec 2027 06:09 EST | Sun 02 Jan 2028 10:25 EST | 17.2 | U2 - Mercury with the Sun | Bullish | Mercury conjunct (same sign) |
+| Mon 27 Dec 2027 02:35 EST | Fri 14 Jan 2028 16:54 EST | 18.6 | Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | Bullish | Sun in Sagittarius (friend); Mars in Capricorn (exalted) |
 
 ## Every gold rule: 1-year, 5-year and 26-year
 
 | Rule | Effect | 1 yr | 5 yr | 26 yr | Avg (26 yr) | p (26 yr) | Years right (26 yr) | Status | Upcoming |
 |---|---|---|---|---|---|---|---|---|---|
 | Mars aspected by Saturn while Jupiter retrograde ★ | Bullish | 1/1 (100% vs 41%) | 2/2 (100% vs 50%) | 14/17 (82% vs 62%) p = 0.07; Worked | +2.97% | 0.07 | 12/15 | Strongest | 0 |
+| Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) ★ | Bullish | – | – | 194/336 (58% vs 57%) p = 0.37; Mixed | +0.74% | 0.37 | 19/26 | Consistent | 20 |
 | U2 - Mercury with the Sun ★ | Bullish | 6/12 (50% vs 46%) | 36/55 (65% vs 57%) | 176/291 (60% vs 57%) p = 0.115; Mixed | +0.62% | 0.115 | 20/26 | Consistent | 16 |
 | User Sun model: net rise vs fall signals | Bullish/Neutral/Bearish | 27/41 (66% vs 50%) | 105/179 (59% vs 52%) | 509/939 (54% vs 53%) p = 0.242; Mixed | +0.15% | 0.242 | 16/26 | At chance | 70 |
 | U2 - waxing Moon with / aspecting the Sun | Bullish | 8/21 (38% vs 50%) | 54/103 (52% vs 56%) | 317/561 (57% vs 56%) p = 0.497; Mixed | +0.17% | 0.497 | 15/26 | At chance | 29 |
 | Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) | Mixed/Bullish/Bearish | 14/24 (58% vs 48%) | 58/98 (59% vs 55%) | 244/477 (51% vs 54%) p = 0.895; Mixed | +0.18% | 0.895 | 12/26 | At chance | 52 |
+| Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) | Bullish | – | – | 230/399 (58% vs 57%) p = 0.36; Mixed | +0.43% | 0.36 | 16/26 | At chance | 20 |
 | Sun and Moon on the same degree (new moon) | Bullish | 3/10 (30% vs 50%) | 21/48 (44% vs 56%) | 142/261 (54% vs 57%) p = 0.774; Mixed | +0.12% | 0.774 | 14/26 | At chance | 14 |
+| Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) | Bearish | – | – | 91/236 (39% vs 42%) p = 0.886; Mixed | -0.97% | 0.886 | 7/26 | At chance | 10 |
+| Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) | Bearish | – | – | 99/216 (46% vs 42%) p = 0.149; Mixed | -0.94% | 0.149 | 7/26 | At chance | 8 |
 | Sun in a Venus, Mercury or Jupiter nakshatra (user note) | Bullish | 3/8 (38% vs 45%) | 22/39 (56% vs 57%) | 114/205 (56% vs 56%) p = 0.592; Mixed | +0.36% | 0.592 | 13/26 | At chance | 11 |
+| Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) | Bearish | – | – | 80/185 (43% vs 43%) p = 0.478; Mixed | -0.66% | 0.478 | 7/26 | At chance | 11 |
+| Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) | Bullish | – | – | 106/178 (60% vs 58%) p = 0.393; Mixed | +1.02% | 0.393 | 17/26 | At chance | 6 |
 | Sun in a Saturn or Rahu nakshatra (user note) | Bearish | 3/7 (43% vs 54%) | 9/25 (36% vs 43%) | 60/134 (45% vs 43%) p = 0.386; Mixed | -0.26% | 0.386 | 10/26 | At chance | 7 |
 | U2 - Venus with / aspecting the Sun | Bullish | 5/7 (71% vs 46%) | 18/27 (67% vs 57%) | 75/134 (56% vs 56%) p = 0.566; Mixed | +0.54% | 0.566 | 14/26 | At chance | 8 |
+| Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) | Bearish | – | – | 52/118 (44% vs 43%) p = 0.485; Mixed | -0.61% | 0.485 | 9/26 | At chance | 7 |
 | U4 - Saturn with / aspecting the Sun | Bearish | 3/4 (75% vs 59%) | 6/20 (30% vs 40%) | 39/105 (37% vs 43%) p = 0.894; Mixed | -1.46% | 0.894 | 5/26 | At chance | 6 |
 | U2 - Jupiter with / aspecting the Sun | Bullish | 4/4 (100% vs 42%) | 15/21 (71% vs 61%) | 65/104 (62% vs 57%) p = 0.165; Mixed | +1.53% | 0.165 | 15/26 | At chance | 4 |
+| Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) | Bullish | – | – | 52/87 (60% vs 56%) p = 0.268; Mixed | +0.72% | 0.268 | 14/26 | At chance | 5 |
 | Moon darshan (first sighting) on Monday or Friday | Bullish | 2/4 (50% vs 50%) | 7/16 (44% vs 57%) | 44/83 (53% vs 57%) p = 0.792; Mixed | +0.10% | 0.792 | 10/25 | At chance | 3 |
+| Mars, Saturn or Jupiter retrograde (user note, karakas) | Bullish | – | – | 49/82 (60% vs 61%) p = 0.67; Mixed | +1.59% | 0.67 | 12/26 | At chance | 5 |
 | Mercury rises in West | Bearish | 1/2 (50% vs 50%) | 4/13 (31% vs 43%) | 34/70 (49% vs 43%) p = 0.226; Mixed | -0.04% | 0.226 | 9/26 | At chance | 4 |
 | New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) | Bullish | 2/4 (50% vs 50%) | 8/15 (53% vs 57%) | 38/67 (57% vs 57%) p = 0.562; Mixed | +0.56% | 0.562 | 15/26 | At chance | 2 |
 | Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic | Bullish | 0/2 (0% vs 50%) | 6/12 (50% vs 55%) | 30/61 (49% vs 55%) p = 0.843; Mixed | -0.09% | 0.843 | 11/25 | At chance | 4 |
@@ -76,6 +106,7 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, U2
 | Venus in Punarvasu | Bearish | 1/1 (100% vs 55%) | 2/4 (50% vs 47%) | 7/19 (37% vs 45%) p = 0.828; Mixed | +0.09% | 0.828 | 7/19 | At chance | 1 |
 | Mars passes from Taurus | Bullish | 0/1 (0% vs 41%) | 2/4 (50% vs 54%) | 7/14 (50% vs 60%) p = 0.846; Mixed | +0.17% | 0.846 | 6/13 | At chance | 0 |
 | Rahu & Mars together in any sign | Bullish | 0/1 (0% vs 41%) | 0/3 (0% vs 54%) | 5/13 (38% vs 56%) p = 0.94; Mixed | +0.00% | 0.94 | 4/12 | At chance | 1 |
+| Rahu or Saturn in a watery sign (user note, karakas) | Bullish | – | – | 11/13 (85% vs 77%) p = 0.385; Mixed | +10.55% | 0.385 | 8/9 | At chance | 2 |
 | Mars retrograde | Bullish | – | 2/2 (100% vs 71%) | 7/11 (64% vs 64%) p = 0.647; Mixed | +4.42% | 0.647 | 7/11 | At chance | 1 |
 | Jupiter in Sagittarius, Capricorn or Aries alone, with benefic or aspected by benefic | Bearish | – | 1/2 (50% vs 35%) | 3/11 (27% vs 29%) p = 0.662; Mixed | -6.12% | 0.662 | 1/7 | At chance | 0 |
 | Solar eclipse on a Wednesday | Bullish | – | 0/2 (0% vs 59%) | 6/9 (67% vs 59%) p = 0.453; Mixed | +0.65% | 0.453 | 6/9 | Inconclusive | 0 |
@@ -85,6 +116,7 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, U2
 | Mars in Pushya | Bullish | 0/1 (0% vs 41%) | 1/4 (25% vs 64%) | 8/16 (50% vs 61%) p = 0.873; Failed | -0.84% | 0.873 | 8/16 | Did not hold up | 0 |
 | Sun in Libra with other malefic (Saturn, Mars, Rahu) | Bullish | – | 1/2 (50% vs 63%) | 4/10 (40% vs 58%) p = 0.926; Failed | -1.26% | 0.926 | 4/10 | Did not hold up | 0 |
 | Sun enters Aquarius on a Friday | Bullish | – | – | 1/5 (20% vs 56%) p = 0.983; Failed | -1.56% | 0.983 | 1/5 | Did not hold up | 1 |
+| Ketu in a watery sign (user note, karakas) | Bearish | – | – | 1/4 (25% vs 40%) p = 0.867; Failed | -10.20% | 0.867 | 1/4 | Too few to judge (1/4, leans wrong) | 1 |
 | Jupiter in Gemini | Bullish | 1/1 (100% vs 14%) | 2/2 (100% vs 56%) | 3/4 (75% vs 54%) p = 0.372; Worked | +10.69% | 0.372 | 3/4 | Too few to judge (3/4, leans right) | 0 |
 | Rahu does Vedha of Pushya | Bullish | 1/1 (100% vs 14%) | 1/1 (100% vs 13%) | 3/4 (75% vs 60%) p = 0.481; Worked | +6.33% | 0.481 | 3/4 | Too few to judge (3/4, leans right) | 0 |
 | Jupiter enters Scorpio | Bullish | – | – | 3/3 (100% vs 58%) p = 0.192; Worked | +2.90% | 0.192 | 3/3 | Too few to judge (3/3, leans right) | 0 |
@@ -104,6 +136,7 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, U2
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
+| 2026-12-09 | #94 | User's gold karaka rules (Sun, Jupiter, Mars; 6 bullish, 5 bearish): checked against the project, added to the catalogue and backtested on COMEX gold 2000-2026 | All eleven at chance: daily lowest BH q 0.97; 26-year episodes 39-60% against 42-61% chance (best K-S1 46% vs 42%, p 0.15). K-B1 is on 87.8% of sessions and K-S1 74.0%, so the dignity rules overlap almost always. More retrograde planets did not help. Net score 50.5% vs 50.2%. Shown on every day card with records; none enters the gold signals. Conflicts with U4 (Sun with Rahu), TA S34 A3 and B6/B8 recorded on each rule. |
 | 2026-12-05 | #93 | Global Predictions scored: 30 Nov - 5 Dec (optimism then instability) and the 'rally then equally sharp selling' scenario (S&P) | 30 Nov - 5 Dec: right. Mon 30: +0.65%; Tue 01: +0.81%; Wed 02: -0.04%; Thu 03: +0.06%; Fri 04: -1.47%. Early part up: yes; instability later: yes (no 2% day; the last three sessions -1.45% together). In the last 250 sessions 16% of windows this long passed the same test. The Venus-Mercury aspect it named never formed (24-28 deg apart), so the optimism came without its stated cause. Rally then equally sharp selling: wrong. 23 Nov rally 6,910 → 7,237; latest close 7,297 (-18% of the rally given back). 24-27 Nov volatility call: wrong (no big day, no 1% reversal; 15% default). Record: 1 right (a 16% default event), 2 wrong. |
 | 2026-12-04 | #92 | Post-mortem: Sensex fell on 2-3 Dec 2026 (-1.01%, -0.31%) under a 'Bullish Moderate' label | The label rested on one rule, Moon-Rahu 6/8 (TA p.96): 5-session record 61.4% vs 57.6% (2013-26 59.5% vs 57.8%); day by day 55.7% vs 53.4%, matching the model's 55.5% vs 53.3%: a 2-point lean, so a down day had a 44.5% chance. The Sensex's own strongest bearish rules (Moon-Saturn 6/8; Sun-Saturn D9 conjunction, p 0.035) were active on 2 Dec but did not enter the label because they did not hold on the S&P. The episode is scored over 5 sessions from the 1 Dec close (84,483): -1.32% after two sessions; of past episodes opening with two down sessions, 17 finished up and 99 down. Volatility (Mars square Uranus; Solar return 'Volatile') was the louder signal; ranges 1.07% and 1.41% vs a 0.94% median. Nothing broke: labels are at chance out of sample. Display lessons noted, no rule changed. |
 | 2026-12-03 | #91 | The 2026 document's December events table (pp.292-293) regenerated by us and compared row by row | 30 printed rows: 28 same (within 2 min) or same date, 2 differ (both Saturn vedha rows: the document's 20:54 repeats the 9 Oct time; its own Saturn table gives the station at 05:02, ours 05:01), 0 missing. 12 of ours not printed: 3 Bhadras outside Indian market hours (13, 20, 26 Dec) and 9 Moon-Mercury same-D9 windows outside market hours. The calendar now shows the row-by-row table, every document row on every December day it runs (including those starting before December), our unprinted rows in the day cards, and every document row in Key dates. |

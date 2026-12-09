@@ -176,3 +176,25 @@ def test_december_postmortem():
     assert ep["n"] == 585 and ep["right"] == 359          # reproduces the rule's published record
     h = PAGE.read_text(encoding="utf-8")
     assert "id='decsofar'" in h and "href='#decsofar'" in h
+
+
+def test_gold_karaka_rules():
+    """The user's gold karaka rules (9 Dec 2026): all eleven in the catalogue, the friendship table as BPHS gives it,
+    the tests written, and the calendar section present."""
+    import sys
+    sys.path.insert(0, str(ROOT))
+    from finastro.pdfref import catalogue as Cat, user_rules as Ur
+    ids = [r.id for r in Cat.RULES if r.id.startswith("user_k_")]
+    assert len(ids) == 11 and all("gold" in r.markets for r in Cat.RULES if r.id in ids)
+
+    class P:
+        def __init__(self, sign):
+            self.sign = sign
+    for body, sign, want in (("Sun", "Leo", "own"), ("Sun", "Aries", "exalted"), ("Sun", "Libra", "debilitated"), ("Sun", "Taurus", "enemy"),
+                             ("Sun", "Gemini", "neutral"), ("Mars", "Cancer", "debilitated"), ("Mars", "Capricorn", "exalted"), ("Mars", "Virgo", "enemy"),
+                             ("Jupiter", "Cancer", "exalted"), ("Jupiter", "Aries", "friend"), ("Jupiter", "Libra", "enemy"), ("Jupiter", "Aquarius", "neutral")):
+        assert Ur.sign_state({body: P(sign)}, body) == want, (body, sign)
+    gk = json.loads((ROOT / "build" / "pdfref" / "gold_karaka_rules_ET.json").read_text())
+    assert len(gk["rules"]) == 11 and gk["sessions"] > 6000 and gk["lowest_q"]["q"] > 0.05
+    h = PAGE.read_text(encoding="utf-8")
+    assert "id='goldk'" in h and "href='#goldk'" in h
