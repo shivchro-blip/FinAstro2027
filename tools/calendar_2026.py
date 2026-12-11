@@ -2398,6 +2398,8 @@ def gold_readings_html(moves):
                 res = f"flat (under 0.5%); direction {'as read' if (mv > 0) == (r['lean'] == 'up') else 'against'}"
             else:
                 res = "right" if (mv > 0) == (r["lean"] == "up") else "wrong"
+            if r["after_the_fact"] and r["lean"] != "none":
+                res = f"not counted (written after the move; {res})"
             mvs = f"<span class='{'t-up' if mv > 0 else 't-dn'}'>{mv:+.2f}%</span>"
         else:
             res, mvs = "pending", "–"
