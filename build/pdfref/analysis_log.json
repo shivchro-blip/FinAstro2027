@@ -1429,6 +1429,18 @@
    "files": [
     "build/pdfref/calendar_2026-11-24_to_2026-12-31_ET.json"
    ]
+  },
+  {
+   "date": "2026-12-11",
+   "pr": "95",
+   "topic": "Gold and silver readings scored (10 and 11 Dec 2026) and the reading for Mon 14 Dec",
+   "analysis": "COMEX settlements from the price files (10 Dec) and Yahoo's daily bar for 11 Dec (provisional until the settlement file updates); hourly paths against the sky. The readings are kept in build/pdfref/gold_day_readings.json and scored in the calendar's Gold December section. Monday's factors checked on gold 2000-2026: first session after a Jupiter retrograde station, Moon-Rahu conjunction sessions, Shani Chandra dwidwadash, Moon and Rahu in one nakshatra.",
+   "result": "Correction: 10 Dec settled 3,745.8 (-1.47%), not about 3,704 (-2.6%, a post-settlement trade); silver -3.44% (not -4.8%). The calendar's Bullish Low was wrong; the after-the-fact reading (down) does not count as a forecast. 11 Dec (reading: mild lean up with volatility risk): gold about 3,750 (+0.1%), flat under the 0.5% rule, direction as read; range about 2.7% (3,663-3,763), the low near 22:00 ET after Saturn's station, the turn up near the Moon's apogee (01:45 ET), a dip to 3,704 at 10:00 ET, then back. Silver flat (+0.02%). Mon 14 Dec: no lean; Jupiter-retrograde next session 11/23 up (48% vs 53%), Moon-Rahu conjunction 51% vs 53%, first Shani Chandra dwidwadash session 51% vs 53%, Moon and Rahu in one nakshatra 50% vs 53%: all at chance. Calendar gold Bullish Low, silver Bullish High (retrograde Jupiter, 62% vs 54%, p 0.052; silver labels at chance out of sample).",
+   "files": [
+    "build/pdfref/gold_day_readings.json",
+    "tools/calendar_2026.py",
+    "build/pdfref/december_postmortem_ET.json"
+   ]
   }
  ]
 }

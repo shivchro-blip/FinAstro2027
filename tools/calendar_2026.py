@@ -2374,9 +2374,38 @@ def golddec_html(sr, days, b):
                  f"<td class='s'>{E(v1.get('bias', '–'))}</td><td class='s'><span class='t-up'>{E(bu)}</span> / <span class='t-dn'>{E(be)}</span></td>"
                  f"<td class='s'>{len(bull)} / {len(bear)}" + (f"<div>{E('; '.join(bull[:2] + bear[:2])[:140])}</div>" if bull or bear else "") + "</td>"
                  f"<td class='s'>{E('; '.join(notes))}</td><td class='n'>{mv}</td></tr>")
-    o.append("</tbody></table></div><p class='s'>Karaka rules: K-B1 good sign, K-B2 Sun aspected by a benefic, K-B3 Sun with Jupiter or Venus in a friendly sign, K-B4 Mars / Saturn / "
+    o.append("</tbody></table></div>" + gold_readings_html(moves) + "<p class='s'>Karaka rules: K-B1 good sign, K-B2 Sun aspected by a benefic, K-B3 Sun with Jupiter or Venus in a friendly sign, K-B4 Mars / Saturn / "
              "Jupiter retrograde, K-B5 Rahu or Saturn watery, K-B6 trine or with Rahu; K-S1 bad sign, K-S2 aspected by Saturn, K-S3 with Saturn or Ketu, K-S4 Ketu watery, K-S5 trine "
              "or with Ketu. All at chance (<a href='#goldk'>details</a>). Moves are the COMEX settlement against the previous one.</p>")
+    return "".join(o)
+
+
+def gold_readings_html(moves):
+    """The day readings for gold given in the chat (build/pdfref/gold_day_readings.json), scored on the settlement move."""
+    f = OUT / "gold_day_readings.json"
+    if not f.exists():
+        return ""
+    rd = json.load(open(f))["readings"]
+    o = ["<h3 id='goldreadings'>Our day readings for gold, scored</h3><div class='wrap'><table><thead><tr><th>Session</th><th>Written</th><th>Lean</th><th>Reading</th>"
+         "<th class='n'>Settlement move</th><th>Result</th></tr></thead><tbody>"]
+    for r in rd:
+        t = moves.get(r["session"])
+        if t:
+            mv = t["move"]
+            if r["lean"] == "none":
+                res = "no lean given"
+            elif abs(mv) < 0.5:
+                res = f"flat (under 0.5%); direction {'as read' if (mv > 0) == (r['lean'] == 'up') else 'against'}"
+            else:
+                res = "right" if (mv > 0) == (r["lean"] == "up") else "wrong"
+            mvs = f"<span class='{'t-up' if mv > 0 else 't-dn'}'>{mv:+.2f}%</span>"
+        else:
+            res, mvs = "pending", "–"
+        cls = "ok" if res == "right" else "bad" if res == "wrong" else "s"
+        o.append(f"<tr><td class='n'><a href='#d{r['session']}'>{dt.date.fromisoformat(r['session']):%a %d %b}</a></td><td class='s'>{E(r['written'])}"
+                 f"{' (after the move)' if r['after_the_fact'] else ''}</td><td>{chip(r['lean'], 'up' if r['lean'] == 'up' else 'dn' if r['lean'] == 'down' else 'nt')}</td>"
+                 f"<td class='s'>{E(r['summary'])}<div>Calendar: {E(r['calendar'])}</div></td><td class='n'>{mvs}</td><td class='{cls}'>{E(res)}</td></tr>")
+    o.append("</tbody></table></div><p class='s'>Readings are interpretations, not tested rules; a reading written after the move cannot count as a forecast.</p>")
     return "".join(o)
 
 
