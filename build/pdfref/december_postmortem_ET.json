@@ -1,5 +1,5 @@
 {
- "made": "2026-12-11T16:55-05:00",
+ "made": "2026-12-11T18:05-05:00",
  "markets": {},
  "table": [
   {
@@ -315,6 +315,18 @@
    "result": "wrong"
   },
   {
+   "market": "gold",
+   "date": "2026-12-11",
+   "label": "Bullish Low",
+   "why": "Mercury with the Sun",
+   "up1": 53.4,
+   "base1": 52.7,
+   "close": 3753.4,
+   "move": 0.2,
+   "range": 2.69,
+   "result": "right (under 0.5%)"
+  },
+  {
    "market": "silver",
    "date": "2026-12-01",
    "label": "No signal",
@@ -408,6 +420,18 @@
    "close": 43.9,
    "move": -3.44,
    "range": 3.62,
+   "result": null
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-11",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 51.8,
+   "base1": 52.8,
+   "close": 43.88,
+   "move": -0.04,
+   "range": 4.65,
    "result": null
   }
  ],
