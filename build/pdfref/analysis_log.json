@@ -1441,6 +1441,21 @@
     "tools/calendar_2026.py",
     "build/pdfref/december_postmortem_ET.json"
    ]
+  },
+  {
+   "date": "2026-12-12",
+   "pr": "96",
+   "topic": "Edge check with quant-trading-math (51bodila/quant-trading-math, vendored)",
+   "analysis": "Repo fit checked: FinAstro2027 (research on whether calls beat chance) fits the library's statistics and research levels; vedic-gold-master's trading/ subsystem would fit its sizing and execution levels; OrderFlow is empty. Vendored qtmath (MIT, commit 19e5237) into third_party/qtmath; upstream tests 226 passed. tools/edge_check.py turns every day-by-day call list of the November review into a strategy (call x session move), and judges it with qtmath's check_strategy (Sharpe, PSR, deflated Sharpe with n_trials 128) and a chance test (same calls on random sessions of the same window, 2,000 draws; BH).",
+   "result": "128 lists: none passes the deflated Sharpe (0 real, 0 promising; luck Sharpe about 0.8). Clean lists: 2 of 38 beat chance at p < 0.05 (1.9 expected), 0 after BH. S&P clean model Sharpe +0.03 vs chance +0.05 (p 0.51); Sensex clean model Sharpe +0.22 vs chance +0.16 (p 0.41); gold model Sharpe -0.31 vs chance -0.02 (p 0.86); silver Sharpe +0.04 vs chance +0.04 (p 0.49); gold v1 Sharpe +0.50 vs chance +0.45 (p 0.37). In-sample S&P/Sensex labels and rules beat chance (40 at p < 0.05), as expected of rules chosen on those years. Same verdict as the hit-rate review: no direction edge out of sample.",
+   "files": [
+    "third_party/qtmath/",
+    "tools/edge_check.py",
+    "build/pdfref/edge_check_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_edge_check.py",
+    "requirements.txt"
+   ]
   }
  ]
 }
