@@ -2182,6 +2182,11 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
 
 - Brihat Samhita 41.12 has a translation ambiguity: Sastri reads "fetch good price and have great demand", another translation reads moderate prices and easy availability. Kept visible; V is not a stand-alone signal.
 - A rule for a stellium on the Sun (the January 2026 gap) has no source yet.
+- **Outside repos to implement next** (user, 13 Dec 2026: "keep the recommendations, will implement next"). Found by a GitHub search on 13 Dec; none has shown an astrology edge.
+  - Accuracy cross-check: **northtara/jyotishganit** (MIT; panchang, Shadbala, dashas, D1–D60, NASA JPL DE421) as an independent reference for our tithi, Bhadra, yoga and Shadbala numbers. Alternatives: **chethandvg/vedic-astrology-toolkit** (AGPL: run as a separate checker, do not copy code; P.V.R. Narasimha Rao's book, Shadbala, Ashtakavarga, 170 yogas, Tajika, JPL-checked) and **jyotisham/jyotisha** (MIT, panchang and festivals).
+  - New rules to test (as outside forecasts): **sonimaharshi1999/JyotishTrader** (Hora, Rahu Kaal, Muhurta rules; never backtested; test on the hourly gold data) and **rajmohan-mfos/Astro-app** (KP rules, Gann aspect calendar, Vikas and Saptarsh rules on Nifty and COMEX gold/silver; its own result: no edge, 0 of 31 rules survive Bonferroni).
+  - Trading: Astro-app's price-only volatility model (recent high-low ranges, no astrology; about 60% right on wider/narrower sessions out of sample) is the one component anyone found to work.
+  - Not used: financial-astrology-research/* (Western, out of scope), VedAstro.Python (needs their online API), ludmila-abd/astrology-vs-alpha (a teaching notebook). quant-trading-math was added on 12 Dec and removed on 13 Dec at the user's request.
 - 26-year backtests are done (`*_backtest_2000-11-20_to_2026-11-20_ET.*`). The astronomy layers for 2000–2024 are git-ignored and rebuilt on demand, which takes about 10 s per year.
 
 ## 9. Rebuild
