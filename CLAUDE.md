@@ -26,3 +26,6 @@ Read `PROJECT_KNOWLEDGE.md` first. It holds the sources, conventions, user decis
 
     python tools/refresh_all.py [--prices]                       # rebuild everything and run the tests
     python -m pytest -q tests/                                    # all tests: unit, page regressions, the two script harnesses
+    python gold_trading/next_calls.py [--account N]              # today's gold swing call, size and next Moderate/High windows
+
+The user's run guide is `HELP.md`; keep it current when commands change.

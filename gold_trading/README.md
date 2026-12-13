@@ -18,6 +18,14 @@
    - it sizes each position so the account would swing about 10% a year, and cuts back after a 10% fall.
 3. **The luck test.** Each strategy's calls are slid along the calendar 300 times. This keeps the same number of buys, sells and days out, and the same trading costs; only the link to the real sky dates is broken. A real edge must beat 95% of these look-alikes, and must make money in both 2013–2019 and 2020–2026.
 
+## Use it day to day
+
+```bash
+python gold_trading/next_calls.py --account 100000
+```
+
+It prints today's call (BUY, SELL or no trade), the position size in ounces and the next Moderate or High windows. All run commands are in `HELP.md` at the top of the repository.
+
 ## Run it
 
 ```bash

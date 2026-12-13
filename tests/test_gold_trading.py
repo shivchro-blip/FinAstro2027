@@ -70,3 +70,22 @@ def test_exported_calls_are_complete():
     for x in rows:
         assert x["label"] in ("-1", "0", "1") and x["v1"] in ("-1", "0", "1") and x["karaka"] in ("-1", "0", "1")
     assert any(x["has_price"] == "0" for x in rows)                      # the sessions ahead are there
+
+
+def test_next_calls_helper(capsys):
+    """The swing helper: size formula, today's call, and only Moderate/High windows listed to trade."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("next_calls", ROOT / "gold_trading/next_calls.py")
+    nc = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(nc)
+    assert abs(nc.position_oz(100_000, 26.2, 3753.4) - 10.17) < 0.01
+    rows = [{"frm": "2027-07-30", "to": "2027-08-13", "sig": "Bullish", "st": "High", "why": ["x"]},
+            {"frm": "2027-08-14", "to": "2027-08-20", "sig": "Bearish", "st": "Low", "why": ["y"]}]
+    import datetime as dt
+    assert nc.call_on(rows, dt.date(2027, 8, 2))["st"] == "High"
+    assert [r["st"] for r in nc.upcoming(rows, dt.date(2027, 8, 1))] == ["High"]
+    if nc.SIGNALS.exists() and nc.TEST.exists():
+        nc.main(["--date", "2027-08-02", "--account", "50000"])
+        out = capsys.readouterr().out
+        assert "TODAY: BUY" in out and "Size for a $50,000 account" in out
+        assert "Low  " not in out.split("Next calls to trade")[1]
