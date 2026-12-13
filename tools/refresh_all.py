@@ -80,7 +80,6 @@ STEPS = [
     ["tools/deep_dive_bigday_check.py"],               # big-day classes that passed a week's correction: global correction, recount, halves, S&P 1928-2000
     ["tools/bigday_clean_test.py"],                    # big-day volatility factors chosen on 2000-2013 only, scored 2013-2026 (read by the review and calendars)
     ["tools/november_review.py"],                      # November 2026 scored against the markets; its changes are applied by the two calendars
-    ["tools/edge_check.py"],                           # the review's call lists as trades: Sharpe, deflated Sharpe (third_party/qtmath), chance (read by the 2026 calendar)
     ["tools/yoga_claim.py"],                           # FinAstrology11 yoga claim (outside forecast): November with and without all our methods (reads the
                                                        # November day data and review), long records, forward calls; read by the 2026 calendar
     ["tools/month_outlook.py"],                        # each 2027 month with day data: calls with their evidence; freezes each month's calls until the month starts
