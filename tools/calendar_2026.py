@@ -2318,7 +2318,7 @@ def gt_next_html(gt, gsig):
          "<li><b>Next Moderate or High gold calls:</b>"]
     if nxt:
         o.append("<div class='wrap'><table><thead><tr><th>From</th><th>To</th><th>Call</th><th>Why</th></tr></thead><tbody>")
-        for r in nxt[:12]:
+        for r in nxt:
             f0, t0 = dt.date.fromisoformat(r["frm"]), dt.date.fromisoformat(r["to"])
             o.append(f"<tr><td class='n'>{f0:%a %d %b %Y}</td><td class='n'>{t0:%a %d %b %Y}</td><td>{chip(r['sig'] + ' ' + r['st'], 'up' if r['sig'] == 'Bullish' else 'dn')}</td>"
                      f"<td class='s'>{E('; '.join(r['why']))}</td></tr>")
