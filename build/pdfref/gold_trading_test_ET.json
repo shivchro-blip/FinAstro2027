@@ -1,0 +1,415 @@
+{
+ "made": "2026-12-13T02:58+00:00",
+ "engine": {
+  "name": "Aurum (zero-was-here/tradingbot)",
+  "licence": "MIT",
+  "commit": "49f073dfdb2f8831e2fcb39b321c1a02bc4bba5f",
+  "version": "2.0.0"
+ },
+ "prices": {
+  "source": "COMEX gold futures GC=F, Yahoo daily",
+  "first_session": "2013-11-20",
+  "last_session": "2026-12-11",
+  "last_close": 3753.39990234375
+ },
+ "rules": {
+  "start_equity": 100000.0,
+  "target_vol": 0.1,
+  "max_leverage": 2.0,
+  "spread": 0.3,
+  "slippage": "0.02 USD/oz + 2% of the session range",
+  "financing": "none (futures prices include carry)",
+  "shuffles": 300
+ },
+ "strategies": {
+  "label": {
+   "name": "Calendar gold label (every strength)",
+   "final": 90296,
+   "sharpe_by_period": {
+    "2013-2019": 0.0,
+    "2020-2026": -0.48
+   },
+   "gain_pct": -9.7,
+   "per_year_pct": -0.78,
+   "worst_drop_pct": -22.3,
+   "sharpe": -0.14,
+   "costs_usd": 7916,
+   "fills": 687,
+   "years": 13.1,
+   "by_year": {
+    "2013": 0.1,
+    "2014": -2.8,
+    "2015": -1.0,
+    "2016": 12.0,
+    "2017": -7.8,
+    "2018": -1.3,
+    "2019": 0.6,
+    "2020": -6.1,
+    "2021": 1.1,
+    "2022": 0.5,
+    "2023": -0.5,
+    "2024": -0.4,
+    "2025": -7.4,
+    "2026": 4.5
+   },
+   "stats": {
+    "sharpe": -0.1364,
+    "psr": 0.3117,
+    "dsr": 0.0369,
+    "min_trl_years": null,
+    "ci_lower": -0.7144,
+    "ci_upper": 0.3591
+   },
+   "chance": {
+    "median_final": 89112,
+    "p5": 79100,
+    "p95": 113059,
+    "share_beaten": 55.7,
+    "median_sharpe": -0.18
+   },
+   "beats_chance": false,
+   "verdict": "no better than luck",
+   "calls": {
+    "long": 1189,
+    "short": 1023,
+    "flat": 1073
+   }
+  },
+  "label_mh": {
+   "name": "Calendar gold label, Moderate and High only",
+   "final": 143187,
+   "sharpe_by_period": {
+    "2013-2019": 0.93,
+    "2020-2026": 0.36
+   },
+   "gain_pct": 43.2,
+   "per_year_pct": 2.79,
+   "worst_drop_pct": -8.9,
+   "sharpe": 0.61,
+   "costs_usd": 10847,
+   "fills": 365,
+   "years": 13.1,
+   "by_year": {
+    "2013": 1.2,
+    "2014": 3.6,
+    "2015": 0.8,
+    "2016": 12.8,
+    "2017": -0.2,
+    "2018": 4.7,
+    "2019": 2.7,
+    "2020": -1.1,
+    "2021": 4.1,
+    "2022": 9.4,
+    "2023": -0.6,
+    "2024": 0.3,
+    "2025": -5.8,
+    "2026": 5.7
+   },
+   "stats": {
+    "sharpe": 0.6122,
+    "psr": 0.9867,
+    "dsr": 0.8194,
+    "min_trl_years": 7.1663,
+    "ci_lower": 0.0852,
+    "ci_upper": 1.1789
+   },
+   "chance": {
+    "median_final": 93488,
+    "p5": 83843,
+    "p95": 119246,
+    "share_beaten": 100.0,
+    "median_sharpe": -0.13
+   },
+   "beats_chance": true,
+   "verdict": "promising: paper-trade it",
+   "calls": {
+    "long": 419,
+    "short": 246,
+    "flat": 2620
+   }
+  },
+  "v1": {
+   "name": "Gold model v1 (Brihat Samhita + Shadbala)",
+   "final": 106379,
+   "sharpe_by_period": {
+    "2013-2019": 0.41,
+    "2020-2026": -0.36
+   },
+   "gain_pct": 6.4,
+   "per_year_pct": 0.47,
+   "worst_drop_pct": -17.8,
+   "sharpe": 0.11,
+   "costs_usd": 7144,
+   "fills": 474,
+   "years": 13.1,
+   "by_year": {
+    "2013": 0.2,
+    "2014": -7.2,
+    "2015": -0.2,
+    "2016": 1.4,
+    "2017": 14.6,
+    "2018": 6.5,
+    "2019": 4.5,
+    "2020": 0.1,
+    "2021": -4.0,
+    "2022": -4.0,
+    "2023": -2.5,
+    "2024": -1.3,
+    "2025": 0.5,
+    "2026": -0.7
+   },
+   "stats": {
+    "sharpe": 0.1055,
+    "psr": 0.6481,
+    "dsr": 0.1795,
+    "min_trl_years": 244.0143,
+    "ci_lower": -0.4382,
+    "ci_upper": 0.6326
+   },
+   "chance": {
+    "median_final": 118080,
+    "p5": 87873,
+    "p95": 190038,
+    "share_beaten": 34.7,
+    "median_sharpe": 0.24
+   },
+   "beats_chance": false,
+   "verdict": "no better than luck",
+   "calls": {
+    "long": 2179,
+    "short": 279,
+    "flat": 827
+   }
+  },
+  "karaka": {
+   "name": "Your gold karaka rules (net)",
+   "final": 167234,
+   "sharpe_by_period": {
+    "2013-2019": 1.29,
+    "2020-2026": -0.37
+   },
+   "gain_pct": 67.2,
+   "per_year_pct": 4.02,
+   "worst_drop_pct": -18.1,
+   "sharpe": 0.59,
+   "costs_usd": 7184,
+   "fills": 319,
+   "years": 13.1,
+   "by_year": {
+    "2013": -2.4,
+    "2014": 11.5,
+    "2015": 18.1,
+    "2016": 22.0,
+    "2017": 6.4,
+    "2018": 2.7,
+    "2019": 13.5,
+    "2020": -10.8,
+    "2021": -0.8,
+    "2022": -5.8,
+    "2023": -0.2,
+    "2024": 0.4,
+    "2025": 5.2,
+    "2026": -1.9
+   },
+   "stats": {
+    "sharpe": 0.5854,
+    "psr": 0.983,
+    "dsr": 0.7926,
+    "min_trl_years": 7.846,
+    "ci_lower": 0.0127,
+    "ci_upper": 1.0665
+   },
+   "chance": {
+    "median_final": 94210,
+    "p5": 80168,
+    "p95": 146763,
+    "share_beaten": 97.0,
+    "median_sharpe": -0.05
+   },
+   "beats_chance": true,
+   "verdict": "not stable: the gain came in one period only",
+   "calls": {
+    "long": 1608,
+    "short": 948,
+    "flat": 729
+   }
+  },
+  "hold": {
+   "name": "Just hold gold (always long)",
+   "final": 171575,
+   "sharpe_by_period": {
+    "2013-2019": -0.0,
+    "2020-2026": 0.86
+   },
+   "gain_pct": 71.6,
+   "per_year_pct": 4.22,
+   "worst_drop_pct": -15.6,
+   "sharpe": 0.54,
+   "costs_usd": 1323,
+   "fills": 132,
+   "years": 13.1,
+   "by_year": {
+    "2013": -2.4,
+    "2014": -4.9,
+    "2015": -3.6,
+    "2016": -0.5,
+    "2017": 4.5,
+    "2018": -3.4,
+    "2019": 9.9,
+    "2020": 11.2,
+    "2021": -1.3,
+    "2022": -2.8,
+    "2023": 5.9,
+    "2024": 18.9,
+    "2025": 32.5,
+    "2026": -2.1
+   },
+   "stats": {
+    "sharpe": 0.5371,
+    "psr": 0.9725,
+    "dsr": 0.7363,
+    "min_trl_years": 9.5803,
+    "ci_lower": -0.0175,
+    "ci_upper": 1.115
+   }
+  },
+  "trend": {
+   "name": "Price trend only (Aurum's tsmom, no astrology)",
+   "final": 95437,
+   "sharpe_by_period": {
+    "2013-2019": -0.36,
+    "2020-2026": 0.18
+   },
+   "gain_pct": -4.6,
+   "per_year_pct": -0.36,
+   "worst_drop_pct": -17.3,
+   "sharpe": -0.06,
+   "costs_usd": 3223,
+   "fills": 1804,
+   "years": 13.1,
+   "by_year": {
+    "2013": 1.0,
+    "2014": -5.3,
+    "2015": -3.3,
+    "2016": -2.6,
+    "2017": -3.0,
+    "2018": -0.1,
+    "2019": 4.3,
+    "2020": -3.0,
+    "2021": -2.6,
+    "2022": -1.1,
+    "2023": -0.9,
+    "2024": 1.2,
+    "2025": 7.6,
+    "2026": 4.0
+   },
+   "stats": {
+    "sharpe": -0.0611,
+    "psr": 0.4123,
+    "dsr": 0.0633,
+    "min_trl_years": null,
+    "ci_lower": -0.5529,
+    "ci_upper": 0.4462
+   }
+  }
+ },
+ "sizing_now": {
+  "gold_vol_pct": 26.2,
+  "price": 3753.4,
+  "oz_full_call": 10.2,
+  "note": "ounces for a full long or short on $100,000 at a 10% yearly volatility target"
+ },
+ "next_sessions": [
+  {
+   "session": "2026-12-14",
+   "label": 1,
+   "strength": "Low",
+   "v1": 0,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-15",
+   "label": 1,
+   "strength": "Low",
+   "v1": 0,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-16",
+   "label": 0,
+   "strength": "",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-17",
+   "label": 0,
+   "strength": "",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-18",
+   "label": 0,
+   "strength": "",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-21",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-22",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-23",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-24",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-28",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-29",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-30",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  },
+  {
+   "session": "2026-12-31",
+   "label": 1,
+   "strength": "Low",
+   "v1": 1,
+   "karaka": 1
+  }
+ ]
+}

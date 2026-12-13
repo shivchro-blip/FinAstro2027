@@ -1471,6 +1471,20 @@
     "tests/test_edge_check.py",
     "requirements.txt"
    ]
+  },
+  {
+   "date": "2026-12-13",
+   "pr": "96",
+   "topic": "Gold trading test: our gold calls traded through the Aurum engine (zero-was-here/tradingbot)",
+   "analysis": "Compared zero-was-here/tradingbot (Aurum) and andywarui/xaubot; chose Aurum (xaubot's own reports contradict its README). Installed Aurum at commit 49f073d in its own venv (all but 3 bit-exact hash tests pass under newer pandas/numpy). Exported COMEX gold daily bars and daily calls (walk-forward label, label Moderate/High only, v1, karaka net) from 20 Nov 2013; traded $100k with Aurum's vol-target sizer, risk manager and costs; luck test by sliding each call sequence (300 rotations); Sharpe by 2013-19 / 2020-26; a raw check without the engine (1,000 rotations).",
+   "result": "Calendar gold label, Moderate and High only: $100k -> $143,187 (+2.79%/yr, worst fall -8.9%, Sharpe 0.61; 2013-19 0.93, 2020-26 0.36; better than 100.0% of look-alikes: promising: paper-trade it). Your gold karaka rules (net): $100k -> $167,234 (+4.02%/yr, worst fall -18.1%, Sharpe 0.59; 2013-19 1.29, 2020-26 -0.37; better than 97.0% of look-alikes: not stable: the gain came in one period only). Calendar gold label (every strength): $100k -> $90,296 (-0.78%/yr, worst fall -22.3%, Sharpe -0.14; 2013-19 0.0, 2020-26 -0.48; better than 55.7% of look-alikes: no better than luck). Gold model v1 (Brihat Samhita + Shadbala): $100k -> $106,379 (+0.47%/yr, worst fall -17.8%, Sharpe 0.11; 2013-19 0.41, 2020-26 -0.36; better than 34.7% of look-alikes: no better than luck). Just hold gold (always long): $100k -> $171,575 (+4.22%/yr, worst fall -15.6%, Sharpe 0.54; 2013-19 -0.0, 2020-26 0.86). Price trend only (Aurum's tsmom, no astrology): $100k -> $95,437 (-0.36%/yr, worst fall -17.3%, Sharpe -0.06; 2013-19 -0.36, 2020-26 0.18). Verdict: the gold Moderate/High labels are promising, not proven (paper-trade through 2027); karaka unstable (gain before 2020 only); everyday labels and v1 no better than luck.",
+   "files": [
+    "gold_trading/",
+    "build/pdfref/gold_trading_test_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_gold_trading.py",
+    ".gitignore"
+   ]
   }
  ]
 }

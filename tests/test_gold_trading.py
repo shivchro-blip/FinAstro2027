@@ -1,0 +1,72 @@
+"""Gold trading test (gold_trading/): the exported calls, the result file and the calendar section.
+
+    python -m pytest -q tests/test_gold_trading.py
+
+The engine itself (Aurum) runs in its own environment and is not imported here.
+"""
+import csv
+import datetime as dt
+import importlib.util
+import json
+import pathlib
+
+import pytest
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+RES = ROOT / "build" / "pdfref" / "gold_trading_test_ET.json"
+PAGE = ROOT / "reports" / "calendar_2026-11-24_to_2026-12-31_ET.html"
+
+
+def _export():
+    spec = importlib.util.spec_from_file_location("gt_export", ROOT / "gold_trading" / "export_signals.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+def test_session_open_is_six_pm_new_york_the_evening_before():
+    E = _export()
+    assert E.open_time(dt.date(2026, 12, 14)).isoformat() == "2026-12-13T23:00:00+00:00"      # winter: ET = UTC-5
+    assert E.open_time(dt.date(2026, 7, 15)).isoformat() == "2026-07-14T22:00:00+00:00"       # summer: ET = UTC-4
+    assert (E.sign_of("Bullish"), E.sign_of("Bearish"), E.sign_of("No signal"), E.sign_of("Neutral / mixed")) == (1, -1, 0, 0)
+
+
+def test_engine_is_pinned():
+    c = (ROOT / "gold_trading" / "AURUM_COMMIT").read_text().strip()
+    assert len(c) == 40 and all(ch in "0123456789abcdef" for ch in c)
+    assert "gold_trading/AURUM_COMMIT" in (ROOT / "gold_trading" / "setup.sh").read_text()
+
+
+def test_result_file():
+    r = json.loads(RES.read_text())
+    assert r["engine"]["commit"] == (ROOT / "gold_trading" / "AURUM_COMMIT").read_text().strip()
+    st = r["strategies"]
+    assert set(st) == {"label", "label_mh", "v1", "karaka", "hold", "trend"}
+    for k in ("label", "label_mh", "v1", "karaka"):
+        x = st[k]
+        assert x["chance"]["share_beaten"] is not None and 0 <= x["chance"]["share_beaten"] <= 100
+        assert x["verdict"] in ("promising: paper-trade it", "not stable: the gain came in one period only", "no better than luck")
+        assert x["beats_chance"] == (x["chance"]["share_beaten"] >= 95)
+        if x["verdict"].startswith("promising"):
+            assert all(v > 0 for v in x["sharpe_by_period"].values())
+        c = x["calls"]
+        assert c["long"] + c["short"] + c["flat"] > 3000
+    assert r["rules"]["shuffles"] >= 300 and r["sizing_now"]["oz_full_call"] > 0
+
+
+def test_calendar_section():
+    h = PAGE.read_text(encoding="utf-8")
+    r = json.loads(RES.read_text())
+    assert "id='goldtrade'" in h and "href='#goldtrade'" in h
+    sec = h[h.index("id='goldtrade'"):h.index("id='ns'")]
+    assert f"${r['strategies']['label_mh']['final']:,}" in sec and "How to use it" in sec
+    assert "Gold trading test (our gold calls traded with costs, Aurum engine)" in h[h.index("id='all'"):h.index("id='read'")]
+
+
+@pytest.mark.skipif(not (ROOT / "build" / "gold_trading" / "gold_calls.csv").exists(), reason="run gold_trading/export_signals.py first")
+def test_exported_calls_are_complete():
+    rows = list(csv.DictReader(open(ROOT / "build" / "gold_trading" / "gold_calls.csv")))
+    assert rows[0]["session"] == "2013-11-20"
+    for x in rows:
+        assert x["label"] in ("-1", "0", "1") and x["v1"] in ("-1", "0", "1") and x["karaka"] in ("-1", "0", "1")
+    assert any(x["has_price"] == "0" for x in rows)                      # the sessions ahead are there
