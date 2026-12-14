@@ -8,8 +8,7 @@ A condition is a predicate over a Snapshot (every body's position at one
 instant). `spans(pred)` samples the predicate on a fixed grid and bisects
 every change of value down to `RESOLUTION`, returning half-open windows
 [start, end). A condition that can switch on and off inside one grid step
-would be missed, so the grid is 1 hour: the fastest body (the Moon) moves
-~0.55 deg in that time, far below any arc a rule here conditions on.
+can be missed. Compound predicates can declare their constituent boundaries.
 """
 from __future__ import annotations
 
@@ -193,12 +192,30 @@ def _refine(fn, lo: dt.datetime, hi: dt.datetime, v_lo) -> dt.datetime:
     return hi.replace(microsecond=0)
 
 
+def _samples(times, fn):
+    """Split only hours with competing primitive transitions (e.g. phase and sign)."""
+    keys = getattr(fn, "boundaries", ())
+    if not keys:
+        yield from times[1:]
+        return
+    left = times[0]
+    prev = snapshot(left)
+    for right in times[1:]:
+        cur = snapshot(right)
+        changed = [key for key in keys if key(prev) != key(cur)]
+        if len(changed) > 1:
+            edges = {_refine(key, left, right, key(prev)) for key in changed}
+            yield from sorted(t for t in edges if left < t < right)
+        yield right
+        left, prev = right, cur
+
+
 def value_windows(grid: Grid, fn) -> list[Window]:
     """Windows of constant fn(snapshot) value, boundaries refined."""
     out: list[Window] = []
     prev_t, prev_v = grid.times[0], fn(snapshot(grid.times[0]))
     cur_start, cur_open = prev_t, True
-    for t in grid.times[1:]:
+    for t in _samples(grid.times, fn):
         v = fn(snapshot(t))
         if v != prev_v:
             edge = _refine(fn, prev_t, t, prev_v)

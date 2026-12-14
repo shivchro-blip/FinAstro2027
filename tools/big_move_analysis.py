@@ -131,7 +131,11 @@ def rule_days(D):
     for e in evs:
         if e.get("tone") not in ("Bullish", "Bearish", "Mixed"):
             continue
-        s = dt.date.fromisoformat((e["day"] or e["start"])[:10])
+        when = e["day"] or e.get("effect_start") or e["start"]
+        if e["rule_id"].startswith(("ta_s34a05_", "ta_s34a06_")) and not e.get("effect_start"):
+            from backtest_gold import onset
+            when = onset(e["rule_id"], dt.datetime.fromisoformat(e["start"])).isoformat()
+        s = dt.date.fromisoformat(when[:10])
         en = dt.date.fromisoformat(e["end"][:10]) if e.get("end") else None
         if en is None or (en - s).days < 1:
             s, en = s - dt.timedelta(days=3), s + dt.timedelta(days=3)

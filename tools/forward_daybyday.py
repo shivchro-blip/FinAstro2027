@@ -269,14 +269,18 @@ def build(a, b):
     print("combined probability model ...")
     data = CP.build(min(b, FIT_END))
     cj = json.load(open(OUT / "combined_probability_60d_ET.json"))
+    if cj.get("method") != "phase2":
+        raise ValueError("Rebuild combined_probability.py before forecasting")
     models = {}
     for mk in MKS:
-        layers = CP.LAYERS[mk]
+        layers = CP.RESEARCH[mk]
         models[mk] = {}
         for t in CP.TARGETS:
-            tr = [r for r in data[mk] if r["d"] <= fit_end and (t != "up5" or (r["end5"] and r["end5"] <= fit_end))]
-            kept = cj["markets"][mk]["kept"][t]
-            models[mk][t] = (CP.fit(tr, layers, t), CP.fit(tr, kept, t) if kept else None)
+            if fit_end < CP.SPLIT:
+                raise ValueError("Training and selection must finish before prediction")
+            tr = CP.fold(data[mk], t, CP.FIT_FROM, fit_end + dt.timedelta(days=1))
+            _, kept = CP.select(data[mk], layers, t)
+            models[mk][t] = (CP.fit(tr, layers, t, "st_wf"), CP.fit(tr, kept, t, "st_wf") if kept else None)
     actual = {mk: {r["d"]: r for r in data[mk]} for mk in MKS}
     pub = {mk: table_rows(OUT / f"{mk}_signals_2026-11-22_to_2027-12-31_ET.json") for mk in ("gold", "silver")}
     for mk in ("spx", "sensex"):
@@ -285,7 +289,7 @@ def build(a, b):
     lab = {}                                                   # before the tables were published: the same rules, rebuilt
     for mk in ("gold", "silver"):
         h = json.load(gzip.open(OUT / "backtest" / f"{mk}_label_history.json.gz", "rt", encoding="utf-8"))
-        lab[mk] = {dt.date.fromisoformat(k): tuple(v) for k, v in h["in_sample"].items()}
+        lab[mk] = {dt.date.fromisoformat(k): tuple(v) for k, v in h["walk_forward"].items()}
     mh = CP.market_history(min(b, dt.date(2026, 11, 22)))
     lab.update(mh)
     for mk in MKS:

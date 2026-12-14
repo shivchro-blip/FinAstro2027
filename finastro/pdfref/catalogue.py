@@ -794,7 +794,7 @@ win("ta_s34a04_rahu_mars_together", "Rahu & Mars together in any sign", (S(34, 4
 for n_, sg in ((5, "Scorpio"), (6, "Gemini")):
     ent(f"ta_s34a0{n_}_jupiter_enters_{sg.lower()}", f"Jupiter enters {sg}", (S(34, n_, 154, "A"),) + ((S(35, 12, 158, "A (silver)"),) if sg == "Scorpio" else ()),
         "Gold Bullish after 5 months" + (" (2019 move); silver trend Bullish after 5 months" if sg == "Scorpio" else ""), GOLD + (SILV if sg == "Scorpio" else ()),
-        f"Jupiter ingress into {sg}; effect from +5 months.", sign_is("Jupiter", sg), ("Jupiter",), calc=SIGNCALC + " Effect begins about 5 months (152 days) after the ingress.")
+        f"Jupiter ingress into {sg}; effect from +5 months.", sign_is("Jupiter", sg), ("Jupiter",), calc=SIGNCALC + " Effect begins five calendar months after ingress (ET).")
 win("ta_s34a09_mars_aspected_saturn_jupiter_retro", "Mars aspected by Saturn while Jupiter retrograde", (S(34, 9, 155, "A"),), "Gold can rally", GOLD,
     "Saturn casts a drishti (3/7/10) on Mars and Jupiter is retrograde.", lambda s: aspects(s, "Saturn", "Mars") and s["Jupiter"].retro, ("Mars", "Saturn", "Jupiter"),
     "Whole-sign graha drishti (project convention: Saturn 3/7/10) + Jupiter retrograde.")
@@ -828,9 +828,20 @@ win("ta_s34b03_saturn_or_mercury_gemini", "Saturn or Mercury in Gemini", (S(34, 
 win("ta_s34b06_jupiter_in_aries", "Jupiter in Aries", (S(34, 6, 156, "B"),), "Bearish in gold", GOLD, "Jupiter in Aries.", sign_is("Jupiter", "Aries"), ("Jupiter",), SIGNCALC)
 win("ta_s34b07_venus_jyeshtha_benefic", "Venus in Jyeshtha with or aspected by benefic", (S(34, 7, 156, "B"),), "Gold Bearish", GOLD,
     "Venus in Jyeshtha with Mercury/Jupiter in its sign or aspecting it.", lambda s: s["Venus"].nak == "Jyeshtha" and tuple(aspected_by_any(s, "Venus", ("Mercury", "Jupiter"))) or False, ("Venus",), NAKCALC)
+
+
+def _b8(s):
+    sign = s["Jupiter"].sign
+    if sign not in ("Sagittarius", "Capricorn", "Aries"):
+        return False
+    return sign if (alone_together("Jupiter")(s) or
+                    aspected_by_any(s, "Jupiter", ("Mercury", "Venus"))) else False
+
+
+_b8.boundaries = [lambda s, b=b: s[b].sign_i for b in POOL]
 win("ta_s34b08_jupiter_sag_cap_aries_benefic", "Jupiter in Sagittarius, Capricorn or Aries alone, with benefic or aspected by benefic", (S(34, 8, 156, "B"),), "Gold Bearish", GOLD,
     "Jupiter in Sagittarius, Capricorn or Aries and either alone or with/aspected by a benefic (Mercury, Venus).",
-    lambda s: s["Jupiter"].sign in ("Sagittarius", "Capricorn", "Aries") and s["Jupiter"].sign, ("Jupiter",), SIGNCALC,
+    _b8, ("Jupiter",), SIGNCALC,
     quals=("As printed, 'alone, with benefic or aspected by benefic' leaves only 'with/aspected by a malefic and no benefic' outside the rule; facts list the companions.",))
 win("ta_s34b10_six_together", "Sun, Moon, Mars, Mercury, Jupiter & Venus together in any sign", (S(34, 10, 156, "B"),), "High Bearish in gold", GOLD,
     "All six in one sign.", together("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus"), ("Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus"), SIGNCALC)

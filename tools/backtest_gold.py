@@ -101,17 +101,24 @@ def load_prices(path=None):
     return d, c
 
 
+def load_opens():
+    with open(PRICES) as src:
+        return [float(r["open"]) for r in csv.DictReader(src)]
+
+
 D, CL = load_prices()
+OP = load_opens()
 I0 = I1 = 0
 GOLD = {}           # date -> gold close, for the silver run's co-movement check
 
 
 def configure_metal(metal):
-    global METAL, PRICES, D, CL, GOLD
+    global METAL, PRICES, D, CL, GOLD, OP
     METAL = metal
     M.METAL = metal
     PRICES = PRICE_FILES[metal]
     D, CL = load_prices()
+    OP = load_opens()
     gd, gc = load_prices(PRICE_FILES["gold"])
     GOLD = dict(zip(gd, gc))
 
@@ -211,7 +218,7 @@ def collect(ctxs, lo=None, hi=None):
                         continue
                     if lo is not None and not (lo.date() <= h.day < hi.date()):
                         continue
-                elif not _keep(h.start, end, lo, hi):
+                elif not _keep(onset(r.id, h.start), onset(r.id, end), lo, hi):
                     continue
                 k = (r.id, h.start.replace(second=0, microsecond=0), end.replace(second=0, microsecond=0), h.day)
                 if k in out:
@@ -248,18 +255,40 @@ def collect(ctxs, lo=None, hi=None):
 
 
 # ------------------------------------------------------------------ scoring
+DELAYED = {"ta_s34a05_jupiter_enters_scorpio", "ta_s34a06_jupiter_enters_gemini"}
+
+
+def onset(rule_id, start):
+    if rule_id not in DELAYED:
+        return start
+    import calendar
+    local = start.astimezone(ET)
+    y, m = divmod(local.month - 1 + 5, 12)
+    year, month = local.year + y, m + 1
+    return local.replace(year=year, month=month,
+                         day=min(local.day, calendar.monthrange(year, month)[1]))
+
+
 def score(e):
-    s = max(e["start"], P0)
+    s = max(onset(e["rule_id"], e["start"]), P0)
+    if e["rule_id"] in DELAYED:
+        e["effect_start"] = s.isoformat()
     if e["day"] is not None:
         a = entry_idx(day=e["day"])
     else:
         a = entry_idx(t=s)
     a = max(a, I0)
-    e["entry_date"], e["entry_close"] = D[a].isoformat(), CL[a]
-    fw = {n: (round(pct(a, a + n), 2) if a + n <= I1 + 0 or a + n < len(D) else None) for n in SENS + (H,)}
-    for n in list(fw):
-        if a + n >= len(D):
-            fw[n] = None
+    day_rule = e["day"] is not None
+    if a >= I1:
+        e.update(outcome="NO DATA", ret=None, mode="instant", fwd={})
+        return e
+    price = OP[a + 1] if day_rule else CL[a]
+    e["entry_date"], e["entry_close"] = D[a + int(day_rule)].isoformat(), price
+    e["entry_basis"] = "open" if day_rule else "close"
+
+    def move(i):
+        return (CL[i] / price - 1) * 100
+    fw = {n: (round(move(a + n), 2) if a + n <= I1 else None) for n in SENS + (H,)}
     e["fwd"] = fw
     span_days = ((e["end"] - e["start"]).total_seconds() / 86400) if e["end"] else 0
     mode, b, still_open = "instant", None, False
@@ -270,29 +299,27 @@ def score(e):
             mode = "window"
             still_open = e["end"] >= P1
     if mode == "window":
-        ret = pct(a, b)
+        ret = move(b)
         e["exit_date"], e["exit_close"] = D[b].isoformat(), CL[b]
         e["horizon"] = f"window, {b - a} trading days"
         e["n_days"] = b - a
-        seg = CL[a:b + 1]
-        e["max_up"] = round((max(seg) / CL[a] - 1) * 100, 2)
-        e["max_dn"] = round((min(seg) / CL[a] - 1) * 100, 2)
+        seg = [price] + CL[a+1:b + 1]
+        e["max_up"] = round((max(seg) / price - 1) * 100, 2)
+        e["max_dn"] = round((min(seg) / price - 1) * 100, 2)
     else:
         b = a + H
-        if b >= len(D):
-            b = len(D) - 1
-        if b <= a:
+        if b > I1 or b <= a:
             e["outcome"] = "NO DATA"
             e["ret"] = None
             e["mode"] = mode
             return e
-        ret = pct(a, b)
+        ret = move(b)
         e["exit_date"], e["exit_close"] = D[b].isoformat(), CL[b]
         e["horizon"] = f"{b - a} trading days after"
         e["n_days"] = b - a
-        seg = CL[a:b + 1]
-        e["max_up"] = round((max(seg) / CL[a] - 1) * 100, 2)
-        e["max_dn"] = round((min(seg) / CL[a] - 1) * 100, 2)
+        seg = [price] + CL[a+1:b + 1]
+        e["max_up"] = round((max(seg) / price - 1) * 100, 2)
+        e["max_dn"] = round((min(seg) / price - 1) * 100, 2)
     e["mode"], e["ret"], e["still_open"] = mode, round(ret, 2), still_open
     e["year"] = year_of(a + 1 if a < I1 else a)
     e["eval_from"], e["eval_to"] = a, b
@@ -310,22 +337,27 @@ def score(e):
 HORIZONS = (1, 3, 5, 10, 20, 40, 80, 120)
 
 
-def base_rates(year=None):
+def base_rates(year=None, horizons=HORIZONS):
     out = {}
-    for n in HORIZONS:
-        rs = [pct(i, i + n) for i in range(I0, I1 - n + 1) if year is None or year_of(i) == year]
+    for n in horizons:
+        rs = [pct(i, i + n) for i in range(I0, I1 - n + 1) if year is None or year_of(i + 1) == year]
         if not rs:
             continue
-        up, dn = sum(r > FLAT for r in rs), sum(r < -FLAT for r in rs)
+        up, dn = sum(r >= FLAT for r in rs), sum(r <= -FLAT for r in rs)
         out[n] = dict(up=up / len(rs), dn=dn / len(rs), cond_up=up / max(up + dn, 1), n=len(rs))
     return out
 
 
-def base_for(n, tone, year):
+def base_for(n, tone, year, day_rule=False):
     """P(move goes the rule's way | |move| > FLAT), same horizon, same backtest year."""
-    b = BASE_Y.get(year) or BASE
-    k = min(b, key=lambda x: abs(x - n))
-    return b[k]["cond_up"] if tone == "Bullish" else 1 - b[k]["cond_up"]
+    if day_rule:
+        rs = [(CL[i+n] / OP[i+1] - 1) * 100 for i in range(I0, I1-n+1)
+              if year_of(i+1) == year]
+        return statistics.fmean((r > 0) == (tone == "Bullish") for r in rs if abs(r) >= FLAT)
+    b = BASE_Y[year]
+    if n not in b:
+        b.update(base_rates(year, (n,)))
+    return b[n]["cond_up"] if tone == "Bullish" else 1 - b[n]["cond_up"]
 
 
 def binom_p(k, n, p):
@@ -440,7 +472,7 @@ def active_between(events, t0, t1, exclude_id=None):
     for e in events:
         if e["rule_id"] == exclude_id or e.get("component") or e["tone"] not in ("Bullish", "Bearish"):
             continue
-        s = e["start"] if e["day"] is None else dt.datetime.combine(e["day"], dt.time(6), ET)
+        s = onset(e["rule_id"], e["start"]) if e["day"] is None else dt.datetime.combine(e["day"], dt.time(6), ET)
         en = e["end"] or s + dt.timedelta(days=7)          # instants: effect taken as one trading week
         if s <= t1 and en >= t0:
             act.append(e)
@@ -450,7 +482,7 @@ def active_between(events, t0, t1, exclude_id=None):
 def explain(e, events):
     t0 = dt.datetime.combine(D[e["eval_from"]], dt.time(17), ET)
     t1 = dt.datetime.combine(D[e["eval_to"]], dt.time(17), ET)
-    st = max(e["start"], P0)
+    st = max(onset(e["rule_id"], e["start"]), P0)
     sk0 = sky_at(st)
     # worst adverse day inside the evaluation interval
     seg = list(range(e["eval_from"] + 1, e["eval_to"] + 1))
@@ -629,11 +661,11 @@ def factor_table(moves, n=5):
 def daily_net(events):
     """Net signal each trading day (bull - bear active) vs next 1/5-day return."""
     rows = []
-    for i in range(I0 + 1, I1):
+    for i in range(I0 + 1, I1 - 4):
         t = dt.datetime.combine(D[i], dt.time(17), ET)
         act = {(a["rule_id"], a["tone"]) for a in active_between(events, t, t)}     # one vote per rule and direction
         net = sum(1 if tone == "Bullish" else -1 for _, tone in act)
-        rows.append((D[i], net, pct(i, i + 1), pct(i, min(i + 5, len(D) - 1))))
+        rows.append((D[i], net, pct(i, i + 1), pct(i, i + 5)))
     def corr(x, y):
         mx, my = statistics.fmean(x), statistics.fmean(y)
         sx = math.sqrt(sum((a - mx) ** 2 for a in x)); sy = math.sqrt(sum((b - my) ** 2 for b in y))
@@ -652,6 +684,9 @@ def daily_net(events):
 # ------------------------------------------------------------------ main
 def main():
     global BASE, BASE_Y
+    from finastro import ephem
+    if ephem.init() != "swisseph_files":
+        raise RuntimeError("Run tools/fetch_ephe.py before historical scoring")
     years = 1
     if "--years" in sys.argv:
         years = int(sys.argv[sys.argv.index("--years") + 1])
@@ -714,7 +749,7 @@ def main():
             sgn = 1 if e["tone"] == "Bullish" else -1
             p["rets"].append(sgn * e["ret"])
             if o != "FLAT":
-                p["base"].append(base_for(e["n_days"], e["tone"], e["year"]))
+                p["base"].append(base_for(e["n_days"], e["tone"], e["year"], e["day"] is not None))
                 p["by_year"][e["year"]][0] += 1
                 p["by_year"][e["year"]][1] += o == "WORKED"
             for n in SENS + (H,):
@@ -752,7 +787,7 @@ def findings(per, moves, net, fails, cause_count, events):
     W = sum(p["worked"] for p in main)
     F = sum(p["failed"] for p in main)
     dec_ev = [e for e in events if e.get("outcome") in ("WORKED", "FAILED") and not e.get("component")]
-    exp = statistics.fmean(base_for(e["n_days"], e["tone"], e["year"]) for e in dec_ev) if dec_ev else 0
+    exp = statistics.fmean(base_for(e["n_days"], e["tone"], e["year"], e["day"] is not None) for e in dec_ev) if dec_ev else 0
     b = net["buckets"]
     neg, pos = b.get("net < 0 (more bearish rules active)"), b.get("net > 0 (more bullish rules active)")
     sun = P.get("user_sun_state_net", {})
@@ -965,7 +1000,7 @@ details summary{cursor:pointer;color:var(--be2);font-size:12px;margin-top:4px}ul
 <li><b>Windows</b> of 3 days or more (a planet in a nakshatra or sign, Sun contacts…) are scored from entry to the last close inside the window, clipped to the backtest period. <b>Instants and short windows</b> (new moon, darshan, rise/set, ingress, vedha starts) are scored on the 5-trading-day move; 1-, 3- and 10-day moves are shown as a sensitivity check.</li>
 <li>Moves under ±0.5% are <b>FLAT</b>. Rules whose verdict is Mixed or Neutral (both vedha kinds at once; the Indian festival-demand dates) are listed but <b>not scored</b>.</li>
 <li><b>Hit rate</b> = worked ÷ (worked + failed); flat occurrences are left out of both.</li>
-<li><b>Base rate</b> = the hit rate a rule would get by chance: among all windows of the same length <i>in the same backtest year</i> that moved more than 0.5%, the share that moved the rule's way. Over the whole period a 5-day window that moved went up {BASE[5]['cond_up'] * 100:.0f}% of the time, so a bullish rule needs to beat {BASE[5]['cond_up'] * 100:.0f}% and a bearish rule {100 - BASE[5]['cond_up'] * 100:.0f}% to show any edge. Using each year's own base rate means a bullish rule gets no credit just for firing in a rising year.</li>
+<li><b>Base rate</b> = the hit rate a rule would get by chance: among all windows of the same length <i>in the same backtest year</i> that moved at least 0.5%, the share that moved the rule's way. Over the whole period a 5-day window that moved went up {BASE[5]['cond_up'] * 100:.0f}% of the time, so a bullish rule needs to beat {BASE[5]['cond_up'] * 100:.0f}% and a bearish rule {100 - BASE[5]['cond_up'] * 100:.0f}% to show any edge. Using each year's own base rate means a bullish rule gets no credit just for firing in a rising year.</li>
 <li><b>Rule verdict</b>: Worked = hit rate at least 10 points above its base rate and the average move went the stated way; Failed = at least 10 points below and the average move went the wrong way; otherwise Mixed.""" + (""" <b>p-value</b> = the chance of doing at least this well by luck at the base rate (one-sided binomial); green if below 0.05, red if the rule did significantly <i>worse</i> than chance. The per-year columns show worked/decided in each Nov–Nov year (5-year blocks in runs longer than 6 years), so a rule that only worked in one period stands out.""" if YEARS > 1 else """ Most rules fire only 1–6 times a year, so <b>one year is not enough to be statistically sure of any single rule</b>: read these numbers as evidence, not proof.""") + f"""</li></ul>
 <div class="wrap"><table><thead><tr><th>Horizon</th><th>Rose &gt;0.5%</th><th>Fell &gt;0.5%</th><th>Of moves &gt;0.5%, share up (base rate for bullish rules)</th><th>Windows</th>{''.join(f"<th>{year_label(k)} share up</th>" for k in range(YEARS) if 1 < YEARS <= 6)}</tr></thead><tbody>{base_tbl}</tbody></table></div>
 <div class="wrap"><table><thead><tr><th>Backtest year</th><th>{W_} at start</th><th>{W_} at end</th><th>Change</th><th>Rule occurrences worked</th><th>Failed</th></tr></thead><tbody>{yr_rows}</tbody></table></div>
@@ -1012,7 +1047,7 @@ details summary{cursor:pointer;color:var(--be2);font-size:12px;margin-top:4px}ul
             x[k] = x[k].astimezone(ET).isoformat() if x.get(k) else None
         x["day"] = x["day"].isoformat() if x.get("day") else None
         return x
-    json.dump(dict(metal=METAL, period=f"{P0:%Y-%m-%d}..2026-11-20", base_rates_by_year={year_label(k): v for k, v in BASE_Y.items()}, time_zone="America/New_York", prices="Yahoo Finance GC=F daily close",
+    json.dump(dict(metal=METAL, period=f"{P0:%Y-%m-%d}..2026-11-20", base_rates_by_year={year_label(k): v for k, v in BASE_Y.items()}, time_zone="America/New_York", prices=PRICES.name,
                    flat_band_pct=FLAT, instant_horizon_days=H, base_rates=BASE, totals=dict(tot), rules=list(per.values()),
                    big_moves=moves, net_signal={k: v for k, v in net.items() if k != "series"}, events=[ser(e) for e in events]),
               open(OUT / f"{stem}.json", "w", encoding="utf-8"), indent=1, default=str)

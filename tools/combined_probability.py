@@ -24,9 +24,9 @@ Weights: for each state, how often the market rose in it before the scoring peri
 (200 pseudo-days). Combination: naive Bayes on log-odds - start at the base rate, each layer adds its log
 likelihood ratio. Three probabilities per day: up today, up over the next 5 sessions (entry = previous close), big day.
 Checks:
-  walk-forward  weights from 2000-2012, scored 2013 up to the window (gold/silver use walk-forward table labels);
-                a layer is "kept" for a target when on its own it improves that target's Brier score there.
-  60 days       weights from 2000 up to the day before the window; all layers and kept layers.
+  Rules frozen before 2007, fit 2007-09, select on 2010-12, refit before 2013.
+  Validate from 2013. Refit on matured history for the final retrospective window.
+  RESEARCH excludes full-sample index signals. Sensex is a baseline only.
 Writes build/pdfref/combined_probability_60d_ET.{html,json}. Market prices and astrology only.
 """
 from __future__ import annotations
@@ -153,29 +153,62 @@ def market_history(end):
     return out
 
 
-def build(end):
+# Historical index table and volatility factors were mined on the entire sample.
+# Keep the original layers for display, never use those factors for evaluation.
+RESEARCH = {m: [l for l in layers if m in ("gold", "silver") or l not in ("table", "bigmove")]
+            for m, layers in LAYERS.items()}
+FIT_FROM = dt.date(2007, 1, 1)
+SELECT = dt.date(2010, 1, 1)
+
+
+def fold(rows, target, start, stop):
+    """Half-open, with the entire outcome known before stop."""
+    return [r for r in rows if start <= r["d"] < stop and r[target] is not None
+            and (target != "up5" or (r["end5"] and r["end5"] < stop))]
+
+
+def select(rows, layers, target):
+    train = fold(rows, target, FIT_FROM, SELECT)
+    selection = fold(rows, target, SELECT, SPLIT)
+    tests = {l: score(fit(train, [l], target, "st_wf"), selection, target, "st_wf")
+             for l in layers}
+    return tests, [l for l in layers if (tests[l]["skill"] or 0) > 0]
+
+
+def check_history(h):
+    if h.get("feature_cutoff_exclusive") != str(FIT_FROM):
+        raise ValueError("Stale metals history. Rebuild with test_signal_table.py")
+
+
+def build(end, *, research_only=False):
     """Per market: list of day records with states and outcomes, 2000 -> end."""
     from finastro.pdfref import bs41_model as M
+    from finastro import ephem
+    if ephem.init() != "swisseph_files":
+        raise RuntimeError("Run tools/fetch_ephe.py before historical scoring")
     charts = {n: (DT.CHARTS[n], natal(DT.CHARTS[n])) for n in ("USA", "NYSE")}
-    mh = market_history(min(end, dt.date(2026, 11, 22)))
+    mh = {"spx": {}, "sensex": {}} if research_only else market_history(min(end, dt.date(2026, 11, 22)))
     pub = table_rows(OUT / "market_signals_2026-11-23_to_2027-12-31_ET.json", "spx"), table_rows(OUT / "market_signals_2026-11-23_to_2027-12-31_ET.json", "sensex")
     mh["spx"].update(pub[0])
     mh["sensex"].update(pub[1])
     labels = {}
     for mk in ("gold", "silver"):
         h = json.load(gzip.open(CACHE / f"{mk}_label_history.json.gz", "rt", encoding="utf-8"))
+        check_history(h)
         ins = {dt.date.fromisoformat(k): tuple(v) for k, v in h["in_sample"].items()}
         wf = {dt.date.fromisoformat(k): tuple(v) for k, v in h["walk_forward"].items()}
         pubm = table_rows(OUT / f"{mk}_signals_2026-11-22_to_2027-12-31_ET.json")
         ins.update(pubm)
-        wf.update(pubm)
+        # Published full-sample labels remain display-only.
         labels[mk] = (ins, wf)
-    vol = robust_vol(dt.date(2000, 1, 1), end)
+    vol = {} if research_only else robust_vol(dt.date(2000, 1, 1), end)
     skyc, v1c, sbc, ved = {}, {}, {}, {}
     data = {}
     for mk in ("gold", "silver", "spx", "sensex"):
         P = prices(mk, end)
-        D = [d for d in P if d >= dt.date(2000, 1, 1)]
+        # Sparse label histories end on Nov 20. Missing later states are unknown.
+        last = min(end, dt.date(2026, 11, 20)) if research_only and mk in labels else end
+        D = [d for d in P if dt.date(2000, 1, 1) <= d <= last]
         recs = []
         for i in range(1, len(D)):
             d = D[i]
@@ -192,6 +225,7 @@ def build(end):
             else:
                 st["table"] = tbl_state(mh[mk].get(d))
                 st["bigmove"] = "on" if d in vol.get(mk, set()) else "off"
+                st_wf.update(table="excluded", bigmove="excluded")
             if mk == "gold" or mk == "spx":
                 if d not in v1c:
                     r = M.evaluate(d)
@@ -268,32 +302,33 @@ def score(model, recs, target, key="st"):
 def main():
     end = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.date(2026, 11, 23)
     start = end - dt.timedelta(days=60)
-    data = build(end)
-    res = dict(start=str(start), end=str(end), shrink=SHRINK, markets={})
+    data = build(end, research_only=True)
+    res = dict(method="phase2", fit_from=str(FIT_FROM), selection=str(SELECT), validation=str(SPLIT), start=str(start), end=str(end), shrink=SHRINK, markets={})
     for mk, recs in data.items():
-        layers = LAYERS[mk]
+        layers = RESEARCH[mk]
         before = [r for r in recs if r["d"] < start]
         win = [r for r in recs if start <= r["d"] <= end]
-        wf_tr = [r for r in recs if r["d"] < SPLIT]
-        wf_te = [r for r in recs if SPLIT <= r["d"] < start]
+        if start <= SPLIT:
+            raise ValueError("Holdout must follow validation")
         m = dict(name=NAME[mk], layers=layers, walk_forward={}, window={}, kept={}, layer_test={}, weights={})
         for t in TARGETS:
-            tr_before = [r for r in before if t != "up5" or (r["end5"] and r["end5"] < start)]
-            m["layer_test"][t] = {L: score(fit(wf_tr, [L], t, "st_wf"), wf_te, t, "st_wf") for L in layers}
-            kept = [L for L in layers if (m["layer_test"][t][L]["skill"] or 0) > 0] or []
+            wf_tr = fold(recs, t, FIT_FROM, SPLIT)
+            wf_te = fold(recs, t, SPLIT, start)
+            tr_before = fold(before, t, FIT_FROM, start)
+            m["layer_test"][t], kept = select(recs, layers, t)
             m["kept"][t] = kept
             m["walk_forward"][t] = dict(all=score(fit(wf_tr, layers, t, "st_wf"), wf_te, t, "st_wf"),
                                         kept=score(fit(wf_tr, kept, t, "st_wf"), wf_te, t, "st_wf") if kept else None)
-            full = fit(tr_before, layers, t)
-            kmod = fit(tr_before, kept, t) if kept else None
-            m["window"][t] = dict(all=score(full, win, t), kept=score(kmod, win, t) if kmod else None)
+            full = fit(tr_before, layers, t, "st_wf")
+            kmod = fit(tr_before, kept, t, "st_wf") if kept else None
+            m["window"][t] = dict(all=score(full, win, t, "st_wf"), kept=score(kmod, win, t, "st_wf") if kmod else None)
             m["weights"][t] = dict(base=round(full["base"] * 100, 1), w={L: {s: dict(n=v["n"], rate=round(v["rate"] * 100, 1), shift=round(v["llr"], 3))
                                                                           for s, v in sorted(full["w"][L].items())} for L in layers})
             for r in win:
-                r.setdefault("p", {})[t] = round(predict(full, r) * 100, 1)
-                r.setdefault("pk", {})[t] = round(predict(kmod, r) * 100, 1) if kmod else None
+                r.setdefault("p", {})[t] = round(predict(full, r, "st_wf") * 100, 1)
+                r.setdefault("pk", {})[t] = round(predict(kmod, r, "st_wf") * 100, 1) if kmod else None
         m["days"] = [dict(date=str(r["d"]), r1=round(r["r1"], 2), r5=None if r["r5"] is None else round(r["r5"], 2), big=r["big"],
-                          p=r["p"], pk=r["pk"], st=r["st"]) for r in win]
+                          p=r["p"], pk=r["pk"], st=r["st_wf"]) for r in win]
         res["markets"][mk] = m
     json.dump(res, open(OUT / "combined_probability_60d_ET.json", "w"), indent=1, default=str)
     (OUT / "combined_probability_60d_ET.html").write_text(page(res), encoding="utf-8")
@@ -308,7 +343,7 @@ def main():
                           + (f"hit {x.get('hit')}% (up {x.get('calls_up')}/{x.get('right_up')}% down {x.get('calls_down')}/{x.get('right_down')}%)" if t != "big" else f"p on big {x['p_on_big']} other {x['p_on_other']}"))
             for L in m["layers"]:
                 x = m["layer_test"][t][L]
-                print(f"        layer {L:13s} WF skill {x['skill']}%")
+                print(f"        layer {L:13s} selection skill {x['skill']}%")
 
 
 # ------------------------------------------------------------------ page
@@ -328,7 +363,7 @@ th{background:#f6f8fa} td.n{text-align:right;font-variant-numeric:tabular-nums;w
            f"before the scored period, shrunk toward the base rate ({res['shrink']} pseudo-days). The layers are joined on log-odds (naive Bayes): start at the base "
            "rate and let each layer move it. <b>Skill</b> = how much better the probabilities are than always quoting the base rate (Brier score; 0% = no better, "
            "negative = worse). <b>Calls</b>: up when the probability is 2+ points above the base rate, down when 2+ below. <b>Kept</b> layers improved the "
-           "forecast of that target on their own over 2013–2026 (fitted on 2000–2012), chosen before looking at the 60 days.</p>"]
+           "forecast of that target on their own over 2010–2012 (fitted on 2007–2009), chosen before looking at the 60 days.</p>"]
     out.append("<h2>Bottom line, last 60 days</h2><div class='wrap'><table><thead><tr><th>Market</th><th>Forecast</th><th>Market went up</th>"
                "<th>Combined call right (all layers)</th><th>Kept layers only</th><th>Same model 2013–2026, kept layers</th><th>Skill 2013–2026 (kept)</th></tr></thead><tbody>")
     for mk, m in res["markets"].items():
@@ -339,7 +374,7 @@ th{background:#f6f8fa} td.n{text-align:right;font-variant-numeric:tabular-nums;w
             out.append(f"<tr><td>{m['name']}</td><td>{TNAME[t]}</td><td class='n'>{a['actual']}% of {a['n']} days</td><td class='n'>{hit(a)}</td>"
                        f"<td class='n'>{hit(k)}</td><td class='n'>{hit(wk)}</td><td class='n'>{pct(wk['skill'])}</td></tr>")
     out.append("</tbody></table></div><p class='s'>A call is a probability 2+ points away from the base rate. Compare each hit rate with the market's own up share: "
-               "in a falling 60 days, a model that leans bearish is right often without skill. The 2013–2026 column is the long-run figure to trust.</p>")
+               "in a falling 60 days, a model that leans bearish is right often without skill. Validation and recent scores are retrospective. Sensex uses only the base rate until independent inputs exist.</p>")
     for t in TARGETS:
         out.append(f"<h2>Probability of {TNAME[t]}</h2><div class='wrap'><table><thead><tr><th>Market</th><th>Check</th><th>Layers</th><th>Days</th><th>Actual</th>"
                    f"<th>Base</th><th>Avg probability</th><th>Skill</th>" + ("<th>Calls up (right)</th><th>Calls down (right)</th><th>Hit rate</th>" if t != "big" else "<th>Avg P on big days</th><th>Avg P other days</th>") + "</tr></thead><tbody>")
@@ -357,7 +392,7 @@ th{background:#f6f8fa} td.n{text-align:right;font-variant-numeric:tabular-nums;w
                     out.append(f"<tr><td>{m['name']}</td><td>{chk}</td><td class='s'>{html.escape(ls)}</td><td class='n'>{x['n']}</td><td class='n'>{x['actual']}%</td>"
                                f"<td class='n'>{x['base']}%</td><td class='n'>{x['avg_p']}%</td><td class='n {cls}'>{pct(sk)}</td>{extra}</tr>")
         out.append("</tbody></table></div>")
-    out.append("<h2>Each layer on its own, 2013–2026 walk-forward (skill, %)</h2><div class='wrap'><table><thead><tr><th>Market</th><th>Layer</th><th>What it is</th>"
+    out.append("<h2>Each layer on its own, 2010–2012 selection (skill, %)</h2><div class='wrap'><table><thead><tr><th>Market</th><th>Layer</th><th>What it is</th>"
                + "".join(f"<th>{TNAME[t]}</th>" for t in TARGETS) + "</tr></thead><tbody>")
     for mk, m in res["markets"].items():
         for L in m["layers"]:
@@ -393,8 +428,7 @@ th{background:#f6f8fa} td.n{text-align:right;font-variant-numeric:tabular-nums;w
                      f"<td class='n {c5}'>{r5}</td><td class='n'>{cell('big')}</td><td>{'yes' if r['big'] else ''}</td><td class='s'>{html.escape(st)}</td></tr>")
         out.append(f"<details{' open' if mk == 'spx' else ''}><summary>{m['name']}</summary><div class='wrap'><table><thead><tr><th>Date</th><th>P(up today)</th><th>Today</th>"
                    f"<th>P(up, 5 sessions)</th><th>5 sessions</th><th>P(big day)</th><th>Big?</th><th>States</th></tr></thead><tbody>{rows}</tbody></table></div></details>")
-    out.append("<p class='s'>Caveats: the table layers' rules were chosen on 2000–2026 data, which overlaps the walk-forward period for the S&amp;P and Sensex (gold and silver "
-               "use their walk-forward labels there). Dasha levels below Antardasha depend on birth times known only to the hour or not at all. "
+    out.append("<p class='s'>Full-sample index table and volatility layers excluded. "
                "Sixty days is about 40 sessions: a health check, not a test.</p></body></html>")
     return "".join(out)
 

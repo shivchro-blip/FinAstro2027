@@ -92,13 +92,13 @@ class Market:
         x = t.astimezone(self.cfg["tz"])
         return x.date() + (dt.timedelta(days=1) if x.time() >= self.cfg["close"] else dt.timedelta(0))
 
-    def base(self, y, n):
+    def base(self, y, n, lo=P0, hi=P1):
         """P(up | |move| > FLAT) over n-session moves starting in Nov-Nov year y."""
-        k = (y, n)
+        k = (y, n, lo, hi)
         if k not in self._base:
-            ii = [i for i in range(1, len(self.D) - n) if nov_year(self.D[i]) == y]
+            ii = [i for i in range(len(self.D) - n) if nov_year(self.D[i+1]) == y and lo <= self.D[i+1] and self.D[i+n] < hi]
             rs = [(self.C[i + n] / self.C[i] - 1) * 100 for i in ii]
-            u, d_ = sum(r > FLAT for r in rs), sum(r < -FLAT for r in rs)
+            u, d_ = sum(r >= FLAT for r in rs), sum(r <= -FLAT for r in rs)
             self._base[k] = u / max(u + d_, 1)
         return self._base[k]
 
@@ -120,7 +120,7 @@ class Market:
                     b = None
         if b is None:
             b = a + H
-        if b >= len(self.D) or self.D[b] > P1 + dt.timedelta(days=10):
+        if b >= len(self.D) or self.D[b] >= P1:
             return None
         ret = (self.C[b] / self.C[a] - 1) * 100
         return dict(entry=self.D[a], n=b - a, ret=ret, year=y)
@@ -133,7 +133,9 @@ def aggregate(rows, mk, lo=P0, hi=P1):
     dir_rets = []
     yrs = collections.defaultdict(lambda: [0, 0])
     for e, s in rows:
-        if not (lo <= s["entry"] < hi):
+        # Older specialized score producers provide only the entry and length.
+        i = bisect.bisect_left(mk.D, s["entry"])
+        if not (lo <= mk.D[i+1] and mk.D[i+s["n"]] < hi):
             continue
         bull = e["tone"] == "Bullish"
         dret = s["ret"] if bull else -s["ret"]
@@ -141,7 +143,7 @@ def aggregate(rows, mk, lo=P0, hi=P1):
         if abs(s["ret"]) < FLAT:
             fl += 1
             continue
-        pu = mk.base(s["year"], s["n"])
+        pu = mk.base(s["year"], s["n"], lo, hi)
         exp += pu if bull else 1 - pu
         yrs[s["year"]][0] += 1
         if dret > 0:

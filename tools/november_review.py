@@ -46,7 +46,6 @@ HIST_END = dt.date(2026, 10, 31)                               # long records st
 OVERRIDE = {("sensex", dt.date(2026, 11, 27)): 83339.26}       # Yahoo quote close; the daily bar's close was empty
 FLAT = 0.5
 HALF = dt.date(2013, 1, 1)
-INNER = dt.date(2007, 1, 1)                                    # layer choice inside 2000-2012: fit before, score after
 WF_LABELS = dt.date(2013, 11, 20)                              # gold / silver labels: leads re-picked on data before this
 PUB = {"spx": dt.date(2026, 11, 23), "sensex": dt.date(2026, 11, 23), "gold": dt.date(2026, 11, 22), "silver": dt.date(2026, 11, 22)}
 
@@ -475,7 +474,7 @@ def tune(days, act, MC):
     lab = {}
     for mk in MKS:
         key, lo, src = ("st", dt.date(2000, 11, 20), "rebuilt from the table's rules, 2000-2026 (the rules were chosen on this period)") if mk in ("spx", "sensex") \
-            else ("st_wf", WF_LABELS, "walk-forward: the table's data-picked parts re-picked on 2000-2013, scored 2013-2026")
+            else ("st_wf", WF_LABELS, "walk-forward: the table's data-picked parts re-picked on 2000-2006, scored 2013-2026")
         res = {}
         for name, keep in (("Low", lambda s: s == "Low"), ("Moderate", lambda s: s == "Moderate"), ("High", lambda s: s == "High"),
                            ("Moderate or High", lambda s: s in ("Moderate", "High")), ("Any strength", lambda s: True)):
@@ -568,16 +567,14 @@ def tune(days, act, MC):
     # 3. the combined model's calls, walk-forward: weights fitted on 2000-2012, every day 2013 - 31 Oct 2026 scored
     model, preds = {}, {}
     for mk, rs in data.items():
-        tr = [r for r in rs if r["d"] < CP.SPLIT]
+        tr = CP.fold(rs, "up1", CP.FIT_FROM, CP.SPLIT)
         te = [r for r in rs if CP.SPLIT <= r["d"] <= HIST_END]
-        kept = cp["markets"][mk]["kept"]["up1"]
-        inner_tr = [r for r in tr if r["d"] < INNER]
-        inner_te = [r for r in tr if r["d"] >= INNER]
-        kc = [L for L in CP.LAYERS[mk] if (CP.score(CP.fit(inner_tr, [L], "up1", "st_wf"), inner_te, "up1", "st_wf")["skill"] or 0) > 0]
+        _, kept = CP.select(rs, CP.RESEARCH[mk], "up1")
+        kc = kept  # retain both historical output keys
         mkc = CP.fit(tr, kc, "up1", "st_wf") if kc else None
         bkc = mkc["base"] * 100 if mkc else None
-        m1 = CP.fit(tr, CP.LAYERS[mk], "up1", "st_wf")
-        m5 = CP.fit(tr, CP.LAYERS[mk], "up5", "st_wf")
+        m1 = CP.fit(tr, CP.RESEARCH[mk], "up1", "st_wf")
+        m5 = CP.fit(CP.fold(rs, "up5", CP.FIT_FROM, CP.SPLIT), CP.RESEARCH[mk], "up5", "st_wf")
         mk1 = CP.fit(tr, kept, "up1", "st_wf") if kept else None
         b1, b5 = m1["base"] * 100, m5["base"] * 100
         bk = mk1["base"] * 100 if mk1 else None
@@ -588,7 +585,7 @@ def tune(days, act, MC):
         preds[mk] = (pr, b1)
         variants = {
             "Model call (2+ points from normal), all layers": [(band(r["p"], b1), r["r1"], r["u1"]) for r in pr],
-            "Model call, kept layers (chosen on 2013-2026: not a clean test)": [(band(r["pk"], bk), r["r1"], r["u1"]) for r in pr] if mk1 else [],
+            "Model call, kept layers (chosen on 2010-2012)": [(band(r["pk"], bk), r["r1"], r["u1"]) for r in pr] if mk1 else [],
             "Model call, layers chosen on 2000-2012 only": [(band(r["pc"], bkc), r["r1"], r["u1"]) for r in pr] if mkc else [],
             "Model up calls only": [(max(0, band(r["p"], b1)), r["r1"], r["u1"]) for r in pr],
             "Model down calls only": [(min(0, band(r["p"], b1)), r["r1"], r["u1"]) for r in pr],
@@ -610,9 +607,9 @@ def tune(days, act, MC):
         model[mk]["rows"]["Label and model disagree: the model's call"] = judge(dis_m)
     for mk in ("spx", "sensex"):
         rs = [dict(r, st_wf=dict(r["st_wf"], table=CP.tbl_state(wf_lab[mk].get(r["d"])))) for r in data[mk]]
-        tr = [r for r in rs if r["d"] < WF_LABELS]
+        tr = CP.fold(rs, "up1", CP.FIT_FROM, WF_LABELS)
         te = [r for r in rs if WF_LABELS <= r["d"] <= HIST_END]
-        m1 = CP.fit(tr, CP.LAYERS[mk], "up1", "st_wf")
+        m1 = CP.fit(tr, CP.RESEARCH[mk], "up1", "st_wf")
         b1 = m1["base"] * 100
         it = [(band(CP.predict(m1, r, "st_wf") * 100, b1), r["r1"], yr[mk][nov_year(r["d"])][0]) for r in te]
         model[mk]["rows"]["Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)"] = judge(it)
@@ -633,9 +630,9 @@ def tune(days, act, MC):
     # 4. big-day warnings, walk-forward
     big = {}
     for mk, rs in data.items():
-        tr = [r for r in rs if r["d"] < CP.SPLIT]
+        tr = CP.fold(rs, "up1", CP.FIT_FROM, CP.SPLIT)
         te = [r for r in rs if CP.SPLIT <= r["d"] <= HIST_END]
-        m = CP.fit(tr, CP.LAYERS[mk], "big", "st_wf")
+        m = CP.fit(tr, CP.RESEARCH[mk], "big", "st_wf")
         b = m["base"] * 100
         w = [r for r in te if CP.predict(m, r, "st_wf") * 100 >= b + 2]
         o = [r for r in te if CP.predict(m, r, "st_wf") * 100 < b + 2]

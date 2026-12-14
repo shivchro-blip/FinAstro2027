@@ -21,7 +21,7 @@ year; one-sided binomial p. Volatile episodes are scored on whether a +/-2% day 
 Two runs:
   in-sample 2000-2026  - the watch leads and fast triggers exactly as used for the table
                          (picked on 2000-2026, so this run flatters them);
-  walk-forward 2013-26 - watch leads and fast triggers re-picked on 2000-2013 only, then
+  walk-forward 2013-26 - watch leads and fast triggers re-picked on 2000-2006 only, then
                          scored on 2013-2026, which they never saw. U2, Venus and the Saturn-
                          nakshatra rule are source rules and stay as they are.
 Writes build/pdfref/signal_table_test_2000-2026_ET.{html,json}.
@@ -48,7 +48,8 @@ from finastro.pdfref.engine import snapshot  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 OUT = ROOT / "build" / "pdfref"
-SPLIT = dt.date(2013, 11, 20)
+SPLIT = dt.date(2013, 1, 1)
+FEATURE_END = dt.date(2007, 1, 1)
 OUTER = ("Uranus", "Neptune", "Pluto")
 SAT_NAK = ("Pushya", "Anuradha", "Uttara Bhadrapada")
 FLAT = 0.5
@@ -131,31 +132,31 @@ def evaluate(days, D, C, lo, hi):
     idx = {d: i for i, d in enumerate(D)}
     # base: P(up | |move| > FLAT) per year and horizon; big-day share per year
     base = collections.defaultdict(dict)
-    bigshare = {}
-    for y in range(lo.year - 1, hi.year + 1):
-        ii = [i for i in range(1, len(D) - 60) if nov_year(D[i]) == y]
-        if not ii:
-            continue
-        for n in (1, 2, 3, 4, 5, 6, 8, 10, 15, 20, 30, 40, 60):
-            rs = [(C[i + n] / C[i] - 1) * 100 for i in ii]
-            u, d_ = sum(r > FLAT for r in rs), sum(r < -FLAT for r in rs)
-            base[y][n] = u / max(u + d_, 1)
-        bigshare[y] = sum(abs(C[i] / C[i - 1] - 1) >= MC.TH / 100 for i in ii) / len(ii)
     sel = [x for x in days if lo <= x["date"] < hi]
     eps = episodes(sel)
+    bigshare = {}
+    for y in range(lo.year - 1, hi.year + 1):
+        ii = [i for i in range(1, len(D)) if lo <= D[i] < hi and nov_year(D[i]) == y]
+        if not ii:
+            continue
+        for n in {5} | {e["last_i"] - e["first_i"] + 1 for e in eps}:
+            rs = [(C[i + n - 1] / C[i-1] - 1) * 100 for i in ii if i+n <= len(D) and D[i+n-1] < hi]
+            u, d_ = sum(r >= FLAT for r in rs), sum(r <= -FLAT for r in rs)
+            base[y][n] = u / max(u + d_, 1)
+        bigshare[y] = sum(abs(C[i] / C[i - 1] - 1) >= MC.TH / 100 for i in ii) / len(ii)
     res = collections.defaultdict(lambda: dict(n=0, w=0, f=0, exp=0.0, rets=[], big=0, big_exp=0.0, days=0, d_w=0, d_f=0, d_exp=0.0))
     for e in eps:
         k = (e["sig"], e["st"])
         r = res[k]
-        r["n"] += 1
         d0, d1 = sel[e["first_i"]]["date"], sel[e["last_i"]]["date"]
         a = idx[d0] - 1
         b = idx[d1]
         span = b - a
         if span < 3:
             b, span = a + 5, 5
-        if b >= len(D):
+        if e["sig"] != "Volatile" and (b >= len(D) or D[b] >= hi):
             continue
+        r["n"] += 1
         y = nov_year(d0)
         if e["sig"] == "Volatile":
             hit = any(abs(C[i] / C[i - 1] - 1) >= MC.TH / 100 for i in range(a + 1, idx[d1] + 1))
@@ -167,7 +168,7 @@ def evaluate(days, D, C, lo, hi):
         r["rets"].append(ret)
         if abs(ret) < FLAT:
             continue
-        hz = min(base[y], key=lambda n: abs(n - span))
+        hz = span
         pu = base[y][hz]
         p_dir = pu if e["sig"] == "Bullish" else 1 - pu
         r["exp"] += p_dir
@@ -180,7 +181,7 @@ def evaluate(days, D, C, lo, hi):
         if x["sig"] in (None, "Volatile"):
             continue
         a = idx[x["date"]] - 1
-        if a + 5 >= len(D):
+        if a + 5 >= len(D) or D[a+5] >= hi:
             continue
         ret = (C[a + 5] / C[a] - 1) * 100
         r = res[(x["sig"], x["st"])]
@@ -218,6 +219,9 @@ def main():
     M = load(ROOT / "tools" / "big_move_analysis.py", "bma")
     F = load(ROOT / "tools" / "fast_trigger_analysis.py", "fta")
     V = load(ROOT / "tools" / "test_venus_visibility.py", "tvv")
+    missing = [y for y in range(2000, 2028) if not (ROOT / "build" / f"astronomy_{y}.json").exists()]
+    if missing:
+        raise FileNotFoundError(f"Rebuild astronomy years before label generation: {missing}")
     days = M.build_days()
     ev = F.fast_events(range(2000, 2028))
     venus = set()
@@ -261,8 +265,8 @@ def main():
     ins_h2 = evaluate(days, D, C, SPLIT, dt.date(2026, 11, 20))
     share_full = collections.Counter((x["sig"], x["st"]) for x in days)
 
-    # walk-forward: re-pick leads and triggers on 2000-2013 only
-    h1 = [x for x in days if x["date"] < SPLIT]
+    # walk-forward: re-pick leads and triggers on 2000-2006 only
+    h1 = [x for x in days if x["date"] < FEATURE_END]
     rows1, _, _ = M.factor_table(h1, 15)
     leads1 = lead_set(rows1, M)
     win1 = []
@@ -277,7 +281,7 @@ def main():
     wf = evaluate(days_wf, D, C, SPLIT, dt.date(2026, 11, 20))
     # full daily label history (in-sample definitions and walk-forward re-pick) for tools/combined_probability.py
     with gzip.open(OUT / "backtest" / f"{MC.METAL}_label_history.json.gz", "wt", encoding="utf-8") as fh:
-        json.dump(dict(in_sample={str(x["date"]): [x["sig"], x["st"]] for x in days if x["sig"]},
+        json.dump(dict(feature_cutoff_exclusive=str(FEATURE_END), in_sample={str(x["date"]): [x["sig"], x["st"]] for x in days if x["sig"]},
                        walk_forward={str(x["date"]): [x["sig"], x["st"]] for x in days_wf if x["sig"]}), fh)
     # source rules only (no data-picked parts): U2, Venus, Saturn-nakshatra
     days_src = [dict(x) for x in days]
@@ -336,8 +340,8 @@ def write(res):
 <h1>Does the {MC.METAL} signal table's High / Moderate / Low hold up? Backtest 2000–2026</h1>
 <p class="m">The table's scoring (tools/gold_signal_table.py) applied to every past trading day; consecutive days with the same signal and strength form one episode, scored like a rule
 (entry = last close before; 3+ sessions to the last close, otherwise 5 sessions; base = same horizon, same Nov–Nov year). If the strengths mean something, High should beat Moderate and Moderate should beat Low, and all should beat their base.</p>
-<h2>1. Walk-forward, 2013–2026 (the honest test)</h2>
-<p class="m">Watch leads ({res['n_leads_h1']}) and fast triggers ({', '.join(res['fast_h1']) or 'none'}) re-picked on 2000–2013 only, then scored on 2013–2026. U2, Venus combust in East and the Saturn-nakshatra rule are source rules and stay as they are.</p>
+<h2>1. Walk-forward, 2013–2026 (retrospective)</h2>
+<p class="m">Watch leads ({res['n_leads_h1']}) and fast triggers ({', '.join(res['fast_h1']) or 'none'}) re-picked on 2000–2006 only, then scored on 2013–2026. U2, Venus combust in East and the Saturn-nakshatra rule are source rules and stay as they are.</p>
 {tbl(res['walk_forward'])}
 <p class="m">High and Moderate together: {pool(res['pooled']['walk_forward'])}</p>
 <h2>2. Source rules only, 2000–2026 (no data-picked parts)</h2>
