@@ -76,7 +76,7 @@ STEPS = [
     ["tools/jupiter_saturn_gold.py"],
     ["tools/new_sources_test.py"],
     ["tools/new_sources_leftover.py"],
-    ["tools/week_deep_dive.py"],
+    ["tools/week_deep_dive.py", "nov", "dec", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov27", "dec27", "--year-batch"],
     ["tools/deep_dive_bigday_check.py"],               # big-day classes that passed a week's correction: global correction, recount, halves, S&P 1928-2000
     ["tools/bigday_clean_test.py"],                    # big-day volatility factors chosen on 2000-2013 only, scored 2013-2026 (read by the review and calendars)
     ["tools/november_review.py"],                      # November 2026 scored against the markets; its changes are applied by the two calendars

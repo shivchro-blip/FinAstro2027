@@ -46,7 +46,7 @@ HIST_END = dt.date(2026, 10, 31)                               # long records st
 OVERRIDE = {("sensex", dt.date(2026, 11, 27)): 83339.26}       # Yahoo quote close; the daily bar's close was empty
 FLAT = 0.5
 HALF = dt.date(2013, 1, 1)
-WF_LABELS = dt.date(2013, 11, 20)                              # gold / silver labels: leads re-picked on data before this
+WF_LABELS = dt.date(2013, 11, 20)                              # index label study cutoff and common comparison start
 PUB = {"spx": dt.date(2026, 11, 23), "sensex": dt.date(2026, 11, 23), "gold": dt.date(2026, 11, 22), "silver": dt.date(2026, 11, 22)}
 
 
@@ -176,8 +176,8 @@ def layer_calls(x, mk, pr, fdays):
             out.append(("Signal table: Moderate or High labels", s, s))
     for name, key in (("Combined probability, all layers", "all"), ("Combined probability, kept layers", "kept")):
         out.append((name, band(pr[key]["up1"], pr["base"]["up1"]), band(pr[key]["up5"], pr["base"]["up5"])))
-    out.append(("Combined lean, every day (above / below base)", 1 if pr["all"]["up1"] > pr["base"]["up1"] else -1,
-                1 if pr["all"]["up5"] > pr["base"]["up5"] else -1))
+    out.append(("Combined lean, every day (above / below base)", sgn(pr["all"]["up1"] - pr["base"]["up1"]),
+                sgn(pr["all"]["up5"] - pr["base"]["up5"])))
     c1 = band(pr["all"]["up1"], pr["base"]["up1"])
     if c1:
         out.append((f"Combined probability, all layers: {'up' if c1 > 0 else 'down'} calls", c1, 0))
@@ -564,7 +564,7 @@ def tune(days, act, MC):
                                held_both=[r["title"] for r in picked if all(r[mk] and r[mk].get("verdict") == "held after 2013" for mk in ("spx", "sensex"))],
                                note="span records as in the table (from the close before each span to its end); picked on 20 Nov 2000 - 20 Nov 2013, scored 20 Nov 2013 - 20 Nov 2026")
 
-    # 3. the combined model's calls, walk-forward: weights fitted on 2000-2012, every day 2013 - 31 Oct 2026 scored
+    # 3. the combined model's calls, walk-forward: weights fitted on 2007-2012, every day 2013 - 31 Oct 2026 scored
     model, preds = {}, {}
     for mk, rs in data.items():
         tr = CP.fold(rs, "up1", CP.FIT_FROM, CP.SPLIT)
@@ -586,7 +586,7 @@ def tune(days, act, MC):
         variants = {
             "Model call (2+ points from normal), all layers": [(band(r["p"], b1), r["r1"], r["u1"]) for r in pr],
             "Model call, kept layers (chosen on 2010-2012)": [(band(r["pk"], bk), r["r1"], r["u1"]) for r in pr] if mk1 else [],
-            "Model call, layers chosen on 2000-2012 only": [(band(r["pc"], bkc), r["r1"], r["u1"]) for r in pr] if mkc else [],
+            "Model call, layers chosen on 2010-2012 only": [(band(r["pc"], bkc), r["r1"], r["u1"]) for r in pr] if mkc else [],
             "Model up calls only": [(max(0, band(r["p"], b1)), r["r1"], r["u1"]) for r in pr],
             "Model down calls only": [(min(0, band(r["p"], b1)), r["r1"], r["u1"]) for r in pr],
             "Model: down calls only at 5+ points": [(-1 if r["p"] <= b1 - 5 else 0, r["r1"], r["u1"]) for r in pr],
@@ -612,7 +612,6 @@ def tune(days, act, MC):
         m1 = CP.fit(tr, CP.RESEARCH[mk], "up1", "st_wf")
         b1 = m1["base"] * 100
         it = [(band(CP.predict(m1, r, "st_wf") * 100, b1), r["r1"], yr[mk][nov_year(r["d"])][0]) for r in te]
-        model[mk]["rows"]["Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)"] = judge(it)
         lt = [(direction(r["st_wf"]["table"]), r["r1"], yr[mk][nov_year(r["d"])][0]) for r in te]
         ag = [(c, r1, u) for (c, r1, u), (lc, _, _) in zip(it, lt) if c and c == lc]
         model[mk]["rows"]["Label and model agree, clean walk-forward"] = judge(ag)
@@ -700,8 +699,8 @@ def tune(days, act, MC):
     return out
 
 
-CLEAN = {"spx": "Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)",
-         "sensex": "Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)",
+CLEAN = {"spx": "Model call (2+ points from normal), all layers",
+         "sensex": "Model call (2+ points from normal), all layers",
          "gold": "Model call (2+ points from normal), all layers", "silver": "Model call (2+ points from normal), all layers"}
 
 
@@ -739,7 +738,7 @@ def recommend(res):
     sig_mh = [mk for mk in MKS if mh[mk]["p"] is not None and mh[mk]["p"] < 0.05 and mh[mk]["edge"] > 0]
     rec.append(dict(id="labels", applied=True, where="both calendars", supported=not sig_low,
                     title="Table labels are leans, not day calls; Low labels are now shown in grey",
-                    evidence=("Out of sample (walk-forward, every day 2013-2026: S&P and Sensex labels from rules picked on 2000-2013 only; gold and silver with their data-picked parts re-picked on 2000-2013): "
+                    evidence=("Retrospective evaluation (every day 2013-2026: S&P and Sensex labels from rules picked on 2000-2013 only; gold and silver features frozen before 2007): "
                               + "; ".join(f"{SHORT[mk]} Low {low[mk]['hit']}% right vs {low[mk]['exp']}% by chance, Moderate or High {mh[mk]['hit']}% vs {mh[mk]['exp']}%"
                                           f" (p {mh[mk]['p']}), all labels {anyl[mk]['hit']}% vs {anyl[mk]['exp']}%" for mk in MKS)
                               + f". Pooled edge: Low {pooled(low.values()):+} points, Moderate or High {pooled(mh.values()):+} points; "
@@ -754,9 +753,9 @@ def recommend(res):
     v1 = t["model_v1"]
     rec.append(dict(id="model", applied=True, where="both calendars", supported=not ok,
                     title="Combined model: its probabilities stay, but they are no longer coloured as calls" + (f" (except {', '.join(SHORT[x] for x in ok)})" if ok else ""),
-                    evidence=("Walk-forward 2013-2026 (fitted on earlier years; S&P and Sensex also with labels from rules picked on 2000-2013): "
-                              + "; ".join(f"{SHORT[mk]} {m[mk]['hit']}% right vs {m[mk]['exp']}% by chance (p {m[mk]['p']}, {m[mk]['n']} calls)" for mk in MKS)
-                              + ". Up calls look right more often only because markets rise more often: " + "; ".join(f"{SHORT[mk]} up {up[mk]['hit']}% vs {up[mk]['exp']}%, down {dn[mk]['hit']}% vs {dn[mk]['exp']}%" for mk in MKS)
+                    evidence=("Retrospective validation from 2013. Fits begin in 2007. Index tables excluded. Sensex baseline only. "
+                              + "; ".join(f"{SHORT[mk]} {m[mk]['hit']}% right vs {m[mk]['exp']}% by chance (p {m[mk]['p']}, {m[mk]['n']} calls)" for mk in MKS if m[mk]["n"])
+                              + ". Directional calls: " + "; ".join(f"{SHORT[mk]} up {up[mk]['hit']}% vs {up[mk]['exp']}%, down {dn[mk]['hit']}% vs {dn[mk]['exp']}%" for mk in MKS if up[mk]["n"] and dn[mk]["n"])
                               + f". Model v1.0 (gold, a source model, 2000-2026): {v1['all']['hit']}% vs {v1['all']['exp']}% (p {v1['all']['p']})."),
                     november=nv("Combined probability, all layers") + "; Model v1.0 " + nv("Model v1.0 (Ch.41 + Shadbala)", ("gold",))))
     bg, vf = t["big"], t["volatility_factors"]

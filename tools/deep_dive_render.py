@@ -37,9 +37,8 @@ def set_tuning(out_dir):
         return
     rec = {r["id"]: r for r in json.load(open(f)).get("recommendations", [])}
     if rec.get("labels", {}).get("applied") and rec.get("model", {}).get("applied"):
-        TUNE.update(on=True, note=("After the November 2026 review (2026 calendar, section “November review”): Low labels are leans, not day calls, and the model's "
-                                   "percentages are no longer coloured. Tested out of sample (2013–2026, everything chosen on earlier years), neither the labels nor the model "
-                                   "beat chance on any market; treat both as leanings."))
+        TUNE.update(on=True, note="Published labels are display only. Historical results are retrospective. "
+                    + rec["model"].get("evidence", "") + " Future probabilities remain unverified.")
     ok = rec.get("big_days", {}).get("vol_ok")
     if ok is not None and (pathlib.Path(out_dir) / "bigday_clean_test_ET.json").exists():
         TUNE["vol_ok"] = ok

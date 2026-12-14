@@ -60,7 +60,7 @@ def as_date(x):
     return dt.date.fromisoformat(str(x)[:10])
 
 
-def forward_rules(a, b):
+def forward_rules(a, b, source_windows=None):
     """Gold rule windows in [a, b], named and expanded exactly as in big_move_analysis.rule_days."""
     B = load(ROOT / "tools" / "backtest_gold.py", "bt")
     if MC.MARKET:                                   # stock indices: the general-market rule set, as tools/market_events.py
@@ -76,11 +76,15 @@ def forward_rules(a, b):
     ctxs = [Ctx(grid, Sky.load(ROOT / "build" / f"astronomy_{y}.json"), y) for y in sorted({a.year, b.year, b.year + 1})
             if (ROOT / "build" / f"astronomy_{y}.json").exists()]
     act = collections.defaultdict(set)
-    for e in B.collect(ctxs):
+    for e in B.effective_events(ctxs):
         if e.get("tone") not in ("Bullish", "Bearish", "Mixed"):
             continue
         s = as_date(e["day"] or e["start"])
         en = as_date(e.get("end"))
+        if source_windows is not None and e["rule_id"] in (
+                "ta_s35a01_retro_mercury_or_jupiter", "ta_s35a17b_moon_mercury_alone"):
+            for offset in range(((en or s) - s).days + 1):
+                source_windows[e["rule_id"]].add(s + dt.timedelta(days=offset))
         if en is None or (en - s).days < 1:
             s, en = s - dt.timedelta(days=3), s + dt.timedelta(days=3)
         d = max(s, a)

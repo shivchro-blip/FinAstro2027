@@ -269,6 +269,16 @@ def onset(rule_id, start):
                          day=min(local.day, calendar.monthrange(year, month)[1]))
 
 
+def effective_events(ctxs):
+    """Display the attributed effect, preserving the original ingress separately."""
+    rows = collect(ctxs)
+    for row in rows:
+        if row["rule_id"] in DELAYED:
+            row["ingress"] = row["start"]
+            row["start"] = onset(row["rule_id"], row["start"])
+    return rows
+
+
 def score(e):
     s = max(onset(e["rule_id"], e["start"]), P0)
     if e["rule_id"] in DELAYED:

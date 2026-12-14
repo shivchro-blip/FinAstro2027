@@ -112,7 +112,7 @@ def forward(B):
     B.P0, B.P1 = F0, F1
     grid = Grid(utc(2026, 5, 1), utc(2028, 3, 1))
     ctxs = [Ctx(grid, Sky.load(ROOT / "build" / f"astronomy_{y}.json"), y) for y in (2026, 2027)]
-    evs = B.collect(ctxs)
+    evs = B.effective_events(ctxs)
     evs.sort(key=lambda e: (e["start"], e["rule_id"]))
     return evs
 

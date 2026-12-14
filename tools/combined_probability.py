@@ -139,7 +139,8 @@ def tbl_state(lab):
 # ------------------------------------------------------------------ data
 def market_history(end):
     f = CACHE / "market_label_history.json.gz"
-    if f.exists():
+    records = [OUT / f"{prefix}_backtest_2000-2026_ET.json" for prefix in ("market", "calendar_rules")]
+    if f.exists() and all(p.stat().st_mtime <= f.stat().st_mtime for p in records):
         h = json.load(gzip.open(f, "rt", encoding="utf-8"))
         if h.get("to", "") >= str(end):
             return {mk: {dt.date.fromisoformat(k): tuple(v) for k, v in h[mk].items()} for mk in ("spx", "sensex")}
@@ -176,8 +177,36 @@ def select(rows, layers, target):
 
 
 def check_history(h):
-    if h.get("feature_cutoff_exclusive") != str(FIT_FROM):
+    if h.get("feature_cutoff_exclusive") != str(FIT_FROM) or h.get("schema") != "frozen-v2":
         raise ValueError("Stale metals history. Rebuild with test_signal_table.py")
+
+
+def frozen_labels(h, end):
+    check_history(h)
+    if str(end) > h["through"]:
+        raise ValueError("Forecast extends beyond frozen feature coverage")
+    return {dt.date.fromisoformat(k): tuple(v) for k, v in h["walk_forward"].items()}
+
+
+def predictive_state(market, day, labels, bias=None, vedic=None):
+    """Whitelist exactly the same inputs for estimation and forecast."""
+    if market in ("gold", "silver"):
+        state = {"table": tbl_state(labels.get(day))}
+        if market == "gold":
+            state["v1"] = bias
+        return state
+    return {key: vedic[key] for key in RESEARCH[market]}
+
+
+def validation_text(result):
+    parts = []
+    for mk, m in result["markets"].items():
+        r = m["walk_forward"]["up5"]["all"]
+        desc = f'{r["skill"]}% skill' if m["layers"] else 'baseline only'
+        parts.append(f'{NAME[mk]} {desc} (n={r["n"]})')
+    return (f'Retrospective five-session Brier skill versus training frequencies, '
+            f'{result["validation"]} to before {result["start"]}. ' + ", ".join(parts) +
+            ". Future probabilities remain unverified.")
 
 
 def build(end, *, research_only=False):
@@ -196,7 +225,7 @@ def build(end, *, research_only=False):
         h = json.load(gzip.open(CACHE / f"{mk}_label_history.json.gz", "rt", encoding="utf-8"))
         check_history(h)
         ins = {dt.date.fromisoformat(k): tuple(v) for k, v in h["in_sample"].items()}
-        wf = {dt.date.fromisoformat(k): tuple(v) for k, v in h["walk_forward"].items()}
+        wf = frozen_labels(h, end)
         pubm = table_rows(OUT / f"{mk}_signals_2026-11-22_to_2027-12-31_ET.json")
         ins.update(pubm)
         # Published full-sample labels remain display-only.
@@ -206,8 +235,7 @@ def build(end, *, research_only=False):
     data = {}
     for mk in ("gold", "silver", "spx", "sensex"):
         P = prices(mk, end)
-        # Sparse label histories end on Nov 20. Missing later states are unknown.
-        last = min(end, dt.date(2026, 11, 20)) if research_only and mk in labels else end
+        last = end
         D = [d for d in P if dt.date(2000, 1, 1) <= d <= last]
         recs = []
         for i in range(1, len(D)):
@@ -238,7 +266,10 @@ def build(end, *, research_only=False):
                     skyc[d] = sky(d)
                     ved[d] = vedic_states(d, skyc[d], sbc[d], charts)
                 st.update(ved[d])
-            recs.append(dict(d=d, r1=r1, r5=r5, st=st, st_wf={**st, **st_wf}, end5=D[i + 4] if i + 4 < len(D) else None,
+            features = predictive_state(mk, d, labels[mk][1] if mk in labels else {},
+                                        st.get("v1"), st)
+            # Descriptive keys remain available for legacy consumers.
+            recs.append(dict(d=d, r1=r1, r5=r5, st=st, st_wf={**st_wf, **features}, end5=D[i + 4] if i + 4 < len(D) else None,
                              up1=r1 > 0, up5=None if r5 is None else r5 > 0, big=abs(r1) >= BIG[mk]))
         data[mk] = recs
     return data

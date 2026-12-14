@@ -543,7 +543,7 @@ def load_tool(name):
     return m
 
 
-def month_days(a, b, nsl):
+def month_days(a, b, nsl, batch=None):
     """Day data for a range beyond the 2026 calendar (January 2027): the same layers, built with forward_daybyday.build,
     plus the Solar return day call and month reading, Paap Kartari spans, gold notes and the new-source items."""
     cachef = OUT / "backtest" / f"days_{a}_to_{b}.json.gz"
@@ -553,9 +553,12 @@ def month_days(a, b, nsl):
         print("reusing", cachef.name)
         add_notes(c["days"])
         return c["days"], c["items"], c["context"]
-    FD = load_tool("forward_daybyday")
-    res = FD.build(a, b)
-    days = res["days"]
+    if batch is None:
+        days = load_tool("forward_daybyday").build(a, b)["days"]
+    else:
+        days = [x for x in batch if str(a) <= x["date"] <= str(b)]
+        if len(days) != (b-a).days+1:
+            raise ValueError("Incomplete forecast batch")
     SRG = load_tool("solar_return_generate")
     _, ms = SRG.NC.backtest("A")
     SRG.START_DATES[:] = [m["start"].astimezone(ET).date() for m in ms]
@@ -693,9 +696,14 @@ def main():
     if not want or "dec" in want:                            # every week from 1 Dec to 31 Dec 2026, from the 2026 calendar
         for a, b in chunks(dt.date(2026, 12, 1), dt.date(2026, 12, 31)):
             week(a, b, cal["days"], nsl["calendar"]["items"], MK, cache)
+    # All 2027 months share one fit cutoff. Compute the year once. Never
+    # combine November 2026 with this batch because its fit ends in October.
+    batch = None
+    if "--year-batch" in sys.argv:
+        batch = load_tool("forward_daybyday").build(dt.date(2027,1,1), dt.date(2027,12,31))["days"]
     for tok, (a, b) in MONTHS_2027.items():                  # 2027 months, built with the same layers
         if not want or tok in want:
-            days, items, context = month_days(a, b, nsl)
+            days, items, context = month_days(a, b, nsl, batch)
             for wa, wb in chunks(a, b):
                 week(wa, wb, days, items, MK, cache, context)
     if not want or "nov" in want:                            # November 2026, scored afterwards against what markets did

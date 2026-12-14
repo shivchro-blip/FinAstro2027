@@ -12,7 +12,8 @@ Instruments scored: SPX -> S&P 500; NIFTY -> BSE Sensex (the Nifty series on Yah
 NDX / BANKNIFTY / MCX duplicates, USDINR, SUGAR and CL are not scored (no 26-year series here).
 Each rule's day rows are merged into episodes (consecutive venue days with the same verdict).
 Directional verdicts (Bullish / Bearish wording) are scored as in PROJECT_KNOWLEDGE section 6:
-entry = last close before the first day; episodes of 3+ days to the close of their last day,
+index day rules enter at the first session open. Metals and timed windows use the prior close.
+Episodes of 3+ days run to the close of their last day,
 shorter ones on the 5-session move; FLAT under 0.5%; same-year base; binomial p; BH q.
 Rules the calendar prints with no direction (condition-only, turning points, volatility) are
 scored on volatility instead: did a big day (±2%; silver ±3.5%) fall inside the episode, against

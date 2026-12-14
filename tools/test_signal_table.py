@@ -242,7 +242,18 @@ def main():
                 while d <= d1:
                     windows[e["rule_id"]].add(d)
                     d += dt.timedelta(days=1)
-    for x in days:
+    # Generate price-free future rows with the same daily factors and source
+    # scoring as historical rows. Never infer inputs from published labels.
+    future = []
+    first = days[-1]["date"] + dt.timedelta(days=1)
+    last = dt.date(2027, 12, 31)
+    forward = load(ROOT / "tools" / "big_move_forward.py", "feature_forward")
+    rules = forward.forward_rules(first, last, windows)
+    sky_events = M.load_events(range(first.year - 1, last.year + 1))
+    for i in range((last-first).days+1):
+        d = first + dt.timedelta(days=i)
+        future.append(dict(date=d, f=M.day_factors(d, sky_events, rules)))
+    for x in days + future:
         x["fast"] = F.day_fast(x["date"], ev)
         if MC.METAL == "gold":
             s = snapshot(dt.datetime(x["date"].year, x["date"].month, x["date"].day, 12, tzinfo=ET).astimezone(dt.timezone.utc))
@@ -277,12 +288,13 @@ def main():
     t1 = F.table(win1, M, 12)
     fast1 = {f for f, r in t1.items() if r["lift"] and r["lift"] > 1 and r["p"] < 0.10 and r["episodes"] >= 5}
     days_wf = [dict(x) for x in days]
-    classify(days_wf, leads1, fast1)
+    classify(days_wf + future, leads1, fast1)
     wf = evaluate(days_wf, D, C, SPLIT, dt.date(2026, 11, 20))
     # full daily label history (in-sample definitions and walk-forward re-pick) for tools/combined_probability.py
     with gzip.open(OUT / "backtest" / f"{MC.METAL}_label_history.json.gz", "wt", encoding="utf-8") as fh:
-        json.dump(dict(feature_cutoff_exclusive=str(FEATURE_END), in_sample={str(x["date"]): [x["sig"], x["st"]] for x in days if x["sig"]},
-                       walk_forward={str(x["date"]): [x["sig"], x["st"]] for x in days_wf if x["sig"]}), fh)
+        json.dump(dict(schema="frozen-v2", through=str(last), leads=leads1, fast=sorted(fast1),
+                       feature_cutoff_exclusive=str(FEATURE_END), in_sample={str(x["date"]): [x["sig"], x["st"]] for x in days if x["sig"]},
+                       walk_forward={str(x["date"]): [x["sig"], x["st"]] for x in days_wf + future if x["sig"]}), fh)
     # source rules only (no data-picked parts): U2, Venus, Saturn-nakshatra
     days_src = [dict(x) for x in days]
     classify(days_src, {}, set())

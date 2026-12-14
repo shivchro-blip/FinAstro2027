@@ -83,6 +83,14 @@ class Market:
         rows = list(csv.DictReader(open(OUT / "backtest" / self.cfg["file"])))
         self.D = [dt.date.fromisoformat(r["date"]) for r in rows]
         self.C = [float(r["close"]) for r in rows]
+        self.O = [float(r["open"]) if r.get("open") else None for r in rows]
+        if self.D != sorted(set(self.D)):
+            raise ValueError("Session dates must be unique and sorted")
+        self.early = {}
+        if self.cfg["file"].startswith("spx_GSPC"):
+            with open(ROOT / "config" / "nyse_early_close.csv") as src:
+                self.early = {dt.date.fromisoformat(r["date"]): dt.time.fromisoformat(r["close_et"])
+                              for r in csv.DictReader(src)}
         self._base = {}
         self.yend = {}
         for i, d in enumerate(self.D):
@@ -90,14 +98,27 @@ class Market:
 
     def session_day(self, t):
         x = t.astimezone(self.cfg["tz"])
-        return x.date() + (dt.timedelta(days=1) if x.time() >= self.cfg["close"] else dt.timedelta(0))
+        close = self.early.get(x.date(), self.cfg["close"])
+        return x.date() + dt.timedelta(days=int(x.time() >= close))
 
-    def base(self, y, n, lo=P0, hi=P1):
+    def entry_price(self, i, day_rule):
+        price = self.O[i+1] if day_rule else self.C[i]
+        if price is None or not math.isfinite(price) or price <= 0:
+            raise ValueError(f"Missing entry price for {self.key} session {self.D[i+1]}")
+        return price
+
+    def result(self, a, b, y, day_rule):
+        price = self.entry_price(a, day_rule)
+        return dict(entry=self.D[a+int(day_rule)], entry_price=price,
+                    basis="open" if day_rule else "prior_close", exit=self.D[b],
+                    n=b-a, ret=(self.C[b]/price-1)*100, year=y)
+
+    def base(self, y, n, lo=P0, hi=P1, day_rule=False):
         """P(up | |move| > FLAT) over n-session moves starting in Nov-Nov year y."""
-        k = (y, n, lo, hi)
+        k = (y, n, lo, hi, day_rule)
         if k not in self._base:
             ii = [i for i in range(len(self.D) - n) if nov_year(self.D[i+1]) == y and lo <= self.D[i+1] and self.D[i+n] < hi]
-            rs = [(self.C[i + n] / self.C[i] - 1) * 100 for i in ii]
+            rs = [(self.C[i + n] / self.entry_price(i, day_rule) - 1) * 100 for i in ii]
             u, d_ = sum(r >= FLAT for r in rs), sum(r <= -FLAT for r in rs)
             self._base[k] = u / max(u + d_, 1)
         return self._base[k]
@@ -122,8 +143,7 @@ class Market:
             b = a + H
         if b >= len(self.D) or self.D[b] >= P1:
             return None
-        ret = (self.C[b] / self.C[a] - 1) * 100
-        return dict(entry=self.D[a], n=b - a, ret=ret, year=y)
+        return self.result(a, b, y, bool(e["day"]) and self.key in ("spx", "sensex"))
 
 
 def aggregate(rows, mk, lo=P0, hi=P1):
@@ -134,7 +154,8 @@ def aggregate(rows, mk, lo=P0, hi=P1):
     yrs = collections.defaultdict(lambda: [0, 0])
     for e, s in rows:
         # Older specialized score producers provide only the entry and length.
-        i = bisect.bisect_left(mk.D, s["entry"])
+        day_rule = s.get("basis") == "open"
+        i = bisect.bisect_left(mk.D, s["entry"]) - int(day_rule)
         if not (lo <= mk.D[i+1] and mk.D[i+s["n"]] < hi):
             continue
         bull = e["tone"] == "Bullish"
@@ -143,7 +164,7 @@ def aggregate(rows, mk, lo=P0, hi=P1):
         if abs(s["ret"]) < FLAT:
             fl += 1
             continue
-        pu = mk.base(s["year"], s["n"], lo, hi)
+        pu = mk.base(s["year"], s["n"], lo, hi, day_rule)
         exp += pu if bull else 1 - pu
         yrs[s["year"]][0] += 1
         if dret > 0:
@@ -328,7 +349,7 @@ def write(res):
                       for x in sorted(res["rules"], key=lambda x: x["title"]))
     page = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Market Rules Backtest</title><style>{css}</style></head><body>
 <h1>Stock-market rules from the documents, tested on 26 years of the S&amp;P 500 and the BSE Sensex (20 Nov 2000 – 20 Nov 2026)</h1>
-<p class="m">Every general-market rule in TA, KD and the 2026 document that can be computed, scored like the gold rules: entry at the last close before the event in the exchange's own time,
+<p class="m">Every general-market rule in TA, KD and the 2026 document that can be computed, scored like the gold rules: day rules at the first available session open, timed events from the prior close in exchange time,
 windows to their last close, instants on 5 sessions, FLAT under 0.5%, each rule compared with how often the index went that way over the same horizon in the same Nov–Nov year (the base).
 With several hundred rules tested, about 5% will show p &lt; 0.05 by luck alone, so the false-discovery-rate q and the walk-forward column are the honest guides.</p>
 <h2>Summary</h2>
