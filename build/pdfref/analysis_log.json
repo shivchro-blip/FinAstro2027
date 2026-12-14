@@ -1485,6 +1485,18 @@
     "tests/test_gold_trading.py",
     ".gitignore"
    ]
+  },
+  {
+   "date": "2026-12-14",
+   "pr": "96",
+   "topic": "Gold and silver, Mon 14 Dec 2026 scored; reading for Tue 15 Dec",
+   "analysis": "Yahoo daily and hourly COMEX bars for 14 Dec (close at 16:59 ET), hourly path against the sky; Tuesday's factors backtested on gold 2000-2026 (share up vs the same year's base): Moon-Mars opposition sessions, Moon 7th from Mars, Moon 7th from Mars and Jupiter, Moon in Shatabhisha, Moon in Aquarius, last Scorpio-Sun session, Sun gandanta, Tuesdays, and two price-only checks after falls.",
+   "result": "14 Dec: gold 3,686.5 (-1.53%), silver 42.03 (about -2.9%). Reading: no lean (not scored); calendar gold Bullish Low wrong, silver Bullish High wrong. Path: high 3,770 Sun 19:00 ET, slide overnight, main fall 09:00-12:00 ET into the Moon-Rahu conjunction (11:10) and Moon into Aquarius (12:06), low 3,676, then flat; both factors at chance since 2000. Yahoo revised 11 Dec: gold 3,753.4 -> 3,743.7 (the 13:20 settlement; 11 Dec now -0.06%, flat, direction against the 'up' reading); silver 43.88 -> 43.29, which matches no 11 Dec trade in Yahoo's intraday data (43.6-43.9): likely a data error, left as downloaded. 15 Dec: no lean; every factor at chance (Moon-Mars opposition 54% vs 53%; Moon opposite Mars and Jupiter 20/46, 43% vs 54%, p 0.23; Shatabhisha 51%; Tuesdays 52%; after a 1.5% fall 55% vs 53%); last Scorpio-Sun session 9/26 up (35% vs 53%, p 0.09), unsourced and one of ten tried. Calendar gold Bullish Low (no trade), silver Bullish High; 16 Dec gold no signal.",
+   "files": [
+    "build/pdfref/gold_day_readings.json",
+    "build/pdfref/backtest/*.csv",
+    "build/pdfref/december_postmortem_ET.json"
+   ]
   }
  ]
 }
