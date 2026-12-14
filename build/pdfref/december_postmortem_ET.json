@@ -1,5 +1,5 @@
 {
- "made": "2026-12-11T18:05-05:00",
+ "made": "2026-12-14T18:05-05:00",
  "markets": {},
  "table": [
   {
@@ -111,6 +111,18 @@
    "result": null
   },
   {
+   "market": "spx",
+   "date": "2026-12-14",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 52.5,
+   "base1": 53.6,
+   "close": 6984.58,
+   "move": -1.15,
+   "range": 2.02,
+   "result": null
+  },
+  {
    "market": "sensex",
    "date": "2026-12-01",
    "label": "No signal",
@@ -213,9 +225,21 @@
    "why": "no tested rule active",
    "up1": 53.2,
    "base1": 53.3,
-   "close": 84623.56,
-   "move": 0.93,
+   "close": 84605.19,
+   "move": 0.91,
    "range": 1.66,
+   "result": null
+  },
+  {
+   "market": "sensex",
+   "date": "2026-12-14",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 53.2,
+   "base1": 53.3,
+   "close": 84350.42,
+   "move": -0.3,
+   "range": 1.04,
    "result": null
   },
   {
@@ -321,10 +345,22 @@
    "why": "Mercury with the Sun",
    "up1": 53.4,
    "base1": 52.7,
-   "close": 3753.4,
-   "move": 0.2,
+   "close": 3743.7,
+   "move": -0.06,
    "range": 2.69,
-   "result": "right (under 0.5%)"
+   "result": "wrong (under 0.5%)"
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-14",
+   "label": "Bullish Low",
+   "why": "Mercury with the Sun",
+   "up1": 53.4,
+   "base1": 52.7,
+   "close": 3686.5,
+   "move": -1.53,
+   "range": 2.53,
+   "result": "wrong"
   },
   {
    "market": "silver",
@@ -429,10 +465,22 @@
    "why": "no tested rule active",
    "up1": 51.8,
    "base1": 52.8,
-   "close": 43.88,
-   "move": -0.04,
-   "range": 4.65,
+   "close": 43.29,
+   "move": -1.39,
+   "range": 2.82,
    "result": null
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-14",
+   "label": "Bullish High",
+   "why": "Retrograde Mercury or Jupiter; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "up1": 53.8,
+   "base1": 52.8,
+   "close": 42.03,
+   "move": -2.92,
+   "range": 5.84,
+   "result": "wrong"
   }
  ],
  "rule": {
