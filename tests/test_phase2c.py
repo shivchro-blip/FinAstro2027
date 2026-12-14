@@ -118,3 +118,20 @@ def test_display_delay_is_applied_once(monkeypatch):
     for e in gold.effective_events([]):
         assert e["ingress"] == t
         assert e["start"].date() == dt.date(2026,2,28)
+
+
+def test_weekly_cutoff_excludes_immature_five_session_outcome():
+    import week_deep_dive as week
+    mk = week.T.markets()["spx"]
+    mk.p1 = dt.date(2024, 11, 30)
+    t = dt.datetime.fromisoformat("2024-11-27T10:30:00-05:00")
+    stats = week.score_class([t], {"spx":mk})["spx"]
+    assert stats["h1"]["n"] == 1
+    assert stats["h5"]["n"] == 0 and stats["h5"]["mean"] is None
+
+
+def test_postmortem_uses_early_close():
+    import december_postmortem as pm
+    dates = [dt.date(2026,12,24),dt.date(2026,12,28)]
+    t = dt.datetime.fromisoformat("2026-12-24T13:01:00-05:00")
+    assert pm.session_day("spx",t,dates)==1

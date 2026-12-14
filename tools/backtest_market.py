@@ -77,6 +77,12 @@ def nov_year(d):
     return d.year if d >= dt.date(d.year, 11, 20) else d.year - 1
 
 
+def nyse_early_closes():
+    with open(ROOT / "config" / "nyse_early_close.csv") as src:
+        return {dt.date.fromisoformat(r["date"]): dt.time.fromisoformat(r["close_et"])
+                for r in csv.DictReader(src)}
+
+
 class Market:
     def __init__(self, key):
         self.key, self.cfg = key, MARKETS[key]
@@ -88,9 +94,7 @@ class Market:
             raise ValueError("Session dates must be unique and sorted")
         self.early = {}
         if self.cfg["file"].startswith("spx_GSPC"):
-            with open(ROOT / "config" / "nyse_early_close.csv") as src:
-                self.early = {dt.date.fromisoformat(r["date"]): dt.time.fromisoformat(r["close_et"])
-                              for r in csv.DictReader(src)}
+            self.early = nyse_early_closes()
         self._base = {}
         self.yend = {}
         for i, d in enumerate(self.D):

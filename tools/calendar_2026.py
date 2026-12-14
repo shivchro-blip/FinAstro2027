@@ -1941,6 +1941,8 @@ def bhadra_windows(doc, days):
     sec-142 tone parts, the market hours each touches, and the session its record is scored from."""
     open_days = {mk: sorted(dt.date.fromisoformat(x["date"]) for x in days if mk in x["prob"]) for mk in ("spx", "sensex")}
     out = []
+    from backtest_market import nyse_early_closes
+    early = nyse_early_closes()
     for r in doc["bhadra_dec"]:
         s_ = dt.datetime.strptime(f"2026 {r['start']}", "%Y %d %b %H:%M").replace(tzinfo=IST_TZ)
         e_ = dt.datetime.strptime(f"2026 {r['end']}", "%Y %d %b %H:%M").replace(tzinfo=IST_TZ)
@@ -1953,11 +1955,11 @@ def bhadra_windows(doc, days):
             close_t, tz = BH_CLOSE[mk]
             for d in open_days[mk]:
                 a_ = dt.datetime.combine(d, BH_OPEN[mk], tz)
-                b_ = dt.datetime.combine(d, close_t, tz)
+                b_ = dt.datetime.combine(d, early.get(d, close_t) if mk == "spx" else close_t, tz)
                 if s_ < b_ and e_ > a_:
                     touch.append(f"{SHORT[mk]} {d:%a %d %b}")
             x = s_.astimezone(tz)
-            sd = x.date() + (dt.timedelta(days=1) if x.time() >= close_t else dt.timedelta(0))
+            sd = x.date() + (dt.timedelta(days=1) if x.time() >= (early.get(x.date(), close_t) if mk == "spx" else close_t) else dt.timedelta(0))
             nxt = next((d for d in open_days[mk] if d >= sd), None)
             if nxt:
                 scored[mk] = nxt

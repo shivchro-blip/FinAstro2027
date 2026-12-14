@@ -20,8 +20,10 @@ two calendars are not kept, user 27 Nov 2026).
 """
 from __future__ import annotations
 
+import bisect
 import collections
 import datetime as dt
+import functools
 import json
 import pathlib
 import re
@@ -49,6 +51,7 @@ YOGAS = ["Vishkambha", "Priti", "Ayushman", "Saubhagya", "Shobhana", "Atiganda",
 PHASE = {"New Moon": 0, "First Quarter": 90, "Full Moon": 180, "Last Quarter": 270}
 
 
+@functools.lru_cache(maxsize=750000)
 def lon(x, b, sid=True):
     if b in T.BODY:
         return T.pos(x, b, sid)[0]
@@ -297,22 +300,22 @@ def score_class(times, MK):
         rec = {}
         for h in (1, 5):
             evs = [T.ev(t, "Bullish", None, h=h) for t in times]
-            rows = [(e, s) for e in evs if (s := mk.score(e))]
-            up = BM.aggregate(rows, mk)
-            dn = BM.aggregate([(dict(e, tone="Bearish"), s) for e, s in rows], mk)
+            rows = [(e, s) for e in evs if (s := mk.score(e)) and s["exit"] < mk.p1]
+            up = BM.aggregate(rows, mk, mk.p0, mk.p1)
+            dn = BM.aggregate([(dict(e, tone="Bearish"), s) for e, s in rows], mk, mk.p0, mk.p1)
             dec = up["worked"] + up["failed"]
             p2 = min(1.0, 2 * min(up["p_value"] or 1, dn["p_value"] or 1)) if dec else None
             rec[f"h{h}"] = dict(n=up["n"], up=up["worked"], down=up["failed"], up_pct=up["hit_rate"], base=up["base_rate"],
                                 mean=round(statistics.fmean([s["ret"] for _, s in rows]), 2) if rows else None, p2=round(p2, 4) if p2 is not None else None)
         # big days: |1-session move| above that Nov-Nov year's 90th percentile
-        thr, big, tot = {}, 0, 0
+        thr, big, tot = vars(mk).setdefault("_big_thresholds", {}), 0, 0
         for t in times:
             s = mk.score(T.ev(t, "Bullish", None, h=1))
-            if not s or not (mk.p0 <= s["entry"] < mk.p1):
+            if not s or not (mk.p0 <= s["exit"] < mk.p1):
                 continue
             y = s["year"]
             if y not in thr:
-                mv = sorted(abs(mk.C[i + 1] / mk.C[i] - 1) * 100 for i in range(1, len(mk.D) - 1) if BM.nov_year(mk.D[i]) == y)
+                mv = sorted(abs(mk.C[i + 1] / mk.C[i] - 1) * 100 for i in range(1, len(mk.D) - 1) if mk.p0 <= mk.D[i+1] < mk.p1 and BM.nov_year(mk.D[i+1]) == y)
                 thr[y] = mv[int(len(mv) * 0.9)] if mv else 99
             tot += 1
             big += abs(s["ret"]) > thr[y]
@@ -519,13 +522,13 @@ def checks(per_day, classes, cache, MK, unclassified):
     up = dn = 0
     for t in times:
         x = t.astimezone(ET)
-        sday = x.date() + (dt.timedelta(days=1) if x.time() >= dt.time(16, 0) else dt.timedelta(0))
-        i = max(j for j in range(len(mk.D)) if mk.D[j] < sday) if mk.D[0] < sday else None
-        if i is None or i + 5 >= len(mk.D) or not (mk.p0 <= mk.D[i] < mk.p1) or sday > mk.p1:
+        sday = x.date() + (dt.timedelta(days=1) if x.time() >= mk.early.get(x.date(), dt.time(16, 0)) else dt.timedelta(0))
+        i = bisect.bisect_left(mk.D, sday) - 1
+        if i < 1 or i + 5 >= len(mk.D) or not (mk.p0 <= mk.D[i+1] and mk.D[i+5] < mk.p1):
             continue
         r = (mk.C[i + 5] / mk.C[i] - 1) * 100
-        up += r > 0.5
-        dn += r < -0.5
+        up += r >= BM.FLAT
+        dn += r <= -BM.FLAT
     st = classes[key]["stats"]["spx"]["h5"]
     add("Independent recount of one result from raw prices", (up, dn) == (st["up"], st["down"]),
         f"{classes[key]['label']} S&P 5 sessions: recount {up} up / {dn} down vs tool {st['up']} / {st['down']}")

@@ -18,6 +18,7 @@ from __future__ import annotations
 import bisect
 import collections
 import csv
+import sys
 import datetime as dt
 import gzip
 import json
@@ -26,6 +27,9 @@ import pathlib
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "tools"))
+from backtest_market import nyse_early_closes
+EARLY = nyse_early_closes()
 OUT = ROOT / "build" / "pdfref"
 BT = OUT / "backtest"
 ET, IST = ZoneInfo("America/New_York"), ZoneInfo("Asia/Kolkata")
@@ -60,7 +64,7 @@ def p_two(k, n, p):
 
 def session_day(mk, t, D):
     x = t.astimezone(TZ[mk])
-    d = x.date() + (dt.timedelta(days=1) if x.time() >= CLOSE[mk] else dt.timedelta(0))
+    d = x.date() + (dt.timedelta(days=1) if x.time() >= (EARLY.get(x.date(), CLOSE[mk]) if mk == "spx" else CLOSE[mk]) else dt.timedelta(0))
     i = bisect.bisect_left(D, d)
     return i if i < len(D) else None
 
