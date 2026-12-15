@@ -94,6 +94,7 @@ STEPS = [
     ["tools/calendar_2026.py"],                        # include the corrected December weeks
     ["tools/doc_dec2026_coverage.py"],                 # every December entry of the 2026 document against the calendar (re-runs the calendar if it changed)
     ["tools/december_postmortem.py"],                  # December so far: calendar vs market, and the Sensex 2-3 Dec post-mortem (re-runs the calendar if it changed)
+    ["tools/miss_tracker.py"],                         # where the calls went wrong: sky states on during each miss, tested 2000-2026 (re-runs the calendar if it changed)
     ["tools/rule_tally.py", "2026-11-20", "2026-11-23"],
 ]
 
@@ -115,7 +116,8 @@ def main():
     for s in STEPS:
         if s == ["tools/backtest_market.py"] and not (ROOT / "build/pdfref/backtest/market_events_2000-2026.json.gz").exists():
             run(["tools/market_events.py"])
-        feeds = {"tools/doc_dec2026_coverage.py": "doc_dec2026_coverage_ET.json", "tools/december_postmortem.py": "december_postmortem_ET.json"}
+        feeds = {"tools/doc_dec2026_coverage.py": "doc_dec2026_coverage_ET.json", "tools/december_postmortem.py": "december_postmortem_ET.json",
+                 "tools/miss_tracker.py": "miss_tracker_ET.json"}
         f = ROOT / "build/pdfref" / feeds[s[0]] if s[0] in feeds else None
         before = f.read_bytes() if f and f.exists() else None
         run(s)

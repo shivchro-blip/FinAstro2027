@@ -91,3 +91,27 @@ def test_next_calls_helper(capsys):
         out = capsys.readouterr().out
         assert "TODAY: BUY" in out and "Size for a $50,000 account" in out
         assert "Low  " not in out.split("Next calls to trade")[1]
+
+
+def test_miss_tracker():
+    """Where the calls went wrong: every miss listed, every state on during a miss tested, BH applied, nothing added as a rule."""
+    f = ROOT / "build/pdfref/miss_tracker_ET.json"
+    if not f.exists():
+        pytest.skip("run tools/miss_tracker.py")
+    mt = json.loads(f.read_text())
+    pm = json.loads((ROOT / "build/pdfref/december_postmortem_ET.json").read_text())
+    scored = {(t["market"], t["date"]) for t in pm["table"] if t["market"] in ("gold", "silver") and t.get("result")}
+    assert {(x["market"], x["date"]) for x in mt["days"]} == scored
+    for m, recs in mt["candidates"].items():
+        misses = {x["date"] for x in mt["days"] if x["market"] == m and x["result"].startswith("wrong")}
+        for r in recs:
+            assert r["misses"] and set(r["misses"]) <= misses
+            assert 0 <= r["q"] <= 1 and r["q"] >= (r["all"]["p"] or 0) - 1e-9
+            assert r["watch"] == bool(r.get("against_call") and r["q"] < 0.10 and r.get("both_halves"))
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("mt", ROOT / "tools/miss_tracker.py")
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    on = m.states(dt.date(2026, 12, 14))
+    assert {"Jupiter retrograde", "Mars in Leo", "Saturn in Pisces", "Mars–Jupiter together", "Sun–Mercury together"} <= on
+    assert m.bh([0.01, 0.04, 0.03]) == [0.03, 0.04, 0.04]

@@ -1497,6 +1497,20 @@
     "build/pdfref/backtest/*.csv",
     "build/pdfref/december_postmortem_ET.json"
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "pr": "96",
+   "topic": "Where the calls went wrong: gold and silver misses of 10-14 Dec 2026 against every sky state, in our rules or not",
+   "analysis": "Final 14 Dec settlements (Yahoo revised: gold 3,689.6, -1.45%; silver 41.73, -3.61%). New tool tools/miss_tracker.py: sky states at noon ET for each scored December day; every state on during a miss backtested on the same market 2000-11-20 to 2026-11-20 (section 6 daily method, Poisson-binomial p, BH, both halves, year-normalised volatility, episodes).",
+   "result": "42 gold and 38 silver states tested; none beats chance (lowest BH q 0.99 gold, 1.00 silver); volatility normal. Strongest gold: Mars in Leo 278/575 up (48.3% vs 52.4%, p 0.0538, q 0.9925, halves 48.5/48.1), also on during the right days. Stations before the fall (Saturn 8-11 Dec, Jupiter 9-12 Dec): Jupiter stationary 122/248 up (49.2% vs 53.1%, p 0.2402, q 0.9925, halves 47.2/51.2); Saturn stationary 108/198 up (54.5% vs 53.0%, p 0.7192, q 0.9925, halves 55.0/54.1). Verdict: no planetary position explains the misses; the static Bullish Low label (U2 Mercury with the Sun, at chance on new data) does. Watch list empty. Tracker added to refresh_all and the calendar.",
+   "files": [
+    "tools/miss_tracker.py",
+    "build/pdfref/miss_tracker_ET.json",
+    "tools/calendar_2026.py",
+    "tools/refresh_all.py",
+    "tests/test_gold_trading.py"
+   ]
   }
  ]
 }
