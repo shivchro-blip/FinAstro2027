@@ -2,15 +2,15 @@
  "start": "2026-11-22",
  "end": "2027-12-31",
  "base_big_rate": 7.3,
- "min_q": 0.36055559253321307,
+ "min_q": 0.37715020139457434,
  "split": {
   "split": "2013-11-20",
-  "n_leads": 23,
-  "n_held": 14,
-  "pooled_obs": 388,
-  "pooled_exp": 379.7,
-  "pooled_lift": 1.02,
-  "pooled_p": 0.34183600959644245,
+  "n_leads": 24,
+  "n_held": 15,
+  "pooled_obs": 547,
+  "pooled_exp": 531.2,
+  "pooled_lift": 1.03,
+  "pooled_p": 0.25339685962751884,
   "leads": [
    {
     "factor": "Event: Jupiter changes nakshatra",
@@ -202,6 +202,18 @@
     "h2_obs": 8,
     "h2_exp": 6.4,
     "h2_lift": 1.25,
+    "held": true
+   },
+   {
+    "factor": "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+    "side": "any",
+    "h1_obs": 233,
+    "h1_exp": 208.0,
+    "h1_lift": 1.12,
+    "h1_p": 0.04679719620359746,
+    "h2_obs": 159,
+    "h2_exp": 151.5,
+    "h2_lift": 1.05,
     "held": true
    },
    {
@@ -628,6 +640,28 @@
    "episodes": 95
   },
   {
+   "factor": "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+   "sides": [
+    {
+     "side": "any",
+     "obs": 392,
+     "exp": 359.5,
+     "lift": 1.09,
+     "p": 0.0456391303361336,
+     "h1": 1.12,
+     "h2": 1.05,
+     "held": true
+    }
+   ],
+   "lean": "either",
+   "both_halves": true,
+   "outer": false,
+   "kind": "Rule",
+   "big_rate": 8.1,
+   "up_share": 48.7,
+   "episodes": 157
+  },
+  {
    "factor": "Event: Mars-Pluto conjunction",
    "sides": [
     {
@@ -842,6 +876,12 @@
    ]
   },
   {
+   "factor": "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+   "frm": "2027-01-14",
+   "to": "2027-04-26",
+   "exact": []
+  },
+  {
    "factor": "Event: full moon",
    "frm": "2027-01-19",
    "to": "2027-01-25",
@@ -914,6 +954,12 @@
    ]
   },
   {
+   "factor": "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+   "frm": "2027-05-15",
+   "to": "2027-06-15",
+   "exact": []
+  },
+  {
    "factor": "Event: full moon",
    "frm": "2027-05-17",
    "to": "2027-05-23",
@@ -944,6 +990,12 @@
    "exact": [
     "2027-06-25"
    ]
+  },
+  {
+   "factor": "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+   "frm": "2027-07-04",
+   "to": "2027-08-24",
+   "exact": []
   },
   {
    "factor": "Event: full moon",
@@ -992,6 +1044,12 @@
    "exact": []
   },
   {
+   "factor": "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+   "frm": "2027-10-17",
+   "to": "2027-11-16",
+   "exact": []
+  },
+  {
    "factor": "Event: Jupiter changes nakshatra",
    "frm": "2027-11-01",
    "to": "2027-11-07",
@@ -1014,6 +1072,12 @@
    "exact": [
     "2027-11-26"
    ]
+  },
+  {
+   "factor": "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+   "frm": "2027-11-26",
+   "to": "2027-12-31",
+   "exact": []
   },
   {
    "factor": "Event: Sun-Uranus opposition",
@@ -1068,30 +1132,84 @@
  ],
  "stretches": [
   {
-   "frm": "2027-01-21",
+   "frm": "2027-01-19",
    "to": "2027-01-27",
    "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+    "Event: full moon",
     "Event: Jupiter changes nakshatra",
-    "Event: Jupiter changes sign",
-    "Event: full moon"
+    "Event: Jupiter changes sign"
    ],
-   "peak": 3,
+   "peak": 4,
    "peak_day": "2027-01-21",
    "up": 1,
    "down": 1,
    "lean": "either"
   },
   {
-   "frm": "2027-03-22",
-   "to": "2027-03-25",
+   "frm": "2027-02-17",
+   "to": "2027-02-23",
    "leads": [
-    "Event: Saturn combustion begins",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
    "peak": 2,
+   "peak_day": "2027-02-17",
+   "up": 0,
+   "down": 1,
+   "lean": "down"
+  },
+  {
+   "frm": "2027-03-19",
+   "to": "2027-03-26",
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+    "Event: full moon",
+    "Event: Saturn combustion begins"
+   ],
+   "peak": 3,
    "peak_day": "2027-03-22",
    "up": 0,
    "down": 2,
+   "lean": "down"
+  },
+  {
+   "frm": "2027-04-19",
+   "to": "2027-04-23",
+   "leads": [
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "peak": 2,
+   "peak_day": "2027-04-19",
+   "up": 0,
+   "down": 1,
+   "lean": "down"
+  },
+  {
+   "frm": "2027-05-17",
+   "to": "2027-05-21",
+   "leads": [
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "peak": 2,
+   "peak_day": "2027-05-17",
+   "up": 0,
+   "down": 1,
+   "lean": "down"
+  },
+  {
+   "frm": "2027-06-15",
+   "to": "2027-06-15",
+   "leads": [
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "peak": 2,
+   "peak_day": "2027-06-15",
+   "up": 0,
+   "down": 1,
    "lean": "down"
   },
   {
@@ -1108,27 +1226,110 @@
    "lean": "up"
   },
   {
-   "frm": "2027-10-18",
-   "to": "2027-10-18",
+   "frm": "2027-07-15",
+   "to": "2027-07-21",
    "leads": [
     "Event: full moon",
-    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]"
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
    "peak": 2,
+   "peak_day": "2027-07-15",
+   "up": 0,
+   "down": 1,
+   "lean": "down"
+  },
+  {
+   "frm": "2027-08-16",
+   "to": "2027-08-20",
+   "leads": [
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "peak": 2,
+   "peak_day": "2027-08-16",
+   "up": 0,
+   "down": 1,
+   "lean": "down"
+  },
+  {
+   "frm": "2027-10-18",
+   "to": "2027-10-19",
+   "leads": [
+    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+    "Event: full moon"
+   ],
+   "peak": 3,
    "peak_day": "2027-10-18",
    "up": 0,
    "down": 1,
    "lean": "down"
   },
   {
+   "frm": "2027-11-01",
+   "to": "2027-11-05",
+   "leads": [
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "peak": 2,
+   "peak_day": "2027-11-01",
+   "up": 1,
+   "down": 0,
+   "lean": "up"
+  },
+  {
+   "frm": "2027-11-10",
+   "to": "2027-11-16",
+   "leads": [
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "peak": 2,
+   "peak_day": "2027-11-10",
+   "up": 0,
+   "down": 1,
+   "lean": "down"
+  },
+  {
+   "frm": "2027-11-26",
+   "to": "2027-12-03",
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+    "Event: Sun-Uranus opposition",
+    "Event: Mercury-Uranus opposition",
+    "Event: Jupiter changes sign"
+   ],
+   "peak": 3,
+   "peak_day": "2027-11-29",
+   "up": 1,
+   "down": 0,
+   "lean": "up"
+  },
+  {
+   "frm": "2027-12-10",
+   "to": "2027-12-16",
+   "leads": [
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+    "Event: Neptune stations direct"
+   ],
+   "peak": 3,
+   "peak_day": "2027-12-13",
+   "up": 1,
+   "down": 1,
+   "lean": "either"
+  },
+  {
    "frm": "2027-12-27",
    "to": "2027-12-31",
    "leads": [
     "Rule: Rahu & Mars together in any sign [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
     "State: Mars in Capricorn",
     "State: Mars with Rahu"
    ],
-   "peak": 3,
+   "peak": 4,
    "peak_day": "2027-12-27",
    "up": 1,
    "down": 0,
@@ -1675,45 +1876,55 @@
   {
    "date": "2027-01-14",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-01-15",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-01-16",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-01-17",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-01-18",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -1721,10 +1932,11 @@
    "date": "2027-01-19",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -1732,10 +1944,11 @@
    "date": "2027-01-20",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -1745,10 +1958,11 @@
    "leads": [
     "Event: Jupiter changes nakshatra",
     "Event: Jupiter changes sign",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 1
   },
@@ -1758,10 +1972,11 @@
    "leads": [
     "Event: Jupiter changes nakshatra",
     "Event: Jupiter changes sign",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 1
   },
@@ -1771,10 +1986,11 @@
    "leads": [
     "Event: Jupiter changes nakshatra",
     "Event: Jupiter changes sign",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 1
   },
@@ -1784,10 +2000,11 @@
    "leads": [
     "Event: Jupiter changes nakshatra",
     "Event: Jupiter changes sign",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 1
   },
@@ -1797,10 +2014,11 @@
    "leads": [
     "Event: Jupiter changes nakshatra",
     "Event: Jupiter changes sign",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 1
   },
@@ -1809,10 +2027,11 @@
    "weekday": true,
    "leads": [
     "Event: Jupiter changes nakshatra",
-    "Event: Jupiter changes sign"
+    "Event: Jupiter changes sign",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 1,
    "down": 0
   },
@@ -1821,190 +2040,231 @@
    "weekday": true,
    "leads": [
     "Event: Jupiter changes nakshatra",
-    "Event: Jupiter changes sign"
+    "Event: Jupiter changes sign",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 1,
    "down": 0
   },
   {
    "date": "2027-01-28",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-01-29",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-01-30",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-01-31",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-01",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-02",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-03",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-04",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-05",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-06",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-07",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-08",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-10",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-11",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-12",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-13",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-14",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-15",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-16",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -2012,10 +2272,11 @@
    "date": "2027-02-17",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2023,10 +2284,11 @@
    "date": "2027-02-18",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2034,10 +2296,11 @@
    "date": "2027-02-19",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2045,10 +2308,11 @@
    "date": "2027-02-20",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2056,10 +2320,11 @@
    "date": "2027-02-21",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2067,10 +2332,11 @@
    "date": "2027-02-22",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2078,217 +2344,264 @@
    "date": "2027-02-23",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
   {
    "date": "2027-02-24",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-25",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-26",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-27",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-02-28",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-01",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-02",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-03",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-04",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-05",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-06",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-07",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-08",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-10",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-11",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-12",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-13",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-14",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-15",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-16",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-17",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-18",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -2296,10 +2609,11 @@
    "date": "2027-03-19",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2308,10 +2622,11 @@
    "weekday": false,
    "leads": [
     "Event: Saturn combustion begins",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 2
   },
@@ -2320,10 +2635,11 @@
    "weekday": false,
    "leads": [
     "Event: Saturn combustion begins",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 2
   },
@@ -2332,10 +2648,11 @@
    "weekday": true,
    "leads": [
     "Event: Saturn combustion begins",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 2
   },
@@ -2344,10 +2661,11 @@
    "weekday": true,
    "leads": [
     "Event: Saturn combustion begins",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 2
   },
@@ -2356,10 +2674,11 @@
    "weekday": true,
    "leads": [
     "Event: Saturn combustion begins",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 2
   },
@@ -2368,10 +2687,11 @@
    "weekday": true,
    "leads": [
     "Event: Saturn combustion begins",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 2
   },
@@ -2379,199 +2699,242 @@
    "date": "2027-03-26",
    "weekday": true,
    "leads": [
-    "Event: Saturn combustion begins"
+    "Event: Saturn combustion begins",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
   {
    "date": "2027-03-27",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-28",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-29",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-30",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-03-31",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-01",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-02",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-03",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-04",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-05",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-06",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-07",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-08",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-10",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-11",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-12",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-13",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-14",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-15",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-16",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -2579,10 +2942,11 @@
    "date": "2027-04-17",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2590,10 +2954,11 @@
    "date": "2027-04-18",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2601,10 +2966,11 @@
    "date": "2027-04-19",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2612,10 +2978,11 @@
    "date": "2027-04-20",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2623,10 +2990,11 @@
    "date": "2027-04-21",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2634,10 +3002,11 @@
    "date": "2027-04-22",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2645,37 +3014,44 @@
    "date": "2027-04-23",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
   {
    "date": "2027-04-24",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-25",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-04-26",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -2866,18 +3242,22 @@
   {
    "date": "2027-05-15",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-16",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -2885,10 +3265,11 @@
    "date": "2027-05-17",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2896,10 +3277,11 @@
    "date": "2027-05-18",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2907,10 +3289,11 @@
    "date": "2027-05-19",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2918,10 +3301,11 @@
    "date": "2027-05-20",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2929,10 +3313,11 @@
    "date": "2027-05-21",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2940,10 +3325,11 @@
    "date": "2027-05-22",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -2951,208 +3337,253 @@
    "date": "2027-05-23",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
   {
    "date": "2027-05-24",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-25",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-26",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-27",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-28",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-29",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-30",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-05-31",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-01",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-02",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-03",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-04",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-05",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-06",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-07",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-08",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-10",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-11",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-12",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-13",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-06-14",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -3160,10 +3591,11 @@
    "date": "2027-06-15",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3365,99 +3797,121 @@
   {
    "date": "2027-07-04",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-05",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-06",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-07",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-08",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-10",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-11",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-12",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-13",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-14",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -3465,10 +3919,11 @@
    "date": "2027-07-15",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3476,10 +3931,11 @@
    "date": "2027-07-16",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3487,10 +3943,11 @@
    "date": "2027-07-17",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3498,10 +3955,11 @@
    "date": "2027-07-18",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3509,10 +3967,11 @@
    "date": "2027-07-19",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3520,10 +3979,11 @@
    "date": "2027-07-20",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3531,217 +3991,264 @@
    "date": "2027-07-21",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
   {
    "date": "2027-07-22",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-23",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-24",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-25",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-26",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-27",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-28",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-29",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-30",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-07-31",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-01",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-02",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-03",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-04",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-05",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-06",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-07",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-08",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-10",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-11",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-12",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-13",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -3749,10 +4256,11 @@
    "date": "2027-08-14",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3760,10 +4268,11 @@
    "date": "2027-08-15",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3771,10 +4280,11 @@
    "date": "2027-08-16",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3782,10 +4292,11 @@
    "date": "2027-08-17",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3793,10 +4304,11 @@
    "date": "2027-08-18",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3804,10 +4316,11 @@
    "date": "2027-08-19",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -3815,46 +4328,55 @@
    "date": "2027-08-20",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
   {
    "date": "2027-08-21",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-22",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-23",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-08-24",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -4378,10 +4900,11 @@
    "weekday": false,
    "leads": [
     "Event: full moon",
-    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]"
+    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 1
   },
@@ -4390,10 +4913,11 @@
    "weekday": true,
    "leads": [
     "Event: full moon",
-    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]"
+    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 2,
+   "n": 3,
+   "n_strong": 3,
    "up": 0,
    "down": 1
   },
@@ -4401,7 +4925,19 @@
    "date": "2027-10-19",
    "weekday": true,
    "leads": [
-    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]"
+    "Rule: Sun in Libra aspected by (or with) malefics [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 2,
+   "n_strong": 2,
+   "up": 0,
+   "down": 0
+  },
+  {
+   "date": "2027-10-20",
+   "weekday": true,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
    "n": 1,
    "n_strong": 1,
@@ -4409,110 +4945,123 @@
    "down": 0
   },
   {
-   "date": "2027-10-20",
-   "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
-   "up": 0,
-   "down": 0
-  },
-  {
    "date": "2027-10-21",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-22",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-23",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-24",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-25",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-26",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-27",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-28",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-29",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-30",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-10-31",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -4520,10 +5069,11 @@
    "date": "2027-11-01",
    "weekday": true,
    "leads": [
-    "Event: Jupiter changes nakshatra"
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 1,
    "down": 0
   },
@@ -4531,10 +5081,11 @@
    "date": "2027-11-02",
    "weekday": true,
    "leads": [
-    "Event: Jupiter changes nakshatra"
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 1,
    "down": 0
   },
@@ -4542,10 +5093,11 @@
    "date": "2027-11-03",
    "weekday": true,
    "leads": [
-    "Event: Jupiter changes nakshatra"
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 1,
    "down": 0
   },
@@ -4553,10 +5105,11 @@
    "date": "2027-11-04",
    "weekday": true,
    "leads": [
-    "Event: Jupiter changes nakshatra"
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 1,
    "down": 0
   },
@@ -4564,10 +5117,11 @@
    "date": "2027-11-05",
    "weekday": true,
    "leads": [
-    "Event: Jupiter changes nakshatra"
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 1,
    "down": 0
   },
@@ -4575,10 +5129,11 @@
    "date": "2027-11-06",
    "weekday": false,
    "leads": [
-    "Event: Jupiter changes nakshatra"
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 1,
    "down": 0
   },
@@ -4586,28 +5141,33 @@
    "date": "2027-11-07",
    "weekday": false,
    "leads": [
-    "Event: Jupiter changes nakshatra"
+    "Event: Jupiter changes nakshatra",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 1,
    "down": 0
   },
   {
    "date": "2027-11-08",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-11-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -4615,10 +5175,11 @@
    "date": "2027-11-10",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4626,10 +5187,11 @@
    "date": "2027-11-11",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4637,10 +5199,11 @@
    "date": "2027-11-12",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4648,10 +5211,11 @@
    "date": "2027-11-13",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4659,10 +5223,11 @@
    "date": "2027-11-14",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4670,10 +5235,11 @@
    "date": "2027-11-15",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4681,10 +5247,11 @@
    "date": "2027-11-16",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4779,10 +5346,11 @@
    "date": "2027-11-26",
    "weekday": true,
    "leads": [
-    "Event: Jupiter changes sign"
+    "Event: Jupiter changes sign",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 0
   },
@@ -4791,10 +5359,11 @@
    "weekday": false,
    "leads": [
     "Event: Jupiter changes sign",
-    "Event: Sun-Uranus opposition"
+    "Event: Sun-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 0,
    "down": 0
   },
@@ -4803,10 +5372,11 @@
    "weekday": false,
    "leads": [
     "Event: Jupiter changes sign",
-    "Event: Sun-Uranus opposition"
+    "Event: Sun-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 0,
    "down": 0
   },
@@ -4815,10 +5385,11 @@
    "weekday": true,
    "leads": [
     "Event: Jupiter changes sign",
-    "Event: Sun-Uranus opposition"
+    "Event: Sun-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 0,
    "down": 0
   },
@@ -4826,10 +5397,11 @@
    "date": "2027-11-30",
    "weekday": true,
    "leads": [
-    "Event: Sun-Uranus opposition"
+    "Event: Sun-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 0,
+   "n": 2,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -4838,10 +5410,11 @@
    "weekday": true,
    "leads": [
     "Event: Mercury-Uranus opposition",
-    "Event: Sun-Uranus opposition"
+    "Event: Sun-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 0,
+   "n": 3,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
@@ -4850,10 +5423,11 @@
    "weekday": true,
    "leads": [
     "Event: Mercury-Uranus opposition",
-    "Event: Sun-Uranus opposition"
+    "Event: Sun-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 0,
+   "n": 3,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
@@ -4862,10 +5436,11 @@
    "weekday": true,
    "leads": [
     "Event: Mercury-Uranus opposition",
-    "Event: Sun-Uranus opposition"
+    "Event: Sun-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 0,
+   "n": 3,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
@@ -4873,10 +5448,11 @@
    "date": "2027-12-04",
    "weekday": false,
    "leads": [
-    "Event: Mercury-Uranus opposition"
+    "Event: Mercury-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 0,
+   "n": 2,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
@@ -4884,10 +5460,11 @@
    "date": "2027-12-05",
    "weekday": false,
    "leads": [
-    "Event: Mercury-Uranus opposition"
+    "Event: Mercury-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 0,
+   "n": 2,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
@@ -4895,10 +5472,11 @@
    "date": "2027-12-06",
    "weekday": true,
    "leads": [
-    "Event: Mercury-Uranus opposition"
+    "Event: Mercury-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 0,
+   "n": 2,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
@@ -4906,28 +5484,33 @@
    "date": "2027-12-07",
    "weekday": true,
    "leads": [
-    "Event: Mercury-Uranus opposition"
+    "Event: Mercury-Uranus opposition",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 0,
+   "n": 2,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
   {
    "date": "2027-12-08",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-09",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -4935,10 +5518,11 @@
    "date": "2027-12-10",
    "weekday": true,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4946,10 +5530,11 @@
    "date": "2027-12-11",
    "weekday": false,
    "leads": [
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 1,
+   "n": 2,
+   "n_strong": 2,
    "up": 0,
    "down": 1
   },
@@ -4958,10 +5543,11 @@
    "weekday": false,
    "leads": [
     "Event: Neptune stations direct",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 1,
    "down": 1
   },
@@ -4970,10 +5556,11 @@
    "weekday": true,
    "leads": [
     "Event: Neptune stations direct",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 1,
    "down": 1
   },
@@ -4982,10 +5569,11 @@
    "weekday": true,
    "leads": [
     "Event: Neptune stations direct",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 1,
    "down": 1
   },
@@ -4994,10 +5582,11 @@
    "weekday": true,
    "leads": [
     "Event: Neptune stations direct",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 1,
    "down": 1
   },
@@ -5006,10 +5595,11 @@
    "weekday": true,
    "leads": [
     "Event: Neptune stations direct",
-    "Event: full moon"
+    "Event: full moon",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 2,
-   "n_strong": 1,
+   "n": 3,
+   "n_strong": 2,
    "up": 1,
    "down": 1
   },
@@ -5017,10 +5607,11 @@
    "date": "2027-12-17",
    "weekday": true,
    "leads": [
-    "Event: Neptune stations direct"
+    "Event: Neptune stations direct",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 0,
+   "n": 2,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
@@ -5028,82 +5619,99 @@
    "date": "2027-12-18",
    "weekday": false,
    "leads": [
-    "Event: Neptune stations direct"
+    "Event: Neptune stations direct",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
    ],
-   "n": 1,
-   "n_strong": 0,
+   "n": 2,
+   "n_strong": 1,
    "up": 1,
    "down": 0
   },
   {
    "date": "2027-12-19",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-20",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-21",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-22",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-23",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-24",
    "weekday": true,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-25",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
   {
    "date": "2027-12-26",
    "weekday": false,
-   "leads": [],
-   "n": 0,
-   "n_strong": 0,
+   "leads": [
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]"
+   ],
+   "n": 1,
+   "n_strong": 1,
    "up": 0,
    "down": 0
   },
@@ -5112,11 +5720,12 @@
    "weekday": true,
    "leads": [
     "Rule: Rahu & Mars together in any sign [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
     "State: Mars in Capricorn",
     "State: Mars with Rahu"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 0
   },
@@ -5125,11 +5734,12 @@
    "weekday": true,
    "leads": [
     "Rule: Rahu & Mars together in any sign [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
     "State: Mars in Capricorn",
     "State: Mars with Rahu"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 0
   },
@@ -5138,11 +5748,12 @@
    "weekday": true,
    "leads": [
     "Rule: Rahu & Mars together in any sign [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
     "State: Mars in Capricorn",
     "State: Mars with Rahu"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 0
   },
@@ -5151,11 +5762,12 @@
    "weekday": true,
    "leads": [
     "Rule: Rahu & Mars together in any sign [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
     "State: Mars in Capricorn",
     "State: Mars with Rahu"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 0
   },
@@ -5164,11 +5776,12 @@
    "weekday": true,
    "leads": [
     "Rule: Rahu & Mars together in any sign [Bullish]",
+    "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
     "State: Mars in Capricorn",
     "State: Mars with Rahu"
    ],
-   "n": 3,
-   "n_strong": 3,
+   "n": 4,
+   "n_strong": 4,
    "up": 1,
    "down": 0
   }

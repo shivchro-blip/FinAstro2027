@@ -939,10 +939,10 @@ Results, as the share of calls right:
 
 **Where the calls went wrong (15 Dec 2026)** (`tools/miss_tracker.py`; calendar "Where the calls went wrong")
 
-- **Misses:** gold Bullish Low wrong on 10 Dec (-1.47%), 11 Dec (-0.06%, flat) and 14 Dec (-1.45%); silver Bullish High wrong on 14 Dec (-3.61%). Gold was right on 2-9 Dec (6 of 9 in all).
+- **Misses:** gold wrong on 10 Dec (-1.47%), 11 Dec (-0.06%, flat) and 14 Dec (-1.45%), and on 1 Dec after the rebuild; silver Bullish High wrong on 14 Dec (-3.61%). Gold right on 2-9 Dec (6 of 10). Published at the time: Bullish Low (U2, Mercury with the Sun); after the 15 Dec rebuild: Bullish Moderate (K-B1 + U2).
 - **What changed in the sky before the fall:** Saturn stationary from 8 Dec (direct 11 Dec), Jupiter stationary from 9 Dec (retrograde 12 Dec); on 10 Dec nothing but the Moon changed; on 14 Dec Jupiter retrograde and Mercury into Jyeshtha.
 - **Every state on during a miss tested** (42 for gold, 38 for silver, 2000-2026): none beats chance after counting the states tried (lowest q 0.99 gold, 1.00 silver); swings normal (0.97-1.09 of the year's average). Strongest: Mars in Leo 278/575 up (48.3% vs 52.4%, p 0.0538, q 0.9925, halves 48.5/48.1); it was also on during the right days. Stations: Jupiter stationary 122/248 up (49.2% vs 53.1%, p 0.2402, q 0.9925, halves 47.2/51.2); Saturn stationary 108/198 up (54.5% vs 53.0%, p 0.7192, q 0.9925, halves 55.0/54.1); two slow planets stationary 60.0% up vs 52.6%.
-- **Verdict:** no planetary position, in our rules or not, explains the misses. The cause is the label: one at-chance rule (U2, Mercury with the Sun) held gold at Bullish Low all month, so it was right while gold drifted up and wrong when it fell. The tracker reruns with every scored day so a state that keeps appearing in misses shows first.
+- **Verdict:** no planetary position, in our rules or not, explains the misses (58 gold states after the rebuild, every q 1.0). The cause is the label: the same at-chance rules (U2, Mercury with the Sun; K-B1 after the rebuild) held gold bullish all month, so it was right while gold drifted up and wrong when it fell. The tracker reruns with every scored day so a state that keeps appearing in misses shows first.
 
 **Gold trading test with the Aurum engine (13 Dec 2026)** (`gold_trading/`; calendar section "Gold trading test")
 
@@ -957,7 +957,8 @@ Results, as the share of calls right:
   - Price trend only (Aurum's tsmom, no astrology): $100k -> $95,437 (-0.36%/yr, worst fall -17.3%, Sharpe -0.06; 2013-19 -0.36, 2020-26 0.18)
 - **Raw check without the engine** (sign x close-to-close move, 1,000 rotations): Moderate/High labels Sharpe 0.57 vs 0.05 (p 0.029; open-to-open 0.64, p 0.009), positive in both halves; karaka 0.52 vs 0.13 (p 0.05) but 1.33 in 2013-19 and 0.04 in 2020-26.
 - **Verdict:** the gold Moderate/High labels are the first direction lead that holds up in a trading test with costs and in both halves. Promising, not proven: 4 astrology strategies were tried here and many more over the project (Aurum's DSR with 6 trials 0.82, below its 0.95 bar). Paper-trade them through 2027. The karaka net call is unstable (gain before 2020 only); everyday labels and v1 are no better than luck. The test used the walk-forward labels; the calendar shows the full version.
-- **Next gold Moderate/High calls:** 22-23 Mar 2027 (bearish), 22-28 Jun 2027, 20 Jul - 7 Sep 2027 (Venus combust in East), 5 Nov 2027, 27-31 Dec 2027.
+- **Rerun 15 Dec 2026** after the full refresh (needed by PR #94's frozen history) brought the user's K-B1 (Sun, Mars or Jupiter in own, exalted or friendly sign) into the gold signal table: Moderate/High labels $137,650 (worst fall -9.5%, Sharpe 0.49; 2013-19 0.48, 2020-26 0.49), better than 96.0% of look-alikes: still promising. Every-strength labels $118,135 (64.0%, no better than luck). The live calendar now reads Bullish Moderate on many more days (2-15 Dec, 21 Dec - 8 Jan, ...), so `next_calls.py` lists many more windows than on 13 Dec.
+- **Next gold Moderate/High calls (13 Dec list, before the rebuild):** 22-23 Mar 2027 (bearish), 22-28 Jun 2027, 20 Jul - 7 Sep 2027 (Venus combust in East), 5 Nov 2027, 27-31 Dec 2027.
 
 **The user's gold karaka rules (9 Dec 2026)** (`Reference_materials/user_notes_gold_karakas.md`; `finastro/pdfref/user_rules.py` K-B1–K-S5; `tools/gold_karaka_rules.py`; calendar section "Gold karakas")
 

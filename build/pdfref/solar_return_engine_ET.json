@@ -960,7 +960,7 @@
   "months": 322
  },
  "last_year": {
-  "last_close": "2026-11-24",
+  "last_close": "2026-12-14",
   "models": {
    "A": {
     "rows": [
@@ -1052,7 +1052,7 @@
       "start": "19 Nov 2026",
       "call": "Bearish",
       "net": -4,
-      "ret": -1.67,
+      "ret": -4.63,
       "partial": true
      }
     ],
@@ -1151,7 +1151,7 @@
       "start": "22 Nov 2026",
       "call": "Bearish",
       "net": -2,
-      "ret": 4.21,
+      "ret": 1.07,
       "partial": true
      }
     ],
@@ -1250,7 +1250,7 @@
       "start": "16 Nov 2026",
       "call": "Bearish",
       "net": -5,
-      "ret": -4.77,
+      "ret": -7.63,
       "partial": true
      }
     ],
@@ -1349,7 +1349,7 @@
       "start": "20 Nov 2026",
       "call": "Bearish",
       "net": -4,
-      "ret": 0.35,
+      "ret": -2.67,
       "partial": true
      }
     ],
@@ -1449,7 +1449,7 @@
      "start": "19 Nov 2026 10:10",
      "asc": "Capricorn 10\u00b001'",
      "reading": "Weak, moderated",
-     "ret": -1.67,
+     "ret": -4.63,
      "partial": true
     }
    ],
@@ -1459,23 +1459,23 @@
   "daily": {
    "calls": {
     "Bullish": [
-     14,
-     25,
-     16,
-     25
+     15,
+     26,
+     17,
+     26
     ],
     "Bearish": [
-     92,
-     184,
-     89,
-     180
+     94,
+     186,
+     90,
+     185
     ]
    },
    "base": [
-    130,
-    254,
-    130,
-    250
+    137,
+    267,
+    135,
+    263
    ]
   }
  },
@@ -1865,12 +1865,12 @@
    "transits": [],
    "table": {
     "Bullish": [
-     3,
-     5
+     0,
+     2
     ],
     "Bearish": [
      6,
-     16
+     17
     ]
    },
    "hist": {
@@ -1926,11 +1926,11 @@
    "table": {
     "Bullish": [
      6,
-     9
+     8
     ],
     "Bearish": [
-     2,
-     2
+     3,
+     3
     ]
    },
    "hist": {
@@ -1942,7 +1942,7 @@
    "why": [
     "since 1928 months read \u201cPressure\u201d rose 62.8% of the time (avg +0.76%), about the same as or more than all months (60.5%): the reading had no edge to start with",
     "the reading was fragile: it changes with birth 07:52, sidereal (model B)",
-    "our own S&P table leaned bullish in the month (9 bullish vs 2 bearish days)",
+    "our own S&P table leaned bullish in the month (8 bullish vs 3 bearish days)",
     "the market rose on 9 of 20 sessions; the drift was up"
    ]
   },
@@ -2219,13 +2219,13 @@
    ],
    "reading": "Weak, moderated",
    "lean": -1,
-   "ret": -1.67,
-   "first": -5.64,
-   "second": 4.21,
+   "ret": -4.63,
+   "first": 1.1,
+   "second": -5.67,
    "worst": -5.64,
-   "best": 0.0,
-   "big": 3,
-   "sessions": 4,
+   "best": 1.12,
+   "big": 4,
+   "sessions": 17,
    "right": true,
    "partial": true,
    "alt": {
@@ -2242,13 +2242,14 @@
    "transits": [
     "Jupiter sextile Venus (within 2\u00b0)",
     "Mars conjunct Ketu (within 5\u00b0)",
+    "Mars square Uranus (within 3\u00b0)",
     "Sun square Mars (within 3\u00b0)",
     "Sun square Mars with Mars-Ketu within 8\u00b0"
    ],
    "table": {
     "Bullish": [
-     0,
-     2
+     2,
+     6
     ],
     "Bearish": [
      0,

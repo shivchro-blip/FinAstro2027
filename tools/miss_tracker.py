@@ -203,11 +203,15 @@ def main():
         recs.sort(key=lambda r: (r["all"].get("p") or 1.0))
         out["candidates"][market] = recs
         out["watch"] += [dict(market=market, **{k: r[k] for k in ("state", "lean", "q", "in_rules")}) for r in recs if r["watch"]]
+        rd = ROOT / "build/pdfref/gold_day_readings.json"
+        published = {r["session"]: r["calendar"] for r in json.loads(rd.read_text())["readings"]} if rd.exists() and market == "gold" else {}
         prev = None
         for t in rows:
             on = st[t["date"]]
             new = sorted(on - st[prev]) if prev else []
-            out["days"].append(dict(market=market, date=t["date"], label=t["label"], move=t["move"], result=t["result"],
+            pub = published.get(t["date"])
+            out["days"].append(dict(market=market, date=t["date"], label=t["label"], why=t.get("why", ""), move=t["move"], result=t["result"],
+                                    published=pub if pub and not pub.startswith(t["label"]) else None,
                                     new_states=new, gone_states=sorted(st[prev] - on) if prev else []))
             prev = t["date"]
         out[f"{market}_tested"] = len(recs)

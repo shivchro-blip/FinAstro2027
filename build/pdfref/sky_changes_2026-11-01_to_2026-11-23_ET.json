@@ -491,7 +491,7 @@
   {
    "kind": "rule ends (general)",
    "text": "Moon-Herschel 3/11 (Trikadash) \u2014 Bullish",
-   "pos": "spx: At chance; sensex: At chance",
+   "pos": "spx: Consistent; sensex: At chance",
    "exact": true,
    "et": "Mon 02 Nov 17:16 EST",
    "ist": "Tue 03 Nov 03:46 IST",
@@ -599,7 +599,7 @@
   {
    "kind": "rule starts (general)",
    "text": "Moon-Neptune 6/8 (Shadashtak) \u2014 Bearish",
-   "pos": "spx: At chance; sensex: At chance",
+   "pos": "spx: Strongest; sensex: At chance",
    "exact": true,
    "et": "Mon 02 Nov 17:16 EST",
    "ist": "Tue 03 Nov 03:46 IST",
@@ -1337,7 +1337,7 @@
   {
    "kind": "rule ends (general)",
    "text": "Moon-Neptune 6/8 (Shadashtak) \u2014 Bearish",
-   "pos": "spx: At chance; sensex: At chance",
+   "pos": "spx: Strongest; sensex: At chance",
    "exact": true,
    "et": "Wed 04 Nov 23:05 EST",
    "ist": "Thu 05 Nov 09:35 IST",
@@ -2597,7 +2597,7 @@
   {
    "kind": "rule starts (general)",
    "text": "Moon-Neptune 6/8 (Shadashtak) \u2014 Bearish",
-   "pos": "spx: At chance; sensex: At chance",
+   "pos": "spx: Strongest; sensex: At chance",
    "exact": true,
    "et": "Sat 07 Nov 06:45 EST",
    "ist": "Sat 07 Nov 17:15 IST",
@@ -3290,7 +3290,7 @@
   {
    "kind": "rule ends (general)",
    "text": "Moon-Neptune 6/8 (Shadashtak) \u2014 Bearish",
-   "pos": "spx: At chance; sensex: At chance",
+   "pos": "spx: Strongest; sensex: At chance",
    "exact": true,
    "et": "Mon 09 Nov 16:18 EST",
    "ist": "Tue 10 Nov 02:48 IST",
@@ -4369,6 +4369,42 @@
   },
   {
    "kind": "rule ends (gold)",
+   "text": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) \u2014 Bullish",
+   "pos": "Consistent",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule ends (gold)",
+   "text": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) \u2014 Bearish",
+   "pos": "At chance",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule ends (gold)",
+   "text": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) \u2014 Bearish",
+   "pos": "At chance",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule ends (gold)",
+   "text": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) \u2014 Bearish",
+   "pos": "At chance",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule ends (gold)",
    "text": "Sun in Libra aspected by (or with) malefics \u2014 Bullish",
    "pos": "At chance",
    "exact": true,
@@ -4461,6 +4497,42 @@
    "kind": "rule starts (general)",
    "text": "Two or more planets in a bullish sign \u2014 Bullish",
    "pos": "spx: At chance; sensex: At chance",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule starts (gold)",
+   "text": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) \u2014 Bullish",
+   "pos": "Consistent",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule starts (gold)",
+   "text": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) \u2014 Bearish",
+   "pos": "At chance",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule starts (gold)",
+   "text": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) \u2014 Bearish",
+   "pos": "At chance",
+   "exact": true,
+   "et": "Thu 12 Nov 09:48 EST",
+   "ist": "Thu 12 Nov 20:18 IST",
+   "utc": "2026-11-12T14:48:45+00:00"
+  },
+  {
+   "kind": "rule starts (gold)",
+   "text": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) \u2014 Bearish",
+   "pos": "At chance",
    "exact": true,
    "et": "Thu 12 Nov 09:48 EST",
    "ist": "Thu 12 Nov 20:18 IST",
@@ -5710,6 +5782,33 @@
   },
   {
    "kind": "rule ends (gold)",
+   "text": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) \u2014 Bullish",
+   "pos": "Consistent",
+   "exact": true,
+   "et": "Mon 16 Nov 09:13 EST",
+   "ist": "Mon 16 Nov 19:43 IST",
+   "utc": "2026-11-16T14:13:35+00:00"
+  },
+  {
+   "kind": "rule ends (gold)",
+   "text": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) \u2014 Bullish",
+   "pos": "At chance",
+   "exact": true,
+   "et": "Mon 16 Nov 09:13 EST",
+   "ist": "Mon 16 Nov 19:43 IST",
+   "utc": "2026-11-16T14:13:35+00:00"
+  },
+  {
+   "kind": "rule ends (gold)",
+   "text": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) \u2014 Bearish",
+   "pos": "At chance",
+   "exact": true,
+   "et": "Mon 16 Nov 09:13 EST",
+   "ist": "Mon 16 Nov 19:43 IST",
+   "utc": "2026-11-16T14:13:35+00:00"
+  },
+  {
+   "kind": "rule ends (gold)",
    "text": "U2 - Mercury with the Sun \u2014 Bullish",
    "pos": "Consistent",
    "exact": true,
@@ -5802,6 +5901,15 @@
    "kind": "rule starts (general)",
    "text": "Mercury alone in a sign \u2014 Bearish",
    "pos": "spx: Strongest; sensex: At chance",
+   "exact": true,
+   "et": "Mon 16 Nov 09:13 EST",
+   "ist": "Mon 16 Nov 19:43 IST",
+   "utc": "2026-11-16T14:13:35+00:00"
+  },
+  {
+   "kind": "rule starts (gold)",
+   "text": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) \u2014 Bullish",
+   "pos": "Consistent",
    "exact": true,
    "et": "Mon 16 Nov 09:13 EST",
    "ist": "Mon 16 Nov 19:43 IST",
@@ -6944,7 +7052,7 @@
   {
    "kind": "rule starts (general)",
    "text": "Moon-Herschel 3/11 (Trikadash) \u2014 Bullish",
-   "pos": "spx: At chance; sensex: At chance",
+   "pos": "spx: Consistent; sensex: At chance",
    "exact": true,
    "et": "Thu 19 Nov 14:20 EST",
    "ist": "Fri 20 Nov 00:50 IST",
@@ -7727,7 +7835,7 @@
   {
    "kind": "rule ends (general)",
    "text": "Moon-Herschel 3/11 (Trikadash) \u2014 Bullish",
-   "pos": "spx: At chance; sensex: At chance",
+   "pos": "spx: Consistent; sensex: At chance",
    "exact": true,
    "et": "Sat 21 Nov 19:25 EST",
    "ist": "Sun 22 Nov 05:55 IST",
@@ -8871,6 +8979,15 @@
    "kind": "rule starts (general)",
    "text": "Moon With Mars, Venus, Saturn, Rahu, Herschel, Pluto \u2014 Bullish",
    "pos": "spx: At chance; sensex: At chance",
+   "exact": true,
+   "et": "Mon 23 Nov 20:54 EST",
+   "ist": "Tue 24 Nov 07:24 IST",
+   "utc": "2026-11-24T01:54:50+00:00"
+  },
+  {
+   "kind": "rule starts (gold)",
+   "text": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) \u2014 Bullish",
+   "pos": "At chance",
    "exact": true,
    "et": "Mon 23 Nov 20:54 EST",
    "ist": "Tue 24 Nov 07:24 IST",

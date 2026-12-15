@@ -171,7 +171,7 @@
    "rules": {
     "n_scored": 358,
     "pooled": {
-     "worked": 41071,
+     "worked": 41062,
      "decided": 80205,
      "hit": 51.2,
      "base": 51.1
@@ -182,11 +182,11 @@
     "walk_forward": {
      "n_rules": 11,
      "held": 8,
-     "worked": 622,
-     "decided": 996,
+     "worked": 613,
+     "decided": 989,
      "hit": 62,
      "base": 61,
-     "p": 0.1727
+     "p": 0.2011
     }
    },
    "xc": {
@@ -383,22 +383,22 @@
    "rules": {
     "n_scored": 360,
     "pooled": {
-     "worked": 44013,
-     "decided": 86390,
+     "worked": 43926,
+     "decided": 86291,
      "hit": 50.9,
      "base": 50.9
     },
-    "p05": 9,
+    "p05": 8,
     "expected_p05": 18.0,
     "q10": 0,
     "walk_forward": {
      "n_rules": 15,
-     "held": 9,
-     "worked": 611,
-     "decided": 1062,
+     "held": 8,
+     "worked": 566,
+     "decided": 979,
      "hit": 58,
      "base": 57,
-     "p": 0.3184
+     "p": 0.3183
     }
    },
    "xc": {
@@ -411,80 +411,74 @@
   {
    "title": "Mercury-Rahu conjunction in Navamsh (D9)",
    "tone": "Bullish",
-   "spx": "153/245 (62% vs 59%, p 0.1419)",
-   "sensex": "163/268 (61% vs 58%, p 0.1785)"
+   "spx": "153/245 (62% vs 59%, p 0.1421)",
+   "sensex": "163/268 (61% vs 58%, p 0.1774)"
   },
   {
    "title": "Sun-Saturn conjunction in Navamsh (D9)",
    "tone": "Bearish",
-   "spx": "95/187 (51% vs 43%, p 0.0138)",
-   "sensex": "100/202 (50% vs 43%, p 0.0353)"
+   "spx": "95/187 (51% vs 43%, p 0.0139)",
+   "sensex": "100/202 (50% vs 43%, p 0.0361)"
   },
   {
    "title": "Mars-Jupiter 5/9 (Trine) (Strong Bearish Permutation & Combination)",
    "tone": "Bearish",
-   "spx": "13/29 (45% vs 31%, p 0.089)",
-   "sensex": "13/25 (52% vs 36%, p 0.0676)"
+   "spx": "13/29 (45% vs 31%, p 0.0891)",
+   "sensex": "13/25 (52% vs 36%, p 0.0678)"
   },
   {
    "title": "Venus in Pisces",
    "tone": "Bearish",
-   "spx": "13/26 (50% vs 35%, p 0.0767)",
+   "spx": "13/26 (50% vs 35%, p 0.0769)",
    "sensex": "16/25 (64% vs 38%, p 0.0084)"
-  },
-  {
-   "title": "Shukla Shashti on Friday",
-   "tone": "Bearish",
-   "spx": "19/35 (54% vs 40%, p 0.0671)",
-   "sensex": "22/41 (54% vs 41%, p 0.0759)"
   },
   {
    "title": "Mars-Jupiter 5/9 (Trine)",
    "tone": "Bearish",
-   "spx": "13/29 (45% vs 31%, p 0.089)",
-   "sensex": "13/25 (52% vs 36%, p 0.0676)"
+   "spx": "13/29 (45% vs 31%, p 0.0891)",
+   "sensex": "13/25 (52% vs 36%, p 0.0678)"
   },
   {
    "title": "Mars-Saturn 4/10 (Kendra)",
    "tone": "Bullish",
-   "spx": "27/31 (87% vs 68%, p 0.0124)",
-   "sensex": "25/33 (76% vs 63%, p 0.0973)"
+   "spx": "27/31 (87% vs 68%, p 0.0128)",
+   "sensex": "25/33 (76% vs 63%, p 0.0968)"
   },
   {
    "title": "Mercury-Saturn 4/10 (Kendra)",
    "tone": "Bearish",
-   "spx": "27/57 (47% vs 38%, p 0.0848)",
-   "sensex": "28/56 (50% vs 40%, p 0.0866)"
+   "spx": "27/57 (47% vs 38%, p 0.086)",
+   "sensex": "28/56 (50% vs 40%, p 0.0869)"
   },
   {
    "title": "Moon-Rahu 5/9 (Trine)",
    "tone": "Bullish",
-   "spx": "327/534 (61% vs 59%, p 0.1822)",
-   "sensex": "337/574 (59% vs 58%, p 0.2968)"
+   "spx": "327/534 (61% vs 59%, p 0.1823)",
+   "sensex": "337/574 (59% vs 57%, p 0.2935)"
   },
   {
    "title": "Moon-Rahu 6/8 (Shadashtak)",
    "tone": "Bullish",
-   "spx": "334/545 (61% vs 59%, p 0.1452)",
-   "sensex": "359/585 (61% vs 58%, p 0.0349)"
+   "spx": "335/546 (61% vs 59%, p 0.1396)",
+   "sensex": "359/585 (61% vs 58%, p 0.0342)"
   },
   {
    "title": "Moon-Saturn 4/10 (Kendra)",
    "tone": "Bullish",
-   "spx": "328/550 (60% vs 59%, p 0.4394)",
-   "sensex": "351/590 (59% vs 58%, p 0.2033)"
+   "spx": "328/551 (60% vs 59%, p 0.4572)",
+   "sensex": "351/591 (59% vs 58%, p 0.2121)"
   },
   {
    "title": "Mars-Mercury Vedha",
    "tone": "Bullish",
-   "spx": "29/40 (72% vs 58%, p 0.0449)",
-   "sensex": "32/41 (78% vs 58%, p 0.0057)"
+   "spx": "29/40 (72% vs 58%, p 0.0448)",
+   "sensex": "32/41 (78% vs 58%, p 0.0058)"
   },
   {
    "title": "Day lord and Nakshatra lord the same",
    "tone": "Bullish",
-   "spx": "624/1034 (60% vs 59%, p 0.168)",
-   "sensex": "673/1146 (59% vs 58%, p 0.2126)"
+   "spx": "615/1027 (60% vs 58%, p 0.1855)",
+   "sensex": "636/1117 (57% vs 55%, p 0.1574)"
   }
  ]
 }

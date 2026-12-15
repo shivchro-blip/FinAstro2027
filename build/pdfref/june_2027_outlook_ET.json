@@ -1,5 +1,5 @@
 {
- "made": "2026-11-28 20:24 ET",
+ "made": "2026-12-14 22:19 ET",
  "month": "2027-06",
  "name": "June 2027",
  "start": "2027-06-01",
@@ -48,48 +48,48 @@
        "title": "Moon-Rahu 6/8 (Shadashtak)",
        "tone": "Bullish",
        "strength": "Moderate",
-       "span_record": "S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)",
+       "span_record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
        "day": {
-        "n": 821,
-        "right": 450,
+        "n": 822,
+        "right": 451,
         "wrong": 371,
-        "hit": 54.8,
+        "hit": 54.9,
         "exp": 54.6,
         "edge": 0.3,
-        "p": 0.882,
-        "up_calls": 821,
+        "p": 0.8618,
+        "up_calls": 822,
         "down_calls": 0
        },
        "picked_2000_2013": true,
        "after_2013": {
         "h1": {
-         "worked": 170,
+         "worked": 171,
          "failed": 115,
          "hit": 60,
          "base": 56,
-         "p": 0.1214
+         "p": 0.1114
         },
         "h2": {
          "worked": 164,
          "failed": 96,
          "hit": 63,
          "base": 62,
-         "p": 0.4081,
-         "q": 0.691
+         "p": 0.4139,
+         "q": 0.5731
         },
         "verdict": "leaned the right way after 2013, not significant"
        }
       }
      ],
      "strength_record": {
-      "n": 452,
-      "right": 240,
-      "wrong": 212,
-      "hit": 53.1,
+      "n": 460,
+      "right": 249,
+      "wrong": 211,
+      "hit": 54.1,
       "exp": 52.7,
-      "edge": 0.4,
-      "p": 0.8861,
-      "up_calls": 302,
+      "edge": 1.5,
+      "p": 0.5382,
+      "up_calls": 310,
       "down_calls": 150
      }
     },
@@ -107,7 +107,7 @@
        "title": "Venus-Rahu 6/8 (Shadashtak)",
        "tone": "Bullish",
        "strength": "Low",
-       "span_record": "S&P 40/52 (77% vs 64%, p 0.0382); Sensex 33/50 (66% vs 61%, p 0.287)",
+       "span_record": "S&P 40/52 (77% vs 64%, p 0.0387); Sensex 33/50 (66% vs 61%, p 0.2879)",
        "day": {
         "n": 616,
         "right": 345,
@@ -124,46 +124,45 @@
       }
      ],
      "strength_record": {
-      "n": 393,
-      "right": 184,
-      "wrong": 209,
-      "hit": 46.8,
+      "n": 404,
+      "right": 183,
+      "wrong": 221,
+      "hit": 45.3,
       "exp": 50.1,
-      "edge": -3.3,
-      "p": 0.1843,
-      "up_calls": 205,
-      "down_calls": 188
+      "edge": -4.8,
+      "p": 0.0554,
+      "up_calls": 210,
+      "down_calls": 194
      }
     }
    ],
    "label_any": {
-    "n": 1098,
-    "right": 575,
-    "wrong": 523,
-    "hit": 52.4,
+    "n": 1108,
+    "right": 579,
+    "wrong": 529,
+    "hit": 52.3,
     "exp": 52.5,
-    "edge": -0.2,
-    "p": 0.9077,
-    "up_calls": 743,
-    "down_calls": 355
+    "edge": -0.3,
+    "p": 0.8589,
+    "up_calls": 752,
+    "down_calls": 356
    },
    "label_source": "walk-forward: rules picked on their 2000-2013 records only (both indices beat the base, p < 0.05 on one), labels scored every day 2013-2026",
    "model": {
     "lean": {
-     "down": 3,
-     "none": 15,
-     "up": 3
+     "down": 12,
+     "none": 9
     },
     "record": {
-     "n": 1012,
-     "right": 513,
-     "wrong": 499,
-     "hit": 50.7,
-     "exp": 49.8,
-     "edge": 0.9,
-     "p": 0.5807,
-     "up_calls": 517,
-     "down_calls": 495
+     "n": 1033,
+     "right": 530,
+     "wrong": 503,
+     "hit": 51.3,
+     "exp": 51.7,
+     "edge": -0.4,
+     "p": 0.7965,
+     "up_calls": 659,
+     "down_calls": 374
     }
    },
    "big": {
@@ -218,7 +217,7 @@
        "title": "Moon-Rahu 6/8 (Shadashtak)",
        "tone": "Bullish",
        "strength": "Moderate",
-       "span_record": "S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)",
+       "span_record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
        "day": {
         "n": 926,
         "right": 511,
@@ -233,19 +232,19 @@
        "picked_2000_2013": true,
        "after_2013": {
         "h1": {
-         "worked": 190,
-         "failed": 111,
+         "worked": 189,
+         "failed": 110,
          "hit": 63,
          "base": 57,
-         "p": 0.0263
+         "p": 0.0255
         },
         "h2": {
          "worked": 169,
          "failed": 115,
          "hit": 60,
          "base": 58,
-         "p": 0.2922,
-         "q": 0.691
+         "p": 0.2884,
+         "q": 0.5731
         },
         "verdict": "leaned the right way after 2013, not significant"
        }
@@ -274,30 +273,30 @@
          "failed": 18,
          "hit": 45,
          "base": 38,
-         "p": 0.2536
+         "p": 0.2537
         },
         "h2": {
          "worked": 18,
          "failed": 15,
          "hit": 55,
          "base": 39,
-         "p": 0.049,
-         "q": 0.539
+         "p": 0.0489,
+         "q": 0.4401
         },
         "verdict": "held after 2013"
        }
       }
      ],
      "strength_record": {
-      "n": 394,
-      "right": 179,
-      "wrong": 215,
-      "hit": 45.4,
+      "n": 399,
+      "right": 186,
+      "wrong": 213,
+      "hit": 46.6,
       "exp": 50.2,
-      "edge": -4.8,
-      "p": 0.0599,
-      "up_calls": 205,
-      "down_calls": 189
+      "edge": -3.6,
+      "p": 0.1571,
+      "up_calls": 209,
+      "down_calls": 190
      }
     },
     {
@@ -333,30 +332,30 @@
          "failed": 18,
          "hit": 45,
          "base": 38,
-         "p": 0.2536
+         "p": 0.2537
         },
         "h2": {
          "worked": 18,
          "failed": 15,
          "hit": 55,
          "base": 39,
-         "p": 0.049,
-         "q": 0.539
+         "p": 0.0489,
+         "q": 0.4401
         },
         "verdict": "held after 2013"
        }
       }
      ],
      "strength_record": {
-      "n": 295,
-      "right": 161,
-      "wrong": 134,
-      "hit": 54.6,
+      "n": 286,
+      "right": 160,
+      "wrong": 126,
+      "hit": 55.9,
       "exp": 55.0,
-      "edge": -0.4,
-      "p": 0.9064,
-      "up_calls": 272,
-      "down_calls": 23
+      "edge": 0.9,
+      "p": 0.7655,
+      "up_calls": 267,
+      "down_calls": 19
      }
     },
     {
@@ -374,7 +373,7 @@
        "title": "Moon-Rahu 6/8 (Shadashtak)",
        "tone": "Bullish",
        "strength": "Moderate",
-       "span_record": "S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)",
+       "span_record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
        "day": {
         "n": 926,
         "right": 511,
@@ -389,19 +388,19 @@
        "picked_2000_2013": true,
        "after_2013": {
         "h1": {
-         "worked": 190,
-         "failed": 111,
+         "worked": 189,
+         "failed": 110,
          "hit": 63,
          "base": 57,
-         "p": 0.0263
+         "p": 0.0255
         },
         "h2": {
          "worked": 169,
          "failed": 115,
          "hit": 60,
          "base": 58,
-         "p": 0.2922,
-         "q": 0.691
+         "p": 0.2884,
+         "q": 0.5731
         },
         "verdict": "leaned the right way after 2013, not significant"
        }
@@ -430,30 +429,30 @@
          "failed": 18,
          "hit": 45,
          "base": 38,
-         "p": 0.2536
+         "p": 0.2537
         },
         "h2": {
          "worked": 18,
          "failed": 15,
          "hit": 55,
          "base": 39,
-         "p": 0.049,
-         "q": 0.539
+         "p": 0.0489,
+         "q": 0.4401
         },
         "verdict": "held after 2013"
        }
       }
      ],
      "strength_record": {
-      "n": 394,
-      "right": 179,
-      "wrong": 215,
-      "hit": 45.4,
+      "n": 399,
+      "right": 186,
+      "wrong": 213,
+      "hit": 46.6,
       "exp": 50.2,
-      "edge": -4.8,
-      "p": 0.0599,
-      "up_calls": 205,
-      "down_calls": 189
+      "edge": -3.6,
+      "p": 0.1571,
+      "up_calls": 209,
+      "down_calls": 190
      }
     },
     {
@@ -489,30 +488,30 @@
          "failed": 18,
          "hit": 45,
          "base": 38,
-         "p": 0.2536
+         "p": 0.2537
         },
         "h2": {
          "worked": 18,
          "failed": 15,
          "hit": 55,
          "base": 39,
-         "p": 0.049,
-         "q": 0.539
+         "p": 0.0489,
+         "q": 0.4401
         },
         "verdict": "held after 2013"
        }
       }
      ],
      "strength_record": {
-      "n": 295,
-      "right": 161,
-      "wrong": 134,
-      "hit": 54.6,
+      "n": 286,
+      "right": 160,
+      "wrong": 126,
+      "hit": 55.9,
       "exp": 55.0,
-      "edge": -0.4,
-      "p": 0.9064,
-      "up_calls": 272,
-      "down_calls": 23
+      "edge": 0.9,
+      "p": 0.7655,
+      "up_calls": 267,
+      "down_calls": 19
      }
     },
     {
@@ -529,7 +528,7 @@
        "title": "Venus-Rahu 6/8 (Shadashtak)",
        "tone": "Bullish",
        "strength": "Low",
-       "span_record": "S&P 40/52 (77% vs 64%, p 0.0382); Sensex 33/50 (66% vs 61%, p 0.287)",
+       "span_record": "S&P 40/52 (77% vs 64%, p 0.0387); Sensex 33/50 (66% vs 61%, p 0.2879)",
        "day": {
         "n": 637,
         "right": 370,
@@ -546,45 +545,44 @@
       }
      ],
      "strength_record": {
-      "n": 394,
-      "right": 179,
-      "wrong": 215,
-      "hit": 45.4,
+      "n": 399,
+      "right": 186,
+      "wrong": 213,
+      "hit": 46.6,
       "exp": 50.2,
-      "edge": -4.8,
-      "p": 0.0599,
-      "up_calls": 205,
-      "down_calls": 189
+      "edge": -3.6,
+      "p": 0.1571,
+      "up_calls": 209,
+      "down_calls": 190
      }
     }
    ],
    "label_any": {
-    "n": 1125,
-    "right": 568,
+    "n": 1132,
+    "right": 575,
     "wrong": 557,
-    "hit": 50.5,
+    "hit": 50.8,
     "exp": 52.2,
-    "edge": -1.7,
-    "p": 0.2469,
-    "up_calls": 785,
+    "edge": -1.4,
+    "p": 0.3309,
+    "up_calls": 792,
     "down_calls": 340
    },
    "label_source": "walk-forward: rules picked on their 2000-2013 records only (both indices beat the base, p < 0.05 on one), labels scored every day 2013-2026",
    "model": {
     "lean": {
-     "none": 16,
-     "down": 6
+     "none": 22
     },
     "record": {
-     "n": 897,
-     "right": 460,
-     "wrong": 437,
-     "hit": 51.3,
-     "exp": 51.6,
-     "edge": -0.3,
-     "p": 0.8515,
-     "up_calls": 580,
-     "down_calls": 317
+     "n": 0,
+     "right": 0,
+     "wrong": 0,
+     "hit": null,
+     "exp": null,
+     "edge": null,
+     "p": null,
+     "up_calls": 0,
+     "down_calls": 0
     }
    },
    "big": {
@@ -626,98 +624,196 @@
    ],
    "spans": [
     {
-     "frm": "2027-06-15",
-     "to": "2027-06-21",
+     "frm": "2027-05-24",
+     "to": "2027-06-14",
      "sig": "Bullish",
      "st": "Low",
      "why": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+     ],
+     "rules": [],
+     "strength_record": {
+      "n": 671,
+      "right": 352,
+      "wrong": 319,
+      "hit": 52.5,
+      "exp": 53.0,
+      "edge": -0.5,
+      "p": 0.7822,
+      "up_calls": 571,
+      "down_calls": 100
+     }
+    },
+    {
+     "frm": "2027-06-15",
+     "to": "2027-06-15",
+     "sig": "Bullish",
+     "st": "Low",
+     "why": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+      "Mercury with the Sun",
+      "full moon",
+      "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)"
+     ],
+     "rules": [],
+     "strength_record": {
+      "n": 671,
+      "right": 352,
+      "wrong": 319,
+      "hit": 52.5,
+      "exp": 53.0,
+      "edge": -0.5,
+      "p": 0.7822,
+      "up_calls": 571,
+      "down_calls": 100
+     }
+    },
+    {
+     "frm": "2027-06-16",
+     "to": "2027-06-21",
+     "sig": "Bullish",
+     "st": "Moderate",
+     "why": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "Mercury with the Sun"
      ],
      "rules": [],
      "strength_record": {
-      "n": 768,
-      "right": 368,
-      "wrong": 400,
-      "hit": 47.9,
-      "exp": 49.6,
-      "edge": -1.7,
-      "p": 0.3348,
-      "up_calls": 381,
-      "down_calls": 387
+      "n": 303,
+      "right": 167,
+      "wrong": 136,
+      "hit": 55.1,
+      "exp": 52.9,
+      "edge": 2.3,
+      "p": 0.452,
+      "up_calls": 274,
+      "down_calls": 29
      }
     },
     {
      "frm": "2027-06-22",
-     "to": "2027-06-28",
+     "to": "2027-06-23",
      "sig": "Bullish",
-     "st": "Moderate",
+     "st": "High",
      "why": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
       "Mercury with the Sun",
       "Jupiter changes nakshatra",
       "Jupiter changes sign"
      ],
      "rules": [],
      "strength_record": {
-      "n": 255,
-      "right": 136,
-      "wrong": 119,
-      "hit": 53.3,
-      "exp": 50.5,
-      "edge": 2.8,
-      "p": 0.3781,
-      "up_calls": 135,
-      "down_calls": 120
+      "n": 138,
+      "right": 84,
+      "wrong": 54,
+      "hit": 60.9,
+      "exp": 53.5,
+      "edge": 7.4,
+      "p": 0.0867,
+      "up_calls": 138,
+      "down_calls": 0
+     }
+    },
+    {
+     "frm": "2027-06-24",
+     "to": "2027-06-25",
+     "sig": "Bullish",
+     "st": "High",
+     "why": [
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+      "Mercury with the Sun",
+      "Jupiter changes nakshatra",
+      "Jupiter changes sign",
+      "fast-planet trigger day"
+     ],
+     "rules": [],
+     "strength_record": {
+      "n": 138,
+      "right": 84,
+      "wrong": 54,
+      "hit": 60.9,
+      "exp": 53.5,
+      "edge": 7.4,
+      "p": 0.0867,
+      "up_calls": 138,
+      "down_calls": 0
+     }
+    },
+    {
+     "frm": "2027-06-28",
+     "to": "2027-06-28",
+     "sig": "Bullish",
+     "st": "High",
+     "why": [
+      "Mercury with the Sun",
+      "Jupiter changes nakshatra",
+      "Jupiter changes sign",
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+      "fast-planet trigger day"
+     ],
+     "rules": [],
+     "strength_record": {
+      "n": 138,
+      "right": 84,
+      "wrong": 54,
+      "hit": 60.9,
+      "exp": 53.5,
+      "edge": 7.4,
+      "p": 0.0867,
+      "up_calls": 138,
+      "down_calls": 0
      }
     },
     {
      "frm": "2027-06-29",
-     "to": "2027-07-16",
+     "to": "2027-07-14",
      "sig": "Bullish",
-     "st": "Low",
+     "st": "Moderate",
      "why": [
-      "Mercury with the Sun"
+      "Mercury with the Sun",
+      "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
      ],
      "rules": [],
      "strength_record": {
-      "n": 768,
-      "right": 368,
-      "wrong": 400,
-      "hit": 47.9,
-      "exp": 49.6,
-      "edge": -1.7,
-      "p": 0.3348,
-      "up_calls": 381,
-      "down_calls": 387
+      "n": 303,
+      "right": 167,
+      "wrong": 136,
+      "hit": 55.1,
+      "exp": 52.9,
+      "edge": 2.3,
+      "p": 0.452,
+      "up_calls": 274,
+      "down_calls": 29
      }
     }
    ],
    "label_any": {
-    "n": 1103,
-    "right": 552,
-    "wrong": 551,
-    "hit": 50.0,
-    "exp": 50.1,
-    "edge": -0.0,
-    "p": 0.9787,
-    "up_calls": 591,
-    "down_calls": 512
+    "n": 1112,
+    "right": 603,
+    "wrong": 509,
+    "hit": 54.2,
+    "exp": 53.0,
+    "edge": 1.2,
+    "p": 0.4174,
+    "up_calls": 983,
+    "down_calls": 129
    },
-   "label_source": "walk-forward: the table's data-picked parts re-picked on 2000-2013, scored 2013-2026",
+   "label_source": "walk-forward: the table's data-picked parts re-picked on 2000-2006, scored 2013-2026",
    "model": {
     "lean": {
-     "none": 17,
-     "down": 4
+     "up": 7,
+     "none": 14
     },
     "record": {
-     "n": 425,
-     "right": 200,
-     "wrong": 225,
-     "hit": 47.1,
-     "exp": 49.8,
-     "edge": -2.7,
-     "p": 0.2617,
-     "up_calls": 217,
-     "down_calls": 208
+     "n": 434,
+     "right": 217,
+     "wrong": 217,
+     "hit": 50.0,
+     "exp": 52.0,
+     "edge": -2.0,
+     "p": 0.4104,
+     "up_calls": 337,
+     "down_calls": 97
     }
    },
    "big": {
@@ -768,15 +864,15 @@
      ],
      "rules": [],
      "strength_record": {
-      "n": 929,
-      "right": 501,
-      "wrong": 428,
-      "hit": 53.9,
-      "exp": 51.7,
-      "edge": 2.3,
-      "p": 0.1639,
-      "up_calls": 811,
-      "down_calls": 118
+      "n": 968,
+      "right": 476,
+      "wrong": 492,
+      "hit": 49.2,
+      "exp": 49.2,
+      "edge": -0.1,
+      "p": 0.9677,
+      "up_calls": 288,
+      "down_calls": 680
      }
     },
     {
@@ -789,15 +885,15 @@
      ],
      "rules": [],
      "strength_record": {
-      "n": 929,
-      "right": 501,
-      "wrong": 428,
-      "hit": 53.9,
-      "exp": 51.7,
-      "edge": 2.3,
-      "p": 0.1639,
-      "up_calls": 811,
-      "down_calls": 118
+      "n": 968,
+      "right": 476,
+      "wrong": 492,
+      "hit": 49.2,
+      "exp": 49.2,
+      "edge": -0.1,
+      "p": 0.9677,
+      "up_calls": 288,
+      "down_calls": 680
      }
     },
     {
@@ -813,14 +909,14 @@
      ],
      "rules": [],
      "strength_record": {
-      "n": 368,
-      "right": 197,
-      "wrong": 171,
-      "hit": 53.5,
-      "exp": 52.2,
-      "edge": 1.3,
-      "p": 0.6378,
-      "up_calls": 368,
+      "n": 528,
+      "right": 295,
+      "wrong": 233,
+      "hit": 55.9,
+      "exp": 52.1,
+      "edge": 3.7,
+      "p": 0.0883,
+      "up_calls": 528,
       "down_calls": 0
      }
     },
@@ -838,14 +934,14 @@
      ],
      "rules": [],
      "strength_record": {
-      "n": 368,
-      "right": 197,
-      "wrong": 171,
-      "hit": 53.5,
-      "exp": 52.2,
-      "edge": 1.3,
-      "p": 0.6378,
-      "up_calls": 368,
+      "n": 528,
+      "right": 295,
+      "wrong": 233,
+      "hit": 55.9,
+      "exp": 52.1,
+      "edge": 3.7,
+      "p": 0.0883,
+      "up_calls": 528,
       "down_calls": 0
      }
     },
@@ -862,44 +958,44 @@
      ],
      "rules": [],
      "strength_record": {
-      "n": 368,
-      "right": 197,
-      "wrong": 171,
-      "hit": 53.5,
-      "exp": 52.2,
-      "edge": 1.3,
-      "p": 0.6378,
-      "up_calls": 368,
+      "n": 528,
+      "right": 295,
+      "wrong": 233,
+      "hit": 55.9,
+      "exp": 52.1,
+      "edge": 3.7,
+      "p": 0.0883,
+      "up_calls": 528,
       "down_calls": 0
      }
     }
    ],
    "label_any": {
-    "n": 1836,
-    "right": 978,
-    "wrong": 858,
-    "hit": 53.3,
-    "exp": 51.9,
-    "edge": 1.4,
-    "p": 0.2424,
-    "up_calls": 1718,
-    "down_calls": 118
+    "n": 1765,
+    "right": 911,
+    "wrong": 854,
+    "hit": 51.6,
+    "exp": 50.4,
+    "edge": 1.2,
+    "p": 0.3222,
+    "up_calls": 1061,
+    "down_calls": 704
    },
-   "label_source": "walk-forward: the table's data-picked parts re-picked on 2000-2013, scored 2013-2026",
+   "label_source": "walk-forward: the table's data-picked parts re-picked on 2000-2006, scored 2013-2026",
    "model": {
     "lean": {
      "none": 21
     },
     "record": {
-     "n": 407,
-     "right": 215,
-     "wrong": 192,
-     "hit": 52.8,
-     "exp": 50.6,
-     "edge": 2.2,
-     "p": 0.3975,
-     "up_calls": 257,
-     "down_calls": 150
+     "n": 83,
+     "right": 49,
+     "wrong": 34,
+     "hit": 59.0,
+     "exp": 51.6,
+     "edge": 7.5,
+     "p": 0.186,
+     "up_calls": 83,
+     "down_calls": 0
     }
    },
    "big": {
@@ -913,21 +1009,21 @@
   }
  },
  "picked_summary": {
-  "n_tests": 22,
+  "n_tests": 18,
   "held": 2,
   "pooled": {
    "spx": {
-    "right": 347,
-    "exp": 326.6,
-    "p": 0.0747
+    "right": 329,
+    "exp": 307.2,
+    "p": 0.0488
    },
    "sensex": {
-    "right": 344,
-    "exp": 333.6,
-    "p": 0.3876
+    "right": 325,
+    "exp": 313.5,
+    "p": 0.3258
    }
   },
-  "leaned": 16,
+  "leaned": 14,
   "held_both": [
    "Three Saturday in Shukla Paksh"
   ],
@@ -946,10 +1042,10 @@
       "flat": 56,
       "hit_rate": 41,
       "base_rate": 39,
-      "exp": 97.55029662047598,
+      "exp": 97.52707898067816,
       "avg_dir_ret": -0.2,
       "verdict": "Mixed",
-      "p_value": 0.2202,
+      "p_value": 0.2194,
       "years_active": 26,
       "years_right": 5
      },
@@ -960,10 +1056,10 @@
       "flat": 27,
       "hit_rate": 45,
       "base_rate": 41,
-      "exp": 55.0960098816608,
+      "exp": 55.202510125587565,
       "avg_dir_ret": -0.1,
       "verdict": "Mixed",
-      "p_value": 0.1719,
+      "p_value": 0.1767,
       "years_active": 13,
       "years_right": 3
      },
@@ -974,10 +1070,10 @@
       "flat": 29,
       "hit_rate": 37,
       "base_rate": 36,
-      "exp": 42.454286738815135,
+      "exp": 42.36044985795363,
       "avg_dir_ret": -0.32,
       "verdict": "Mixed",
-      "p_value": 0.493,
+      "p_value": 0.4858,
       "years_active": 13,
       "years_right": 2
      },
@@ -989,42 +1085,42 @@
        "windows": 308,
        "hit": 41,
        "base": 39,
-       "p": 0.2202
+       "p": 0.2194
       },
       "A benefic aspects Mercury (B116: volatile, both sides)": {
        "windows": 149,
        "hit": 43,
        "base": 39,
-       "p": 0.2167
+       "p": 0.2146
       },
       "No benefic aspect": {
        "windows": 159,
        "hit": 40,
        "base": 39,
-       "p": 0.4105
+       "p": 0.4115
       }
      },
      "big_test": {
       "all windows": {
        "windows": 308,
        "big": 176,
-       "exp": 173.7,
+       "exp": 173.9,
        "lift": 1.01,
-       "p": 0.4406
+       "p": 0.4464
       },
       "with a benefic aspect": {
        "windows": 149,
        "big": 50,
-       "exp": 67.0,
-       "lift": 0.75,
-       "p": 0.987
+       "exp": 67.1,
+       "lift": 0.74,
+       "p": 0.9874
       },
       "without a benefic aspect": {
        "windows": 159,
        "big": 126,
-       "exp": 106.6,
+       "exp": 106.7,
        "lift": 1.18,
-       "p": 0.0366
+       "p": 0.0374
       }
      },
      "cases": [
@@ -1035,15 +1131,15 @@
        "direction": {
         "hit": 40,
         "base": 39,
-        "p": 0.4105,
+        "p": 0.4115,
         "ok": false
        },
        "volatility": {
         "windows": 159,
         "big": 126,
-        "exp": 106.6,
+        "exp": 106.7,
         "lift": 1.18,
-        "p": 0.0366,
+        "p": 0.0374,
         "ok": true
        }
       }
@@ -1057,10 +1153,10 @@
       "flat": 44,
       "hit_rate": 50,
       "base_rate": 41,
-      "exp": 107.27149900067401,
+      "exp": 107.30839242276453,
       "avg_dir_ret": -0.04,
       "verdict": "Mixed",
-      "p_value": 0.0019,
+      "p_value": 0.002,
       "years_active": 26,
       "years_right": 13
      },
@@ -1071,10 +1167,10 @@
       "flat": 20,
       "hit_rate": 51,
       "base_rate": 42,
-      "exp": 59.12060515070651,
+      "exp": 59.03027039839079,
       "avg_dir_ret": -0.03,
       "verdict": "Mixed",
-      "p_value": 0.0181,
+      "p_value": 0.0174,
       "years_active": 13,
       "years_right": 8
      },
@@ -1084,11 +1180,11 @@
       "failed": 63,
       "flat": 24,
       "hit_rate": 48,
-      "base_rate": 39,
-      "exp": 48.15089384996752,
+      "base_rate": 40,
+      "exp": 48.23074858990577,
       "avg_dir_ret": -0.04,
       "verdict": "Mixed",
-      "p_value": 0.0285,
+      "p_value": 0.0295,
       "years_active": 13,
       "years_right": 5
      },
@@ -1100,42 +1196,42 @@
        "windows": 308,
        "hit": 50,
        "base": 41,
-       "p": 0.0019
+       "p": 0.002
       },
       "A benefic aspects Mercury (B116: volatile, both sides)": {
        "windows": 149,
        "hit": 47,
        "base": 41,
-       "p": 0.1065
+       "p": 0.1061
       },
       "No benefic aspect": {
        "windows": 159,
        "hit": 53,
        "base": 40,
-       "p": 0.003
+       "p": 0.0031
       }
      },
      "big_test": {
       "all windows": {
        "windows": 308,
        "big": 254,
-       "exp": 224.3,
+       "exp": 224.4,
        "lift": 1.13,
-       "p": 0.0274
+       "p": 0.028
       },
       "with a benefic aspect": {
        "windows": 149,
        "big": 102,
-       "exp": 97.4,
+       "exp": 97.5,
        "lift": 1.05,
-       "p": 0.3356
+       "p": 0.338
       },
       "without a benefic aspect": {
        "windows": 159,
        "big": 152,
        "exp": 126.9,
        "lift": 1.2,
-       "p": 0.0163
+       "p": 0.0166
       }
      },
      "cases": [
@@ -1146,7 +1242,7 @@
        "direction": {
         "hit": 53,
         "base": 40,
-        "p": 0.003,
+        "p": 0.0031,
         "ok": true
        },
        "volatility": {
@@ -1154,7 +1250,7 @@
         "big": 152,
         "exp": 126.9,
         "lift": 1.2,
-        "p": 0.0163,
+        "p": 0.0166,
         "ok": true
        }
       }
@@ -1230,10 +1326,10 @@
       "flat": 3,
       "hit_rate": 51,
       "base_rate": 37,
-      "exp": 18.26985688545797,
+      "exp": 18.231154494772838,
       "avg_dir_ret": 0.85,
       "verdict": "Worked",
-      "p_value": 0.0344,
+      "p_value": 0.0336,
       "years_active": 19,
       "years_right": 7
      },
@@ -1244,10 +1340,10 @@
       "flat": 2,
       "hit_rate": 73,
       "base_rate": 47,
-      "exp": 10.32340756116402,
+      "exp": 10.337974147469803,
       "avg_dir_ret": 3.79,
       "verdict": "Worked",
-      "p_value": 0.0129,
+      "p_value": 0.0132,
       "years_active": 10,
       "years_right": 6
      },
@@ -1258,10 +1354,10 @@
       "flat": 1,
       "hit_rate": 33,
       "base_rate": 29,
-      "exp": 7.946449324293949,
+      "exp": 7.900537524983308,
       "avg_dir_ret": -1.68,
       "verdict": "Mixed",
-      "p_value": 0.3971,
+      "p_value": 0.3895,
       "years_active": 9,
       "years_right": 1
      },
@@ -1277,10 +1373,10 @@
       "flat": 4,
       "hit_rate": 50,
       "base_rate": 43,
-      "exp": 20.482337202689152,
+      "exp": 20.528537023782196,
       "avg_dir_ret": 0.52,
       "verdict": "Mixed",
-      "p_value": 0.1889,
+      "p_value": 0.1926,
       "years_active": 19,
       "years_right": 8
      },
@@ -1291,10 +1387,10 @@
       "flat": 1,
       "hit_rate": 61,
       "base_rate": 47,
-      "exp": 10.7943112443623,
+      "exp": 10.810402352432547,
       "avg_dir_ret": 2.75,
       "verdict": "Worked",
-      "p_value": 0.1292,
+      "p_value": 0.1306,
       "years_active": 10,
       "years_right": 6
      },
@@ -1305,10 +1401,10 @@
       "flat": 3,
       "hit_rate": 40,
       "base_rate": 39,
-      "exp": 9.688025958326847,
+      "exp": 9.71183112177804,
       "avg_dir_ret": -1.4,
       "verdict": "Mixed",
-      "p_value": 0.5244,
+      "p_value": 0.5284,
       "years_active": 9,
       "years_right": 2
      },
@@ -1535,15 +1631,15 @@
  },
  "deep_dive": {
   "weeks": 5,
-  "tests": 1948,
+  "tests": 1884,
   "significant": 0,
-  "nominal": 34,
+  "nominal": 32,
   "big": 0,
   "checks": "20/20"
  },
  "frozen": {
   "path": "june_2027_calls_ET.json",
-  "frozen_at": "2026-11-28 20:24 ET",
+  "frozen_at": "2026-12-14 22:19 ET",
   "rewritten": true,
   "sessions": {
    "spx": 21,
@@ -1558,19 +1654,19 @@
     {
      "topic": "Table labels",
      "call": "Bullish Moderate 7\u201311 Jun; Bullish Low 28 Jun \u2013 1 Jul",
-     "worth": "out of sample this market's labels were right 52.4% of the time vs 52.5% by chance: leanings, not calls",
+     "worth": "in retrospective validation this market's labels were right 52.3% of the time vs 52.5% by chance: leanings, not calls",
      "level": "none"
     },
     {
      "topic": "\u2026 Moon-Rahu 6/8 (Shadashtak)",
-     "call": "Bullish (Moderate); table record per span: S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)",
-     "worth": "day by day 54.8% vs 54.6% (2000\u20132026, in sample); picked when the rules are chosen on 2000\u20132013 only; its span record after 2013: 63% vs 62% (p 0.4081, q 0.691): leaned the right way after 2013, not significant",
+     "call": "Bullish (Moderate); table record per span: S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
+     "worth": "day by day 54.9% vs 54.6% (2000\u20132026, in sample); picked when the rules are chosen on 2000\u20132013 only; its span record after 2013: 63% vs 62% (p 0.4139, q 0.5731): leaned the right way after 2013, not significant",
      "level": "none",
      "why": null
     },
     {
      "topic": "\u2026 Venus-Rahu 6/8 (Shadashtak)",
-     "call": "Bullish (Low); table record per span: S&P 40/52 (77% vs 64%, p 0.0382); Sensex 33/50 (66% vs 61%, p 0.287)",
+     "call": "Bullish (Low); table record per span: S&P 40/52 (77% vs 64%, p 0.0387); Sensex 33/50 (66% vs 61%, p 0.2879)",
      "worth": "day by day 56.0% vs 53.8% (2000\u20132026, in sample); not picked when the rules are chosen on 2000\u20132013 only, so it has no clean test",
      "level": "none",
      "why": null
@@ -1579,7 +1675,7 @@
      "topic": "Mercury in Paap Kartari (B116, 2026 document)",
      "why": null,
      "call": "27 May \u2013 23 Jun, bearish; no benefic aspects Mercury, so B116 reads it as a negative event",
-     "worth": "as a bearish rule overall 41% vs 39% (p 0.2202; halves 45% vs 41% and 37% vs 36%), not supported. Windows without a benefic aspect: bearish right 40% vs 39% (p 0.4105); big days 126 vs 106.6 expected (\u00d71.18, p 0.0366). The 2000\u20132026 record is a source rule's, not chosen from data, but it is not a walk-forward test",
+     "worth": "as a bearish rule overall 41% vs 39% (p 0.2194; halves 45% vs 41% and 37% vs 36%), not supported. Windows without a benefic aspect: bearish right 40% vs 39% (p 0.4115); big days 126 vs 106.7 expected (\u00d71.18, p 0.0374). The 2000\u20132026 record is a source rule's, not chosen from data, but it is not a walk-forward test",
      "level": "none"
     },
     {
@@ -1590,8 +1686,8 @@
     },
     {
      "topic": "Combined model",
-     "call": "3 sessions lean down, 3 up, 15 near normal",
-     "worth": "clean walk-forward 2013\u20132026 50.7% vs 49.8% by chance: no edge",
+     "call": "12 sessions lean down, 0 up, 9 near normal",
+     "worth": "Retrospective one-session calls from 2013, 51.3% vs 51.7% chance (n=1033)",
      "level": "none"
     },
     {
@@ -1624,35 +1720,35 @@
     {
      "topic": "Table labels",
      "call": "Bearish Low 7 Jun; Bearish High 8 Jun; Bearish Low 9\u201311 Jun; Bearish High 14\u201318 Jun; Bullish Low 28 Jun \u2013 1 Jul",
-     "worth": "out of sample this market's labels were right 50.5% of the time vs 52.2% by chance: leanings, not calls",
+     "worth": "in retrospective validation this market's labels were right 50.8% of the time vs 52.2% by chance: leanings, not calls",
      "level": "none"
     },
     {
      "topic": "\u2026 Moon-Rahu 6/8 (Shadashtak)",
-     "call": "Bullish (Moderate); table record per span: S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)",
-     "worth": "day by day 55.2% vs 54.6% (2000\u20132026, in sample); picked when the rules are chosen on 2000\u20132013 only; its span record after 2013: 60% vs 58% (p 0.2922, q 0.691): leaned the right way after 2013, not significant",
+     "call": "Bullish (Moderate); table record per span: S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
+     "worth": "day by day 55.2% vs 54.6% (2000\u20132026, in sample); picked when the rules are chosen on 2000\u20132013 only; its span record after 2013: 60% vs 58% (p 0.2884, q 0.5731): leaned the right way after 2013, not significant",
      "level": "none",
      "why": null
     },
     {
      "topic": "\u2026 Three Saturday in Shukla Paksh",
      "call": "Bearish (High); table record per span: S&P 41/73 (56% vs 39%, p 0.0023); Sensex 33/66 (50% vs 39%, p 0.0395)",
-     "worth": "day by day 52.6% vs 44.7% (2000\u20132026, in sample); picked when the rules are chosen on 2000\u20132013 only; its span record after 2013: 55% vs 39% (p 0.049, q 0.539): held after 2013",
+     "worth": "day by day 52.6% vs 44.7% (2000\u20132026, in sample); picked when the rules are chosen on 2000\u20132013 only; its span record after 2013: 55% vs 39% (p 0.0489, q 0.4401): held after 2013",
      "level": "some",
-     "why": "picked on 2000\u20132013, it held after 2013 (55% vs 39%, p 0.049), but not once all 22 such tests are counted (q 0.539)"
+     "why": "picked on 2000\u20132013, it held after 2013 (55% vs 39%, p 0.0489), but not once all 18 such tests are counted (q 0.4401)"
     },
     {
      "topic": "\u2026 Venus-Rahu 6/8 (Shadashtak)",
-     "call": "Bullish (Low); table record per span: S&P 40/52 (77% vs 64%, p 0.0382); Sensex 33/50 (66% vs 61%, p 0.287)",
+     "call": "Bullish (Low); table record per span: S&P 40/52 (77% vs 64%, p 0.0387); Sensex 33/50 (66% vs 61%, p 0.2879)",
      "worth": "day by day 58.1% vs 55.2% (2000\u20132026, in sample); not picked when the rules are chosen on 2000\u20132013 only, so it has no clean test",
      "level": "none",
      "why": null
     },
     {
      "topic": "Mercury in Paap Kartari (B116, 2026 document)",
-     "why": "past windows without a benefic aspect, B116's own case for this window, were bearish 53% vs 40% (p 0.003), a 2000\u20132026 record of a source rule rather than a walk-forward test",
+     "why": "past windows without a benefic aspect, B116's own case for this window, were bearish 53% vs 40% (p 0.0031), a 2000\u20132026 record of a source rule rather than a walk-forward test",
      "call": "27 May \u2013 23 Jun, bearish; no benefic aspects Mercury, so B116 reads it as a negative event",
-     "worth": "as a bearish rule overall 50% vs 41% (p 0.0019; halves 51% vs 42% and 48% vs 39%), supported. Windows without a benefic aspect: bearish right 53% vs 40% (p 0.003); big days 152 vs 126.9 expected (\u00d71.2, p 0.0163). The 2000\u20132026 record is a source rule's, not chosen from data, but it is not a walk-forward test",
+     "worth": "as a bearish rule overall 50% vs 41% (p 0.002; halves 51% vs 42% and 48% vs 40%), supported. Windows without a benefic aspect: bearish right 53% vs 40% (p 0.0031); big days 152 vs 126.9 expected (\u00d71.2, p 0.0166). The 2000\u20132026 record is a source rule's, not chosen from data, but it is not a walk-forward test",
      "level": "some"
     },
     {
@@ -1663,8 +1759,8 @@
     },
     {
      "topic": "Combined model",
-     "call": "6 sessions lean down, 0 up, 16 near normal",
-     "worth": "clean walk-forward 2013\u20132026 51.3% vs 51.6% by chance: no edge",
+     "call": "0 sessions lean down, 0 up, 22 near normal",
+     "worth": "No directional calls in retrospective validation",
      "level": "none"
     },
     {
@@ -1677,20 +1773,20 @@
    ],
    "edge": false,
    "some": true,
-   "summary": "June calls on the Sensex with some support. Three Saturday in Shukla Paksh: picked on 2000\u20132013, it held after 2013 (55% vs 39%, p 0.049), but not once all 22 such tests are counted (q 0.539); Mercury in Paap Kartari (B116, 2026 document): past windows without a benefic aspect, B116's own case for this window, were bearish 53% vs 40% (p 0.003), a 2000\u20132026 record of a source rule rather than a walk-forward test. Neither is proven; everything else is a leaning."
+   "summary": "June calls on the Sensex with some support. Three Saturday in Shukla Paksh: picked on 2000\u20132013, it held after 2013 (55% vs 39%, p 0.0489), but not once all 18 such tests are counted (q 0.4401); Mercury in Paap Kartari (B116, 2026 document): past windows without a benefic aspect, B116's own case for this window, were bearish 53% vs 40% (p 0.0031), a 2000\u20132026 record of a source rule rather than a walk-forward test. Neither is proven; everything else is a leaning."
   },
   "gold": {
    "items": [
     {
      "topic": "Table labels",
-     "call": "Bullish Low 15\u201321 Jun; Bullish Moderate 22\u201328 Jun; Bullish Low 29 Jun \u2013 16 Jul",
-     "worth": "out of sample this market's labels were right 50.0% of the time vs 50.1% by chance: leanings, not calls",
+     "call": "Bullish Low 24 May \u2013 15 Jun; Bullish Moderate 16\u201321 Jun; Bullish High 22\u201328 Jun; Bullish Moderate 29 Jun \u2013 14 Jul",
+     "worth": "in retrospective validation this market's labels were right 54.2% of the time vs 53.0% by chance: leanings, not calls",
      "level": "none"
     },
     {
      "topic": "Combined model",
-     "call": "4 sessions lean down, 0 up, 17 near normal",
-     "worth": "clean walk-forward 2013\u20132026 47.1% vs 49.8% by chance: no edge",
+     "call": "0 sessions lean down, 7 up, 14 near normal",
+     "worth": "Retrospective one-session calls from 2013, 50.0% vs 52.0% chance (n=434)",
      "level": "none"
     },
     {
@@ -1716,13 +1812,13 @@
     {
      "topic": "Table labels",
      "call": "Bullish Low 31 May \u2013 2 Jun; Bullish Low 7 Jun; Bullish High 10 Jun \u2013 2 Jul",
-     "worth": "out of sample this market's labels were right 53.3% of the time vs 51.9% by chance: leanings, not calls",
+     "worth": "in retrospective validation this market's labels were right 51.6% of the time vs 50.4% by chance: leanings, not calls",
      "level": "none"
     },
     {
      "topic": "Combined model",
      "call": "0 sessions lean down, 0 up, 21 near normal",
-     "worth": "clean walk-forward 2013\u20132026 52.8% vs 50.6% by chance: no edge",
+     "worth": "Retrospective one-session calls from 2013, 59.0% vs 51.6% chance (n=83)",
      "level": "none"
     },
     {
@@ -1738,5 +1834,5 @@
    "summary": "No June call has a tested edge on silver: the labels and the model are leanings."
   }
  },
- "headline": "June calls with some support: Solar return rule: Jupiter sextile Venus (within 2\u00b0) (S&P); Three Saturday in Shukla Paksh (Sensex); Mercury in Paap Kartari (B116) (Sensex). When the table's rules are chosen on 2000\u20132013 only, 2 of 22 rule-and-index tests held after 2013 (Three Saturday in Shukla Paksh on both indices); about 1.1 would by chance, so that is the best-supported table rule, not a proven one. The Solar return rule is one the method states; its S&P record since 1928 supports it, but not once all of its stated rules are counted. Mercury in Paap Kartari is a source rule; its record for this window's case (no benefic aspect) is bearish on the Sensex, but it is a 2000\u20132026 record, not a walk-forward test. Out of sample the table labels as a whole and the combined model score what chance gives; treat the rest as leanings."
+ "headline": "June calls with some support: Solar return rule: Jupiter sextile Venus (within 2\u00b0) (S&P); Three Saturday in Shukla Paksh (Sensex); Mercury in Paap Kartari (B116) (Sensex). When the table's rules are chosen on 2000\u20132013 only, 2 of 18 rule-and-index tests held after 2013 (Three Saturday in Shukla Paksh on both indices); about 0.9 would by chance, so that is the best-supported table rule, not a proven one. The Solar return rule is one the method states; its S&P record since 1928 supports it, but not once all of its stated rules are counted. Mercury in Paap Kartari is a source rule; its record for this window's case (no benefic aspect) is bearish on the Sensex, but it is a 2000\u20132026 record, not a walk-forward test. Out of sample the table labels as a whole and the combined model score what chance gives; treat the rest as leanings."
 }

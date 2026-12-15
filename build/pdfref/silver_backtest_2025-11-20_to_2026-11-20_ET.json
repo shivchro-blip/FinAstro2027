@@ -50,11 +50,113 @@
     "dn": 0.8270676691729323,
     "cond_up": 0.16666666666666666,
     "n": 133
+   },
+   "36": {
+    "up": 0.37327188940092165,
+    "dn": 0.6082949308755761,
+    "cond_up": 0.38028169014084506,
+    "n": 217
+   },
+   "6": {
+    "up": 0.4777327935222672,
+    "dn": 0.48582995951417,
+    "cond_up": 0.4957983193277311,
+    "n": 247
+   },
+   "2": {
+    "up": 0.4581673306772908,
+    "dn": 0.46613545816733065,
+    "cond_up": 0.4956896551724138,
+    "n": 251
+   },
+   "171": {
+    "up": 0.2682926829268293,
+    "dn": 0.7317073170731707,
+    "cond_up": 0.2682926829268293,
+    "n": 82
+   },
+   "7": {
+    "up": 0.46747967479674796,
+    "dn": 0.4959349593495935,
+    "cond_up": 0.48523206751054854,
+    "n": 246
+   },
+   "59": {
+    "up": 0.26804123711340205,
+    "dn": 0.7164948453608248,
+    "cond_up": 0.27225130890052357,
+    "n": 194
+   },
+   "4": {
+    "up": 0.4738955823293173,
+    "dn": 0.4538152610441767,
+    "cond_up": 0.5108225108225108,
+    "n": 249
+   },
+   "14": {
+    "up": 0.4100418410041841,
+    "dn": 0.5732217573221757,
+    "cond_up": 0.41702127659574467,
+    "n": 239
+   },
+   "13": {
+    "up": 0.42083333333333334,
+    "dn": 0.5541666666666667,
+    "cond_up": 0.43162393162393164,
+    "n": 240
+   },
+   "28": {
+    "up": 0.39111111111111113,
+    "dn": 0.5955555555555555,
+    "cond_up": 0.3963963963963964,
+    "n": 225
+   },
+   "9": {
+    "up": 0.430327868852459,
+    "dn": 0.5491803278688525,
+    "cond_up": 0.4393305439330544,
+    "n": 244
+   },
+   "8": {
+    "up": 0.42448979591836733,
+    "dn": 0.5102040816326531,
+    "cond_up": 0.45414847161572053,
+    "n": 245
+   },
+   "18": {
+    "up": 0.42127659574468085,
+    "dn": 0.5702127659574469,
+    "cond_up": 0.4248927038626609,
+    "n": 235
+   },
+   "79": {
+    "up": 0.16666666666666666,
+    "dn": 0.8333333333333334,
+    "cond_up": 0.16666666666666666,
+    "n": 174
+   },
+   "69": {
+    "up": 0.25,
+    "dn": 0.7336956521739131,
+    "cond_up": 0.2541436464088398,
+    "n": 184
+   },
+   "17": {
+    "up": 0.4110169491525424,
+    "dn": 0.5677966101694916,
+    "cond_up": 0.4199134199134199,
+    "n": 236
+   },
+   "45": {
+    "up": 0.3894230769230769,
+    "dn": 0.5913461538461539,
+    "cond_up": 0.39705882352941174,
+    "n": 208
    }
   }
  },
  "time_zone": "America/New_York",
- "prices": "Yahoo Finance GC=F daily close",
+ "prices": "silver_SI_F_daily_2000.csv",
  "flat_band_pct": 0.5,
  "instant_horizon_days": 5,
  "base_rates": {
@@ -108,10 +210,11 @@
   }
  },
  "totals": {
-  "WORKED": 45,
+  "WORKED": 44,
   "FLAT": 8,
   "FAILED": 46,
-  "NOT SCORED": 13
+  "NOT SCORED": 13,
+  "NO DATA": 1
  },
  "rules": [
   {
@@ -202,9 +305,9 @@
    },
    "hit_rate": 0,
    "avg_dir_ret": -7.8,
-   "base_rate": 43,
+   "base_rate": 40,
    "p_value": 1.0,
-   "p_value_fail": 0.573,
+   "p_value_fail": 0.604,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -344,9 +447,9 @@
    },
    "hit_rate": 0,
    "avg_dir_ret": -7.8,
-   "base_rate": 43,
+   "base_rate": 40,
    "p_value": 1.0,
-   "p_value_fail": 0.573,
+   "p_value_fail": 0.604,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -579,8 +682,8 @@
    },
    "hit_rate": 100,
    "avg_dir_ret": 8.03,
-   "base_rate": 58,
-   "p_value": 0.337,
+   "base_rate": 59,
+   "p_value": 0.346,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -626,9 +729,9 @@
    },
    "hit_rate": 50,
    "avg_dir_ret": -10.73,
-   "base_rate": 57,
-   "p_value": 0.813,
-   "p_value_fail": 0.678,
+   "base_rate": 58,
+   "p_value": 0.819,
+   "p_value_fail": 0.669,
    "years_right": 0,
    "years_wrong": 0,
    "years_active": 1,
@@ -862,8 +965,8 @@
    },
    "hit_rate": 100,
    "avg_dir_ret": 5.22,
-   "base_rate": 54,
-   "p_value": 0.083,
+   "base_rate": 53,
+   "p_value": 0.081,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -1050,9 +1153,9 @@
    },
    "hit_rate": 50,
    "avg_dir_ret": 4.55,
-   "base_rate": 46,
-   "p_value": 0.706,
-   "p_value_fail": 0.79,
+   "base_rate": 47,
+   "p_value": 0.717,
+   "p_value_fail": 0.781,
    "years_right": 0,
    "years_wrong": 0,
    "years_active": 1,
@@ -1097,9 +1200,9 @@
    },
    "hit_rate": 33,
    "avg_dir_ret": 6.74,
-   "base_rate": 44,
-   "p_value": 0.83,
-   "p_value_fail": 0.452,
+   "base_rate": 42,
+   "p_value": 0.8,
+   "p_value_fail": 0.498,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -1192,8 +1295,8 @@
    "hit_rate": 20,
    "avg_dir_ret": -2.45,
    "base_rate": 48,
-   "p_value": 0.961,
-   "p_value_fail": 0.216,
+   "p_value": 0.962,
+   "p_value_fail": 0.212,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -1476,7 +1579,7 @@
    "avg_dir_ret": -5.58,
    "base_rate": 45,
    "p_value": 1.0,
-   "p_value_fail": 0.091,
+   "p_value_fail": 0.09,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -1523,9 +1626,9 @@
    },
    "hit_rate": 0,
    "avg_dir_ret": -9.21,
-   "base_rate": 43,
+   "base_rate": 45,
    "p_value": 1.0,
-   "p_value_fail": 0.567,
+   "p_value_fail": 0.546,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -1596,16 +1699,16 @@
    ],
    "sens": {
     "1": [
-     4,
-     0
-    ],
-    "3": [
-     3,
+     2,
      1
     ],
-    "10": [
-     3,
+    "3": [
+     4,
      2
+    ],
+    "10": [
+     4,
+     3
     ],
     "5": [
      4,
@@ -1619,10 +1722,10 @@
     ]
    },
    "hit_rate": 50,
-   "avg_dir_ret": 1.08,
-   "base_rate": 48,
-   "p_value": 0.661,
-   "p_value_fail": 0.713,
+   "avg_dir_ret": 2.04,
+   "base_rate": 50,
+   "p_value": 0.691,
+   "p_value_fail": 0.684,
    "years_right": 0,
    "years_wrong": 0,
    "years_active": 1,
@@ -1761,8 +1864,8 @@
    },
    "hit_rate": 100,
    "avg_dir_ret": 0.78,
-   "base_rate": 48,
-   "p_value": 0.483,
+   "base_rate": 49,
+   "p_value": 0.485,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -1821,18 +1924,18 @@
    "title": "Moon-Venus mutual Vedha",
    "tone": "Bearish",
    "n": 15,
-   "worked": 8,
+   "worked": 7,
    "failed": 6,
    "flat": 1,
-   "not_scored": 0,
+   "not_scored": 1,
    "component": false,
    "refs": [
     "TA p.160 [printed 130] Section 35 B (silver) #7"
    ],
    "sens": {
     "1": [
-     13,
-     8
+     12,
+     7
     ],
     "3": [
      14,
@@ -1849,15 +1952,15 @@
    },
    "by_year": {
     "0": [
-     14,
-     8
+     13,
+     7
     ]
    },
-   "hit_rate": 57,
-   "avg_dir_ret": -1.24,
+   "hit_rate": 54,
+   "avg_dir_ret": -1.96,
    "base_rate": 52,
-   "p_value": 0.442,
-   "p_value_fail": 0.752,
+   "p_value": 0.55,
+   "p_value_fail": 0.665,
    "years_right": 1,
    "years_wrong": 0,
    "years_active": 1,
@@ -2092,7 +2195,7 @@
    "hit_rate": 100,
    "avg_dir_ret": 28.75,
    "base_rate": 83,
-   "p_value": 0.832,
+   "p_value": 0.833,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -2138,9 +2241,9 @@
    },
    "hit_rate": 50,
    "avg_dir_ret": 16.11,
-   "base_rate": 29,
-   "p_value": 0.495,
-   "p_value_fail": 0.916,
+   "base_rate": 32,
+   "p_value": 0.534,
+   "p_value_fail": 0.899,
    "years_right": 0,
    "years_wrong": 0,
    "years_active": 1,
@@ -2233,8 +2336,8 @@
    },
    "hit_rate": 100,
    "avg_dir_ret": 1.2,
-   "base_rate": 53,
-   "p_value": 0.285,
+   "base_rate": 54,
+   "p_value": 0.294,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -2281,8 +2384,8 @@
    },
    "hit_rate": 100,
    "avg_dir_ret": 2.66,
-   "base_rate": 52,
-   "p_value": 0.517,
+   "base_rate": 51,
+   "p_value": 0.515,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -2330,7 +2433,7 @@
    "hit_rate": 100,
    "avg_dir_ret": 1.66,
    "base_rate": 49,
-   "p_value": 0.491,
+   "p_value": 0.489,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -2379,7 +2482,7 @@
    "avg_dir_ret": -19.69,
    "base_rate": 43,
    "p_value": 1.0,
-   "p_value_fail": 0.567,
+   "p_value_fail": 0.568,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -2521,8 +2624,8 @@
    "hit_rate": 33,
    "avg_dir_ret": -2.88,
    "base_rate": 44,
-   "p_value": 0.825,
-   "p_value_fail": 0.46,
+   "p_value": 0.827,
+   "p_value_fail": 0.457,
    "years_right": 0,
    "years_wrong": 1,
    "years_active": 1,
@@ -2758,8 +2861,8 @@
    },
    "hit_rate": 100,
    "avg_dir_ret": 15.48,
-   "base_rate": 17,
-   "p_value": 0.167,
+   "base_rate": 27,
+   "p_value": 0.268,
    "p_value_fail": 1.0,
    "years_right": 1,
    "years_wrong": 0,
@@ -3453,15 +3556,15 @@
   }
  ],
  "net_signal": {
-  "corr1": 0.067,
-  "corr5": 0.111,
+  "corr1": 0.065,
+  "corr5": 0.11,
   "buckets": {
    "net > 0 (more bullish rules active)": {
-    "days": 192,
-    "avg1": 0.068,
-    "avg5": 0.493,
-    "up1": 52.6,
-    "up5": 50.5
+    "days": 188,
+    "avg1": 0.137,
+    "avg5": 0.726,
+    "up1": 53.2,
+    "up5": 51.6
    },
    "net = 0": {
     "days": 34,
@@ -3505,6 +3608,7 @@
    "effect": "Sell in the 5th month (Sun in Sagittarius, about mid-December to mid-January)",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -3620,6 +3724,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -3664,6 +3769,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -3756,6 +3862,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -3855,6 +3962,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -3962,6 +4070,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -4053,6 +4162,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -4149,6 +4259,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -4193,6 +4304,7 @@
    "effect": "",
    "entry_date": "2025-11-19",
    "entry_close": 50.790000915527344,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.07,
     "3": -0.97,
@@ -4297,22 +4409,23 @@
     "elongation_deg": "17.5"
    },
    "effect": "",
-   "entry_date": "2025-11-20",
-   "entry_close": 50.24700164794922,
+   "entry_date": "2025-11-21",
+   "entry_close": 49.849998474121094,
+   "entry_basis": "open",
    "fwd": {
-    "1": -0.74,
-    "3": 1.37,
-    "10": 16.27,
-    "5": 12.34
+    "1": 0.05,
+    "3": 2.17,
+    "10": 17.2,
+    "5": 13.23
    },
    "exit_date": "2025-11-28",
    "exit_close": 56.44599914550781,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 12.34,
-   "max_dn": -0.74,
+   "max_up": 13.23,
+   "max_dn": 0.0,
    "mode": "instant",
-   "ret": 12.34,
+   "ret": 13.23,
    "still_open": false,
    "year": 0,
    "outcome": "WORKED",
@@ -4396,6 +4509,7 @@
    "effect": "",
    "entry_date": "2025-11-21",
    "entry_close": 49.87300109863281,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.85,
     "3": 6.1,
@@ -4516,6 +4630,7 @@
    "effect": "",
    "entry_date": "2025-11-25",
    "entry_close": 50.933998107910156,
+   "entry_basis": "close",
    "fwd": {
     "1": 3.89,
     "3": 14.69,
@@ -4609,22 +4724,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2025-11-25",
-   "entry_close": 50.933998107910156,
+   "entry_date": "2025-11-26",
+   "entry_close": 51.10499954223633,
+   "entry_basis": "open",
    "fwd": {
-    "1": 3.89,
-    "3": 14.69,
-    "10": 18.54,
-    "5": 13.72
+    "1": 3.54,
+    "3": 14.31,
+    "10": 18.15,
+    "5": 13.34
    },
    "exit_date": "2025-12-03",
    "exit_close": 57.92100143432617,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 14.69,
+   "max_up": 14.31,
    "max_dn": 0.0,
    "mode": "instant",
-   "ret": 13.72,
+   "ret": 13.34,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -4652,6 +4768,7 @@
    "effect": "",
    "entry_date": "2025-11-26",
    "entry_close": 52.91600036621094,
+   "entry_basis": "close",
    "fwd": {
     "1": 6.67,
     "3": 9.58,
@@ -4745,6 +4862,7 @@
    "effect": "",
    "entry_date": "2025-11-28",
    "entry_close": 56.44599914550781,
+   "entry_basis": "close",
    "fwd": {
     "1": 3.49,
     "3": 2.61,
@@ -4860,6 +4978,7 @@
    "effect": "",
    "entry_date": "2025-11-28",
    "entry_close": 56.44599914550781,
+   "entry_basis": "close",
    "fwd": {
     "1": 3.49,
     "3": 2.61,
@@ -4952,6 +5071,7 @@
    "effect": "",
    "entry_date": "2025-12-15",
    "entry_close": 62.939998626708984,
+   "entry_basis": "close",
    "fwd": {
     "1": -0.38,
     "3": 2.62,
@@ -5036,6 +5156,7 @@
    "effect": "",
    "entry_date": "2025-12-19",
    "entry_close": 66.84500122070312,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.59,
     "3": 6.26,
@@ -5133,22 +5254,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2025-12-24",
-   "entry_close": 71.03099822998047,
+   "entry_date": "2025-12-26",
+   "entry_close": 74.5,
+   "entry_basis": "open",
    "fwd": {
-    "1": 7.68,
-    "3": 8.93,
-    "10": 11.06,
-    "5": -0.67
+    "1": 2.67,
+    "3": 3.86,
+    "10": 5.88,
+    "5": -5.29
    },
    "exit_date": "2026-01-02",
    "exit_close": 70.55599975585938,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 8.93,
-   "max_dn": -1.65,
+   "max_up": 3.86,
+   "max_dn": -6.23,
    "mode": "instant",
-   "ret": -0.67,
+   "ret": -5.29,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -5179,6 +5301,7 @@
    "effect": "",
    "entry_date": "2025-12-26",
    "entry_close": 76.48600006103516,
+   "entry_basis": "close",
    "fwd": {
     "1": -8.67,
     "3": -8.3,
@@ -5221,6 +5344,7 @@
    "effect": "",
    "entry_date": "2026-01-12",
    "entry_close": 84.61000061035156,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.5,
     "3": 8.59,
@@ -5313,6 +5437,7 @@
    "effect": "",
    "entry_date": "2026-01-15",
    "entry_close": 91.8759994506836,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.12,
     "3": 0.36,
@@ -5405,6 +5530,7 @@
    "effect": "",
    "entry_date": "2026-01-15",
    "entry_close": 91.8759994506836,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.12,
     "3": 0.36,
@@ -5500,6 +5626,7 @@
    "effect": "",
    "entry_date": "2026-01-16",
    "entry_close": 88.09100341796875,
+   "entry_basis": "close",
    "fwd": {
     "1": 6.94,
     "3": 8.95,
@@ -5594,22 +5721,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-01-23",
-   "entry_close": 100.92500305175781,
+   "entry_date": "2026-01-26",
+   "entry_close": 105.04499816894531,
+   "entry_basis": "open",
    "fwd": {
-    "1": 14.03,
-    "3": 12.07,
-    "10": -23.97,
-    "5": -22.43
+    "1": 9.55,
+    "3": 7.68,
+    "10": -26.95,
+    "5": -25.47
    },
    "exit_date": "2026-01-30",
    "exit_close": 78.29000091552734,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 14.03,
-   "max_dn": -22.43,
+   "max_up": 9.55,
+   "max_dn": -25.47,
    "mode": "instant",
-   "ret": -22.43,
+   "ret": -25.47,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -5647,6 +5775,7 @@
    "effect": "",
    "entry_date": "2026-01-30",
    "entry_close": 78.29000091552734,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.93,
     "3": 7.5,
@@ -5691,6 +5820,7 @@
    "effect": "",
    "entry_date": "2026-01-30",
    "entry_close": 78.29000091552734,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.93,
     "3": 7.5,
@@ -5786,6 +5916,7 @@
    "effect": "",
    "entry_date": "2026-02-04",
    "entry_close": 84.16500091552734,
+   "entry_basis": "close",
    "fwd": {
     "1": -9.07,
     "3": -2.5,
@@ -5871,6 +6002,7 @@
    "effect": "",
    "entry_date": "2026-02-05",
    "entry_close": 76.52899932861328,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.27,
     "3": 4.82,
@@ -5956,6 +6088,7 @@
    "effect": "",
    "entry_date": "2026-02-10",
    "entry_close": 80.21800231933594,
+   "entry_basis": "close",
    "fwd": {
     "1": 4.41,
     "3": -2.95,
@@ -6047,6 +6180,7 @@
    "effect": "",
    "entry_date": "2026-02-13",
    "entry_close": 77.85099792480469,
+   "entry_basis": "close",
    "fwd": {
     "1": -5.66,
     "3": -0.37,
@@ -6138,6 +6272,7 @@
    "effect": "",
    "entry_date": "2026-02-19",
    "entry_close": 77.56500244140625,
+   "entry_basis": "close",
    "fwd": {
     "1": 6.08,
     "3": 12.75,
@@ -6227,6 +6362,7 @@
    "effect": "",
    "entry_date": "2026-02-20",
    "entry_close": 82.28299713134766,
+   "entry_basis": "close",
    "fwd": {
     "1": 5.15,
     "3": 10.52,
@@ -6320,22 +6456,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-02-20",
-   "entry_close": 82.28299713134766,
+   "entry_date": "2026-02-23",
+   "entry_close": 86.49500274658203,
+   "entry_basis": "open",
    "fwd": {
-    "1": 5.15,
-    "3": 10.52,
-    "10": 1.86,
-    "5": 12.64
+    "1": 0.03,
+    "3": 5.14,
+    "10": -3.1,
+    "5": 7.15
    },
    "exit_date": "2026-02-27",
    "exit_close": 92.68199920654297,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 12.64,
+   "max_up": 7.15,
    "max_dn": 0.0,
    "mode": "instant",
-   "ret": 12.64,
+   "ret": 7.15,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -6367,6 +6504,7 @@
    "effect": "",
    "entry_date": "2026-02-20",
    "entry_close": 82.28299713134766,
+   "entry_basis": "close",
    "fwd": {
     "1": 5.15,
     "3": 10.52,
@@ -6472,6 +6610,7 @@
    "effect": "",
    "entry_date": "2026-02-20",
    "entry_close": 82.28299713134766,
+   "entry_basis": "close",
    "fwd": {
     "1": 5.15,
     "3": 10.52,
@@ -6561,6 +6700,7 @@
    "effect": "",
    "entry_date": "2026-02-20",
    "entry_close": 82.28299713134766,
+   "entry_basis": "close",
    "fwd": {
     "1": 5.15,
     "3": 10.52,
@@ -6663,6 +6803,7 @@
    "effect": "",
    "entry_date": "2026-02-25",
    "entry_close": 90.93900299072266,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.33,
     "3": -2.92,
@@ -6759,6 +6900,7 @@
    "effect": "",
    "entry_date": "2026-02-25",
    "entry_close": 90.93900299072266,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.33,
     "3": -2.92,
@@ -6856,6 +6998,7 @@
    "effect": "",
    "entry_date": "2026-02-26",
    "entry_close": 86.99800109863281,
+   "entry_basis": "close",
    "fwd": {
     "1": 6.53,
     "3": -4.68,
@@ -6967,6 +7110,7 @@
    "effect": "",
    "entry_date": "2026-02-27",
    "entry_close": 92.68199920654297,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.75,
     "3": -10.84,
@@ -7060,6 +7204,7 @@
    "effect": "",
    "entry_date": "2026-02-27",
    "entry_close": 92.68199920654297,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.75,
     "3": -10.84,
@@ -7155,6 +7300,7 @@
    "effect": "",
    "entry_date": "2026-03-02",
    "entry_close": 88.28399658203125,
+   "entry_basis": "close",
    "fwd": {
     "1": -6.07,
     "3": -7.47,
@@ -7253,6 +7399,7 @@
    "effect": "",
    "entry_date": "2026-03-10",
    "entry_close": 89.08300018310547,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.51,
     "3": -9.17,
@@ -7342,6 +7489,7 @@
    "effect": "",
    "entry_date": "2026-03-10",
    "entry_close": 89.08300018310547,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.51,
     "3": -9.17,
@@ -7432,6 +7580,7 @@
    "effect": "",
    "entry_date": "2026-03-13",
    "entry_close": 80.91400146484375,
+   "entry_basis": "close",
    "fwd": {
     "1": -0.8,
     "3": -4.54,
@@ -7529,6 +7678,7 @@
    "effect": "",
    "entry_date": "2026-03-19",
    "entry_close": 70.9020004272461,
+   "entry_basis": "close",
    "fwd": {
     "1": -2.17,
     "3": -2.3,
@@ -7625,22 +7775,23 @@
     "elongation_deg": "25.1"
    },
    "effect": "",
-   "entry_date": "2026-03-19",
-   "entry_close": 70.9020004272461,
+   "entry_date": "2026-03-20",
+   "entry_close": 71.91999816894531,
+   "entry_basis": "open",
    "fwd": {
-    "1": -2.17,
-    "3": -2.3,
-    "10": 2.59,
-    "5": -4.56
+    "1": -3.56,
+    "3": -3.68,
+    "10": 1.13,
+    "5": -5.91
    },
    "exit_date": "2026-03-26",
    "exit_close": 67.6709976196289,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 2.06,
-   "max_dn": -4.56,
+   "max_up": 0.61,
+   "max_dn": -5.91,
    "mode": "instant",
-   "ret": -4.56,
+   "ret": -5.91,
    "still_open": false,
    "year": 0,
    "outcome": "FAILED",
@@ -7717,6 +7868,7 @@
    "effect": "",
    "entry_date": "2026-03-23",
    "entry_close": 69.04900360107422,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.33,
     "3": -2.0,
@@ -7809,6 +7961,7 @@
    "effect": "",
    "entry_date": "2026-04-01",
    "entry_close": 75.86699676513672,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.13,
     "3": -5.33,
@@ -7851,6 +8004,7 @@
    "effect": "",
    "entry_date": "2026-04-09",
    "entry_close": 76.2770004272461,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.06,
     "3": 4.08,
@@ -7940,6 +8094,7 @@
    "effect": "",
    "entry_date": "2026-04-09",
    "entry_close": 76.2770004272461,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.06,
     "3": 4.08,
@@ -8032,6 +8187,7 @@
    "effect": "",
    "entry_date": "2026-04-13",
    "entry_close": 75.52300262451172,
+   "entry_basis": "close",
    "fwd": {
     "1": 5.12,
     "3": 4.08,
@@ -8131,22 +8287,23 @@
     "elongation_deg": "20.6"
    },
    "effect": "",
-   "entry_date": "2026-04-17",
-   "entry_close": 81.73799896240234,
+   "entry_date": "2026-04-20",
+   "entry_close": 79.5250015258789,
+   "entry_basis": "open",
    "fwd": {
-    "1": -2.19,
-    "3": -4.7,
-    "10": -7.08,
-    "5": -6.55
+    "1": 0.54,
+    "3": -2.05,
+    "10": -4.49,
+    "5": -3.95
    },
    "exit_date": "2026-04-24",
    "exit_close": 76.38300323486328,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 0.0,
-   "max_dn": -7.67,
+   "max_up": 0.54,
+   "max_dn": -5.11,
    "mode": "instant",
-   "ret": -6.55,
+   "ret": -3.95,
    "still_open": false,
    "year": 0,
    "outcome": "FAILED",
@@ -8222,22 +8379,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-04-21",
-   "entry_close": 76.41100311279297,
+   "entry_date": "2026-04-22",
+   "entry_close": 76.875,
+   "entry_basis": "open",
    "fwd": {
-    "1": 1.94,
-    "3": -0.04,
-    "10": -4.32,
-    "5": -4.2
+    "1": 1.32,
+    "3": -0.64,
+    "10": -4.9,
+    "5": -4.77
    },
    "exit_date": "2026-04-28",
    "exit_close": 73.20500183105469,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 1.94,
-   "max_dn": -4.2,
+   "max_up": 1.32,
+   "max_dn": -4.77,
    "mode": "instant",
-   "ret": -4.2,
+   "ret": -4.77,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -8268,6 +8426,7 @@
    "effect": "",
    "entry_date": "2026-04-29",
    "entry_close": 71.56900024414062,
+   "entry_basis": "close",
    "fwd": {
     "1": 2.75,
     "3": 2.1,
@@ -8360,6 +8519,7 @@
    "effect": "",
    "entry_date": "2026-04-29",
    "entry_close": 71.56900024414062,
+   "entry_basis": "close",
    "fwd": {
     "1": 2.75,
     "3": 2.1,
@@ -8451,6 +8611,7 @@
    "effect": "",
    "entry_date": "2026-04-29",
    "entry_close": 71.56900024414062,
+   "entry_basis": "close",
    "fwd": {
     "1": 2.75,
     "3": 2.1,
@@ -8547,6 +8708,7 @@
    "effect": "",
    "entry_date": "2026-05-07",
    "entry_close": 79.70099639892578,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.87,
     "3": 6.81,
@@ -8637,6 +8799,7 @@
    "effect": "",
    "entry_date": "2026-05-08",
    "entry_close": 80.3949966430664,
+   "entry_basis": "close",
    "fwd": {
     "1": 6.33,
     "3": 10.56,
@@ -8731,6 +8894,7 @@
    "effect": "",
    "entry_date": "2026-05-14",
    "entry_close": 84.91200256347656,
+   "entry_basis": "close",
    "fwd": {
     "1": -9.13,
     "3": -11.88,
@@ -8819,22 +8983,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-05-20",
-   "entry_close": 75.85099792480469,
+   "entry_date": "2026-05-21",
+   "entry_close": 74.95999908447266,
+   "entry_basis": "open",
    "fwd": {
-    "1": 0.74,
-    "3": 0.6,
-    "10": -2.73,
-    "5": -0.27
+    "1": 1.94,
+    "3": 1.79,
+    "10": -1.58,
+    "5": 0.91
    },
    "exit_date": "2026-05-28",
    "exit_close": 75.6449966430664,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 0.74,
-   "max_dn": -1.65,
+   "max_up": 1.94,
+   "max_dn": -0.48,
    "mode": "instant",
-   "ret": -0.27,
+   "ret": 0.91,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -8865,6 +9030,7 @@
    "effect": "",
    "entry_date": "2026-05-29",
    "entry_close": 75.61599731445312,
+   "entry_basis": "close",
    "fwd": {
     "1": -0.81,
     "3": -2.83,
@@ -8954,6 +9120,7 @@
    "effect": "",
    "entry_date": "2026-06-12",
    "entry_close": 67.85900115966797,
+   "entry_basis": "close",
    "fwd": {
     "1": 3.25,
     "3": 4.18,
@@ -9045,6 +9212,7 @@
    "effect": "",
    "entry_date": "2026-06-12",
    "entry_close": 67.85900115966797,
+   "entry_basis": "close",
    "fwd": {
     "1": 3.25,
     "3": 4.18,
@@ -9133,6 +9301,7 @@
    "effect": "",
    "entry_date": "2026-06-12",
    "entry_close": 67.85900115966797,
+   "entry_basis": "close",
    "fwd": {
     "1": 3.25,
     "3": 4.18,
@@ -9216,22 +9385,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-06-18",
-   "entry_close": 66.25499725341797,
+   "entry_date": "2026-06-22",
+   "entry_close": 65.5270004272461,
+   "entry_basis": "open",
    "fwd": {
-    "1": -1.1,
-    "3": -12.38,
-    "10": -6.54,
-    "5": -10.62
+    "1": 0.0,
+    "3": -11.41,
+    "10": -5.5,
+    "5": -9.63
    },
    "exit_date": "2026-06-26",
    "exit_close": 59.21699905395508,
    "horizon": "5 trading days after",
    "n_days": 5,
    "max_up": 0.0,
-   "max_dn": -12.38,
+   "max_dn": -11.41,
    "mode": "instant",
-   "ret": -10.62,
+   "ret": -9.63,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -9262,6 +9432,7 @@
    "effect": "",
    "entry_date": "2026-06-25",
    "entry_close": 58.347999572753906,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.49,
     "3": 1.93,
@@ -9349,6 +9520,7 @@
    "effect": "",
    "entry_date": "2026-06-26",
    "entry_close": 59.21699905395508,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.76,
     "3": 1.47,
@@ -9457,6 +9629,7 @@
    "effect": "",
    "entry_date": "2026-07-02",
    "entry_close": 60.643001556396484,
+   "entry_basis": "close",
    "fwd": {
     "1": 2.11,
     "3": -4.09,
@@ -9552,6 +9725,7 @@
    "effect": "",
    "entry_date": "2026-07-02",
    "entry_close": 60.643001556396484,
+   "entry_basis": "close",
    "fwd": {
     "1": 2.11,
     "3": -4.09,
@@ -9659,6 +9833,7 @@
    "effect": "",
    "entry_date": "2026-07-02",
    "entry_close": 60.643001556396484,
+   "entry_basis": "close",
    "fwd": {
     "1": 2.11,
     "3": -4.09,
@@ -9752,6 +9927,7 @@
    "effect": "",
    "entry_date": "2026-07-06",
    "entry_close": 61.91999816894531,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.6,
     "3": -2.49,
@@ -9845,6 +10021,7 @@
    "effect": "",
    "entry_date": "2026-07-08",
    "entry_close": 58.16400146484375,
+   "entry_basis": "close",
    "fwd": {
     "1": 3.81,
     "3": -0.91,
@@ -9932,22 +10109,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-07-17",
-   "entry_close": 56.03799819946289,
+   "entry_date": "2026-07-20",
+   "entry_close": 55.654998779296875,
+   "entry_basis": "open",
    "fwd": {
-    "1": 1.36,
-    "3": 7.1,
-    "10": 2.77,
-    "5": 4.67
+    "1": 2.06,
+    "3": 7.84,
+    "10": 3.48,
+    "5": 5.39
    },
    "exit_date": "2026-07-24",
    "exit_close": 58.65599822998047,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 7.1,
+   "max_up": 7.84,
    "max_dn": 0.0,
    "mode": "instant",
-   "ret": 4.67,
+   "ret": 5.39,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -9975,6 +10153,7 @@
    "effect": "",
    "entry_date": "2026-07-23",
    "entry_close": 57.79800033569336,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.48,
     "3": -0.87,
@@ -10067,6 +10246,7 @@
    "effect": "",
    "entry_date": "2026-07-28",
    "entry_close": 57.29600143432617,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.99,
     "3": 0.51,
@@ -10162,6 +10342,7 @@
    "effect": "",
    "entry_date": "2026-07-31",
    "entry_close": 57.590999603271484,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.13,
     "3": 7.83,
@@ -10288,6 +10469,7 @@
    "effect": "",
    "entry_date": "2026-07-31",
    "entry_close": 57.590999603271484,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.13,
     "3": 7.83,
@@ -10379,6 +10561,7 @@
    "effect": "",
    "entry_date": "2026-08-11",
    "entry_close": 64.76899719238281,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.21,
     "3": 0.34,
@@ -10473,6 +10656,7 @@
    "effect": "Sell in the 5th month (Sun in Sagittarius, about mid-December to mid-January)",
    "entry_date": "2026-08-14",
    "entry_close": 64.98799896240234,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.74,
     "3": 1.15,
@@ -10596,22 +10780,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-08-17",
-   "entry_close": 66.12100219726562,
+   "entry_date": "2026-08-18",
+   "entry_close": 65.25,
+   "entry_basis": "open",
    "fwd": {
-    "1": -3.3,
-    "3": 2.88,
-    "10": 0.15,
-    "5": 3.66
+    "1": -2.01,
+    "3": 4.25,
+    "10": 1.49,
+    "5": 5.04
    },
    "exit_date": "2026-08-24",
    "exit_close": 68.54100036621094,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 5.06,
-   "max_dn": -3.3,
+   "max_up": 6.46,
+   "max_dn": -2.01,
    "mode": "instant",
-   "ret": 3.66,
+   "ret": 5.04,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -10642,6 +10827,7 @@
    "effect": "",
    "entry_date": "2026-08-27",
    "entry_close": 69.42900085449219,
+   "entry_basis": "close",
    "fwd": {
     "1": -3.51,
     "3": -6.93,
@@ -10742,6 +10928,7 @@
    "effect": "",
    "entry_date": "2026-08-28",
    "entry_close": 66.99500274658203,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.16,
     "3": -3.39,
@@ -10833,6 +11020,7 @@
    "effect": "",
    "entry_date": "2026-09-01",
    "entry_close": 64.61799621582031,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.16,
     "3": 2.21,
@@ -10929,6 +11117,7 @@
    "effect": "",
    "entry_date": "2026-09-01",
    "entry_close": 64.61799621582031,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.16,
     "3": 2.21,
@@ -11042,6 +11231,7 @@
    "effect": "",
    "entry_date": "2026-09-04",
    "entry_close": 66.0469970703125,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.38,
     "3": -2.67,
@@ -11133,6 +11323,7 @@
    "effect": "",
    "entry_date": "2026-09-04",
    "entry_close": 66.0469970703125,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.38,
     "3": -2.67,
@@ -11231,6 +11422,7 @@
    "effect": "",
    "entry_date": "2026-09-10",
    "entry_close": 64.28399658203125,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.42,
     "3": -1.63,
@@ -11273,6 +11465,7 @@
    "effect": "",
    "entry_date": "2026-09-10",
    "entry_close": 64.28399658203125,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.42,
     "3": -1.63,
@@ -11372,22 +11565,23 @@
     "elongation_deg": "22.7"
    },
    "effect": "",
-   "entry_date": "2026-09-11",
-   "entry_close": 64.55400085449219,
+   "entry_date": "2026-09-14",
+   "entry_close": 63.51300048828125,
+   "entry_basis": "open",
    "fwd": {
-    "1": -1.61,
-    "3": -0.41,
-    "10": -0.48,
-    "5": 3.1
+    "1": 0.0,
+    "3": 1.22,
+    "10": 1.15,
+    "5": 4.79
    },
    "exit_date": "2026-09-18",
    "exit_close": 66.55599975585938,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 3.1,
-   "max_dn": -2.04,
+   "max_up": 4.79,
+   "max_dn": -0.44,
    "mode": "instant",
-   "ret": 3.1,
+   "ret": 4.79,
    "still_open": false,
    "year": 0,
    "outcome": "WORKED",
@@ -11472,22 +11666,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-09-15",
-   "entry_close": 63.236000061035156,
+   "entry_date": "2026-09-16",
+   "entry_close": 64.41999816894531,
+   "entry_basis": "open",
    "fwd": {
-    "1": 1.66,
-    "3": 5.25,
-    "10": -4.06,
-    "5": 4.26
+    "1": -0.2,
+    "3": 3.32,
+    "10": -5.82,
+    "5": 2.35
    },
    "exit_date": "2026-09-22",
    "exit_close": 65.93199920654297,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 5.25,
-   "max_dn": 0.0,
+   "max_up": 3.32,
+   "max_dn": -0.2,
    "mode": "instant",
-   "ret": 4.26,
+   "ret": 2.35,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -11518,6 +11713,7 @@
    "effect": "",
    "entry_date": "2026-09-16",
    "entry_close": 64.28800201416016,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.84,
     "3": 2.39,
@@ -11560,6 +11756,7 @@
    "effect": "",
    "entry_date": "2026-09-16",
    "entry_close": 64.28800201416016,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.84,
     "3": 2.39,
@@ -11600,6 +11797,7 @@
    "effect": "",
    "entry_date": "2026-09-17",
    "entry_close": 65.47000122070312,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.66,
     "3": 0.71,
@@ -11695,6 +11893,7 @@
    "effect": "",
    "entry_date": "2026-09-23",
    "entry_close": 64.38200378417969,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.44,
     "3": -4.91,
@@ -11786,6 +11985,7 @@
    "effect": "",
    "entry_date": "2026-09-25",
    "entry_close": 64.24500274658203,
+   "entry_basis": "close",
    "fwd": {
     "1": -4.71,
     "3": -6.45,
@@ -11894,6 +12094,7 @@
    "effect": "",
    "entry_date": "2026-10-13",
    "entry_close": 59.1609992980957,
+   "entry_basis": "close",
    "fwd": {
     "1": -6.1,
     "3": -3.66,
@@ -11984,22 +12185,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-10-15",
-   "entry_close": 56.83700180053711,
+   "entry_date": "2026-10-16",
+   "entry_close": 56.994998931884766,
+   "entry_basis": "open",
    "fwd": {
-    "1": 0.28,
-    "3": 1.53,
-    "10": -8.17,
-    "5": -3.65
+    "1": 0.0,
+    "3": 1.25,
+    "10": -8.43,
+    "5": -3.91
    },
    "exit_date": "2026-10-22",
    "exit_close": 54.763999938964844,
    "horizon": "5 trading days after",
    "n_days": 5,
-   "max_up": 1.53,
-   "max_dn": -3.65,
+   "max_up": 1.25,
+   "max_dn": -3.91,
    "mode": "instant",
-   "ret": -3.65,
+   "ret": -3.91,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -12028,6 +12230,7 @@
    "effect": "",
    "entry_date": "2026-10-16",
    "entry_close": 56.994998931884766,
+   "entry_basis": "close",
    "fwd": {
     "1": -0.04,
     "3": 0.75,
@@ -12124,6 +12327,7 @@
    "effect": "",
    "entry_date": "2026-10-23",
    "entry_close": 53.71099853515625,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.74,
     "3": -0.47,
@@ -12229,6 +12433,7 @@
    "effect": "",
    "entry_date": "2026-10-23",
    "entry_close": 53.71099853515625,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.74,
     "3": -0.47,
@@ -12333,6 +12538,7 @@
    "effect": "",
    "entry_date": "2026-10-26",
    "entry_close": 54.108001708984375,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.34,
     "3": -3.54,
@@ -12437,6 +12643,7 @@
    "effect": "",
    "entry_date": "2026-10-26",
    "entry_close": 54.108001708984375,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.34,
     "3": -3.54,
@@ -12536,6 +12743,7 @@
    "effect": "",
    "entry_date": "2026-10-28",
    "entry_close": 53.457000732421875,
+   "entry_basis": "close",
    "fwd": {
     "1": -2.37,
     "3": -5.12,
@@ -12627,6 +12835,7 @@
    "effect": "",
    "entry_date": "2026-11-04",
    "entry_close": 52.119998931884766,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.22,
     "3": 0.85,
@@ -12671,6 +12880,7 @@
    "effect": "",
    "entry_date": "2026-11-04",
    "entry_close": 52.119998931884766,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.22,
     "3": 0.85,
@@ -12768,6 +12978,7 @@
    "effect": "",
    "entry_date": "2026-11-04",
    "entry_close": 52.119998931884766,
+   "entry_basis": "close",
    "fwd": {
     "1": 0.22,
     "3": 0.85,
@@ -12867,6 +13078,7 @@
    "effect": "",
    "entry_date": "2026-11-06",
    "entry_close": 51.803001403808594,
+   "entry_basis": "close",
    "fwd": {
     "1": 1.47,
     "3": 0.15,
@@ -12965,6 +13177,7 @@
    "effect": "",
    "entry_date": "2026-11-12",
    "entry_close": 49.97200012207031,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.88,
     "3": -5.37,
@@ -13061,22 +13274,23 @@
     "tithi_at_sunrise": "Shukla Shashti"
    },
    "effect": "",
-   "entry_date": "2026-11-13",
-   "entry_close": 49.03099822998047,
+   "entry_date": "2026-11-16",
+   "entry_close": 47.83000183105469,
+   "entry_basis": "open",
    "fwd": {
-    "1": -4.58,
-    "3": -8.22,
+    "1": -2.18,
+    "3": -5.92,
     "10": null,
-    "5": -16.31
+    "5": -14.21
    },
    "exit_date": "2026-11-20",
    "exit_close": 41.03499984741211,
    "horizon": "5 trading days after",
    "n_days": 5,
    "max_up": 0.0,
-   "max_dn": -16.31,
+   "max_dn": -14.21,
    "mode": "instant",
-   "ret": -16.31,
+   "ret": -14.21,
    "still_open": false,
    "year": 0,
    "outcome": "NOT SCORED"
@@ -13107,70 +13321,16 @@
    "effect": "",
    "entry_date": "2026-11-18",
    "entry_close": 44.999000549316406,
+   "entry_basis": "close",
    "fwd": {
     "1": -1.51,
     "3": null,
     "10": null,
     "5": null
    },
-   "exit_date": "2026-11-20",
-   "exit_close": 41.03499984741211,
-   "horizon": "2 trading days after",
-   "n_days": 2,
-   "max_up": 0.0,
-   "max_dn": -8.81,
-   "mode": "instant",
-   "ret": -8.81,
-   "still_open": false,
-   "year": 0,
-   "outcome": "WORKED",
-   "gold_ret": -6.05,
-   "flags": {
-    "Opposite-tone rules outnumbered supporting ones": true,
-    "Saturn / Rahu / Ketu on the Moon at the start": true,
-    "Jupiter on the Moon at the start": true,
-    "Waxing Moon (Shukla) at the start": true,
-    "Jupiter sharing a sign with Rahu / Ketu / Mars / Saturn": true,
-    "Mercury or Venus retrograde at the start": false,
-    "Gold moved against the rule too (>0.5%)": false,
-    "A planet stations inside the interval": false,
-    "Eclipse inside the interval": false
-   },
-   "analysis": {
-    "sky_at_start": [
-     "Sun Scorpio 2\u00b0 Vishakha",
-     "Mercury Libra 13\u00b0 Swati",
-     "Venus Virgo 29\u00b0 Chitra",
-     "Mars Leo 3\u00b0 Magha",
-     "Jupiter Leo 2\u00b0 Magha",
-     "Saturn Pisces 14\u00b0 Uttara Bhadrapada R",
-     "Rahu Aquarius 1\u00b0 Dhanishta",
-     "Ketu Leo 1\u00b0 Magha",
-     "Moon Aquarius 20\u00b0 Shatabhisha"
-    ],
-    "sun": "Moon in Aquarius Shatabhisha (Shukla)",
-    "sun_contacts": [
-     "Mars aspects Moon (7th)",
-     "Jupiter aspects Moon (7th)",
-     "Rahu with Moon"
-    ],
-    "jupiter": "Jupiter Leo Magha - Rahu aspects Jupiter, Ketu with Jupiter, Mars with Jupiter",
-    "paksha": "Shukla",
-    "worst_day": "Thu 19 Nov 2026 (-1.51 %)",
-    "sky_worst": "Moon in Aquarius Purva Bhadrapada (Shukla); Mars aspects Moon (7th), Jupiter aspects Moon (7th), Rahu with Moon; Jupiter Leo Magha - Rahu aspects Jupiter, Ketu with Jupiter, Mars with Jupiter",
-    "opposite": [
-     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish] Sun 16 Aug 2026 22:29 EDT",
-     "Shukla Paksha of 16 days or Krishna Paksha of 14 days [Bullish] Mon 09 Nov 2026 02:02 EST",
-     "Mercury turns direct from retrograde [Bullish] Fri 13 Nov 2026 10:53 EST"
-    ],
-    "supporting": 1,
-    "records": [],
-    "causes": [
-     "3 opposite-tone silver rule(s) active vs 1 supporting: Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6); Shukla Paksha of 16 days or Krishna Paksha of 14 days; Mercury turns direct from retrograde",
-     "Moon (silver) supported by Jupiter at the start: Jupiter aspects Moon (7th)",
-     "Gold over the same dates: -6.05% (moved the same way as silver: a metals-wide move)"
-    ]
-   }
+   "outcome": "NO DATA",
+   "ret": null,
+   "mode": "instant"
   }
  ]
 }

@@ -1,28 +1,30 @@
 # Gold findings tracker
 
-Generated 14 Dec 2026 19:44 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
+Generated 14 Dec 2026 22:43 EST by `tools/gold_tracker.py` (`--refresh` re-runs both backtests). HTML version: `GOLD_TRACKER.html`.
 
 ## Recent findings
 
 | Finding | Evidence | What it means | Status |
 |---|---|---|---|
-| Rule set as a whole | 5 yr: 308 worked / 279 failed (52%); 1 yr: 67 / 67 | No better than chance in total; use individual rules, not the count of rules. | Confirmed (5 yr) |
-| Stacking rules (bullish minus bearish count) | 5 yr: next-5-day move +0.46% on bullish-majority days vs +0.06% on bearish-majority days; corr +0.049 | The net count carries almost no information; the 1-year bearish edge (-1.49%) did not repeat over 5 years. | Did not hold up |
-| Rule set over 26 years (2000-2026) | 26 yr: 2563 worked / 2289 failed (53%) | No rule beat chance at p < 0.05 over 26 years. | Confirmed (26 yr) |
-| Your combined Sun model (U1-U4 together) | 26 yr: 509/939 (54% vs base 53%), p = 0.242, right in 16/26 yrs | Closest thing to an edge in the 5-year data; at chance over 26 years. | At chance |
-| Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | 26 yr: 194/336 (58% vs base 57%), avg +0.74%, p = 0.37, right in 19/26 yrs | Consistent across years; dates below. | Consistent |
-| U2 - Mercury with the Sun | 26 yr: 176/291 (60% vs base 57%), avg +0.62%, p = 0.115, right in 20/26 yrs | Consistent across years; dates below. | Consistent |
-| Mars aspected by Saturn while Jupiter retrograde | 26 yr: 14/17 (82% vs base 62%), avg +2.97%, p = 0.07, right in 12/15 yrs | Consistent across years; dates below. | Strongest |
+| Rule set as a whole | 5 yr: 503 worked / 460 failed (52%); 1 yr: 113 / 105 | No better than chance in total; use individual rules, not the count of rules. | Confirmed (5 yr) |
+| Stacking rules (bullish minus bearish count) | 5 yr: next-5-day move +0.30% on bullish-majority days vs +0.23% on bearish-majority days; corr +0.024 | The net count carries almost no information; the 1-year bearish edge (-1.49%) did not repeat over 5 years. | Did not hold up |
+| Rule set over 26 years (2000-2026) | 26 yr: 2563 worked / 2300 failed (53%) | No rule beat chance at p < 0.05 over 26 years. Significantly WRONG: Moon darshan (first sighting) on Monday or Friday (39/85) | Confirmed (26 yr) |
+| Your combined Sun model (U1-U4 together) | 26 yr: 509/939 (54% vs base 53%), p = 0.258, right in 16/26 yrs | Closest thing to an edge in the 5-year data; at chance over 26 years. | At chance |
+| Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | 26 yr: 194/336 (58% vs base 57%), avg +0.74%, p = 0.405, right in 19/26 yrs | Consistent across years; dates below. | Consistent |
+| U2 - Mercury with the Sun | 26 yr: 176/291 (60% vs base 57%), avg +0.62%, p = 0.141, right in 20/26 yrs | Consistent across years; dates below. | Consistent |
+| Moon darshan on Saturday (gold) | 26 yr: 19/35 (54% vs base 44%), avg +0.23%, p = 0.158, right in 9/22 yrs | Held up, fewer occurrences. | Supported |
+| Mars aspected by Saturn while Jupiter retrograde | 26 yr: 14/17 (82% vs base 62%), avg +2.97%, p = 0.067, right in 12/15 yrs | Consistent across years; dates below. | Strongest |
+| Moon darshan (first sighting) on Monday or Friday | 26 yr: 39/85 (46% vs base 56%), avg -0.13%, right in 8/25 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Rise of Jupiter | 26 yr: 6/18 (33% vs base 44%), avg -0.62%, right in 6/18 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
-| Venus in Jyeshtha with or aspected by benefic | 26 yr: 5/16 (31% vs base 43%), avg -0.49%, right in 2/11 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
+| Venus in Jyeshtha with or aspected by benefic | 26 yr: 5/16 (31% vs base 42%), avg -0.49%, right in 2/11 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Mars in Pushya | 26 yr: 8/16 (50% vs base 61%), avg -0.84%, right in 8/16 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Sun in Libra with other malefic (Saturn, Mars, Rahu) | 26 yr: 4/10 (40% vs base 58%), avg -1.26%, right in 4/10 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Sun enters Aquarius on a Friday | 26 yr: 1/5 (20% vs base 56%), avg -1.56%, right in 1/5 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Big falls | Bearish rules outnumbered bullish ones before only 1 of the 15 biggest 5-day falls (5 yr); Jan-2026 crash had 6 bullish, 0 bearish | Largest gap: no rule for a stellium on the Sun (Sun, Mercury, Venus, Mars in Capricorn, Venus combusting, Jupiter retrograde). | Open gap |
-| New Moon -> full Moon hold (Timing Solutions / Silver guide; excluded source) | 2000-2026: new->full +0.23% per half-cycle vs full->new +0.68% (324 each) | Ran the opposite way to the claim in every 5-year block; Moon-based silver rules showed no effect. | Did not hold up |
+| New Moon -> full Moon hold (Timing Solutions / Silver guide; excluded source) | 2000-2026: new->full +0.24% per half-cycle vs full->new +0.69% (325 each) | Ran the opposite way to the claim in every 5-year block; Moon-based silver rules showed no effect. | Did not hold up |
 | Brihat Samhita 42.14a: lunation in Aries/Capricorn with a benefic (implemented) | 2000-2026: 84 cases, gold up to the next lunation in 50 (60%), avg +0.89% | Weak positive, consistent with the source but not significant. | Weak positive |
-| Brihat Samhita 10.17: Saturn in Uttara Bhadrapada afflicts gold (implemented) | 2000-2026: one passage, 3 windows: 2025-04-25 -> 2025-10-02 +17.3%; 2026-01-16 -> 2026-05-15 -0.7%; 2026-10-08 -> 2026-11-20 -15.4% | Current window runs to 7 Feb 2027; one passage in 26 years is anecdotal. | Too few to judge |
-| Financial Astrology Model v1.0 (Brihat Samhita 41.9-13 + Shadbala + Ashtakavarga) | 6572 days 2000-2026: corr(scarcity index, next 5 days) -0.002; 'Strong bullish' days avg +0.04% vs +0.23% all days | No predictive value; structural bullish lean. Use as classical context only (gold_bs41_model_*.html). | Did not hold up |
+| Brihat Samhita 10.17: Saturn in Uttara Bhadrapada afflicts gold (implemented) | 2000-2026: one passage, 3 windows: 2025-04-25 -> 2025-10-02 +17.3%; 2026-01-16 -> 2026-05-15 -0.7%; 2026-10-08 -> 2026-12-14 -11.2% | Current window runs to 7 Feb 2027; one passage in 26 years is anecdotal. | Too few to judge |
+| Financial Astrology Model v1.0 (Brihat Samhita 41.9-13 + Shadbala + Ashtakavarga) | 6582 days 2000-2026: corr(scarcity index, next 5 days) -0.001; 'Strong bullish' days avg +0.04% vs +0.23% all days | No predictive value; structural bullish lean. Use as classical context only (gold_bs41_model_*.html). | Did not hold up |
 
 ## Best-performing rules: dates 20 Nov 2026 - 31 Dec 2027 (ET)
 
@@ -71,62 +73,62 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, Su
 
 | Rule | Effect | 1 yr | 5 yr | 26 yr | Avg (26 yr) | p (26 yr) | Years right (26 yr) | Status | Upcoming |
 |---|---|---|---|---|---|---|---|---|---|
-| Mars aspected by Saturn while Jupiter retrograde ★ | Bullish | 1/1 (100% vs 41%) | 2/2 (100% vs 50%) | 14/17 (82% vs 62%) p = 0.07; Worked | +2.97% | 0.07 | 12/15 | Strongest | 0 |
-| Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) ★ | Bullish | – | – | 194/336 (58% vs 57%) p = 0.37; Mixed | +0.74% | 0.37 | 19/26 | Consistent | 20 |
-| U2 - Mercury with the Sun ★ | Bullish | 6/12 (50% vs 46%) | 36/55 (65% vs 57%) | 176/291 (60% vs 57%) p = 0.115; Mixed | +0.62% | 0.115 | 20/26 | Consistent | 16 |
-| User Sun model: net rise vs fall signals | Bullish/Neutral/Bearish | 27/41 (66% vs 50%) | 105/179 (59% vs 52%) | 509/939 (54% vs 53%) p = 0.242; Mixed | +0.15% | 0.242 | 16/26 | At chance | 70 |
+| Mars aspected by Saturn while Jupiter retrograde ★ | Bullish | 1/1 (100% vs 41%) | 2/2 (100% vs 50%) | 14/17 (82% vs 62%) p = 0.067; Worked | +2.97% | 0.067 | 12/15 | Strongest | 0 |
+| Moon darshan on Saturday (gold) | Bearish | 1/2 (50% vs 50%) | 4/8 (50% vs 45%) | 19/35 (54% vs 44%) p = 0.158; Worked | +0.23% | 0.158 | 9/22 | Supported | 3 |
+| Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) ★ | Bullish | 8/19 (42% vs 45%) | 38/69 (55% vs 56%) | 194/336 (58% vs 57%) p = 0.405; Mixed | +0.74% | 0.405 | 19/26 | Consistent | 20 |
+| U2 - Mercury with the Sun ★ | Bullish | 6/12 (50% vs 45%) | 36/55 (65% vs 57%) | 176/291 (60% vs 57%) p = 0.141; Mixed | +0.62% | 0.141 | 20/26 | Consistent | 16 |
+| User Sun model: net rise vs fall signals | Bullish/Neutral/Bearish | 27/41 (66% vs 49%) | 105/179 (59% vs 53%) | 509/939 (54% vs 53%) p = 0.258; Mixed | +0.15% | 0.258 | 16/26 | At chance | 70 |
 | U2 - waxing Moon with / aspecting the Sun | Bullish | 8/21 (38% vs 50%) | 54/103 (52% vs 56%) | 317/561 (57% vs 56%) p = 0.497; Mixed | +0.17% | 0.497 | 15/26 | At chance | 29 |
-| Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) | Mixed/Bullish/Bearish | 14/24 (58% vs 48%) | 58/98 (59% vs 55%) | 244/477 (51% vs 54%) p = 0.895; Mixed | +0.18% | 0.895 | 12/26 | At chance | 52 |
-| Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) | Bullish | – | – | 230/399 (58% vs 57%) p = 0.36; Mixed | +0.43% | 0.36 | 16/26 | At chance | 20 |
-| Sun and Moon on the same degree (new moon) | Bullish | 3/10 (30% vs 50%) | 21/48 (44% vs 56%) | 142/261 (54% vs 57%) p = 0.774; Mixed | +0.12% | 0.774 | 14/26 | At chance | 14 |
-| Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) | Bearish | – | – | 91/236 (39% vs 42%) p = 0.886; Mixed | -0.97% | 0.886 | 7/26 | At chance | 10 |
-| Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) | Bearish | – | – | 99/216 (46% vs 42%) p = 0.149; Mixed | -0.94% | 0.149 | 7/26 | At chance | 8 |
-| Sun in a Venus, Mercury or Jupiter nakshatra (user note) | Bullish | 3/8 (38% vs 45%) | 22/39 (56% vs 57%) | 114/205 (56% vs 56%) p = 0.592; Mixed | +0.36% | 0.592 | 13/26 | At chance | 11 |
-| Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) | Bearish | – | – | 80/185 (43% vs 43%) p = 0.478; Mixed | -0.66% | 0.478 | 7/26 | At chance | 11 |
-| Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) | Bullish | – | – | 106/178 (60% vs 58%) p = 0.393; Mixed | +1.02% | 0.393 | 17/26 | At chance | 6 |
-| Sun in a Saturn or Rahu nakshatra (user note) | Bearish | 3/7 (43% vs 54%) | 9/25 (36% vs 43%) | 60/134 (45% vs 43%) p = 0.386; Mixed | -0.26% | 0.386 | 10/26 | At chance | 7 |
-| U2 - Venus with / aspecting the Sun | Bullish | 5/7 (71% vs 46%) | 18/27 (67% vs 57%) | 75/134 (56% vs 56%) p = 0.566; Mixed | +0.54% | 0.566 | 14/26 | At chance | 8 |
-| Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) | Bearish | – | – | 52/118 (44% vs 43%) p = 0.485; Mixed | -0.61% | 0.485 | 9/26 | At chance | 7 |
-| U4 - Saturn with / aspecting the Sun | Bearish | 3/4 (75% vs 59%) | 6/20 (30% vs 40%) | 39/105 (37% vs 43%) p = 0.894; Mixed | -1.46% | 0.894 | 5/26 | At chance | 6 |
-| U2 - Jupiter with / aspecting the Sun | Bullish | 4/4 (100% vs 42%) | 15/21 (71% vs 61%) | 65/104 (62% vs 57%) p = 0.165; Mixed | +1.53% | 0.165 | 15/26 | At chance | 4 |
-| Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) | Bullish | – | – | 52/87 (60% vs 56%) p = 0.268; Mixed | +0.72% | 0.268 | 14/26 | At chance | 5 |
-| Moon darshan (first sighting) on Monday or Friday | Bullish | 2/4 (50% vs 50%) | 7/16 (44% vs 57%) | 44/83 (53% vs 57%) p = 0.792; Mixed | +0.10% | 0.792 | 10/25 | At chance | 3 |
-| Mars, Saturn or Jupiter retrograde (user note, karakas) | Bullish | – | – | 49/82 (60% vs 61%) p = 0.67; Mixed | +1.59% | 0.67 | 12/26 | At chance | 5 |
-| Mercury rises in West | Bearish | 1/2 (50% vs 50%) | 4/13 (31% vs 43%) | 34/70 (49% vs 43%) p = 0.226; Mixed | -0.04% | 0.226 | 9/26 | At chance | 4 |
-| New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) | Bullish | 2/4 (50% vs 50%) | 8/15 (53% vs 57%) | 38/67 (57% vs 57%) p = 0.562; Mixed | +0.56% | 0.562 | 15/26 | At chance | 2 |
-| Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic | Bullish | 0/2 (0% vs 50%) | 6/12 (50% vs 55%) | 30/61 (49% vs 55%) p = 0.843; Mixed | -0.09% | 0.843 | 11/25 | At chance | 4 |
-| U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) | Bearish | 1/2 (50% vs 59%) | 4/11 (36% vs 40%) | 21/52 (40% vs 42%) p = 0.619; Mixed | -1.07% | 0.619 | 5/26 | At chance | 2 |
-| Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) | Bearish | 1/2 (50% vs 55%) | 6/9 (67% vs 44%) | 20/36 (56% vs 45%) p = 0.133; Mixed | -0.76% | 0.133 | 10/24 | At chance | 1 |
-| Moon darshan on Saturday (gold) | Bearish | 1/1 (100% vs 50%) | 4/7 (57% vs 43%) | 17/32 (53% vs 44%) p = 0.19; Mixed | +0.20% | 0.19 | 10/22 | At chance | 3 |
-| Saturn or Mercury in Gemini | Bearish | 1/1 (100% vs 55%) | 2/3 (67% vs 48%) | 13/29 (45% vs 40%) p = 0.366; Mixed | -0.40% | 0.366 | 11/23 | At chance | 1 |
-| Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) | Bullish | 1/2 (50% vs 36%) | 4/6 (67% vs 69%) | 18/27 (67% vs 70%) p = 0.708; Mixed | +5.91% | 0.708 | 17/26 | At chance | 2 |
-| Sun on Anuradha with or aspected by benefic | Bearish | 0/2 (0% vs 50%) | 1/6 (17% vs 45%) | 10/26 (38% vs 44%) p = 0.772; Mixed | -0.66% | 0.772 | 6/19 | At chance | 3 |
-| Venus in Rohini | Bullish | 0/1 (0% vs 45%) | 1/4 (25% vs 53%) | 14/26 (54% vs 56%) p = 0.664; Mixed | +0.80% | 0.664 | 11/23 | At chance | 1 |
-| Sun in Libra aspected by (or with) malefics | Bullish | 0/1 (0% vs 41%) | 2/6 (33% vs 58%) | 13/23 (57% vs 59%) p = 0.679; Mixed | +0.24% | 0.679 | 7/17 | At chance | 1 |
-| Venus in Punarvasu | Bearish | 1/1 (100% vs 55%) | 2/4 (50% vs 47%) | 7/19 (37% vs 45%) p = 0.828; Mixed | +0.09% | 0.828 | 7/19 | At chance | 1 |
-| Mars passes from Taurus | Bullish | 0/1 (0% vs 41%) | 2/4 (50% vs 54%) | 7/14 (50% vs 60%) p = 0.846; Mixed | +0.17% | 0.846 | 6/13 | At chance | 0 |
-| Rahu & Mars together in any sign | Bullish | 0/1 (0% vs 41%) | 0/3 (0% vs 54%) | 5/13 (38% vs 56%) p = 0.94; Mixed | +0.00% | 0.94 | 4/12 | At chance | 1 |
-| Rahu or Saturn in a watery sign (user note, karakas) | Bullish | – | – | 11/13 (85% vs 77%) p = 0.385; Mixed | +10.55% | 0.385 | 8/9 | At chance | 2 |
-| Mars retrograde | Bullish | – | 2/2 (100% vs 71%) | 7/11 (64% vs 64%) p = 0.647; Mixed | +4.42% | 0.647 | 7/11 | At chance | 1 |
-| Jupiter in Sagittarius, Capricorn or Aries alone, with benefic or aspected by benefic | Bearish | – | 1/2 (50% vs 35%) | 3/11 (27% vs 29%) p = 0.662; Mixed | -6.12% | 0.662 | 1/7 | At chance | 0 |
-| Solar eclipse on a Wednesday | Bullish | – | 0/2 (0% vs 59%) | 6/9 (67% vs 59%) p = 0.453; Mixed | +0.65% | 0.453 | 6/9 | Inconclusive | 0 |
-| Moon eclipse on Wednesday | Bullish | – | – | 4/8 (50% vs 52%) p = 0.685; Mixed | -0.02% | 0.685 | 4/8 | Inconclusive | 0 |
-| Rise of Jupiter | Bearish | 0/1 (0% vs 50%) | 0/4 (0% vs 46%) | 6/18 (33% vs 44%) p = 0.881; Failed | -0.62% | 0.881 | 6/18 | Did not hold up | 1 |
-| Venus in Jyeshtha with or aspected by benefic | Bearish | 0/1 (0% vs 55%) | 1/3 (33% vs 46%) | 5/16 (31% vs 43%) p = 0.888; Failed | -0.49% | 0.888 | 2/11 | Did not hold up | 1 |
-| Mars in Pushya | Bullish | 0/1 (0% vs 41%) | 1/4 (25% vs 64%) | 8/16 (50% vs 61%) p = 0.873; Failed | -0.84% | 0.873 | 8/16 | Did not hold up | 0 |
-| Sun in Libra with other malefic (Saturn, Mars, Rahu) | Bullish | – | 1/2 (50% vs 63%) | 4/10 (40% vs 58%) p = 0.926; Failed | -1.26% | 0.926 | 4/10 | Did not hold up | 0 |
+| Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) | Mixed/Bullish/Bearish | 14/24 (58% vs 48%) | 58/98 (59% vs 56%) | 244/477 (51% vs 54%) p = 0.917; Mixed | +0.18% | 0.917 | 12/26 | At chance | 52 |
+| Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) | Bullish | 9/15 (60% vs 49%) | 45/75 (60% vs 57%) | 230/399 (58% vs 57%) p = 0.372; Mixed | +0.43% | 0.372 | 16/26 | At chance | 20 |
+| Sun and Moon on the same degree (new moon) | Bullish | 3/10 (30% vs 50%) | 21/48 (44% vs 56%) | 142/261 (54% vs 57%) p = 0.773; Mixed | +0.12% | 0.773 | 14/26 | At chance | 14 |
+| Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) | Bearish | 4/8 (50% vs 56%) | 18/44 (41% vs 42%) | 91/236 (39% vs 42%) p = 0.867; Mixed | -0.97% | 0.867 | 7/26 | At chance | 10 |
+| Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) | Bearish | 6/10 (60% vs 58%) | 19/45 (42% vs 37%) | 99/216 (46% vs 42%) p = 0.131; Mixed | -0.94% | 0.131 | 7/26 | At chance | 8 |
+| Sun in a Venus, Mercury or Jupiter nakshatra (user note) | Bullish | 3/8 (38% vs 45%) | 22/39 (56% vs 57%) | 114/205 (56% vs 57%) p = 0.632; Mixed | +0.36% | 0.632 | 13/26 | At chance | 11 |
+| Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) | Bearish | 5/9 (56% vs 55%) | 15/35 (43% vs 41%) | 80/185 (43% vs 43%) p = 0.457; Mixed | -0.66% | 0.457 | 7/26 | At chance | 11 |
+| Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) | Bullish | 3/7 (43% vs 42%) | 23/40 (57% vs 62%) | 106/178 (60% vs 58%) p = 0.407; Mixed | +1.02% | 0.407 | 17/26 | At chance | 6 |
+| Sun in a Saturn or Rahu nakshatra (user note) | Bearish | 3/7 (43% vs 55%) | 9/25 (36% vs 43%) | 60/134 (45% vs 43%) p = 0.343; Mixed | -0.26% | 0.343 | 10/26 | At chance | 7 |
+| U2 - Venus with / aspecting the Sun | Bullish | 5/7 (71% vs 44%) | 18/27 (67% vs 57%) | 75/134 (56% vs 56%) p = 0.584; Mixed | +0.54% | 0.584 | 14/26 | At chance | 8 |
+| Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) | Bearish | 5/6 (83% vs 57%) | 10/25 (40% vs 43%) | 52/118 (44% vs 43%) p = 0.475; Mixed | -0.61% | 0.475 | 9/26 | At chance | 7 |
+| U4 - Saturn with / aspecting the Sun | Bearish | 3/4 (75% vs 59%) | 6/20 (30% vs 39%) | 39/105 (37% vs 43%) p = 0.889; Mixed | -1.46% | 0.889 | 5/26 | At chance | 6 |
+| U2 - Jupiter with / aspecting the Sun | Bullish | 4/4 (100% vs 42%) | 15/21 (71% vs 61%) | 65/104 (62% vs 57%) p = 0.171; Mixed | +1.53% | 0.171 | 15/26 | At chance | 4 |
+| Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) | Bullish | 4/5 (80% vs 44%) | 14/21 (67% vs 56%) | 52/87 (60% vs 56%) p = 0.295; Mixed | +0.72% | 0.295 | 14/26 | At chance | 5 |
+| Mars, Saturn or Jupiter retrograde (user note, karakas) | Bullish | 2/3 (67% vs 38%) | 11/16 (69% vs 65%) | 49/82 (60% vs 62%) p = 0.713; Mixed | +1.59% | 0.713 | 12/26 | At chance | 5 |
+| Mercury rises in West | Bearish | 1/2 (50% vs 50%) | 4/13 (31% vs 43%) | 34/70 (49% vs 43%) p = 0.227; Mixed | -0.04% | 0.227 | 9/26 | At chance | 4 |
+| New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) | Bullish | 2/4 (50% vs 50%) | 8/15 (53% vs 57%) | 38/67 (57% vs 57%) p = 0.564; Mixed | +0.56% | 0.564 | 15/26 | At chance | 2 |
+| Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic | Bullish | 0/2 (0% vs 50%) | 6/12 (50% vs 57%) | 30/61 (49% vs 55%) p = 0.865; Mixed | -0.09% | 0.865 | 11/25 | At chance | 4 |
+| U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) | Bearish | 1/2 (50% vs 59%) | 4/11 (36% vs 40%) | 21/52 (40% vs 41%) p = 0.612; Mixed | -1.07% | 0.612 | 5/26 | At chance | 2 |
+| Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) | Bearish | 1/2 (50% vs 54%) | 6/9 (67% vs 43%) | 20/36 (56% vs 45%) p = 0.13; Mixed | -0.76% | 0.13 | 10/24 | At chance | 1 |
+| Saturn or Mercury in Gemini | Bearish | 1/1 (100% vs 59%) | 2/3 (67% vs 49%) | 13/29 (45% vs 39%) p = 0.336; Mixed | -0.40% | 0.336 | 11/23 | At chance | 1 |
+| Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) | Bullish | 1/2 (50% vs 39%) | 4/6 (67% vs 71%) | 18/27 (67% vs 69%) p = 0.693; Mixed | +5.91% | 0.693 | 17/26 | At chance | 2 |
+| Sun on Anuradha with or aspected by benefic | Bearish | 0/2 (0% vs 50%) | 1/6 (17% vs 45%) | 10/26 (38% vs 44%) p = 0.768; Mixed | -0.66% | 0.768 | 6/19 | At chance | 3 |
+| Venus in Rohini | Bullish | 0/1 (0% vs 45%) | 1/4 (25% vs 53%) | 14/26 (54% vs 56%) p = 0.678; Mixed | +0.80% | 0.678 | 11/23 | At chance | 1 |
+| Sun in Libra aspected by (or with) malefics | Bullish | 0/1 (0% vs 41%) | 2/6 (33% vs 58%) | 13/23 (57% vs 59%) p = 0.683; Mixed | +0.24% | 0.683 | 7/17 | At chance | 1 |
+| Venus in Punarvasu | Bearish | 1/1 (100% vs 54%) | 2/4 (50% vs 47%) | 7/19 (37% vs 44%) p = 0.809; Mixed | +0.09% | 0.809 | 7/19 | At chance | 1 |
+| Jupiter in Sagittarius, Capricorn or Aries alone, with benefic or aspected by benefic | Bearish | – | 1/2 (50% vs 26%) | 9/17 (53% vs 36%) p = 0.115; Mixed | -2.14% | 0.115 | 4/8 | At chance | 0 |
+| Mars passes from Taurus | Bullish | 0/1 (0% vs 40%) | 2/4 (50% vs 53%) | 7/14 (50% vs 59%) p = 0.827; Mixed | +0.17% | 0.827 | 6/13 | At chance | 0 |
+| Rahu & Mars together in any sign | Bullish | 0/1 (0% vs 40%) | 0/3 (0% vs 56%) | 5/13 (38% vs 56%) p = 0.937; Mixed | +0.00% | 0.937 | 4/12 | At chance | 1 |
+| Rahu or Saturn in a watery sign (user note, karakas) | Bullish | 0/1 (0% vs 0%) | 3/3 (100% vs 98%) | 11/13 (85% vs 76%) p = 0.359; Mixed | +10.55% | 0.359 | 8/9 | At chance | 2 |
+| Mars retrograde | Bullish | – | 2/2 (100% vs 72%) | 7/11 (64% vs 66%) p = 0.687; Mixed | +4.42% | 0.687 | 7/11 | At chance | 1 |
+| Solar eclipse on a Wednesday | Bullish | – | 0/2 (0% vs 59%) | 6/9 (67% vs 59%) p = 0.452; Mixed | +0.65% | 0.452 | 6/9 | Inconclusive | 0 |
+| Moon eclipse on Wednesday | Bullish | – | – | 4/8 (50% vs 52%) p = 0.687; Mixed | -0.02% | 0.687 | 4/8 | Inconclusive | 0 |
+| Moon darshan (first sighting) on Monday or Friday | Bullish | 2/4 (50% vs 50%) | 6/17 (35% vs 57%) | 39/85 (46% vs 56%) p = 0.979; Failed | -0.13% | 0.979 | 8/25 | Did not hold up | 3 |
+| Rise of Jupiter | Bearish | 0/1 (0% vs 50%) | 0/4 (0% vs 46%) | 6/18 (33% vs 44%) p = 0.882; Failed | -0.62% | 0.882 | 6/18 | Did not hold up | 1 |
+| Venus in Jyeshtha with or aspected by benefic | Bearish | 0/1 (0% vs 55%) | 1/3 (33% vs 46%) | 5/16 (31% vs 42%) p = 0.879; Failed | -0.49% | 0.879 | 2/11 | Did not hold up | 1 |
+| Mars in Pushya | Bullish | 0/1 (0% vs 41%) | 1/4 (25% vs 66%) | 8/16 (50% vs 61%) p = 0.879; Failed | -0.84% | 0.879 | 8/16 | Did not hold up | 0 |
+| Sun in Libra with other malefic (Saturn, Mars, Rahu) | Bullish | – | 1/2 (50% vs 64%) | 4/10 (40% vs 58%) p = 0.931; Failed | -1.26% | 0.931 | 4/10 | Did not hold up | 0 |
 | Sun enters Aquarius on a Friday | Bullish | – | – | 1/5 (20% vs 56%) p = 0.983; Failed | -1.56% | 0.983 | 1/5 | Did not hold up | 1 |
-| Ketu in a watery sign (user note, karakas) | Bearish | – | – | 1/4 (25% vs 40%) p = 0.867; Failed | -10.20% | 0.867 | 1/4 | Too few to judge (1/4, leans wrong) | 1 |
-| Jupiter in Gemini | Bullish | 1/1 (100% vs 14%) | 2/2 (100% vs 56%) | 3/4 (75% vs 54%) p = 0.372; Worked | +10.69% | 0.372 | 3/4 | Too few to judge (3/4, leans right) | 0 |
-| Rahu does Vedha of Pushya | Bullish | 1/1 (100% vs 14%) | 1/1 (100% vs 13%) | 3/4 (75% vs 60%) p = 0.481; Worked | +6.33% | 0.481 | 3/4 | Too few to judge (3/4, leans right) | 0 |
-| Jupiter enters Scorpio | Bullish | – | – | 3/3 (100% vs 58%) p = 0.192; Worked | +2.90% | 0.192 | 3/3 | Too few to judge (3/3, leans right) | 0 |
-| Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) | Bearish | 2/2 (100% vs 64%) | 2/3 (67% vs 43%) | 2/3 (67% vs 43%) p = 0.397; Mixed | -0.37% | 0.397 | 1/2 | Too few to judge (2/3, leans right) | 1 |
+| Jupiter enters Gemini | Bullish | 1/1 (100% vs 50%) | 2/2 (100% vs 59%) | 2/4 (50% vs 52%) p = 0.723; Mixed | +1.61% | 0.723 | 2/4 | Too few to judge (2/4, even) | 0 |
+| Ketu in a watery sign (user note, karakas) | Bearish | – | 0/1 (0% vs 43%) | 1/4 (25% vs 27%) p = 0.716; Mixed | -10.20% | 0.716 | 1/4 | Too few to judge (1/4, leans wrong) | 1 |
+| Jupiter in Gemini | Bullish | 1/1 (100% vs 14%) | 2/2 (100% vs 57%) | 3/4 (75% vs 55%) p = 0.394; Worked | +10.69% | 0.394 | 3/4 | Too few to judge (3/4, leans right) | 0 |
+| Rahu does Vedha of Pushya | Bullish | 1/1 (100% vs 30%) | 1/1 (100% vs 30%) | 3/4 (75% vs 59%) p = 0.451; Worked | +6.33% | 0.451 | 3/4 | Too few to judge (3/4, leans right) | 0 |
+| Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) | Bearish | 2/2 (100% vs 65%) | 2/3 (67% vs 44%) | 2/3 (67% vs 44%) p = 0.405; Mixed | -0.37% | 0.405 | 1/2 | Too few to judge (2/3, leans right) | 1 |
 | Retrograde Mars entering Taurus or Libra | Bullish | – | 0/1 (0% vs 47%) | 0/2 (0% vs 50%) p = 1.0; Failed | -1.77% | 1.0 | 0/2 | Too few to judge (0/2, leans wrong) | 0 |
-| Jupiter enters Gemini | Bullish | 1/1 (100% vs 50%) | 2/2 (100% vs 59%) | 2/2 (100% vs 59%) p = 0.343; Worked | +0.87% | 0.343 | 2/2 | Too few to judge (2/2, leans right) | 0 |
-| Saturn with Jupiter in Sagittarius | Bullish | – | – | 1/2 (50% vs 65%) p = 0.875; Mixed | +1.18% | 0.875 | 0/1 | Too few to judge (1/2, even) | 0 |
-| Rahu in Cancer without any benefic | Bullish | – | – | 1/2 (50% vs 72%) p = 0.92; Mixed | +1.68% | 0.92 | 1/2 | Too few to judge (1/2, even) | 0 |
-| Jupiter in Aries | Bearish | – | 0/1 (0% vs 17%) | 0/2 (0% vs 19%) p = 1.0; Failed | -9.36% | 1.0 | 0/2 | Too few to judge (0/2, leans wrong) | 0 |
-| Rahu in Dhanishta (market and bullion risk) | Bearish | 1/1 (100% vs 68%) | 1/1 (100% vs 68%) | 2/2 (100% vs 58%) p = 0.34; Worked | +7.68% | 0.34 | 2/2 | Too few to judge (2/2, leans right) | 1 |
+| Saturn with Jupiter in Sagittarius | Bullish | – | – | 1/2 (50% vs 67%) p = 0.889; Mixed | +1.18% | 0.889 | 0/1 | Too few to judge (1/2, even) | 0 |
+| Rahu in Cancer without any benefic | Bullish | – | – | 1/2 (50% vs 62%) p = 0.859; Mixed | +1.68% | 0.859 | 1/2 | Too few to judge (1/2, even) | 0 |
+| Jupiter in Aries | Bearish | – | 0/1 (0% vs 0%) | 0/2 (0% vs 11%) p = 1.0; Failed | -9.36% | 1.0 | 0/2 | Too few to judge (0/2, leans wrong) | 0 |
+| Rahu in Dhanishta (market and bullion risk) | Bearish | 1/1 (100% vs 68%) | 1/1 (100% vs 68%) | 2/2 (100% vs 58%) p = 0.342; Worked | +7.68% | 0.342 | 2/2 | Too few to judge (2/2, leans right) | 1 |
+| Jupiter enters Scorpio | Bullish | – | – | 0/1 (0% vs 65%) p = 1.0; Mixed | +0.06% | 1.0 | 0/1 | Too few to judge (0/1, leans wrong) | 0 |
 | Sun, Moon, Mars, Mercury, Jupiter & Venus together in any sign | Bearish | – | – | 0/1 (0% vs 36%) p = 1.0; Failed | -0.88% | 1.0 | 0/1 | Too few to judge (0/1, leans wrong) | 0 |
 | Akshaya Tritiya (Indian gold-buying day) | Neutral | – | – | – |  |  |  | Not scored | 1 |
 | Dhanteras (Indian festival gold buying) | Neutral | – | – | – |  |  |  | Not scored | 1 |
@@ -136,6 +138,8 @@ Best (from the 26 yr data): Mars aspected by Saturn while Jupiter retrograde, Su
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
+| 2026-12-15 | #96 | Full refresh after PR #94; gold labels rebuilt with K-B1; gold trading test rerun | Moderate/High gold labels $137,650, worst fall -9.5%, Sharpe 0.49 (2013-19 0.48, 2020-26 0.49), better than 96.0% of 300 look-alikes: still promising (13 Dec: $143,187, 100%). Every strength $118,135, 64.0%: no better than luck. The December post-mortem and miss tracker now score the rebuilt labels; the published ones are shown beside them. |
+| 2026-12-15 | #96 | Where the calls went wrong: gold and silver misses of 10-14 Dec 2026 against every sky state, in our rules or not | 42 gold and 38 silver states tested; none beats chance (lowest BH q 0.99 gold, 1.00 silver); volatility normal. Strongest gold: Mars in Leo 278/575 up (48.3% vs 52.4%, p 0.0538, q 0.9925, halves 48.5/48.1), also on during the right days. Stations before the fall (Saturn 8-11 Dec, Jupiter 9-12 Dec): Jupiter stationary 122/248 up (49.2% vs 53.1%, p 0.2402, q 0.9925, halves 47.2/51.2); Saturn stationary 108/198 up (54.5% vs 53.0%, p 0.7192, q 0.9925, halves 55.0/54.1). Verdict: no planetary position explains the misses; the static bullish label does (published Bullish Low from U2 Mercury with the Sun; Bullish Moderate from K-B1 + U2 after the 15 Dec rebuild; both rules at chance). Watch list empty. Tracker added to refresh_all and the calendar. |
 | 2026-12-14 | #95 | Gold and silver, Mon 14 Dec 2026 scored; reading for Tue 15 Dec | 14 Dec: gold 3,686.5 (-1.53%), silver 42.03 (about -2.9%). Reading: no lean (not scored); calendar gold Bullish Low wrong, silver Bullish High wrong. Path: high 3,770 Sun 19:00 ET, slide overnight, main fall 09:00-12:00 ET into the Moon-Rahu conjunction (11:10) and Moon into Aquarius (12:06), low 3,676, then flat; both factors at chance since 2000. Yahoo revised 11 Dec: gold 3,753.4 -> 3,743.7 (the 13:20 settlement; 11 Dec now -0.06%, flat, direction against the 'up' reading); silver 43.88 -> 43.29, which matches no 11 Dec trade in Yahoo's intraday data (43.6-43.9): likely a data error, left as downloaded. 15 Dec: no lean; every factor at chance (Moon-Mars opposition 54% vs 53%; Moon opposite Mars and Jupiter 20/46, 43% vs 54%, p 0.23; Shatabhisha 51%; Tuesdays 52%; after a 1.5% fall 55% vs 53%); last Scorpio-Sun session 9/26 up (35% vs 53%, p 0.09), unsourced and one of ten tried. Calendar gold Bullish Low (no trade), silver Bullish High; 16 Dec gold no signal. |
 | 2026-12-13 | #95 | Gold trading test: our gold calls traded through the Aurum engine (zero-was-here/tradingbot) | Calendar gold label, Moderate and High only: $100k -> $143,187 (+2.79%/yr, worst fall -8.9%, Sharpe 0.61; 2013-19 0.93, 2020-26 0.36; better than 100.0% of look-alikes: promising: paper-trade it). Your gold karaka rules (net): $100k -> $167,234 (+4.02%/yr, worst fall -18.1%, Sharpe 0.59; 2013-19 1.29, 2020-26 -0.37; better than 97.0% of look-alikes: not stable: the gain came in one period only). Calendar gold label (every strength): $100k -> $90,296 (-0.78%/yr, worst fall -22.3%, Sharpe -0.14; 2013-19 0.0, 2020-26 -0.48; better than 55.7% of look-alikes: no better than luck). Gold model v1 (Brihat Samhita + Shadbala): $100k -> $106,379 (+0.47%/yr, worst fall -17.8%, Sharpe 0.11; 2013-19 0.41, 2020-26 -0.36; better than 34.7% of look-alikes: no better than luck). Just hold gold (always long): $100k -> $171,575 (+4.22%/yr, worst fall -15.6%, Sharpe 0.54; 2013-19 -0.0, 2020-26 0.86). Price trend only (Aurum's tsmom, no astrology): $100k -> $95,437 (-0.36%/yr, worst fall -17.3%, Sharpe -0.06; 2013-19 -0.36, 2020-26 0.18). Verdict: the gold Moderate/High labels are promising, not proven (paper-trade through 2027); karaka unstable (gain before 2020 only); everyday labels and v1 no better than luck. |
 | 2026-12-13 | #95 | Edge check with quant-trading-math removed (user) | Removed. The edge check's finding is kept in this log only (the entry of 12 Dec 2026): no call list passed the deflated Sharpe; clean lists 2 of 38 at p < 0.05 (1.9 expected), 0 after BH. |

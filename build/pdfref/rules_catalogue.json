@@ -9024,7 +9024,7 @@
     "silver"
    ],
    "rule": "Jupiter ingress into Scorpio; effect from +5 months.",
-   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Effect begins about 5 months (152 days) after the ingress.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Effect begins five calendar months after ingress (ET).",
    "quals": [],
    "tier": "major",
    "existing": [],
@@ -9042,7 +9042,7 @@
     "gold"
    ],
    "rule": "Jupiter ingress into Gemini; effect from +5 months.",
-   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Effect begins about 5 months (152 days) after the ingress.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Effect begins five calendar months after ingress (ET).",
    "quals": [],
    "tier": "major",
    "existing": [],
@@ -14318,6 +14318,246 @@
    "existing": [],
    "effect": "",
    "hits_2027": 8
+  },
+  {
+   "id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 19
+  },
+  {
+   "id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 17
+  },
+  {
+   "id": "user_k_b3_sun_with_benefic_friendly_sign",
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Jupiter or Venus in the Sun's sign, where that sign is the Sun's own, exaltation or a friend's sign.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Overlaps U2's conjunction part, with the added friendly-sign condition."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 5
+  },
+  {
+   "id": "user_k_b4_mars_saturn_jupiter_retrograde",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for rising gold prices; stronger when more than one (Bullish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Any of Mars, Saturn or Jupiter retrograde; the window carries how many.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A1 / S24 #6 (Mars retrograde: gold bullish)."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 4
+  },
+  {
+   "id": "user_k_b5_rahu_or_saturn_watery",
+   "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Rahu or Saturn in Cancer, Scorpio or Pisces.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A12 (Rahu in Cancer without a benefic: gold rally)."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 2
+  },
+  {
+   "id": "user_k_b6_karaka_trine_or_with_rahu",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Rahu, or in Rahu's sign.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Agrees with TA S34 A4 (Rahu and Mars together: gold rally)."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 6
+  },
+  {
+   "id": "user_k_s1_karaka_bad_sign",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for falling or suppressed gold prices (Bearish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 8
+  },
+  {
+   "id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for falling or suppressed gold prices (Bearish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Saturn (3rd/7th/10th) aspecting the Sun, Mars or Jupiter from another sign; Ketu casts no aspect under the project convention.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 10
+  },
+  {
+   "id": "user_k_s3_karaka_with_saturn_ketu",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for falling or suppressed gold prices (Bearish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 6
+  },
+  {
+   "id": "user_k_s4_ketu_watery",
+   "title": "Ketu in a watery sign (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for falling or suppressed gold prices (Bearish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Ketu in Cancer, Scorpio or Pisces.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Ketu in a watery sign means Rahu in an earthy one, so K-S4 and the Rahu half of K-B5 never overlap."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 1
+  },
+  {
+   "id": "user_k_s5_karaka_trine_or_with_ketu",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "verdict": "Favourable for falling or suppressed gold prices (Bearish)",
+   "markets": [
+    "gold"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored."
+   ],
+   "tier": "major",
+   "existing": [],
+   "effect": "",
+   "hits_2027": 9
   },
   {
    "id": "bs_42_14a_lunation_benefic_gold",

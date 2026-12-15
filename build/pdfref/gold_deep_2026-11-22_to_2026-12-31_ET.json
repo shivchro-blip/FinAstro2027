@@ -4,8 +4,8 @@
   "2026-12-31"
  ],
  "last_close": [
-  "2026-11-20",
-  3515.39990234375
+  "2026-12-14",
+  3689.60009765625
  ],
  "seasonality": [
   [
@@ -116,10 +116,10 @@
  "days": [
   {
    "date": "2026-11-22",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 4,
+   "B_bull": 3,
+   "B_bear": 6,
    "C_bull": 0,
    "C_bear": 0,
    "S": 16.1,
@@ -139,6 +139,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -150,7 +157,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -158,6 +165,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -171,16 +192,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-11-23",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 2,
-   "B_bear": 4,
+   "B_bull": 5,
+   "B_bear": 6,
    "C_bull": 0,
    "C_bear": 0,
    "S": 16.1,
@@ -198,6 +233,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -209,7 +251,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -217,6 +259,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -230,7 +286,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_waxing_moon",
@@ -243,10 +320,10 @@
   },
   {
    "date": "2026-11-24",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 2,
-   "B_bear": 4,
+   "B_bull": 5,
+   "B_bear": 6,
    "C_bull": 0,
    "C_bear": 0,
    "S": 17.2,
@@ -267,6 +344,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -278,7 +362,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -286,6 +370,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -299,7 +397,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_waxing_moon",
@@ -312,10 +431,10 @@
   },
   {
    "date": "2026-11-25",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 5,
+   "B_bull": 3,
+   "B_bear": 7,
    "C_bull": 0,
    "C_bear": 0,
    "S": 31.6,
@@ -337,6 +456,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
      "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
      "tone": "Bearish",
@@ -355,7 +481,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -363,6 +489,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -376,16 +516,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-11-26",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 5,
+   "B_bull": 3,
+   "B_bear": 7,
    "C_bull": 0,
    "C_bear": 0,
    "S": -9.4,
@@ -403,6 +557,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
      "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
      "tone": "Bearish",
@@ -421,7 +582,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -429,6 +590,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -442,16 +617,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-11-27",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 5,
+   "B_bull": 3,
+   "B_bear": 7,
    "C_bull": 0,
    "C_bear": 0,
    "S": -9.4,
@@ -469,6 +658,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
      "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
      "tone": "Bearish",
@@ -487,7 +683,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -495,6 +691,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -508,16 +718,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-11-28",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 5,
+   "B_bull": 3,
+   "B_bear": 7,
    "C_bull": 0,
    "C_bear": 0,
    "S": 37.0,
@@ -535,6 +759,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
      "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
      "tone": "Bearish",
@@ -553,7 +784,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -561,6 +792,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -574,16 +819,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-11-29",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 5,
+   "B_bull": 3,
+   "B_bear": 7,
    "C_bull": 0,
    "C_bear": 0,
    "S": 34.8,
@@ -601,6 +860,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
      "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
      "tone": "Bearish",
@@ -619,7 +885,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -627,6 +893,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -640,16 +920,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-11-30",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 5,
+   "B_bull": 3,
+   "B_bear": 7,
    "C_bull": 0,
    "C_bear": 0,
    "S": 30.9,
@@ -667,6 +961,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
      "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
      "tone": "Bearish",
@@ -685,7 +986,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -693,6 +994,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -706,16 +1021,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-12-01",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 1,
-   "B_bear": 5,
+   "B_bull": 3,
+   "B_bear": 7,
    "C_bull": 0,
    "C_bear": 0,
    "S": 29.5,
@@ -735,6 +1064,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
      "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
      "tone": "Bearish",
@@ -753,7 +1089,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -761,6 +1097,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -774,16 +1124,30 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     }
    ]
   },
   {
    "date": "2026-12-02",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 6,
+   "B_bull": 5,
+   "B_bear": 8,
    "C_bull": 0,
    "C_bear": 0,
    "S": 13.9,
@@ -804,6 +1168,13 @@
     "Saturn"
    ],
    "rules": [
+    {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
     {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
@@ -837,7 +1208,7 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
     },
     {
      "rule_id": "user_u3_sun_in_saturn_rahu_nakshatra",
@@ -845,6 +1216,20 @@
      "tone": "Bearish",
      "tier": "B",
      "rec26": "60/134 (45% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -858,14 +1243,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -878,10 +1277,10 @@
   },
   {
    "date": "2026-12-03",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 2,
+   "B_bull": 5,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 13.9,
@@ -899,6 +1298,13 @@
     "Saturn"
    ],
    "rules": [
+    {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
     {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
@@ -918,21 +1324,49 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "bs_42_06_sun_leo_store_gold_silver",
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -945,10 +1379,10 @@
   },
   {
    "date": "2026-12-04",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 2,
+   "B_bull": 6,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 12.2,
@@ -969,6 +1403,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -987,7 +1428,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1001,14 +1456,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -1021,10 +1490,10 @@
   },
   {
    "date": "2026-12-05",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 2,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": -3.2,
@@ -1048,6 +1517,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1066,7 +1542,28 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+     "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "52/118 (44% vs 43%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1080,14 +1577,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -1100,10 +1611,10 @@
   },
   {
    "date": "2026-12-06",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 2,
+   "B_bull": 6,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": -1.0,
@@ -1122,6 +1633,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1140,7 +1658,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1154,14 +1686,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -1174,10 +1720,10 @@
   },
   {
    "date": "2026-12-07",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 2,
+   "B_bull": 6,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": -4.2,
@@ -1197,6 +1743,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1215,7 +1768,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1229,14 +1796,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -1249,10 +1830,10 @@
   },
   {
    "date": "2026-12-08",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 6,
-   "B_bear": 2,
+   "B_bull": 8,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": -2.8,
@@ -1275,6 +1856,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1293,7 +1881,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1307,14 +1909,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "doc26_gold_bull_10_sun_moon_same_degree",
@@ -1341,10 +1957,10 @@
   },
   {
    "date": "2026-12-09",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 6,
-   "B_bear": 2,
+   "B_bull": 8,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 4.8,
@@ -1362,6 +1978,13 @@
     "Saturn"
    ],
    "rules": [
+    {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
     {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
@@ -1381,7 +2004,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1395,14 +2032,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "doc26_gold_bull_10_sun_moon_same_degree",
@@ -1429,10 +2080,10 @@
   },
   {
    "date": "2026-12-10",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 5,
-   "B_bear": 2,
+   "B_bull": 7,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 5.9,
@@ -1453,6 +2104,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1471,7 +2129,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1485,14 +2157,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "doc26_gold_bull_10_sun_moon_same_degree",
@@ -1512,10 +2198,10 @@
   },
   {
    "date": "2026-12-11",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 5,
-   "B_bear": 2,
+   "B_bull": 6,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 4.2,
@@ -1531,6 +2217,13 @@
    "transits": [],
    "retro": [],
    "rules": [
+    {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
     {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
@@ -1550,7 +2243,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1564,14 +2271,21 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "doc26_gold_bull_10_sun_moon_same_degree",
@@ -1591,10 +2305,10 @@
   },
   {
    "date": "2026-12-12",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 5,
-   "B_bear": 2,
+   "B_bull": 7,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 5.0,
@@ -1614,6 +2328,13 @@
    "retro": [],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1632,7 +2353,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1646,14 +2381,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "doc26_gold_bull_10_sun_moon_same_degree",
@@ -1673,10 +2422,10 @@
   },
   {
    "date": "2026-12-13",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 5,
-   "B_bear": 2,
+   "B_bull": 7,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 6.3,
@@ -1698,6 +2447,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1716,7 +2472,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
@@ -1730,14 +2500,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "doc26_gold_bull_10_sun_moon_same_degree",
@@ -1757,10 +2541,10 @@
   },
   {
    "date": "2026-12-14",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 2,
+   "B_bull": 5,
+   "B_bear": 4,
    "C_bull": 0,
    "C_bear": 0,
    "S": 6.4,
@@ -1778,6 +2562,13 @@
     "Jupiter"
    ],
    "rules": [
+    {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
     {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
@@ -1797,21 +2588,49 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "bs_42_06_sun_leo_store_gold_silver",
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_sun_state_net",
@@ -1824,10 +2643,10 @@
   },
   {
    "date": "2026-12-15",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 3,
+   "B_bull": 7,
+   "B_bear": 6,
    "C_bull": 0,
    "C_bear": 0,
    "S": 5.2,
@@ -1849,6 +2668,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -1867,7 +2693,28 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
+    },
+    {
+     "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+     "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "80/185 (43% vs 43%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -1881,14 +2728,35 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -1908,10 +2776,10 @@
   },
   {
    "date": "2026-12-16",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 2,
-   "B_bear": 3,
+   "B_bull": 5,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 31.7,
@@ -1930,6 +2798,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -1941,7 +2816,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -1955,7 +2844,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -1968,10 +2878,10 @@
   },
   {
    "date": "2026-12-17",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 2,
-   "B_bear": 3,
+   "B_bull": 5,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 29.5,
@@ -1992,6 +2902,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -2003,7 +2920,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2017,7 +2948,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2030,10 +2982,10 @@
   },
   {
    "date": "2026-12-18",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 2,
-   "B_bear": 3,
+   "B_bull": 5,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 28.6,
@@ -2054,6 +3006,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -2065,7 +3024,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2079,7 +3052,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2092,10 +3086,10 @@
   },
   {
    "date": "2026-12-19",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 2,
-   "B_bear": 3,
+   "B_bull": 5,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 32.2,
@@ -2114,6 +3108,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -2125,7 +3126,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2139,7 +3154,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2152,10 +3188,10 @@
   },
   {
    "date": "2026-12-20",
-   "A_bull": 0,
+   "A_bull": 1,
    "A_bear": 0,
-   "B_bull": 2,
-   "B_bear": 3,
+   "B_bull": 5,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 36.4,
@@ -2174,6 +3210,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "kd_111_rahu_in_dhanishta",
      "title": "Rahu in Dhanishta (market and bullion risk)",
      "tone": "Bearish",
@@ -2185,7 +3228,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2199,7 +3256,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2212,10 +3290,10 @@
   },
   {
    "date": "2026-12-21",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 3,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 32.2,
@@ -2237,6 +3315,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2255,7 +3340,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2269,7 +3368,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2289,10 +3409,10 @@
   },
   {
    "date": "2026-12-22",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 3,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 51.4,
@@ -2314,6 +3434,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2332,7 +3459,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2346,7 +3487,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2366,10 +3528,10 @@
   },
   {
    "date": "2026-12-23",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 3,
+   "B_bull": 7,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 51.4,
@@ -2392,6 +3554,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2410,7 +3579,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2424,7 +3607,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2451,10 +3655,10 @@
   },
   {
    "date": "2026-12-24",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 3,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 24.4,
@@ -2475,6 +3679,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2493,7 +3704,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2507,7 +3732,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2527,10 +3773,10 @@
   },
   {
    "date": "2026-12-25",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 3,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 64.8,
@@ -2550,6 +3796,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2568,7 +3821,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2582,7 +3849,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2602,10 +3890,10 @@
   },
   {
    "date": "2026-12-26",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 3,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 67.0,
@@ -2625,6 +3913,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2643,7 +3938,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2657,7 +3966,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2677,10 +4007,10 @@
   },
   {
    "date": "2026-12-27",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 3,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 71.1,
@@ -2702,6 +4032,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2720,7 +4057,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2734,7 +4085,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2754,10 +4126,10 @@
   },
   {
    "date": "2026-12-28",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 3,
-   "B_bear": 3,
+   "B_bull": 6,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 60.8,
@@ -2777,6 +4149,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2795,7 +4174,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2809,7 +4202,28 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2829,10 +4243,10 @@
   },
   {
    "date": "2026-12-29",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 3,
+   "B_bull": 7,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 63.0,
@@ -2854,6 +4268,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2872,7 +4293,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2886,14 +4321,35 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2913,10 +4369,10 @@
   },
   {
    "date": "2026-12-30",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 3,
+   "B_bull": 7,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 58.3,
@@ -2939,6 +4395,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -2957,7 +4420,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -2971,14 +4448,35 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -2998,10 +4496,10 @@
   },
   {
    "date": "2026-12-31",
-   "A_bull": 1,
+   "A_bull": 2,
    "A_bear": 0,
-   "B_bull": 4,
-   "B_bear": 3,
+   "B_bull": 7,
+   "B_bear": 5,
    "C_bull": 0,
    "C_bear": 0,
    "S": 56.1,
@@ -3021,6 +4519,13 @@
    ],
    "rules": [
     {
+     "rule_id": "user_k_b1_karaka_good_sign",
+     "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "A",
+     "rec26": "194/336 (58% vs 57%)"
+    },
+    {
      "rule_id": "user_u2_mercury",
      "title": "U2 - Mercury with the Sun",
      "tone": "Bullish",
@@ -3039,7 +4544,21 @@
      "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
      "tone": "Bearish",
      "tier": "B",
-     "rec26": "2/3 (67% vs 43%)"
+     "rec26": "2/3 (67% vs 44%)"
+    },
+    {
+     "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+     "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "91/236 (39% vs 42%)"
+    },
+    {
+     "rule_id": "user_k_s4_ketu_watery",
+     "title": "Ketu in a watery sign (user note, karakas)",
+     "tone": "Bearish",
+     "tier": "B",
+     "rec26": "1/4 (25% vs 27%)"
     },
     {
      "rule_id": "user_u4_saturn",
@@ -3053,14 +4572,35 @@
      "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "18/27 (67% vs 70%)"
+     "rec26": "18/27 (67% vs 69%)"
     },
     {
      "rule_id": "user_u1_sun_in_venus_mercury_jupiter_nakshatra",
      "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
      "tone": "Bullish",
      "tier": "B",
-     "rec26": "114/205 (56% vs 56%)"
+     "rec26": "114/205 (56% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b2_sun_aspected_by_benefic",
+     "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "230/399 (58% vs 57%)"
+    },
+    {
+     "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+     "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "49/82 (60% vs 62%)"
+    },
+    {
+     "rule_id": "user_k_b5_rahu_or_saturn_watery",
+     "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+     "tone": "Bullish",
+     "tier": "B",
+     "rec26": "11/13 (85% vs 76%)"
     },
     {
      "rule_id": "user_u2_jupiter",
@@ -3080,6 +4620,32 @@
   }
  ],
  "rule_windows": [
+  {
+   "rule_id": "user_k_b5_rahu_or_saturn_watery",
+   "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2025-06-01T00:00:00+00:00",
+   "end": "2027-06-02T23:58:35+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "11/13 (85% vs 76%)",
+   "facts": {
+    "value": "Saturn in Pisces"
+   }
+  },
+  {
+   "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-07-26T19:56:43+00:00",
+   "end": "2026-12-10T23:31:24+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "49/82 (60% vs 62%)",
+   "facts": {
+    "value": "1 retrograde: Saturn"
+   }
+  },
   {
    "rule_id": "kd_111_rahu_in_dhanishta",
    "title": "Rahu in Dhanishta (market and bullion risk)",
@@ -3102,7 +4668,7 @@
    "end": "2027-01-14T15:40:46+00:00",
    "tier": "B",
    "status": "At chance",
-   "rec26": "18/27 (67% vs 70%)",
+   "rec26": "18/27 (67% vs 69%)",
    "facts": {
     "buy": "Sun enters Simha",
     "5th_month_begins_utc": "2026-12-16 04:55:18+00:00",
@@ -3117,9 +4683,48 @@
    "end": "2027-02-08T02:21:33+00:00",
    "tier": "B",
    "status": "Too few to judge (2/3, leans right)",
-   "rec26": "2/3 (67% vs 43%)",
+   "rec26": "2/3 (67% vs 44%)",
    "facts": {
     "value": "Saturn in Uttara Bhadrapada"
+   }
+  },
+  {
+   "rule_id": "user_k_s3_karaka_with_saturn_ketu",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "start": "2026-11-12T14:48:45+00:00",
+   "end": "2026-12-05T17:02:20+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "52/118 (44% vs 43%)",
+   "facts": {
+    "value": "Mars with Ketu in Leo; Jupiter with Ketu in Leo"
+   }
+  },
+  {
+   "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "start": "2026-11-12T14:48:45+00:00",
+   "end": "2026-12-05T17:02:20+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "80/185 (43% vs 43%)",
+   "facts": {
+    "value": "Mars with Ketu in Leo; Jupiter with Ketu in Leo"
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-11-16T14:13:35+00:00",
+   "end": "2026-12-16T04:55:18+00:00",
+   "tier": "A",
+   "status": "Consistent",
+   "rec26": "194/336 (58% vs 57%)",
+   "facts": {
+    "value": "Sun in Scorpio (friend); Mars in Leo (friend); Jupiter in Leo (friend)"
    }
   },
   {
@@ -3149,6 +4754,19 @@
     "Sun nakshatra": "Anuradha",
     "rise": "-",
     "fall": "Sun in Anuradha (Saturn nakshatra) [U3]"
+   }
+  },
+  {
+   "rule_id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-11-24T01:54:50+00:00",
+   "end": "2026-11-24T14:53:54+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "230/399 (58% vs 57%)",
+   "facts": {
+    "value": "waxing Moon aspects the Sun (7th)"
    }
   },
   {
@@ -3225,7 +4843,7 @@
    "end": "2026-12-16T04:55:18+00:00",
    "tier": "B",
    "status": "At chance",
-   "rec26": "114/205 (56% vs 56%)",
+   "rec26": "114/205 (56% vs 57%)",
    "facts": {
     "Sun": "Scorpio 23.33 deg, Jyeshtha pada 2, D9 Capricorn, D",
     "value": "Sun in Jyeshtha (lord Mercury)"
@@ -3273,6 +4891,32 @@
    }
   },
   {
+   "rule_id": "user_k_s4_ketu_watery",
+   "title": "Ketu in a watery sign (user note, karakas)",
+   "tone": "Bearish",
+   "start": "2026-12-05T17:02:20+00:00",
+   "end": "2027-06-30T00:00:00+00:00",
+   "tier": "B",
+   "status": "Too few to judge (1/4, leans wrong)",
+   "rec26": "1/4 (25% vs 27%)",
+   "facts": {
+    "value": "Ketu in Cancer"
+   }
+  },
+  {
+   "rule_id": "user_k_s5_karaka_trine_or_with_ketu",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "start": "2026-12-05T17:02:20+00:00",
+   "end": "2026-12-16T04:55:18+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "80/185 (43% vs 43%)",
+   "facts": {
+    "value": "Sun 5th from Ketu (trine)"
+   }
+  },
+  {
    "rule_id": "doc26_gold_bull_10_sun_moon_same_degree",
    "title": "Sun and Moon on the same degree (new moon)",
    "tone": "Bullish",
@@ -3299,6 +4943,19 @@
    }
   },
   {
+   "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-12-13T00:56:43+00:00",
+   "end": "2027-01-10T12:59:31+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "49/82 (60% vs 62%)",
+   "facts": {
+    "value": "1 retrograde: Jupiter"
+   }
+  },
+  {
    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
@@ -3322,6 +4979,45 @@
    "rec26": "244/477 (51% vs 54%)",
    "facts": {
     "value": "MALEFIC vedha (Sun->Chitra, Sun->Punarvasu, Ketu->Dhanishta) - Gold Bullish (extreme if more than 1 malefic) - more than one malefic: stronger | BENEFIC vedha (Mercury->Pushya) - Gold Bearish (high if more than 1 benefic)"
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-12-16T04:55:18+00:00",
+   "end": "2027-01-14T15:40:46+00:00",
+   "tier": "A",
+   "status": "Consistent",
+   "rec26": "194/336 (58% vs 57%)",
+   "facts": {
+    "value": "Sun in Sagittarius (friend); Mars in Leo (friend); Jupiter in Leo (friend)"
+   }
+  },
+  {
+   "rule_id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-12-16T04:55:18+00:00",
+   "end": "2026-12-23T12:56:15+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "230/399 (58% vs 57%)",
+   "facts": {
+    "value": "Jupiter aspects the Sun (5th from Jupiter)"
+   }
+  },
+  {
+   "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "start": "2026-12-16T04:55:18+00:00",
+   "end": "2027-01-14T15:40:46+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "91/236 (39% vs 42%)",
+   "facts": {
+    "value": "Saturn aspects Sun (10th from Saturn)"
    }
   },
   {
@@ -3405,6 +5101,19 @@
    }
   },
   {
+   "rule_id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-12-23T12:56:15+00:00",
+   "end": "2026-12-24T01:28:35+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "230/399 (58% vs 57%)",
+   "facts": {
+    "value": "Jupiter aspects the Sun (5th from Jupiter); waxing Moon aspects the Sun (7th)"
+   }
+  },
+  {
    "rule_id": "user_u2_waxing_moon",
    "title": "U2 - waxing Moon with / aspecting the Sun",
    "tone": "Bullish",
@@ -3415,6 +5124,19 @@
    "rec26": "317/561 (57% vs 56%)",
    "facts": {
     "value": "waxing Moon aspects (7th)"
+   }
+  },
+  {
+   "rule_id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-12-24T01:28:35+00:00",
+   "end": "2027-01-14T15:40:46+00:00",
+   "tier": "B",
+   "status": "At chance",
+   "rec26": "230/399 (58% vs 57%)",
+   "facts": {
+    "value": "Jupiter aspects the Sun (5th from Jupiter)"
    }
   },
   {
@@ -3438,7 +5160,7 @@
    "end": "2027-01-11T09:09:50+00:00",
    "tier": "B",
    "status": "At chance",
-   "rec26": "114/205 (56% vs 56%)",
+   "rec26": "114/205 (56% vs 57%)",
    "facts": {
     "Sun": "Sagittarius 20.00 deg, Purva Ashadha pada 2, D9 Virgo, D",
     "value": "Sun in Purva Ashadha (lord Venus)"

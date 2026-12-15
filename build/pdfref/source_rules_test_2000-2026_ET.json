@@ -438,39 +438,39 @@
  "lunation_cycle": {
   "silver": {
    "new_to_full": {
-    "n": 324,
-    "mean": 0.187,
-    "up": 51.5,
-    "compounded": -13.9,
+    "n": 325,
+    "mean": 0.178,
+    "up": 51.4,
+    "compounded": -15.9,
     "block_means": [
      0.14,
      0.76,
      -0.46,
      -0.31,
-     0.63
+     0.59
     ]
    },
    "full_to_new": {
-    "n": 324,
-    "mean": 0.899,
-    "up": 57.1,
-    "compounded": 870.6,
+    "n": 325,
+    "mean": 0.909,
+    "up": 57.2,
+    "compounded": 910.6,
     "block_means": [
      0.58,
      1.63,
      0.69,
      0.71,
-     0.86
+     0.9
     ]
    },
-   "t": -1.4
+   "t": -1.44
   },
   "gold": {
    "new_to_full": {
-    "n": 324,
-    "mean": 0.235,
-    "up": 53.7,
-    "compounded": 75.3,
+    "n": 325,
+    "mean": 0.236,
+    "up": 53.5,
+    "compounded": 76.9,
     "block_means": [
      0.02,
      0.57,
@@ -480,19 +480,19 @@
     ]
    },
    "full_to_new": {
-    "n": 324,
-    "mean": 0.681,
-    "up": 59.0,
-    "compounded": 634.8,
+    "n": 325,
+    "mean": 0.691,
+    "up": 59.1,
+    "compounded": 664.1,
     "block_means": [
      0.85,
      1.27,
      0.1,
      0.49,
-     0.7
+     0.74
     ]
    },
-   "t": -1.6
+   "t": -1.65
   }
  },
  "bs_leo_store": {
@@ -679,10 +679,10 @@
    "mean5": 5.39,
    "up6": 17,
    "mean6": 12.16,
-   "base_mean": 4.91,
-   "base_up": 55.3,
+   "base_mean": 4.82,
+   "base_up": 55.1,
    "hold_days": 121,
-   "p_up5": 0.554
+   "p_up5": 0.548
   },
   "gold": {
    "trades": [
@@ -867,10 +867,10 @@
    "mean5": 3.78,
    "up6": 18,
    "mean6": 7.24,
-   "base_mean": 4.02,
-   "base_up": 66.4,
+   "base_mean": 3.98,
+   "base_up": 66.3,
    "hold_days": 121,
-   "p_up5": 0.904
+   "p_up5": 0.901
   }
  },
  "bs_lunation_gold": {
@@ -2342,9 +2342,9 @@
    },
    {
     "start": "2026-10-08",
-    "end": "2026-11-20",
-    "days": 31,
-    "ret": -15.43
+    "end": "2026-12-14",
+    "days": 46,
+    "ret": -11.24
    }
   ],
   "n": 3,

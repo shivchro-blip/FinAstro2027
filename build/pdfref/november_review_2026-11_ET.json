@@ -1,5 +1,5 @@
 {
- "made": "2026-11-28 09:39 UTC",
+ "made": "2026-12-15 03:19 UTC",
  "start": "2026-11-01",
  "last": "2026-11-27",
  "hist_end": "2026-10-31",
@@ -12,7 +12,7 @@
    "small": 8,
    "big": 5,
    "up_share": 45,
-   "up5_share": 21,
+   "up5_share": 39,
    "change": -3.73
   },
   "sensex": {
@@ -22,7 +22,7 @@
    "small": 5,
    "big": 2,
    "up_share": 77,
-   "up5_share": 100,
+   "up5_share": 93,
    "change": 11.93
   },
   "gold": {
@@ -32,8 +32,8 @@
    "small": 2,
    "big": 8,
    "up_share": 35,
-   "up5_share": 21,
-   "change": -5.91
+   "up5_share": 32,
+   "change": -6.65
   },
   "silver": {
    "sessions": 19,
@@ -42,8 +42,8 @@
    "small": 1,
    "big": 8,
    "up_share": 39,
-   "up5_share": 21,
-   "change": -10.99
+   "up5_share": 33,
+   "change": -12.08
   }
  },
  "rows": [
@@ -67,18 +67,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 14,
+    "calls": 15,
     "flat": 0,
-    "sign_right": 3,
-    "sign_n": 14,
-    "n": 14,
-    "right": 3,
+    "sign_right": 4,
+    "sign_n": 15,
+    "n": 15,
+    "right": 4,
     "wrong": 11,
-    "hit": 21.4,
-    "exp": 21.4,
-    "edge": 0.0,
-    "p": 1.0,
-    "up_calls": 14,
+    "hit": 26.7,
+    "exp": 38.9,
+    "edge": -12.2,
+    "p": 0.6641,
+    "up_calls": 15,
     "down_calls": 0
    }
   },
@@ -102,18 +102,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 2,
+    "calls": 3,
     "flat": 0,
-    "sign_right": 0,
-    "sign_n": 2,
-    "n": 2,
-    "right": 0,
+    "sign_right": 1,
+    "sign_n": 3,
+    "n": 3,
+    "right": 1,
     "wrong": 2,
-    "hit": 0.0,
-    "exp": 21.4,
-    "edge": -21.4,
-    "p": 0.7412,
-    "up_calls": 2,
+    "hit": 33.3,
+    "exp": 38.9,
+    "edge": -5.6,
+    "p": 0.9297,
+    "up_calls": 3,
     "down_calls": 0
    }
   },
@@ -137,53 +137,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 4,
+    "calls": 5,
     "flat": 0,
-    "sign_right": 1,
-    "sign_n": 4,
-    "n": 4,
-    "right": 1,
+    "sign_right": 2,
+    "sign_n": 5,
+    "n": 5,
+    "right": 2,
     "wrong": 3,
-    "hit": 25.0,
-    "exp": 21.4,
-    "edge": 3.6,
-    "p": 0.9379,
-    "up_calls": 4,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Combined probability, all layers",
-   "market": "spx",
-   "fd": true,
-   "d1": {
-    "calls": 15,
-    "flat": 7,
-    "sign_right": 6,
-    "sign_n": 15,
-    "n": 8,
-    "right": 4,
-    "wrong": 4,
-    "hit": 50.0,
-    "exp": 45.5,
-    "edge": 4.5,
-    "p": 1.0,
-    "up_calls": 8,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 11,
-    "flat": 0,
-    "sign_right": 3,
-    "sign_n": 11,
-    "n": 11,
-    "right": 3,
-    "wrong": 8,
-    "hit": 27.3,
-    "exp": 21.4,
-    "edge": 5.8,
-    "p": 0.8327,
-    "up_calls": 11,
+    "hit": 40.0,
+    "exp": 38.9,
+    "edge": 1.1,
+    "p": 0.9818,
+    "up_calls": 5,
     "down_calls": 0
    }
   },
@@ -192,33 +157,33 @@
    "market": "spx",
    "fd": true,
    "d1": {
-    "calls": 19,
-    "flat": 8,
-    "sign_right": 7,
-    "sign_n": 19,
-    "n": 11,
-    "right": 5,
-    "wrong": 6,
-    "hit": 45.5,
+    "calls": 8,
+    "flat": 4,
+    "sign_right": 5,
+    "sign_n": 8,
+    "n": 4,
+    "right": 3,
+    "wrong": 1,
+    "hit": 75.0,
     "exp": 45.5,
-    "edge": 0.0,
-    "p": 1.0,
-    "up_calls": 11,
+    "edge": 29.5,
+    "p": 0.3361,
+    "up_calls": 4,
     "down_calls": 0
    },
    "d5": {
-    "calls": 14,
+    "calls": 2,
     "flat": 0,
-    "sign_right": 3,
-    "sign_n": 14,
-    "n": 14,
-    "right": 3,
-    "wrong": 11,
-    "hit": 21.4,
-    "exp": 21.4,
-    "edge": 0.0,
-    "p": 1.0,
-    "up_calls": 14,
+    "sign_right": 0,
+    "sign_n": 2,
+    "n": 2,
+    "right": 0,
+    "wrong": 2,
+    "hit": 0.0,
+    "exp": 38.9,
+    "edge": -38.9,
+    "p": 0.6139,
+    "up_calls": 2,
     "down_calls": 0
    }
   },
@@ -229,6 +194,41 @@
    "d1": {
     "calls": 19,
     "flat": 8,
+    "sign_right": 9,
+    "sign_n": 19,
+    "n": 11,
+    "right": 6,
+    "wrong": 5,
+    "hit": 54.5,
+    "exp": 47.9,
+    "edge": 6.6,
+    "p": 0.7663,
+    "up_calls": 8,
+    "down_calls": 3
+   },
+   "d5": {
+    "calls": 19,
+    "flat": 1,
+    "sign_right": 4,
+    "sign_n": 19,
+    "n": 18,
+    "right": 4,
+    "wrong": 14,
+    "hit": 22.2,
+    "exp": 47.5,
+    "edge": -25.3,
+    "p": 0.3246,
+    "up_calls": 11,
+    "down_calls": 7
+   }
+  },
+  {
+   "layer": "Supported catalogue rules (net bullish - bearish)",
+   "market": "spx",
+   "fd": true,
+   "d1": {
+    "calls": 19,
+    "flat": 8,
     "sign_right": 7,
     "sign_n": 19,
     "n": 11,
@@ -242,88 +242,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 15,
+    "calls": 19,
     "flat": 1,
-    "sign_right": 3,
-    "sign_n": 15,
-    "n": 14,
-    "right": 3,
+    "sign_right": 8,
+    "sign_n": 19,
+    "n": 18,
+    "right": 7,
     "wrong": 11,
-    "hit": 21.4,
-    "exp": 21.4,
+    "hit": 38.9,
+    "exp": 38.9,
     "edge": 0.0,
     "p": 1.0,
-    "up_calls": 14,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Combined probability, all layers: up calls",
-   "market": "spx",
-   "fd": false,
-   "d1": {
-    "calls": 15,
-    "flat": 7,
-    "sign_right": 6,
-    "sign_n": 15,
-    "n": 8,
-    "right": 4,
-    "wrong": 4,
-    "hit": 50.0,
-    "exp": 45.5,
-    "edge": 4.5,
-    "p": 1.0,
-    "up_calls": 8,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 0,
-    "flat": 0,
-    "sign_right": 0,
-    "sign_n": 0,
-    "n": 0,
-    "right": 0,
-    "wrong": 0,
-    "hit": null,
-    "exp": null,
-    "edge": null,
-    "p": null,
-    "up_calls": 0,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Supported catalogue rules (net bullish - bearish)",
-   "market": "spx",
-   "fd": true,
-   "d1": {
-    "calls": 18,
-    "flat": 8,
-    "sign_right": 7,
-    "sign_n": 18,
-    "n": 10,
-    "right": 5,
-    "wrong": 5,
-    "hit": 50.0,
-    "exp": 45.5,
-    "edge": 4.5,
-    "p": 1.0,
-    "up_calls": 10,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 14,
-    "flat": 1,
-    "sign_right": 3,
-    "sign_n": 14,
-    "n": 13,
-    "right": 2,
-    "wrong": 11,
-    "hit": 15.4,
-    "exp": 21.4,
-    "edge": -6.0,
-    "p": 0.8123,
-    "up_calls": 13,
+    "up_calls": 18,
     "down_calls": 0
    }
   },
@@ -347,19 +277,19 @@
     "down_calls": 5
    },
    "d5": {
-    "calls": 8,
+    "calls": 11,
     "flat": 0,
-    "sign_right": 5,
-    "sign_n": 8,
-    "n": 8,
-    "right": 5,
-    "wrong": 3,
-    "hit": 62.5,
-    "exp": 57.1,
-    "edge": 5.4,
-    "p": 0.8688,
-    "up_calls": 3,
-    "down_calls": 5
+    "sign_right": 7,
+    "sign_n": 11,
+    "n": 11,
+    "right": 7,
+    "wrong": 4,
+    "hit": 63.6,
+    "exp": 51.0,
+    "edge": 12.6,
+    "p": 0.7009,
+    "up_calls": 5,
+    "down_calls": 6
    }
   },
   {
@@ -382,19 +312,19 @@
     "down_calls": 5
    },
    "d5": {
-    "calls": 15,
+    "calls": 19,
     "flat": 1,
-    "sign_right": 3,
-    "sign_n": 15,
-    "n": 14,
-    "right": 2,
-    "wrong": 12,
-    "hit": 14.3,
-    "exp": 41.8,
-    "edge": -27.6,
-    "p": 0.2612,
-    "up_calls": 9,
-    "down_calls": 5
+    "sign_right": 4,
+    "sign_n": 19,
+    "n": 18,
+    "right": 3,
+    "wrong": 15,
+    "hit": 16.7,
+    "exp": 48.8,
+    "edge": -32.1,
+    "p": 0.2116,
+    "up_calls": 10,
+    "down_calls": 8
    }
   },
   {
@@ -417,19 +347,19 @@
     "down_calls": 7
    },
    "d5": {
-    "calls": 14,
+    "calls": 17,
     "flat": 1,
-    "sign_right": 8,
-    "sign_n": 14,
-    "n": 13,
-    "right": 7,
-    "wrong": 6,
-    "hit": 53.8,
-    "exp": 47.8,
-    "edge": 6.0,
-    "p": 0.8123,
-    "up_calls": 7,
-    "down_calls": 6
+    "sign_right": 9,
+    "sign_n": 17,
+    "n": 16,
+    "right": 8,
+    "wrong": 8,
+    "hit": 50.0,
+    "exp": 50.0,
+    "edge": 0.0,
+    "p": 1.0,
+    "up_calls": 8,
+    "down_calls": 8
    }
   },
   {
@@ -452,19 +382,19 @@
     "down_calls": 11
    },
    "d5": {
-    "calls": 15,
+    "calls": 19,
     "flat": 1,
     "sign_right": 11,
-    "sign_n": 15,
-    "n": 14,
+    "sign_n": 19,
+    "n": 18,
     "right": 11,
-    "wrong": 3,
-    "hit": 78.6,
-    "exp": 78.6,
+    "wrong": 7,
+    "hit": 61.1,
+    "exp": 61.1,
     "edge": 0.0,
     "p": 1.0,
     "up_calls": 0,
-    "down_calls": 14
+    "down_calls": 18
    }
   },
   {
@@ -487,19 +417,19 @@
     "down_calls": 7
    },
    "d5": {
-    "calls": 15,
+    "calls": 19,
     "flat": 1,
-    "sign_right": 9,
-    "sign_n": 15,
-    "n": 14,
-    "right": 8,
-    "wrong": 6,
-    "hit": 57.1,
+    "sign_right": 11,
+    "sign_n": 19,
+    "n": 18,
+    "right": 10,
+    "wrong": 8,
+    "hit": 55.6,
     "exp": 50.0,
-    "edge": 7.1,
-    "p": 0.7708,
-    "up_calls": 7,
-    "down_calls": 7
+    "edge": 5.6,
+    "p": 0.8288,
+    "up_calls": 9,
+    "down_calls": 9
    }
   },
   {
@@ -522,19 +452,19 @@
     "down_calls": 11
    },
    "d5": {
-    "calls": 15,
+    "calls": 19,
     "flat": 1,
     "sign_right": 11,
-    "sign_n": 15,
-    "n": 14,
+    "sign_n": 19,
+    "n": 18,
     "right": 11,
-    "wrong": 3,
-    "hit": 78.6,
-    "exp": 78.6,
+    "wrong": 7,
+    "hit": 61.1,
+    "exp": 61.1,
     "edge": 0.0,
     "p": 1.0,
     "up_calls": 0,
-    "down_calls": 14
+    "down_calls": 18
    }
   },
   {
@@ -557,18 +487,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 5,
+    "calls": 9,
     "flat": 1,
-    "sign_right": 2,
-    "sign_n": 5,
-    "n": 4,
-    "right": 1,
+    "sign_right": 6,
+    "sign_n": 9,
+    "n": 8,
+    "right": 5,
     "wrong": 3,
-    "hit": 25.0,
-    "exp": 21.4,
-    "edge": 3.6,
-    "p": 0.9379,
-    "up_calls": 4,
+    "hit": 62.5,
+    "exp": 38.9,
+    "edge": 23.6,
+    "p": 0.5401,
+    "up_calls": 8,
     "down_calls": 0
    }
   },
@@ -592,19 +522,19 @@
     "down_calls": 8
    },
    "d5": {
-    "calls": 15,
+    "calls": 19,
     "flat": 1,
-    "sign_right": 10,
-    "sign_n": 15,
-    "n": 14,
-    "right": 9,
-    "wrong": 5,
-    "hit": 64.3,
-    "exp": 70.4,
-    "edge": -6.1,
-    "p": 0.8028,
-    "up_calls": 2,
-    "down_calls": 12
+    "sign_right": 11,
+    "sign_n": 19,
+    "n": 18,
+    "right": 10,
+    "wrong": 8,
+    "hit": 55.6,
+    "exp": 57.4,
+    "edge": -1.9,
+    "p": 0.9425,
+    "up_calls": 3,
+    "down_calls": 15
    }
   },
   {
@@ -627,18 +557,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 13,
+    "calls": 14,
     "flat": 3,
     "sign_right": 13,
-    "sign_n": 13,
-    "n": 10,
+    "sign_n": 14,
+    "n": 11,
     "right": 10,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
-    "up_calls": 10,
+    "wrong": 1,
+    "hit": 90.9,
+    "exp": 92.9,
+    "edge": -1.9,
+    "p": 0.9107,
+    "up_calls": 11,
     "down_calls": 0
    }
   },
@@ -662,18 +592,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 2,
+    "calls": 3,
     "flat": 0,
     "sign_right": 2,
-    "sign_n": 2,
-    "n": 2,
+    "sign_n": 3,
+    "n": 3,
     "right": 2,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
-    "up_calls": 2,
+    "wrong": 1,
+    "hit": 66.7,
+    "exp": 92.9,
+    "edge": -26.2,
+    "p": 0.4309,
+    "up_calls": 3,
     "down_calls": 0
    }
   },
@@ -697,158 +627,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 4,
-    "flat": 0,
-    "sign_right": 4,
-    "sign_n": 4,
-    "n": 4,
-    "right": 4,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
-    "up_calls": 4,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Combined probability, all layers",
-   "market": "sensex",
-   "fd": true,
-   "d1": {
-    "calls": 9,
-    "flat": 4,
-    "sign_right": 7,
-    "sign_n": 9,
-    "n": 5,
-    "right": 4,
-    "wrong": 1,
-    "hit": 80.0,
-    "exp": 76.9,
-    "edge": 3.1,
-    "p": 1.0,
-    "up_calls": 5,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 4,
-    "flat": 0,
-    "sign_right": 4,
-    "sign_n": 4,
-    "n": 4,
-    "right": 4,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
-    "up_calls": 4,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Combined probability, kept layers",
-   "market": "sensex",
-   "fd": true,
-   "d1": {
     "calls": 5,
-    "flat": 1,
+    "flat": 0,
     "sign_right": 4,
     "sign_n": 5,
-    "n": 4,
-    "right": 3,
-    "wrong": 1,
-    "hit": 75.0,
-    "exp": 76.9,
-    "edge": -1.9,
-    "p": 1.0,
-    "up_calls": 4,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 4,
-    "flat": 0,
-    "sign_right": 4,
-    "sign_n": 4,
-    "n": 4,
-    "right": 4,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
-    "up_calls": 4,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Combined lean, every day (above / below base)",
-   "market": "sensex",
-   "fd": true,
-   "d1": {
-    "calls": 18,
-    "flat": 5,
-    "sign_right": 13,
-    "sign_n": 18,
-    "n": 13,
-    "right": 10,
-    "wrong": 3,
-    "hit": 76.9,
-    "exp": 68.6,
-    "edge": 8.3,
-    "p": 0.7404,
-    "up_calls": 11,
-    "down_calls": 2
-   },
-   "d5": {
-    "calls": 14,
-    "flat": 3,
-    "sign_right": 14,
-    "sign_n": 14,
-    "n": 11,
-    "right": 11,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
-    "up_calls": 11,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Combined probability, all layers: up calls",
-   "market": "sensex",
-   "fd": false,
-   "d1": {
-    "calls": 9,
-    "flat": 4,
-    "sign_right": 7,
-    "sign_n": 9,
     "n": 5,
     "right": 4,
     "wrong": 1,
     "hit": 80.0,
-    "exp": 76.9,
-    "edge": 3.1,
-    "p": 1.0,
+    "exp": 92.9,
+    "edge": -12.9,
+    "p": 0.6176,
     "up_calls": 5,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 0,
-    "flat": 0,
-    "sign_right": 0,
-    "sign_n": 0,
-    "n": 0,
-    "right": 0,
-    "wrong": 0,
-    "hit": null,
-    "exp": null,
-    "edge": null,
-    "p": null,
-    "up_calls": 0,
     "down_calls": 0
    }
   },
@@ -872,18 +662,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 14,
-    "flat": 3,
-    "sign_right": 14,
-    "sign_n": 14,
-    "n": 11,
-    "right": 11,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 100.0,
+    "calls": 18,
+    "flat": 4,
+    "sign_right": 16,
+    "sign_n": 18,
+    "n": 14,
+    "right": 13,
+    "wrong": 1,
+    "hit": 92.9,
+    "exp": 92.9,
     "edge": 0.0,
-    "p": null,
-    "up_calls": 11,
+    "p": 1.0,
+    "up_calls": 14,
     "down_calls": 0
    }
   },
@@ -907,17 +697,17 @@
     "down_calls": 2
    },
    "d5": {
-    "calls": 4,
-    "flat": 2,
-    "sign_right": 2,
-    "sign_n": 4,
+    "calls": 5,
+    "flat": 3,
+    "sign_right": 3,
+    "sign_n": 5,
     "n": 2,
     "right": 1,
     "wrong": 1,
     "hit": 50.0,
     "exp": 50.0,
     "edge": 0.0,
-    "p": null,
+    "p": 1.0,
     "up_calls": 1,
     "down_calls": 1
    }
@@ -927,34 +717,34 @@
    "market": "gold",
    "fd": true,
    "d1": {
-    "calls": 11,
+    "calls": 15,
     "flat": 1,
-    "sign_right": 6,
-    "sign_n": 11,
-    "n": 10,
-    "right": 5,
-    "wrong": 5,
+    "sign_right": 8,
+    "sign_n": 15,
+    "n": 14,
+    "right": 7,
+    "wrong": 7,
     "hit": 50.0,
-    "exp": 38.2,
-    "edge": 11.8,
-    "p": 0.5129,
-    "up_calls": 9,
+    "exp": 37.4,
+    "edge": 12.6,
+    "p": 0.4025,
+    "up_calls": 13,
     "down_calls": 1
    },
    "d5": {
-    "calls": 11,
-    "flat": 1,
-    "sign_right": 4,
-    "sign_n": 11,
-    "n": 10,
-    "right": 3,
-    "wrong": 7,
-    "hit": 30.0,
-    "exp": 21.4,
-    "edge": 8.6,
-    "p": 0.7677,
-    "up_calls": 10,
-    "down_calls": 0
+    "calls": 15,
+    "flat": 0,
+    "sign_right": 7,
+    "sign_n": 15,
+    "n": 15,
+    "right": 7,
+    "wrong": 8,
+    "hit": 46.7,
+    "exp": 34.0,
+    "edge": 12.6,
+    "p": 0.6379,
+    "up_calls": 14,
+    "down_calls": 1
    }
   },
   {
@@ -962,33 +752,33 @@
    "market": "gold",
    "fd": false,
    "d1": {
-    "calls": 1,
+    "calls": 3,
     "flat": 0,
-    "sign_right": 1,
-    "sign_n": 1,
-    "n": 1,
-    "right": 1,
-    "wrong": 0,
-    "hit": 100.0,
+    "sign_right": 2,
+    "sign_n": 3,
+    "n": 3,
+    "right": 2,
+    "wrong": 1,
+    "hit": 66.7,
     "exp": 35.3,
-    "edge": 64.7,
-    "p": 0.3529,
-    "up_calls": 1,
+    "edge": 31.4,
+    "p": 0.2858,
+    "up_calls": 3,
     "down_calls": 0
    },
    "d5": {
-    "calls": 1,
+    "calls": 3,
     "flat": 0,
-    "sign_right": 1,
-    "sign_n": 1,
-    "n": 1,
-    "right": 1,
+    "sign_right": 3,
+    "sign_n": 3,
+    "n": 3,
+    "right": 3,
     "wrong": 0,
     "hit": 100.0,
-    "exp": 21.4,
-    "edge": 78.6,
-    "p": 0.3918,
-    "up_calls": 1,
+    "exp": 31.6,
+    "edge": 68.4,
+    "p": 0.2542,
+    "up_calls": 3,
     "down_calls": 0
    }
   },
@@ -997,33 +787,33 @@
    "market": "gold",
    "fd": false,
    "d1": {
-    "calls": 2,
+    "calls": 3,
     "flat": 0,
-    "sign_right": 1,
-    "sign_n": 2,
-    "n": 2,
-    "right": 1,
+    "sign_right": 2,
+    "sign_n": 3,
+    "n": 3,
+    "right": 2,
     "wrong": 1,
-    "hit": 50.0,
+    "hit": 66.7,
     "exp": 35.3,
-    "edge": 14.7,
-    "p": 1.0,
-    "up_calls": 2,
+    "edge": 31.4,
+    "p": 0.2858,
+    "up_calls": 3,
     "down_calls": 0
    },
    "d5": {
-    "calls": 2,
+    "calls": 3,
     "flat": 0,
-    "sign_right": 2,
-    "sign_n": 2,
-    "n": 2,
-    "right": 2,
+    "sign_right": 3,
+    "sign_n": 3,
+    "n": 3,
+    "right": 3,
     "wrong": 0,
     "hit": 100.0,
-    "exp": 21.4,
-    "edge": 78.6,
-    "p": 0.2259,
-    "up_calls": 2,
+    "exp": 31.6,
+    "edge": 68.4,
+    "p": 0.2542,
+    "up_calls": 3,
     "down_calls": 0
    }
   },
@@ -1032,34 +822,34 @@
    "market": "gold",
    "fd": true,
    "d1": {
-    "calls": 1,
-    "flat": 0,
-    "sign_right": 1,
-    "sign_n": 1,
-    "n": 1,
-    "right": 1,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 35.3,
-    "edge": 64.7,
-    "p": 0.3529,
-    "up_calls": 1,
-    "down_calls": 0
+    "calls": 6,
+    "flat": 1,
+    "sign_right": 4,
+    "sign_n": 6,
+    "n": 5,
+    "right": 4,
+    "wrong": 1,
+    "hit": 80.0,
+    "exp": 47.1,
+    "edge": 32.9,
+    "p": 0.1735,
+    "up_calls": 3,
+    "down_calls": 2
    },
    "d5": {
-    "calls": 2,
+    "calls": 7,
     "flat": 0,
-    "sign_right": 2,
-    "sign_n": 2,
-    "n": 2,
-    "right": 2,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 50.0,
-    "edge": 50.0,
-    "p": 0.4409,
-    "up_calls": 1,
-    "down_calls": 1
+    "sign_right": 6,
+    "sign_n": 7,
+    "n": 7,
+    "right": 6,
+    "wrong": 1,
+    "hit": 85.7,
+    "exp": 52.6,
+    "edge": 33.1,
+    "p": 0.3997,
+    "up_calls": 3,
+    "down_calls": 4
    }
   },
   {
@@ -1090,9 +880,9 @@
     "right": 1,
     "wrong": 0,
     "hit": 100.0,
-    "exp": 21.4,
-    "edge": 78.6,
-    "p": 0.3918,
+    "exp": 31.6,
+    "edge": 68.4,
+    "p": 0.5104,
     "up_calls": 1,
     "down_calls": 0
    }
@@ -1104,32 +894,32 @@
    "d1": {
     "calls": 19,
     "flat": 2,
-    "sign_right": 11,
+    "sign_right": 10,
     "sign_n": 19,
     "n": 17,
-    "right": 11,
-    "wrong": 6,
-    "hit": 64.7,
-    "exp": 57.8,
-    "edge": 6.9,
-    "p": 0.6191,
-    "up_calls": 4,
-    "down_calls": 13
+    "right": 10,
+    "wrong": 7,
+    "hit": 58.8,
+    "exp": 52.6,
+    "edge": 6.2,
+    "p": 0.6215,
+    "up_calls": 7,
+    "down_calls": 10
    },
    "d5": {
-    "calls": 15,
-    "flat": 1,
-    "sign_right": 14,
-    "sign_n": 15,
-    "n": 14,
-    "right": 13,
-    "wrong": 1,
-    "hit": 92.9,
-    "exp": 70.4,
-    "edge": 22.4,
-    "p": 0.3599,
-    "up_calls": 2,
-    "down_calls": 12
+    "calls": 19,
+    "flat": 0,
+    "sign_right": 15,
+    "sign_n": 19,
+    "n": 19,
+    "right": 15,
+    "wrong": 4,
+    "hit": 78.9,
+    "exp": 56.8,
+    "edge": 22.2,
+    "p": 0.3527,
+    "up_calls": 6,
+    "down_calls": 13
    }
   },
   {
@@ -1137,18 +927,18 @@
    "market": "gold",
    "fd": false,
    "d1": {
-    "calls": 1,
+    "calls": 3,
     "flat": 0,
-    "sign_right": 1,
-    "sign_n": 1,
-    "n": 1,
-    "right": 1,
-    "wrong": 0,
-    "hit": 100.0,
+    "sign_right": 2,
+    "sign_n": 3,
+    "n": 3,
+    "right": 2,
+    "wrong": 1,
+    "hit": 66.7,
     "exp": 35.3,
-    "edge": 64.7,
-    "p": 0.3529,
-    "up_calls": 1,
+    "edge": 31.4,
+    "p": 0.2858,
+    "up_calls": 3,
     "down_calls": 0
    },
    "d5": {
@@ -1172,33 +962,33 @@
    "market": "gold",
    "fd": true,
    "d1": {
-    "calls": 11,
-    "flat": 1,
-    "sign_right": 5,
-    "sign_n": 11,
-    "n": 10,
-    "right": 4,
-    "wrong": 6,
-    "hit": 40.0,
+    "calls": 19,
+    "flat": 2,
+    "sign_right": 8,
+    "sign_n": 19,
+    "n": 17,
+    "right": 6,
+    "wrong": 11,
+    "hit": 35.3,
     "exp": 35.3,
-    "edge": 4.7,
-    "p": 0.7494,
-    "up_calls": 10,
+    "edge": 0.0,
+    "p": 1.0,
+    "up_calls": 17,
     "down_calls": 0
    },
    "d5": {
-    "calls": 11,
+    "calls": 19,
     "flat": 0,
-    "sign_right": 3,
-    "sign_n": 11,
-    "n": 11,
-    "right": 3,
-    "wrong": 8,
-    "hit": 27.3,
-    "exp": 21.4,
-    "edge": 5.8,
-    "p": 0.8327,
-    "up_calls": 11,
+    "sign_right": 6,
+    "sign_n": 19,
+    "n": 19,
+    "right": 6,
+    "wrong": 13,
+    "hit": 31.6,
+    "exp": 31.6,
+    "edge": 0.0,
+    "p": 1.0,
+    "up_calls": 19,
     "down_calls": 0
    }
   },
@@ -1230,9 +1020,9 @@
     "right": 3,
     "wrong": 6,
     "hit": 33.3,
-    "exp": 21.4,
-    "edge": 11.9,
-    "p": 0.6971,
+    "exp": 31.6,
+    "edge": 1.8,
+    "p": 0.9596,
     "up_calls": 9,
     "down_calls": 0
    }
@@ -1242,104 +1032,69 @@
    "market": "silver",
    "fd": true,
    "d1": {
-    "calls": 10,
-    "flat": 1,
-    "sign_right": 5,
-    "sign_n": 10,
-    "n": 9,
-    "right": 4,
+    "calls": 12,
+    "flat": 0,
+    "sign_right": 7,
+    "sign_n": 12,
+    "n": 12,
+    "right": 7,
     "wrong": 5,
-    "hit": 44.4,
-    "exp": 38.9,
-    "edge": 5.6,
-    "p": 0.7427,
-    "up_calls": 9,
-    "down_calls": 0
+    "hit": 58.3,
+    "exp": 48.1,
+    "edge": 10.2,
+    "p": 0.5592,
+    "up_calls": 7,
+    "down_calls": 5
    },
    "d5": {
-    "calls": 10,
-    "flat": 1,
-    "sign_right": 3,
-    "sign_n": 10,
-    "n": 9,
-    "right": 3,
+    "calls": 12,
+    "flat": 0,
+    "sign_right": 6,
+    "sign_n": 12,
+    "n": 12,
+    "right": 6,
     "wrong": 6,
-    "hit": 33.3,
-    "exp": 21.4,
-    "edge": 11.9,
-    "p": 0.6971,
-    "up_calls": 9,
-    "down_calls": 0
+    "hit": 50.0,
+    "exp": 47.2,
+    "edge": 2.8,
+    "p": 0.9273,
+    "up_calls": 7,
+    "down_calls": 5
    }
   },
   {
-   "layer": "Signal table: High labels",
+   "layer": "Signal table: Low labels",
    "market": "silver",
    "fd": false,
    "d1": {
-    "calls": 10,
-    "flat": 1,
-    "sign_right": 5,
-    "sign_n": 10,
-    "n": 9,
-    "right": 4,
+    "calls": 12,
+    "flat": 0,
+    "sign_right": 7,
+    "sign_n": 12,
+    "n": 12,
+    "right": 7,
     "wrong": 5,
-    "hit": 44.4,
-    "exp": 38.9,
-    "edge": 5.6,
-    "p": 0.7427,
-    "up_calls": 9,
-    "down_calls": 0
+    "hit": 58.3,
+    "exp": 48.1,
+    "edge": 10.2,
+    "p": 0.5592,
+    "up_calls": 7,
+    "down_calls": 5
    },
    "d5": {
-    "calls": 10,
-    "flat": 1,
-    "sign_right": 3,
-    "sign_n": 10,
-    "n": 9,
-    "right": 3,
+    "calls": 12,
+    "flat": 0,
+    "sign_right": 6,
+    "sign_n": 12,
+    "n": 12,
+    "right": 6,
     "wrong": 6,
-    "hit": 33.3,
-    "exp": 21.4,
-    "edge": 11.9,
-    "p": 0.6971,
-    "up_calls": 9,
-    "down_calls": 0
-   }
-  },
-  {
-   "layer": "Signal table: Moderate or High labels",
-   "market": "silver",
-   "fd": false,
-   "d1": {
-    "calls": 10,
-    "flat": 1,
-    "sign_right": 5,
-    "sign_n": 10,
-    "n": 9,
-    "right": 4,
-    "wrong": 5,
-    "hit": 44.4,
-    "exp": 38.9,
-    "edge": 5.6,
-    "p": 0.7427,
-    "up_calls": 9,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 10,
-    "flat": 1,
-    "sign_right": 3,
-    "sign_n": 10,
-    "n": 9,
-    "right": 3,
-    "wrong": 6,
-    "hit": 33.3,
-    "exp": 21.4,
-    "edge": 11.9,
-    "p": 0.6971,
-    "up_calls": 9,
-    "down_calls": 0
+    "hit": 50.0,
+    "exp": 47.2,
+    "edge": 2.8,
+    "p": 0.9273,
+    "up_calls": 7,
+    "down_calls": 5
    }
   },
   {
@@ -1349,32 +1104,32 @@
    "d1": {
     "calls": 19,
     "flat": 1,
-    "sign_right": 11,
+    "sign_right": 10,
     "sign_n": 19,
     "n": 18,
     "right": 10,
     "wrong": 8,
     "hit": 55.6,
-    "exp": 50.0,
-    "edge": 5.6,
-    "p": 0.8095,
-    "up_calls": 9,
-    "down_calls": 9
+    "exp": 52.5,
+    "edge": 3.1,
+    "p": 0.8141,
+    "up_calls": 7,
+    "down_calls": 11
    },
    "d5": {
-    "calls": 15,
+    "calls": 19,
     "flat": 1,
     "sign_right": 8,
-    "sign_n": 15,
-    "n": 14,
-    "right": 8,
-    "wrong": 6,
-    "hit": 57.1,
-    "exp": 41.8,
-    "edge": 15.3,
-    "p": 0.5325,
-    "up_calls": 9,
-    "down_calls": 5
+    "sign_n": 19,
+    "n": 18,
+    "right": 7,
+    "wrong": 11,
+    "hit": 38.9,
+    "exp": 53.7,
+    "edge": -14.8,
+    "p": 0.551,
+    "up_calls": 7,
+    "down_calls": 11
    }
   },
   {
@@ -1405,11 +1160,46 @@
     "right": 3,
     "wrong": 6,
     "hit": 33.3,
-    "exp": 21.4,
-    "edge": 11.9,
-    "p": 0.6971,
+    "exp": 33.3,
+    "edge": 0.0,
+    "p": 1.0,
     "up_calls": 9,
     "down_calls": 0
+   }
+  },
+  {
+   "layer": "Combined probability, all layers",
+   "market": "spx",
+   "fd": true,
+   "d1": {
+    "calls": 8,
+    "flat": 4,
+    "sign_right": 5,
+    "sign_n": 8,
+    "n": 4,
+    "right": 3,
+    "wrong": 1,
+    "hit": 75.0,
+    "exp": 45.5,
+    "edge": 29.5,
+    "p": 0.3361,
+    "up_calls": 4,
+    "down_calls": 0
+   },
+   "d5": {
+    "calls": 11,
+    "flat": 1,
+    "sign_right": 3,
+    "sign_n": 11,
+    "n": 10,
+    "right": 3,
+    "wrong": 7,
+    "hit": 30.0,
+    "exp": 50.0,
+    "edge": -20.0,
+    "p": 0.5618,
+    "up_calls": 5,
+    "down_calls": 5
    }
   },
   {
@@ -1432,54 +1222,19 @@
     "down_calls": 3
    },
    "d5": {
-    "calls": 13,
+    "calls": 17,
     "flat": 1,
-    "sign_right": 7,
-    "sign_n": 13,
-    "n": 12,
-    "right": 6,
-    "wrong": 6,
-    "hit": 50.0,
-    "exp": 45.2,
-    "edge": 4.8,
-    "p": 0.8573,
-    "up_calls": 7,
-    "down_calls": 5
-   }
-  },
-  {
-   "layer": "Signal table: High labels",
-   "market": "gold",
-   "fd": false,
-   "d1": {
-    "calls": 1,
-    "flat": 0,
-    "sign_right": 0,
-    "sign_n": 1,
-    "n": 1,
-    "right": 0,
-    "wrong": 1,
-    "hit": 0.0,
-    "exp": 35.3,
-    "edge": -35.3,
-    "p": 1.0,
-    "up_calls": 1,
-    "down_calls": 0
-   },
-   "d5": {
-    "calls": 1,
-    "flat": 0,
-    "sign_right": 1,
-    "sign_n": 1,
-    "n": 1,
-    "right": 1,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 21.4,
-    "edge": 78.6,
-    "p": 0.3918,
-    "up_calls": 1,
-    "down_calls": 0
+    "sign_right": 10,
+    "sign_n": 17,
+    "n": 16,
+    "right": 9,
+    "wrong": 7,
+    "hit": 56.2,
+    "exp": 47.2,
+    "edge": 9.0,
+    "p": 0.7404,
+    "up_calls": 10,
+    "down_calls": 6
    }
   },
   {
@@ -1502,18 +1257,18 @@
     "down_calls": 0
    },
    "d5": {
-    "calls": 12,
+    "calls": 15,
     "flat": 0,
-    "sign_right": 2,
-    "sign_n": 12,
-    "n": 12,
-    "right": 2,
-    "wrong": 10,
-    "hit": 16.7,
-    "exp": 21.4,
-    "edge": -4.8,
-    "p": 0.8573,
-    "up_calls": 12,
+    "sign_right": 4,
+    "sign_n": 15,
+    "n": 15,
+    "right": 4,
+    "wrong": 11,
+    "hit": 26.7,
+    "exp": 31.6,
+    "edge": -4.9,
+    "p": 0.8548,
+    "up_calls": 15,
     "down_calls": 0
    }
   },
@@ -1537,53 +1292,53 @@
     "down_calls": 2
    },
    "d5": {
-    "calls": 12,
+    "calls": 14,
     "flat": 1,
-    "sign_right": 1,
-    "sign_n": 12,
-    "n": 11,
-    "right": 0,
-    "wrong": 11,
-    "hit": 0.0,
-    "exp": 31.8,
-    "edge": -31.8,
-    "p": 0.2501,
-    "up_calls": 9,
+    "sign_right": 2,
+    "sign_n": 14,
+    "n": 13,
+    "right": 1,
+    "wrong": 12,
+    "hit": 7.7,
+    "exp": 38.5,
+    "edge": -30.8,
+    "p": 0.2926,
+    "up_calls": 11,
     "down_calls": 2
    }
   },
   {
-   "layer": "Signal table: Low labels",
-   "market": "gold",
+   "layer": "Combined probability, all layers: up calls",
+   "market": "spx",
    "fd": false,
    "d1": {
-    "calls": 9,
-    "flat": 1,
-    "sign_right": 5,
-    "sign_n": 9,
-    "n": 8,
-    "right": 4,
-    "wrong": 4,
-    "hit": 50.0,
-    "exp": 39.0,
-    "edge": 11.0,
-    "p": 0.7128,
-    "up_calls": 7,
-    "down_calls": 1
+    "calls": 7,
+    "flat": 3,
+    "sign_right": 4,
+    "sign_n": 7,
+    "n": 4,
+    "right": 3,
+    "wrong": 1,
+    "hit": 75.0,
+    "exp": 45.5,
+    "edge": 29.5,
+    "p": 0.3361,
+    "up_calls": 4,
+    "down_calls": 0
    },
    "d5": {
-    "calls": 9,
-    "flat": 1,
-    "sign_right": 2,
-    "sign_n": 9,
-    "n": 8,
-    "right": 1,
-    "wrong": 7,
-    "hit": 12.5,
-    "exp": 21.4,
-    "edge": -8.9,
-    "p": 0.7831,
-    "up_calls": 8,
+    "calls": 0,
+    "flat": 0,
+    "sign_right": 0,
+    "sign_n": 0,
+    "n": 0,
+    "right": 0,
+    "wrong": 0,
+    "hit": null,
+    "exp": null,
+    "edge": null,
+    "p": null,
+    "up_calls": 0,
     "down_calls": 0
    }
   },
@@ -1615,9 +1370,9 @@
     "right": 1,
     "wrong": 1,
     "hit": 50.0,
-    "exp": 21.4,
-    "edge": 28.6,
-    "p": 0.6597,
+    "exp": 38.9,
+    "edge": 11.1,
+    "p": 0.8854,
     "up_calls": 2,
     "down_calls": 0
    }
@@ -1650,11 +1405,46 @@
     "right": 2,
     "wrong": 0,
     "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
+    "exp": 92.9,
+    "edge": 7.1,
+    "p": 0.8608,
     "up_calls": 2,
     "down_calls": 0
+   }
+  },
+  {
+   "layer": "Signal table: Low labels",
+   "market": "gold",
+   "fd": false,
+   "d1": {
+    "calls": 12,
+    "flat": 1,
+    "sign_right": 6,
+    "sign_n": 12,
+    "n": 11,
+    "right": 5,
+    "wrong": 6,
+    "hit": 45.5,
+    "exp": 38.0,
+    "edge": 7.5,
+    "p": 0.7535,
+    "up_calls": 10,
+    "down_calls": 1
+   },
+   "d5": {
+    "calls": 12,
+    "flat": 0,
+    "sign_right": 4,
+    "sign_n": 12,
+    "n": 12,
+    "right": 4,
+    "wrong": 8,
+    "hit": 33.3,
+    "exp": 34.6,
+    "edge": -1.3,
+    "p": 0.965,
+    "up_calls": 11,
+    "down_calls": 1
    }
   },
   {
@@ -1685,9 +1475,9 @@
     "right": 2,
     "wrong": 8,
     "hit": 20.0,
-    "exp": 21.4,
-    "edge": -1.4,
-    "p": 0.9607,
+    "exp": 38.9,
+    "edge": -18.9,
+    "p": 0.5837,
     "up_calls": 10,
     "down_calls": 0
    }
@@ -1720,9 +1510,9 @@
     "right": 6,
     "wrong": 0,
     "hit": 100.0,
-    "exp": 100.0,
-    "edge": 0.0,
-    "p": null,
+    "exp": 92.9,
+    "edge": 7.1,
+    "p": 0.7613,
     "up_calls": 6,
     "down_calls": 0
    }
@@ -1747,19 +1537,19 @@
     "down_calls": 6
    },
    "d5": {
-    "calls": 7,
+    "calls": 11,
     "flat": 0,
     "sign_right": 6,
-    "sign_n": 7,
-    "n": 7,
+    "sign_n": 11,
+    "n": 11,
     "right": 6,
-    "wrong": 1,
-    "hit": 85.7,
-    "exp": 78.6,
-    "edge": 7.1,
-    "p": 0.8368,
+    "wrong": 5,
+    "hit": 54.5,
+    "exp": 61.1,
+    "edge": -6.6,
+    "p": 0.8417,
     "up_calls": 0,
-    "down_calls": 7
+    "down_calls": 11
    }
   },
   {
@@ -1782,19 +1572,19 @@
     "down_calls": 4
    },
    "d5": {
-    "calls": 5,
+    "calls": 9,
     "flat": 0,
-    "sign_right": 5,
-    "sign_n": 5,
-    "n": 5,
-    "right": 5,
-    "wrong": 0,
-    "hit": 100.0,
-    "exp": 67.1,
-    "edge": 32.9,
-    "p": 0.4233,
-    "up_calls": 1,
-    "down_calls": 4
+    "sign_right": 6,
+    "sign_n": 9,
+    "n": 9,
+    "right": 6,
+    "wrong": 3,
+    "hit": 66.7,
+    "exp": 56.2,
+    "edge": 10.5,
+    "p": 0.7727,
+    "up_calls": 2,
+    "down_calls": 7
    }
   },
   {
@@ -1817,81 +1607,151 @@
     "down_calls": 5
    },
    "d5": {
-    "calls": 5,
+    "calls": 7,
     "flat": 0,
     "sign_right": 4,
-    "sign_n": 5,
-    "n": 5,
+    "sign_n": 7,
+    "n": 7,
     "right": 4,
-    "wrong": 1,
-    "hit": 80.0,
-    "exp": 78.6,
-    "edge": 1.4,
-    "p": 0.9722,
+    "wrong": 3,
+    "hit": 57.1,
+    "exp": 61.1,
+    "edge": -4.0,
+    "p": 0.9233,
     "up_calls": 0,
-    "down_calls": 5
+    "down_calls": 7
+   }
+  },
+  {
+   "layer": "Combined probability, all layers: down calls",
+   "market": "gold",
+   "fd": false,
+   "d1": {
+    "calls": 3,
+    "flat": 1,
+    "sign_right": 2,
+    "sign_n": 3,
+    "n": 2,
+    "right": 2,
+    "wrong": 0,
+    "hit": 100.0,
+    "exp": 64.7,
+    "edge": 35.3,
+    "p": 0.5433,
+    "up_calls": 0,
+    "down_calls": 2
+   },
+   "d5": {
+    "calls": 0,
+    "flat": 0,
+    "sign_right": 0,
+    "sign_n": 0,
+    "n": 0,
+    "right": 0,
+    "wrong": 0,
+    "hit": null,
+    "exp": null,
+    "edge": null,
+    "p": null,
+    "up_calls": 0,
+    "down_calls": 0
+   }
+  },
+  {
+   "layer": "Combined probability, all layers: down calls",
+   "market": "spx",
+   "fd": false,
+   "d1": {
+    "calls": 1,
+    "flat": 1,
+    "sign_right": 1,
+    "sign_n": 1,
+    "n": 0,
+    "right": 0,
+    "wrong": 0,
+    "hit": null,
+    "exp": null,
+    "edge": null,
+    "p": null,
+    "up_calls": 0,
+    "down_calls": 0
+   },
+   "d5": {
+    "calls": 0,
+    "flat": 0,
+    "sign_right": 0,
+    "sign_n": 0,
+    "n": 0,
+    "right": 0,
+    "wrong": 0,
+    "hit": null,
+    "exp": null,
+    "edge": null,
+    "p": null,
+    "up_calls": 0,
+    "down_calls": 0
    }
   }
  ],
  "check_fd": {
-  "matched": 33,
-  "of": 33,
+  "matched": 30,
+  "of": 30,
   "diffs": []
  },
  "fd_pooled": {
   "spx": {
-   "d1_right": 110,
-   "d1_calls": 224,
-   "d5_right": 83,
-   "d5_calls": 170
+   "d1_right": 107,
+   "d1_calls": 207,
+   "d5_right": 100,
+   "d5_calls": 204
   },
   "all": {
-   "d1_right": 183,
-   "d1_calls": 356,
-   "d5_right": 142,
-   "d5_calls": 287
+   "d1_right": 179,
+   "d1_calls": 344,
+   "d5_right": 170,
+   "d5_calls": 343
   },
   "sensex": {
-   "d1_right": 37,
-   "d1_calls": 51,
-   "d5_right": 37,
-   "d5_calls": 39
+   "d1_right": 26,
+   "d1_calls": 37,
+   "d5_right": 32,
+   "d5_calls": 37
   },
   "gold": {
-   "d1_right": 22,
-   "d1_calls": 47,
-   "d5_right": 15,
-   "d5_calls": 46
+   "d1_right": 30,
+   "d1_calls": 64,
+   "d5_right": 27,
+   "d5_calls": 66
   },
   "silver": {
-   "d1_right": 14,
-   "d1_calls": 34,
-   "d5_right": 7,
-   "d5_calls": 32
+   "d1_right": 16,
+   "d1_calls": 36,
+   "d5_right": 11,
+   "d5_calls": 36
   }
  },
  "leans": {
   "spx": {
-   "n": 4,
+   "n": 5,
    "right": 2,
-   "wrong": 2,
-   "hit": 50.0,
-   "exp": 50.0,
-   "edge": 0.0,
-   "p": 1.0,
+   "wrong": 3,
+   "hit": 40.0,
+   "exp": 50.9,
+   "edge": -10.9,
+   "p": 0.6807,
    "up_calls": 2,
-   "down_calls": 2
+   "down_calls": 3
   },
   "sensex": {
-   "n": 8,
-   "right": 3,
+   "n": 9,
+   "right": 4,
    "wrong": 5,
-   "hit": 37.5,
-   "exp": 29.8,
-   "edge": 7.7,
-   "p": 0.6731,
+   "hit": 44.4,
+   "exp": 29.1,
+   "edge": 15.4,
+   "p": 0.2598,
    "up_calls": 1,
-   "down_calls": 7
+   "down_calls": 8
   },
   "gold": {
    "n": 5,
@@ -1909,22 +1769,22 @@
    "right": 2,
    "wrong": 11,
    "hit": 15.4,
-   "exp": 35.6,
-   "edge": -20.2,
-   "p": 0.1382,
+   "exp": 40.2,
+   "edge": -24.8,
+   "p": 0.0834,
    "up_calls": 11,
    "down_calls": 2
   },
   "all": {
-   "n": 30,
-   "right": 9,
-   "wrong": 21,
-   "hit": 30.0,
-   "exp": 38.9,
-   "edge": -8.9,
-   "p": 0.3242,
+   "n": 32,
+   "right": 10,
+   "wrong": 22,
+   "hit": 31.2,
+   "exp": 40.7,
+   "edge": -9.5,
+   "p": 0.3437,
    "up_calls": 16,
-   "down_calls": 14
+   "down_calls": 16
   }
  },
  "lean_list": [
@@ -1934,7 +1794,7 @@
    "market": "spx",
    "horizon": "next session",
    "lean": "down",
-   "hist": "45% up vs 54%, p 0.0158",
+   "hist": "45% up vs 54%, p 0.0148",
    "move": -0.51,
    "result": "passed"
   },
@@ -1944,7 +1804,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "down",
-   "hist": "48% up vs 55%, p 0.0326",
+   "hist": "48% up vs 55%, p 0.035",
    "move": 1.66,
    "result": "failed"
   },
@@ -1954,7 +1814,7 @@
    "market": "gold",
    "horizon": "next session",
    "lean": "down",
-   "hist": "47% up vs 55%, p 0.0408",
+   "hist": "47% up vs 55%, p 0.039",
    "move": 1.81,
    "result": "failed"
   },
@@ -1964,7 +1824,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "down",
-   "hist": "49% up vs 55%, p 0.0308",
+   "hist": "49% up vs 55%, p 0.034",
    "move": 1.66,
    "result": "failed"
   },
@@ -1974,7 +1834,7 @@
    "market": "silver",
    "horizon": "next session",
    "lean": "down",
-   "hist": "47% up vs 54%, p 0.0352",
+   "hist": "47% up vs 54%, p 0.034",
    "move": 3.31,
    "result": "failed"
   },
@@ -1984,7 +1844,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "down",
-   "hist": "34% up vs 54%, p 0.0328",
+   "hist": "34% up vs 54%, p 0.034",
    "move": 2.6,
    "result": "failed"
   },
@@ -1994,7 +1854,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "down",
-   "hist": "44% up vs 55%, p 0.0364",
+   "hist": "44% up vs 55%, p 0.0378",
    "move": 2.6,
    "result": "failed"
   },
@@ -2004,7 +1864,7 @@
    "market": "spx",
    "horizon": "next session",
    "lean": "up",
-   "hist": "85% up vs 53%, p 0.037",
+   "hist": "85% up vs 53%, p 0.0378",
    "move": 0.31,
    "result": "small"
   },
@@ -2014,7 +1874,7 @@
    "market": "spx",
    "horizon": "next session",
    "lean": "down",
-   "hist": "46% up vs 55%, p 0.0288",
+   "hist": "46% up vs 55%, p 0.0282",
    "move": -0.38,
    "result": "small"
   },
@@ -2024,7 +1884,7 @@
    "market": "gold",
    "horizon": "next session",
    "lean": "down",
-   "hist": "46% up vs 54%, p 0.019",
+   "hist": "46% up vs 54%, p 0.0178",
    "move": -2.05,
    "result": "passed"
   },
@@ -2044,7 +1904,7 @@
    "market": "silver",
    "horizon": "5 sessions",
    "lean": "up",
-   "hist": "60% up vs 54%, p 0.0406",
+   "hist": "60% up vs 54%, p 0.0446",
    "move": -16.31,
    "result": "failed"
   },
@@ -2054,7 +1914,7 @@
    "market": "silver",
    "horizon": "5 sessions",
    "lean": "up",
-   "hist": "62% up vs 54%, p 0.0042",
+   "hist": "62% up vs 54%, p 0.0046",
    "move": -16.31,
    "result": "failed"
   },
@@ -2064,7 +1924,7 @@
    "market": "silver",
    "horizon": "5 sessions",
    "lean": "up",
-   "hist": "61% up vs 54%, p 0.026",
+   "hist": "61% up vs 54%, p 0.0286",
    "move": -7.78,
    "result": "failed"
   },
@@ -2074,7 +1934,7 @@
    "market": "sensex",
    "horizon": "5 sessions",
    "lean": "up",
-   "hist": "64% up vs 58%, p 0.0334",
+   "hist": "64% up vs 57%, p 0.0282",
    "move": 0.4,
    "result": "small"
   },
@@ -2084,7 +1944,7 @@
    "market": "silver",
    "horizon": "5 sessions",
    "lean": "up",
-   "hist": "60% up vs 54%, p 0.0298",
+   "hist": "60% up vs 54%, p 0.0324",
    "move": -7.78,
    "result": "failed"
   },
@@ -2094,7 +1954,7 @@
    "market": "silver",
    "horizon": "next session",
    "lean": "up",
-   "hist": "61% up vs 54%, p 0.0366",
+   "hist": "61% up vs 54%, p 0.038",
    "move": -4.84,
    "result": "failed"
   },
@@ -2114,7 +1974,7 @@
    "market": "spx",
    "horizon": "next session",
    "lean": "up",
-   "hist": "62% up vs 54%, p 0.0314",
+   "hist": "62% up vs 54%, p 0.0328",
    "move": -2.02,
    "result": "failed"
   },
@@ -2124,7 +1984,7 @@
    "market": "silver",
    "horizon": "next session",
    "lean": "up",
-   "hist": "63% up vs 54%, p 0.0048",
+   "hist": "63% up vs 54%, p 0.005",
    "move": -7.41,
    "result": "failed"
   },
@@ -2134,7 +1994,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "down",
-   "hist": "24% up vs 54%, p 0.0194",
+   "hist": "28% up vs 54%, p 0.0458",
    "move": 1.08,
    "result": "failed"
   },
@@ -2144,7 +2004,7 @@
    "market": "gold",
    "horizon": "next session",
    "lean": "up",
-   "hist": "65% up vs 55%, p 0.0032",
+   "hist": "65% up vs 55%, p 0.0034",
    "move": -4.62,
    "result": "failed"
   },
@@ -2154,7 +2014,7 @@
    "market": "silver",
    "horizon": "next session",
    "lean": "up",
-   "hist": "63% up vs 54%, p 0.004",
+   "hist": "63% up vs 54%, p 0.0042",
    "move": -7.41,
    "result": "failed"
   },
@@ -2164,8 +2024,8 @@
    "market": "silver",
    "horizon": "5 sessions",
    "lean": "up",
-   "hist": "60% up vs 54%, p 0.0304",
-   "move": -1.39,
+   "hist": "60% up vs 54%, p 0.0332",
+   "move": -2.6,
    "result": "failed"
   },
   {
@@ -2174,7 +2034,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "down",
-   "hist": "49% up vs 55%, p 0.0308",
+   "hist": "49% up vs 55%, p 0.034",
    "move": -1.77,
    "result": "passed"
   },
@@ -2184,9 +2044,19 @@
    "market": "silver",
    "horizon": "next session",
    "lean": "up",
-   "hist": "60% up vs 54%, p 0.0298",
+   "hist": "60% up vs 54%, p 0.031",
    "move": 5.15,
    "result": "passed"
+  },
+  {
+   "date": "2026-11-20",
+   "event": "Shukla Dwadashi begins",
+   "market": "spx",
+   "horizon": "next session",
+   "lean": "down",
+   "hist": "46% up vs 54%, p 0.0494",
+   "move": 4.73,
+   "result": "failed"
   },
   {
    "date": "2026-11-21",
@@ -2194,7 +2064,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "down",
-   "hist": "47% up vs 55%, p 0.0448",
+   "hist": "47% up vs 55%, p 0.048",
    "move": -1.77,
    "result": "passed"
   },
@@ -2214,7 +2084,7 @@
    "market": "sensex",
    "horizon": "next session",
    "lean": "up",
-   "hist": "62% up vs 55%, p 0.0282",
+   "hist": "62% up vs 55%, p 0.0264",
    "move": 1.82,
    "result": "passed"
   },
@@ -2224,7 +2094,7 @@
    "market": "gold",
    "horizon": "next session",
    "lean": "up",
-   "hist": "64% up vs 55%, p 0.0122",
+   "hist": "64% up vs 55%, p 0.013",
    "move": -0.73,
    "result": "failed"
   },
@@ -2234,7 +2104,7 @@
    "market": "silver",
    "horizon": "next session",
    "lean": "up",
-   "hist": "64% up vs 54%, p 0.0024",
+   "hist": "64% up vs 54%, p 0.0026",
    "move": -1.74,
    "result": "failed"
   },
@@ -2254,9 +2124,19 @@
    "market": "silver",
    "horizon": "next session",
    "lean": "down",
-   "hist": "33% up vs 54%, p 0.0148",
+   "hist": "33% up vs 54%, p 0.0144",
    "move": -1.74,
    "result": "passed"
+  },
+  {
+   "date": "2026-11-25",
+   "event": "Sun\u2013Uranus exact opposition",
+   "market": "sensex",
+   "horizon": "5 sessions",
+   "lean": "up",
+   "hist": "89% up vs 58%, p 0.007",
+   "move": -0.37,
+   "result": "small"
   },
   {
    "date": "2026-11-26",
@@ -2264,9 +2144,19 @@
    "market": "spx",
    "horizon": "next session",
    "lean": "down",
-   "hist": "45% up vs 54%, p 0.0158",
+   "hist": "45% up vs 54%, p 0.0148",
    "move": 1.6,
    "result": "failed"
+  },
+  {
+   "date": "2026-11-26",
+   "event": "Yoga Shubha begins",
+   "market": "sensex",
+   "horizon": "next session",
+   "lean": "down",
+   "hist": "48% up vs 55%, p 0.035",
+   "move": -1.17,
+   "result": "passed"
   }
  ],
  "bigs": {
@@ -2322,20 +2212,20 @@
     {
      "date": "2026-11-05",
      "move": 2.598,
-     "warned": true,
+     "warned": false,
      "watch": false,
      "vol": true
     },
     {
      "date": "2026-11-06",
      "move": 2.166,
-     "warned": true,
+     "warned": false,
      "watch": false,
      "vol": true
     }
    ],
-   "warned": 5,
-   "warned_big": 2,
+   "warned": 0,
+   "warned_big": 0,
    "watch_days": 4,
    "watch_big": 0,
    "vol_days": 9,
@@ -2375,7 +2265,7 @@
     {
      "date": "2026-11-20",
      "move": -4.615,
-     "warned": true,
+     "warned": false,
      "watch": false,
      "vol": false
     },
@@ -2395,14 +2285,14 @@
     },
     {
      "date": "2026-11-27",
-     "move": 3.753,
+     "move": 2.936,
      "warned": false,
      "watch": true,
      "vol": false
     }
    ],
-   "warned": 2,
-   "warned_big": 1,
+   "warned": 0,
+   "warned_big": 0,
    "watch_days": 4,
    "watch_big": 3,
    "vol_days": 0,
@@ -2462,7 +2352,7 @@
     },
     {
      "date": "2026-11-27",
-     "move": 9.113,
+     "move": 7.777,
      "warned": false,
      "watch": false,
      "vol": false
@@ -2593,28 +2483,12 @@
     "why": "Moon-Rahu 6/8 (Shadashtak)"
    },
    {
-    "date": "2026-11-02",
-    "weekday": "Mon",
-    "layer": "combined model",
-    "move": -0.51,
-    "call": "up (56% vs normal 54%)",
-    "why": "table: Bullish Moderate, bigmove: on, NYSE gochara: adverse"
-   },
-   {
     "date": "2026-11-05",
     "weekday": "Thu",
     "layer": "table label",
     "call": "Bullish High",
     "move": -4.356,
     "why": "Moon-Rahu 6/8 (Shadashtak); Venus-Rahu 6/8 (Shadashtak)"
-   },
-   {
-    "date": "2026-11-05",
-    "weekday": "Thu",
-    "layer": "combined model",
-    "move": -4.356,
-    "call": "up (59% vs normal 54%)",
-    "why": "table: Bullish High, bigmove: on, NYSE gochara: adverse"
    },
    {
     "date": "2026-11-16",
@@ -2629,8 +2503,8 @@
     "weekday": "Mon",
     "layer": "combined model",
     "move": -1.919,
-    "call": "up (60% vs normal 54%)",
-    "why": "table: Bullish Low, bigmove: off, NYSE gochara: adverse"
+    "call": "up (59% vs normal 54%)",
+    "why": "table: excluded, NYSE gochara: adverse"
    },
    {
     "date": "2026-11-17",
@@ -2655,14 +2529,6 @@
     "call": "Bullish Low",
     "move": -3.699,
     "why": "Venus-Rahu 6/8 (Shadashtak)"
-   },
-   {
-    "date": "2026-11-20",
-    "weekday": "Fri",
-    "layer": "combined model",
-    "move": -3.699,
-    "call": "up (58% vs normal 54%)",
-    "why": "table: Bullish Low, bigmove: off, NYSE gochara: adverse"
    }
   ],
   "gold": [
@@ -2670,7 +2536,7 @@
     "date": "2026-11-03",
     "weekday": "Tue",
     "layer": "table label",
-    "call": "Bullish High",
+    "call": "Bullish Moderate",
     "move": -0.736,
     "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
    },
@@ -2705,22 +2571,38 @@
     "call": "Bullish Low",
     "move": -2.88,
     "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
+   },
+   {
+    "date": "2026-11-20",
+    "weekday": "Fri",
+    "layer": "combined model",
+    "move": -4.615,
+    "call": "up (55% vs normal 53%)",
+    "why": "table: Bearish Low, v1: neutral"
+   },
+   {
+    "date": "2026-11-24",
+    "weekday": "Tue",
+    "layer": "table label",
+    "call": "Bullish Low",
+    "move": -2.451,
+    "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   },
+   {
+    "date": "2026-11-25",
+    "weekday": "Wed",
+    "layer": "table label",
+    "call": "Bullish Low",
+    "move": -0.733,
+    "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
    }
   ],
   "silver": [
    {
-    "date": "2026-11-03",
-    "weekday": "Tue",
-    "layer": "table label",
-    "call": "Bullish High",
-    "move": -2.234,
-    "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
-   },
-   {
     "date": "2026-11-06",
     "weekday": "Fri",
     "layer": "table label",
-    "call": "Bullish High",
+    "call": "Bullish Low",
     "move": -0.823,
     "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
    },
@@ -2728,7 +2610,7 @@
     "date": "2026-11-10",
     "weekday": "Tue",
     "layer": "table label",
-    "call": "Bullish High",
+    "call": "Bullish Low",
     "move": -2.783,
     "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
    },
@@ -2736,7 +2618,7 @@
     "date": "2026-11-12",
     "weekday": "Thu",
     "layer": "table label",
-    "call": "Bullish High",
+    "call": "Bullish Low",
     "move": -3.68,
     "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
    },
@@ -2744,8 +2626,16 @@
     "date": "2026-11-13",
     "weekday": "Fri",
     "layer": "table label",
-    "call": "Bullish High",
+    "call": "Bullish Low",
     "move": -1.883,
+    "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
+   },
+   {
+    "date": "2026-11-17",
+    "weekday": "Tue",
+    "layer": "table label",
+    "call": "Bearish Low",
+    "move": 1.075,
     "why": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)"
    }
   ],
@@ -2765,14 +2655,6 @@
     "call": "Bullish Moderate",
     "move": -1.173,
     "why": "Moon-Rahu 6/8 (Shadashtak)"
-   },
-   {
-    "date": "2026-11-27",
-    "weekday": "Fri",
-    "layer": "combined model",
-    "move": -1.173,
-    "call": "up (55% vs normal 53%)",
-    "why": "table: Bullish Moderate, bigmove: off"
    }
   ]
  },
@@ -2855,22 +2737,22 @@
    },
    "2026-11-23": {
     "r1": 4.729,
-    "r5": null,
+    "r5": 6.285,
     "big": true
    },
    "2026-11-24": {
     "r1": -0.499,
-    "r5": null,
+    "r5": 2.308,
     "big": false
    },
    "2026-11-25": {
     "r1": -0.254,
-    "r5": null,
+    "r5": 2.78,
     "big": false
    },
    "2026-11-27": {
     "r1": 1.597,
-    "r5": null,
+    "r5": 3.107,
     "big": false
    }
   },
@@ -2947,22 +2829,22 @@
    },
    "2026-11-23": {
     "r1": -1.768,
-    "r5": null,
+    "r5": 1.312,
     "big": false
    },
    "2026-11-25": {
     "r1": 1.822,
-    "r5": null,
+    "r5": 2.483,
     "big": false
    },
    "2026-11-26": {
     "r1": 0.465,
-    "r5": null,
+    "r5": -0.366,
     "big": false
    },
    "2026-11-27": {
     "r1": -1.173,
-    "r5": null,
+    "r5": -1.14,
     "big": false
    }
   },
@@ -3039,27 +2921,27 @@
    },
    "2026-11-20": {
     "r1": -4.615,
-    "r5": -0.461,
+    "r5": -1.245,
     "big": true
    },
    "2026-11-23": {
     "r1": 3.869,
-    "r5": null,
+    "r5": 4.278,
     "big": true
    },
    "2026-11-24": {
     "r1": -2.451,
-    "r5": null,
+    "r5": -0.649,
     "big": true
    },
    "2026-11-25": {
     "r1": -0.733,
-    "r5": null,
+    "r5": 3.302,
     "big": false
    },
    "2026-11-27": {
-    "r1": 3.753,
-    "r5": null,
+    "r1": 2.936,
+    "r5": 6.649,
     "big": true
    }
   },
@@ -3136,27 +3018,27 @@
    },
    "2026-11-20": {
     "r1": -7.408,
-    "r5": -1.39,
+    "r5": -2.597,
     "big": true
    },
    "2026-11-23": {
     "r1": 5.147,
-    "r5": null,
+    "r5": 4.589,
     "big": true
    },
    "2026-11-24": {
     "r1": -5.532,
-    "r5": null,
+    "r5": -0.809,
     "big": true
    },
    "2026-11-25": {
     "r1": -1.737,
-    "r5": null,
+    "r5": 8.53,
     "big": false
    },
    "2026-11-27": {
-    "r1": 9.113,
-    "r5": null,
+    "r1": 7.777,
+    "r5": 14.666,
     "big": true
    }
   }
@@ -3190,9 +3072,9 @@
    "market": "silver",
    "reason": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)",
    "call": "Bullish",
-   "passed": 4,
-   "failed": 5,
-   "small": 1
+   "passed": 3,
+   "failed": 4,
+   "small": 0
   },
   {
    "market": "spx",
@@ -3211,6 +3093,22 @@
    "small": 1
   },
   {
+   "market": "silver",
+   "reason": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)",
+   "call": "Bearish",
+   "passed": 4,
+   "failed": 1,
+   "small": 0
+  },
+  {
+   "market": "gold",
+   "reason": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "call": "Bullish",
+   "passed": 2,
+   "failed": 2,
+   "small": 0
+  },
+  {
    "market": "gold",
    "reason": "(label rebuilt from the table's rules; the reasons are not stored for days before 22 Nov)",
    "call": "Bearish",
@@ -3222,118 +3120,12 @@
  "tuning": {
   "rules_per_day": [
    {
-    "id": "ta_s24_62_mrigashira_monday",
-    "rule": "Mrigashira on Monday",
-    "tone": "Bullish",
-    "strength": "Low",
-    "market": "spx",
-    "record": "S&P 26/40 (65% vs 58%, p 0.2516); Sensex 31/43 (72% vs 58%, p 0.0385)",
-    "day": {
-     "n": 141,
-     "right": 78,
-     "wrong": 63,
-     "hit": 55.3,
-     "exp": 54.2,
-     "edge": 1.1,
-     "p": 0.7994,
-     "up_calls": 141,
-     "down_calls": 0
-    },
-    "first_half": {
-     "n": 78,
-     "right": 43,
-     "wrong": 35,
-     "hit": 55.1,
-     "exp": 51.1,
-     "edge": 4.0,
-     "p": 0.4975,
-     "up_calls": 78,
-     "down_calls": 0
-    },
-    "second_half": {
-     "n": 63,
-     "right": 35,
-     "wrong": 28,
-     "hit": 55.6,
-     "exp": 58.0,
-     "edge": -2.5,
-     "p": 0.702,
-     "up_calls": 63,
-     "down_calls": 0
-    },
-    "five": {
-     "n": 200,
-     "right": 129,
-     "wrong": 71,
-     "hit": 64.5,
-     "exp": 58.9,
-     "edge": 5.6,
-     "p": 0.4633,
-     "up_calls": 200,
-     "down_calls": 0
-    },
-    "q": 0.9405
-   },
-   {
-    "id": "ta_s24_62_mrigashira_monday",
-    "rule": "Mrigashira on Monday",
-    "tone": "Bullish",
-    "strength": "Low",
-    "market": "sensex",
-    "record": "S&P 26/40 (65% vs 58%, p 0.2516); Sensex 31/43 (72% vs 58%, p 0.0385)",
-    "day": {
-     "n": 150,
-     "right": 83,
-     "wrong": 67,
-     "hit": 55.3,
-     "exp": 55.1,
-     "edge": 0.2,
-     "p": 1.0,
-     "up_calls": 150,
-     "down_calls": 0
-    },
-    "first_half": {
-     "n": 84,
-     "right": 46,
-     "wrong": 38,
-     "hit": 54.8,
-     "exp": 54.6,
-     "edge": 0.2,
-     "p": 1.0,
-     "up_calls": 84,
-     "down_calls": 0
-    },
-    "second_half": {
-     "n": 66,
-     "right": 37,
-     "wrong": 29,
-     "hit": 56.1,
-     "exp": 55.8,
-     "edge": 0.3,
-     "p": 1.0,
-     "up_calls": 66,
-     "down_calls": 0
-    },
-    "five": {
-     "n": 203,
-     "right": 125,
-     "wrong": 78,
-     "hit": 61.6,
-     "exp": 57.5,
-     "edge": 4.1,
-     "p": 0.5919,
-     "up_calls": 203,
-     "down_calls": 0
-    },
-    "q": 1.0
-   },
-   {
     "id": "ta_s25_mars_saturn_2",
     "rule": "Mars-Saturn 2/12 (Dwidwadash)",
     "tone": "Bearish",
     "strength": "Moderate",
     "market": "spx",
-    "record": "S&P 17/34 (50% vs 38%, p 0.1027); Sensex 18/31 (58% vs 38%, p 0.0213)",
+    "record": "S&P 17/34 (50% vs 38%, p 0.1023); Sensex 18/31 (58% vs 39%, p 0.0218)",
     "day": {
      "n": 592,
      "right": 283,
@@ -3372,13 +3164,13 @@
      "right": 427,
      "wrong": 473,
      "hit": 47.4,
-     "exp": 42.1,
-     "edge": 5.3,
-     "p": 0.1419,
+     "exp": 42.0,
+     "edge": 5.4,
+     "p": 0.1366,
      "up_calls": 0,
      "down_calls": 900
     },
-    "q": 0.6511
+    "q": 0.586
    },
    {
     "id": "ta_s25_mars_saturn_2",
@@ -3386,7 +3178,7 @@
     "tone": "Bearish",
     "strength": "Moderate",
     "market": "sensex",
-    "record": "S&P 17/34 (50% vs 38%, p 0.1027); Sensex 18/31 (58% vs 38%, p 0.0213)",
+    "record": "S&P 17/34 (50% vs 38%, p 0.1023); Sensex 18/31 (58% vs 39%, p 0.0218)",
     "day": {
      "n": 673,
      "right": 329,
@@ -3425,13 +3217,13 @@
      "right": 471,
      "wrong": 473,
      "hit": 49.9,
-     "exp": 42.3,
-     "edge": 7.6,
-     "p": 0.0315,
+     "exp": 42.4,
+     "edge": 7.5,
+     "p": 0.033,
      "up_calls": 0,
      "down_calls": 944
     },
-    "q": 0.305
+    "q": 0.2888
    },
    {
     "id": "ta_s25_mars_saturn_4",
@@ -3439,7 +3231,7 @@
     "tone": "Bullish",
     "strength": "Moderate",
     "market": "spx",
-    "record": "S&P 27/31 (87% vs 68%, p 0.0124); Sensex 25/33 (76% vs 63%, p 0.0973)",
+    "record": "S&P 27/31 (87% vs 68%, p 0.0128); Sensex 25/33 (76% vs 63%, p 0.0968)",
     "day": {
      "n": 520,
      "right": 309,
@@ -3478,13 +3270,13 @@
      "right": 565,
      "wrong": 272,
      "hit": 67.5,
-     "exp": 60.8,
-     "edge": 6.7,
-     "p": 0.0727,
+     "exp": 60.9,
+     "edge": 6.6,
+     "p": 0.0752,
      "up_calls": 837,
      "down_calls": 0
     },
-    "q": 0.305
+    "q": 0.2888
    },
    {
     "id": "ta_s25_mars_saturn_4",
@@ -3492,7 +3284,7 @@
     "tone": "Bullish",
     "strength": "Moderate",
     "market": "sensex",
-    "record": "S&P 27/31 (87% vs 68%, p 0.0124); Sensex 25/33 (76% vs 63%, p 0.0973)",
+    "record": "S&P 27/31 (87% vs 68%, p 0.0128); Sensex 25/33 (76% vs 63%, p 0.0968)",
     "day": {
      "n": 611,
      "right": 367,
@@ -3532,12 +3324,12 @@
      "wrong": 321,
      "hit": 63.9,
      "exp": 59.5,
-     "edge": 4.3,
-     "p": 0.2293,
+     "edge": 4.4,
+     "p": 0.2223,
      "up_calls": 888,
      "down_calls": 0
     },
-    "q": 0.305
+    "q": 0.2888
    },
    {
     "id": "ta_s25_mercury_rahu_1",
@@ -3545,7 +3337,7 @@
     "tone": "Bearish",
     "strength": "Moderate",
     "market": "spx",
-    "record": "S&P 16/34 (47% vs 35%, p 0.1008); Sensex 20/35 (57% vs 40%, p 0.0289)",
+    "record": "S&P 16/34 (47% vs 35%, p 0.1014); Sensex 20/35 (57% vs 40%, p 0.0288)",
     "day": {
      "n": 528,
      "right": 247,
@@ -3584,13 +3376,13 @@
      "right": 301,
      "wrong": 456,
      "hit": 39.8,
-     "exp": 40.1,
+     "exp": 40.0,
      "edge": -0.3,
-     "p": 0.9322,
+     "p": 0.9465,
      "up_calls": 0,
      "down_calls": 757
     },
-    "q": 0.5474
+    "q": 0.4926
    },
    {
     "id": "ta_s25_mercury_rahu_1",
@@ -3598,7 +3390,7 @@
     "tone": "Bearish",
     "strength": "Moderate",
     "market": "sensex",
-    "record": "S&P 16/34 (47% vs 35%, p 0.1008); Sensex 20/35 (57% vs 40%, p 0.0289)",
+    "record": "S&P 16/34 (47% vs 35%, p 0.1014); Sensex 20/35 (57% vs 40%, p 0.0288)",
     "day": {
      "n": 570,
      "right": 273,
@@ -3637,13 +3429,13 @@
      "right": 365,
      "wrong": 408,
      "hit": 47.2,
-     "exp": 43.4,
+     "exp": 43.5,
      "edge": 3.8,
-     "p": 0.3302,
+     "p": 0.3383,
      "up_calls": 0,
      "down_calls": 773
     },
-    "q": 0.4472
+    "q": 0.4024
    },
    {
     "id": "ta_s25_moon_rahu_6",
@@ -3651,27 +3443,27 @@
     "tone": "Bullish",
     "strength": "Moderate",
     "market": "spx",
-    "record": "S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)",
+    "record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
     "day": {
-     "n": 821,
-     "right": 450,
+     "n": 822,
+     "right": 451,
      "wrong": 371,
-     "hit": 54.8,
+     "hit": 54.9,
      "exp": 54.6,
      "edge": 0.3,
-     "p": 0.882,
-     "up_calls": 821,
+     "p": 0.8618,
+     "up_calls": 822,
      "down_calls": 0
     },
     "first_half": {
-     "n": 424,
-     "right": 226,
+     "n": 425,
+     "right": 227,
      "wrong": 198,
-     "hit": 53.3,
+     "hit": 53.4,
      "exp": 51.9,
-     "edge": 1.4,
-     "p": 0.5919,
-     "up_calls": 424,
+     "edge": 1.5,
+     "p": 0.5592,
+     "up_calls": 425,
      "down_calls": 0
     },
     "second_half": {
@@ -3686,17 +3478,17 @@
      "down_calls": 0
     },
     "five": {
-     "n": 1238,
-     "right": 746,
+     "n": 1239,
+     "right": 747,
      "wrong": 492,
      "hit": 60.3,
      "exp": 59.3,
      "edge": 1.0,
-     "p": 0.7444,
-     "up_calls": 1238,
+     "p": 0.7491,
+     "up_calls": 1239,
      "down_calls": 0
     },
-    "q": 0.98
+    "q": 0.9125
    },
    {
     "id": "ta_s25_moon_rahu_6",
@@ -3704,7 +3496,7 @@
     "tone": "Bullish",
     "strength": "Moderate",
     "market": "sensex",
-    "record": "S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)",
+    "record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
     "day": {
      "n": 926,
      "right": 511,
@@ -3739,17 +3531,17 @@
      "down_calls": 0
     },
     "five": {
-     "n": 1291,
-     "right": 785,
+     "n": 1292,
+     "right": 786,
      "wrong": 506,
      "hit": 60.8,
-     "exp": 57.6,
-     "edge": 3.2,
-     "p": 0.2863,
-     "up_calls": 1291,
+     "exp": 57.5,
+     "edge": 3.3,
+     "p": 0.2752,
+     "up_calls": 1292,
      "down_calls": 0
     },
-    "q": 0.9134
+    "q": 0.822
    },
    {
     "id": "ta_s25_venus_herschel_7",
@@ -3757,7 +3549,7 @@
     "tone": "Bearish",
     "strength": "Low",
     "market": "spx",
-    "record": "S&P 14/24 (58% vs 37%, p 0.0307); Sensex 11/24 (46% vs 38%, p 0.2635)",
+    "record": "S&P 14/24 (58% vs 37%, p 0.0306); Sensex 11/24 (46% vs 38%, p 0.2621)",
     "day": {
      "n": 290,
      "right": 145,
@@ -3798,11 +3590,11 @@
      "hit": 52.9,
      "exp": 39.9,
      "edge": 13.0,
-     "p": 0.0123,
+     "p": 0.012,
      "up_calls": 0,
      "down_calls": 435
     },
-    "q": 0.3209
+    "q": 0.2888
    },
    {
     "id": "ta_s25_venus_herschel_7",
@@ -3810,7 +3602,7 @@
     "tone": "Bearish",
     "strength": "Low",
     "market": "sensex",
-    "record": "S&P 14/24 (58% vs 37%, p 0.0307); Sensex 11/24 (46% vs 38%, p 0.2635)",
+    "record": "S&P 14/24 (58% vs 37%, p 0.0306); Sensex 11/24 (46% vs 38%, p 0.2621)",
     "day": {
      "n": 311,
      "right": 144,
@@ -3851,11 +3643,11 @@
      "hit": 44.7,
      "exp": 41.0,
      "edge": 3.7,
-     "p": 0.4664,
+     "p": 0.4702,
      "up_calls": 0,
      "down_calls": 445
     },
-    "q": 0.8081
+    "q": 0.7273
    },
    {
     "id": "ta_s25_venus_rahu_6",
@@ -3863,7 +3655,7 @@
     "tone": "Bullish",
     "strength": "Low",
     "market": "spx",
-    "record": "S&P 40/52 (77% vs 64%, p 0.0382); Sensex 33/50 (66% vs 61%, p 0.287)",
+    "record": "S&P 40/52 (77% vs 64%, p 0.0387); Sensex 33/50 (66% vs 61%, p 0.2879)",
     "day": {
      "n": 616,
      "right": 345,
@@ -3904,11 +3696,11 @@
      "hit": 61.3,
      "exp": 58.8,
      "edge": 2.5,
-     "p": 0.483,
+     "p": 0.4897,
      "up_calls": 887,
      "down_calls": 0
     },
-    "q": 0.4472
+    "q": 0.4024
    },
    {
     "id": "ta_s25_venus_rahu_6",
@@ -3916,7 +3708,7 @@
     "tone": "Bullish",
     "strength": "Low",
     "market": "sensex",
-    "record": "S&P 40/52 (77% vs 64%, p 0.0382); Sensex 33/50 (66% vs 61%, p 0.287)",
+    "record": "S&P 40/52 (77% vs 64%, p 0.0387); Sensex 33/50 (66% vs 61%, p 0.2879)",
     "day": {
      "n": 637,
      "right": 370,
@@ -3955,13 +3747,13 @@
      "right": 580,
      "wrong": 382,
      "hit": 60.3,
-     "exp": 58.7,
-     "edge": 1.6,
-     "p": 0.6413,
+     "exp": 58.6,
+     "edge": 1.7,
+     "p": 0.6312,
      "up_calls": 962,
      "down_calls": 0
     },
-    "q": 0.3209
+    "q": 0.2888
    },
    {
     "id": "ta_s32e_mars_mercury",
@@ -3969,7 +3761,7 @@
     "tone": "Bullish",
     "strength": "High",
     "market": "spx",
-    "record": "S&P 29/40 (72% vs 58%, p 0.0449); Sensex 32/41 (78% vs 58%, p 0.0057)",
+    "record": "S&P 29/40 (72% vs 58%, p 0.0448); Sensex 32/41 (78% vs 58%, p 0.0058)",
     "day": {
      "n": 139,
      "right": 76,
@@ -4009,8 +3801,8 @@
      "wrong": 94,
      "hit": 60.2,
      "exp": 59.4,
-     "edge": 0.8,
-     "p": 0.9124,
+     "edge": 0.7,
+     "p": 0.9169,
      "up_calls": 236,
      "down_calls": 0
     },
@@ -4022,16 +3814,16 @@
     "tone": "Bullish",
     "strength": "High",
     "market": "sensex",
-    "record": "S&P 29/40 (72% vs 58%, p 0.0449); Sensex 32/41 (78% vs 58%, p 0.0057)",
+    "record": "S&P 29/40 (72% vs 58%, p 0.0448); Sensex 32/41 (78% vs 58%, p 0.0058)",
     "day": {
-     "n": 183,
-     "right": 112,
+     "n": 184,
+     "right": 113,
      "wrong": 71,
-     "hit": 61.2,
+     "hit": 61.4,
      "exp": 55.7,
-     "edge": 5.5,
-     "p": 0.1354,
-     "up_calls": 183,
+     "edge": 5.7,
+     "p": 0.1358,
+     "up_calls": 184,
      "down_calls": 0
     },
     "first_half": {
@@ -4046,28 +3838,28 @@
      "down_calls": 0
     },
     "second_half": {
-     "n": 86,
-     "right": 49,
+     "n": 87,
+     "right": 50,
      "wrong": 37,
-     "hit": 57.0,
-     "exp": 54.9,
-     "edge": 2.0,
-     "p": 0.7451,
-     "up_calls": 86,
+     "hit": 57.5,
+     "exp": 55.0,
+     "edge": 2.5,
+     "p": 0.6669,
+     "up_calls": 87,
      "down_calls": 0
     },
     "five": {
-     "n": 239,
-     "right": 168,
+     "n": 240,
+     "right": 169,
      "wrong": 71,
-     "hit": 70.3,
+     "hit": 70.4,
      "exp": 58.2,
-     "edge": 12.1,
-     "p": 0.086,
-     "up_calls": 239,
+     "edge": 12.2,
+     "p": 0.0808,
+     "up_calls": 240,
      "down_calls": 0
     },
-    "q": 0.3209
+    "q": 0.2888
    },
    {
     "id": "b100_shukla_shasthi_on_friday",
@@ -4075,52 +3867,52 @@
     "tone": "Bearish",
     "strength": "High",
     "market": "spx",
-    "record": "S&P 41/77 (53% vs 41%, p 0.0244); Sensex 40/76 (53% vs 42%, p 0.0446)",
+    "record": "S&P 40/77 (52% vs 42%, p 0.0498); Sensex 41/75 (55% vs 44%, p 0.046)",
     "day": {
-     "n": 261,
-     "right": 133,
-     "wrong": 128,
-     "hit": 51.0,
-     "exp": 45.6,
-     "edge": 5.4,
-     "p": 0.0915,
+     "n": 270,
+     "right": 137,
+     "wrong": 133,
+     "hit": 50.7,
+     "exp": 45.7,
+     "edge": 5.1,
+     "p": 0.0973,
      "up_calls": 0,
-     "down_calls": 261
+     "down_calls": 270
     },
     "first_half": {
-     "n": 129,
-     "right": 67,
-     "wrong": 62,
-     "hit": 51.9,
+     "n": 134,
+     "right": 70,
+     "wrong": 64,
+     "hit": 52.2,
      "exp": 48.3,
-     "edge": 3.7,
-     "p": 0.4269,
+     "edge": 4.0,
+     "p": 0.3861,
      "up_calls": 0,
-     "down_calls": 129
+     "down_calls": 134
     },
     "second_half": {
-     "n": 132,
-     "right": 66,
-     "wrong": 66,
-     "hit": 50.0,
-     "exp": 43.0,
-     "edge": 7.0,
-     "p": 0.1119,
+     "n": 136,
+     "right": 67,
+     "wrong": 69,
+     "hit": 49.3,
+     "exp": 43.1,
+     "edge": 6.1,
+     "p": 0.1637,
      "up_calls": 0,
-     "down_calls": 132
+     "down_calls": 136
     },
     "five": {
-     "n": 344,
-     "right": 153,
-     "wrong": 191,
-     "hit": 44.5,
+     "n": 357,
+     "right": 157,
+     "wrong": 200,
+     "hit": 44.0,
      "exp": 41.7,
-     "edge": 2.8,
-     "p": 0.6359,
+     "edge": 2.3,
+     "p": 0.6939,
      "up_calls": 0,
-     "down_calls": 344
+     "down_calls": 357
     },
-    "q": 0.305
+    "q": 0.2888
    },
    {
     "id": "b100_shukla_shasthi_on_friday",
@@ -4128,52 +3920,52 @@
     "tone": "Bearish",
     "strength": "High",
     "market": "sensex",
-    "record": "S&P 41/77 (53% vs 41%, p 0.0244); Sensex 40/76 (53% vs 42%, p 0.0446)",
+    "record": "S&P 40/77 (52% vs 42%, p 0.0498); Sensex 41/75 (55% vs 44%, p 0.046)",
     "day": {
-     "n": 243,
-     "right": 119,
-     "wrong": 124,
-     "hit": 49.0,
-     "exp": 45.0,
-     "edge": 4.0,
-     "p": 0.2181,
+     "n": 260,
+     "right": 128,
+     "wrong": 132,
+     "hit": 49.2,
+     "exp": 45.1,
+     "edge": 4.2,
+     "p": 0.1878,
      "up_calls": 0,
-     "down_calls": 243
+     "down_calls": 260
     },
     "first_half": {
-     "n": 121,
-     "right": 58,
-     "wrong": 63,
-     "hit": 47.9,
-     "exp": 45.5,
-     "edge": 2.4,
-     "p": 0.6452,
+     "n": 129,
+     "right": 62,
+     "wrong": 67,
+     "hit": 48.1,
+     "exp": 45.6,
+     "edge": 2.5,
+     "p": 0.5929,
      "up_calls": 0,
-     "down_calls": 121
+     "down_calls": 129
     },
     "second_half": {
-     "n": 122,
-     "right": 61,
-     "wrong": 61,
-     "hit": 50.0,
-     "exp": 44.5,
-     "edge": 5.5,
-     "p": 0.2353,
+     "n": 131,
+     "right": 66,
+     "wrong": 65,
+     "hit": 50.4,
+     "exp": 44.6,
+     "edge": 5.8,
+     "p": 0.1867,
      "up_calls": 0,
-     "down_calls": 122
+     "down_calls": 131
     },
     "five": {
-     "n": 349,
-     "right": 170,
-     "wrong": 179,
-     "hit": 48.7,
-     "exp": 42.2,
-     "edge": 6.5,
-     "p": 0.2656,
+     "n": 374,
+     "right": 181,
+     "wrong": 193,
+     "hit": 48.4,
+     "exp": 42.3,
+     "edge": 6.1,
+     "p": 0.2798,
      "up_calls": 0,
-     "down_calls": 349
+     "down_calls": 374
     },
-    "q": 0.4362
+    "q": 0.338
    },
    {
     "id": "b101_three_saturdays_in_shukla_paksha",
@@ -4221,12 +4013,12 @@
      "wrong": 313,
      "hit": 50.9,
      "exp": 41.1,
-     "edge": 9.8,
-     "p": 0.0225,
+     "edge": 9.9,
+     "p": 0.0218,
      "up_calls": 0,
      "down_calls": 638
     },
-    "q": 0.305
+    "q": 0.2888
    },
    {
     "id": "b101_three_saturdays_in_shukla_paksha",
@@ -4273,13 +4065,13 @@
      "right": 314,
      "wrong": 320,
      "hit": 49.5,
-     "exp": 41.3,
-     "edge": 8.2,
-     "p": 0.0572,
+     "exp": 41.4,
+     "edge": 8.1,
+     "p": 0.0584,
      "up_calls": 0,
      "down_calls": 634
     },
-    "q": 0.02
+    "q": 0.018
    }
   ],
   "labels": {
@@ -4287,136 +4079,136 @@
     "source": "rebuilt from the table's rules, 2000-2026 (the rules were chosen on this period)",
     "rows": {
      "Low|d1": {
-      "n": 561,
-      "right": 294,
-      "wrong": 267,
+      "n": 517,
+      "right": 271,
+      "wrong": 246,
       "hit": 52.4,
-      "exp": 50.6,
-      "edge": 1.8,
-      "p": 0.3947,
-      "up_calls": 323,
-      "down_calls": 238
+      "exp": 50.5,
+      "edge": 1.9,
+      "p": 0.3994,
+      "up_calls": 284,
+      "down_calls": 233
      },
      "Low|d5": {
-      "n": 832,
-      "right": 462,
-      "wrong": 370,
-      "hit": 55.5,
-      "exp": 52.0,
-      "edge": 3.6,
-      "p": 0.3425,
-      "up_calls": 482,
-      "down_calls": 350
+      "n": 763,
+      "right": 414,
+      "wrong": 349,
+      "hit": 54.3,
+      "exp": 51.6,
+      "edge": 2.6,
+      "p": 0.5034,
+      "up_calls": 422,
+      "down_calls": 341
      },
      "Moderate|d1": {
-      "n": 916,
-      "right": 496,
-      "wrong": 420,
-      "hit": 54.1,
-      "exp": 50.0,
-      "edge": 4.1,
-      "p": 0.0113,
-      "up_calls": 432,
-      "down_calls": 484
-     },
-     "Moderate|d5": {
-      "n": 1422,
-      "right": 767,
-      "wrong": 655,
-      "hit": 53.9,
+      "n": 933,
+      "right": 504,
+      "wrong": 429,
+      "hit": 54.0,
       "exp": 50.0,
       "edge": 4.0,
-      "p": 0.1682,
-      "up_calls": 675,
-      "down_calls": 747
+      "p": 0.0125,
+      "up_calls": 437,
+      "down_calls": 496
+     },
+     "Moderate|d5": {
+      "n": 1449,
+      "right": 786,
+      "wrong": 663,
+      "hit": 54.2,
+      "exp": 50.0,
+      "edge": 4.2,
+      "p": 0.137,
+      "up_calls": 685,
+      "down_calls": 764
      },
      "High|d1": {
-      "n": 879,
-      "right": 471,
-      "wrong": 408,
-      "hit": 53.6,
-      "exp": 49.5,
-      "edge": 4.1,
-      "p": 0.0144,
-      "up_calls": 376,
-      "down_calls": 503
+      "n": 866,
+      "right": 465,
+      "wrong": 401,
+      "hit": 53.7,
+      "exp": 49.3,
+      "edge": 4.4,
+      "p": 0.0091,
+      "up_calls": 353,
+      "down_calls": 513
      },
      "High|d5": {
-      "n": 1283,
-      "right": 747,
-      "wrong": 536,
-      "hit": 58.2,
-      "exp": 49.8,
-      "edge": 8.4,
-      "p": 0.0053,
-      "up_calls": 585,
-      "down_calls": 698
+      "n": 1271,
+      "right": 734,
+      "wrong": 537,
+      "hit": 57.7,
+      "exp": 49.4,
+      "edge": 8.3,
+      "p": 0.006,
+      "up_calls": 557,
+      "down_calls": 714
      },
      "Moderate or High|d1": {
-      "n": 1795,
-      "right": 967,
-      "wrong": 828,
+      "n": 1799,
+      "right": 969,
+      "wrong": 830,
       "hit": 53.9,
-      "exp": 49.8,
-      "edge": 4.1,
-      "p": 0.0004,
-      "up_calls": 808,
-      "down_calls": 987
+      "exp": 49.7,
+      "edge": 4.2,
+      "p": 0.0003,
+      "up_calls": 790,
+      "down_calls": 1009
      },
      "Moderate or High|d5": {
-      "n": 2705,
-      "right": 1514,
-      "wrong": 1191,
-      "hit": 56.0,
-      "exp": 49.9,
+      "n": 2720,
+      "right": 1520,
+      "wrong": 1200,
+      "hit": 55.9,
+      "exp": 49.7,
       "edge": 6.1,
-      "p": 0.0035,
-      "up_calls": 1260,
-      "down_calls": 1445
+      "p": 0.003,
+      "up_calls": 1242,
+      "down_calls": 1478
      },
      "Any strength|d1": {
-      "n": 2356,
-      "right": 1261,
-      "wrong": 1095,
+      "n": 2316,
+      "right": 1240,
+      "wrong": 1076,
       "hit": 53.5,
-      "exp": 50.0,
-      "edge": 3.6,
-      "p": 0.0005,
-      "up_calls": 1131,
-      "down_calls": 1225
+      "exp": 49.8,
+      "edge": 3.7,
+      "p": 0.0003,
+      "up_calls": 1074,
+      "down_calls": 1242
      },
      "Any strength|d5": {
-      "n": 3537,
-      "right": 1976,
-      "wrong": 1561,
-      "hit": 55.9,
-      "exp": 50.4,
-      "edge": 5.5,
-      "p": 0.0026,
-      "up_calls": 1742,
-      "down_calls": 1795
+      "n": 3483,
+      "right": 1934,
+      "wrong": 1549,
+      "hit": 55.5,
+      "exp": 50.2,
+      "edge": 5.4,
+      "p": 0.0034,
+      "up_calls": 1664,
+      "down_calls": 1819
      },
      "Low, 2013-2026|d1": {
-      "n": 277,
-      "right": 151,
-      "wrong": 126,
-      "hit": 54.5,
+      "n": 251,
+      "right": 136,
+      "wrong": 115,
+      "hit": 54.2,
       "exp": 50.9,
-      "edge": 3.6,
-      "p": 0.2469,
-      "up_calls": 137,
-      "down_calls": 140
+      "edge": 3.3,
+      "p": 0.3054,
+      "up_calls": 119,
+      "down_calls": 132
      },
      "Moderate or High, 2013-2026|d1": {
-      "n": 909,
-      "right": 481,
-      "wrong": 428,
-      "hit": 52.9,
-      "exp": 49.4,
-      "edge": 3.5,
-      "p": 0.0297,
-      "up_calls": 381,
-      "down_calls": 528
+      "n": 914,
+      "right": 483,
+      "wrong": 431,
+      "hit": 52.8,
+      "exp": 49.2,
+      "edge": 3.7,
+      "p": 0.0244,
+      "up_calls": 374,
+      "down_calls": 540
      }
     },
     "walk_forward": {
@@ -4429,121 +4221,119 @@
       "Mercury-Saturn 4/10 (Kendra)",
       "Mercury-Saturn conjunction in Navamsh (D9)",
       "Moon-Rahu 6/8 (Shadashtak)",
-      "Mrigashira on Monday",
       "Three Saturday in Shukla Paksh",
-      "Uttara Ashadha on Monday",
       "Virgo: Saturn, Sun, Mars, Herschel, Rahu any 2"
      ],
      "rows": {
       "Low|d1": {
-       "n": 393,
-       "right": 184,
-       "wrong": 209,
-       "hit": 46.8,
+       "n": 404,
+       "right": 183,
+       "wrong": 221,
+       "hit": 45.3,
        "exp": 50.1,
-       "edge": -3.3,
-       "p": 0.1843,
-       "up_calls": 205,
-       "down_calls": 188
+       "edge": -4.8,
+       "p": 0.0554,
+       "up_calls": 210,
+       "down_calls": 194
       },
       "Low|d5": {
-       "n": 585,
-       "right": 295,
-       "wrong": 290,
-       "hit": 50.4,
-       "exp": 51.5,
-       "edge": -1.1,
-       "p": 0.8097,
-       "up_calls": 327,
+       "n": 586,
+       "right": 293,
+       "wrong": 293,
+       "hit": 50.0,
+       "exp": 51.4,
+       "edge": -1.4,
+       "p": 0.7557,
+       "up_calls": 328,
        "down_calls": 258
       },
       "Moderate|d1": {
-       "n": 452,
-       "right": 240,
-       "wrong": 212,
-       "hit": 53.1,
+       "n": 460,
+       "right": 249,
+       "wrong": 211,
+       "hit": 54.1,
        "exp": 52.7,
-       "edge": 0.4,
-       "p": 0.8861,
-       "up_calls": 302,
+       "edge": 1.5,
+       "p": 0.5382,
+       "up_calls": 310,
        "down_calls": 150
       },
       "Moderate|d5": {
-       "n": 683,
-       "right": 386,
-       "wrong": 297,
-       "hit": 56.5,
-       "exp": 55.1,
-       "edge": 1.4,
-       "p": 0.7349,
-       "up_calls": 466,
-       "down_calls": 217
+       "n": 716,
+       "right": 412,
+       "wrong": 304,
+       "hit": 57.5,
+       "exp": 55.3,
+       "edge": 2.3,
+       "p": 0.5695,
+       "up_calls": 496,
+       "down_calls": 220
       },
       "High|d1": {
-       "n": 253,
-       "right": 151,
-       "wrong": 102,
-       "hit": 59.7,
-       "exp": 56.0,
-       "edge": 3.7,
-       "p": 0.2505,
-       "up_calls": 236,
-       "down_calls": 17
+       "n": 244,
+       "right": 147,
+       "wrong": 97,
+       "hit": 60.2,
+       "exp": 56.3,
+       "edge": 4.0,
+       "p": 0.2173,
+       "up_calls": 232,
+       "down_calls": 12
       },
       "High|d5": {
-       "n": 426,
-       "right": 293,
-       "wrong": 133,
-       "hit": 68.8,
-       "exp": 61.7,
-       "edge": 7.0,
-       "p": 0.1726,
-       "up_calls": 404,
-       "down_calls": 22
+       "n": 404,
+       "right": 277,
+       "wrong": 127,
+       "hit": 68.6,
+       "exp": 62.3,
+       "edge": 6.3,
+       "p": 0.2339,
+       "up_calls": 389,
+       "down_calls": 15
       },
       "Moderate or High|d1": {
-       "n": 705,
-       "right": 391,
-       "wrong": 314,
-       "hit": 55.5,
+       "n": 704,
+       "right": 396,
+       "wrong": 308,
+       "hit": 56.2,
        "exp": 53.9,
-       "edge": 1.6,
-       "p": 0.3945,
-       "up_calls": 538,
-       "down_calls": 167
+       "edge": 2.3,
+       "p": 0.2091,
+       "up_calls": 542,
+       "down_calls": 162
       },
       "Moderate or High|d5": {
-       "n": 1109,
-       "right": 679,
-       "wrong": 430,
-       "hit": 61.2,
-       "exp": 57.7,
-       "edge": 3.6,
-       "p": 0.2671,
-       "up_calls": 870,
-       "down_calls": 239
+       "n": 1120,
+       "right": 689,
+       "wrong": 431,
+       "hit": 61.5,
+       "exp": 57.8,
+       "edge": 3.7,
+       "p": 0.2423,
+       "up_calls": 885,
+       "down_calls": 235
       },
       "Any strength|d1": {
-       "n": 1098,
-       "right": 575,
-       "wrong": 523,
-       "hit": 52.4,
+       "n": 1108,
+       "right": 579,
+       "wrong": 529,
+       "hit": 52.3,
        "exp": 52.5,
-       "edge": -0.2,
-       "p": 0.9077,
-       "up_calls": 743,
-       "down_calls": 355
+       "edge": -0.3,
+       "p": 0.8589,
+       "up_calls": 752,
+       "down_calls": 356
       },
       "Any strength|d5": {
-       "n": 1694,
-       "right": 974,
-       "wrong": 720,
-       "hit": 57.5,
-       "exp": 55.5,
+       "n": 1706,
+       "right": 982,
+       "wrong": 724,
+       "hit": 57.6,
+       "exp": 55.6,
        "edge": 2.0,
-       "p": 0.4507,
-       "up_calls": 1197,
-       "down_calls": 497
+       "p": 0.4464,
+       "up_calls": 1213,
+       "down_calls": 493
       }
      }
     }
@@ -4552,136 +4342,136 @@
     "source": "rebuilt from the table's rules, 2000-2026 (the rules were chosen on this period)",
     "rows": {
      "Low|d1": {
-      "n": 573,
-      "right": 309,
-      "wrong": 264,
-      "hit": 53.9,
-      "exp": 51.5,
-      "edge": 2.4,
-      "p": 0.2546,
-      "up_calls": 350,
-      "down_calls": 223
+      "n": 506,
+      "right": 276,
+      "wrong": 230,
+      "hit": 54.5,
+      "exp": 51.1,
+      "edge": 3.4,
+      "p": 0.127,
+      "up_calls": 293,
+      "down_calls": 213
      },
      "Low|d5": {
-      "n": 853,
-      "right": 451,
-      "wrong": 402,
-      "hit": 52.9,
-      "exp": 51.8,
-      "edge": 1.1,
-      "p": 0.7746,
-      "up_calls": 518,
-      "down_calls": 335
+      "n": 780,
+      "right": 414,
+      "wrong": 366,
+      "hit": 53.1,
+      "exp": 51.7,
+      "edge": 1.3,
+      "p": 0.7294,
+      "up_calls": 455,
+      "down_calls": 325
      },
      "Moderate|d1": {
-      "n": 1079,
-      "right": 573,
-      "wrong": 506,
-      "hit": 53.1,
-      "exp": 50.1,
-      "edge": 3.0,
-      "p": 0.0429,
-      "up_calls": 527,
-      "down_calls": 552
+      "n": 1105,
+      "right": 583,
+      "wrong": 522,
+      "hit": 52.8,
+      "exp": 50.2,
+      "edge": 2.6,
+      "p": 0.0828,
+      "up_calls": 544,
+      "down_calls": 561
      },
      "Moderate|d5": {
-      "n": 1530,
-      "right": 852,
-      "wrong": 678,
-      "hit": 55.7,
-      "exp": 50.2,
-      "edge": 5.5,
-      "p": 0.0485,
-      "up_calls": 758,
-      "down_calls": 772
+      "n": 1560,
+      "right": 868,
+      "wrong": 692,
+      "hit": 55.6,
+      "exp": 50.4,
+      "edge": 5.3,
+      "p": 0.0547,
+      "up_calls": 776,
+      "down_calls": 784
      },
      "High|d1": {
-      "n": 948,
-      "right": 534,
-      "wrong": 414,
+      "n": 940,
+      "right": 529,
+      "wrong": 411,
       "hit": 56.3,
-      "exp": 50.1,
-      "edge": 6.2,
+      "exp": 49.8,
+      "edge": 6.4,
       "p": 0.0001,
-      "up_calls": 447,
-      "down_calls": 501
+      "up_calls": 422,
+      "down_calls": 518
      },
      "High|d5": {
-      "n": 1346,
-      "right": 799,
-      "wrong": 547,
-      "hit": 59.4,
-      "exp": 49.9,
-      "edge": 9.4,
-      "p": 0.0014,
-      "up_calls": 626,
-      "down_calls": 720
+      "n": 1330,
+      "right": 785,
+      "wrong": 545,
+      "hit": 59.0,
+      "exp": 49.5,
+      "edge": 9.6,
+      "p": 0.0013,
+      "up_calls": 590,
+      "down_calls": 740
      },
      "Moderate or High|d1": {
-      "n": 2027,
-      "right": 1107,
-      "wrong": 920,
-      "hit": 54.6,
-      "exp": 50.1,
-      "edge": 4.5,
-      "p": 0.0,
-      "up_calls": 974,
-      "down_calls": 1053
+      "n": 2045,
+      "right": 1112,
+      "wrong": 933,
+      "hit": 54.4,
+      "exp": 50.0,
+      "edge": 4.4,
+      "p": 0.0001,
+      "up_calls": 966,
+      "down_calls": 1079
      },
      "Moderate or High|d5": {
-      "n": 2876,
-      "right": 1651,
-      "wrong": 1225,
-      "hit": 57.4,
-      "exp": 50.1,
-      "edge": 7.3,
+      "n": 2890,
+      "right": 1653,
+      "wrong": 1237,
+      "hit": 57.2,
+      "exp": 49.9,
+      "edge": 7.2,
       "p": 0.0003,
-      "up_calls": 1384,
-      "down_calls": 1492
+      "up_calls": 1366,
+      "down_calls": 1524
      },
      "Any strength|d1": {
-      "n": 2600,
-      "right": 1416,
-      "wrong": 1184,
-      "hit": 54.5,
-      "exp": 50.4,
-      "edge": 4.1,
+      "n": 2551,
+      "right": 1388,
+      "wrong": 1163,
+      "hit": 54.4,
+      "exp": 50.2,
+      "edge": 4.2,
       "p": 0.0,
-      "up_calls": 1324,
-      "down_calls": 1276
+      "up_calls": 1259,
+      "down_calls": 1292
      },
      "Any strength|d5": {
-      "n": 3729,
-      "right": 2102,
-      "wrong": 1627,
-      "hit": 56.4,
-      "exp": 50.5,
-      "edge": 5.9,
-      "p": 0.0009,
-      "up_calls": 1902,
-      "down_calls": 1827
+      "n": 3670,
+      "right": 2067,
+      "wrong": 1603,
+      "hit": 56.3,
+      "exp": 50.3,
+      "edge": 6.0,
+      "p": 0.0008,
+      "up_calls": 1821,
+      "down_calls": 1849
      },
      "Low, 2013-2026|d1": {
-      "n": 263,
-      "right": 147,
-      "wrong": 116,
-      "hit": 55.9,
-      "exp": 50.9,
-      "edge": 5.0,
-      "p": 0.1063,
-      "up_calls": 151,
-      "down_calls": 112
+      "n": 230,
+      "right": 126,
+      "wrong": 104,
+      "hit": 54.8,
+      "exp": 50.7,
+      "edge": 4.1,
+      "p": 0.2317,
+      "up_calls": 126,
+      "down_calls": 104
      },
      "Moderate or High, 2013-2026|d1": {
-      "n": 956,
-      "right": 505,
-      "wrong": 451,
-      "hit": 52.8,
-      "exp": 49.4,
+      "n": 967,
+      "right": 510,
+      "wrong": 457,
+      "hit": 52.7,
+      "exp": 49.3,
       "edge": 3.4,
-      "p": 0.0325,
-      "up_calls": 428,
-      "down_calls": 528
+      "p": 0.0314,
+      "up_calls": 425,
+      "down_calls": 542
      }
     },
     "walk_forward": {
@@ -4694,352 +4484,350 @@
       "Mercury-Saturn 4/10 (Kendra)",
       "Mercury-Saturn conjunction in Navamsh (D9)",
       "Moon-Rahu 6/8 (Shadashtak)",
-      "Mrigashira on Monday",
       "Three Saturday in Shukla Paksh",
-      "Uttara Ashadha on Monday",
       "Virgo: Saturn, Sun, Mars, Herschel, Rahu any 2"
      ],
      "rows": {
       "Low|d1": {
-       "n": 394,
-       "right": 179,
-       "wrong": 215,
-       "hit": 45.4,
+       "n": 399,
+       "right": 186,
+       "wrong": 213,
+       "hit": 46.6,
        "exp": 50.2,
-       "edge": -4.8,
-       "p": 0.0599,
-       "up_calls": 205,
-       "down_calls": 189
+       "edge": -3.6,
+       "p": 0.1571,
+       "up_calls": 209,
+       "down_calls": 190
       },
       "Low|d5": {
-       "n": 616,
-       "right": 287,
-       "wrong": 329,
-       "hit": 46.6,
-       "exp": 50.4,
-       "edge": -3.8,
-       "p": 0.3914,
-       "up_calls": 313,
-       "down_calls": 303
+       "n": 630,
+       "right": 304,
+       "wrong": 326,
+       "hit": 48.3,
+       "exp": 50.6,
+       "edge": -2.3,
+       "p": 0.5923,
+       "up_calls": 325,
+       "down_calls": 305
       },
       "Moderate|d1": {
-       "n": 436,
-       "right": 228,
-       "wrong": 208,
-       "hit": 52.3,
-       "exp": 52.1,
-       "edge": 0.1,
-       "p": 0.9615,
-       "up_calls": 308,
-       "down_calls": 128
+       "n": 447,
+       "right": 229,
+       "wrong": 218,
+       "hit": 51.2,
+       "exp": 52.2,
+       "edge": -1.0,
+       "p": 0.7025,
+       "up_calls": 316,
+       "down_calls": 131
       },
       "Moderate|d5": {
-       "n": 669,
-       "right": 367,
-       "wrong": 302,
-       "hit": 54.9,
+       "n": 689,
+       "right": 370,
+       "wrong": 319,
+       "hit": 53.7,
        "exp": 53.7,
-       "edge": 1.1,
-       "p": 0.7876,
-       "up_calls": 480,
-       "down_calls": 189
+       "edge": -0.0,
+       "p": 0.9992,
+       "up_calls": 495,
+       "down_calls": 194
       },
       "High|d1": {
-       "n": 295,
-       "right": 161,
-       "wrong": 134,
-       "hit": 54.6,
+       "n": 286,
+       "right": 160,
+       "wrong": 126,
+       "hit": 55.9,
        "exp": 55.0,
-       "edge": -0.4,
-       "p": 0.9064,
-       "up_calls": 272,
-       "down_calls": 23
+       "edge": 0.9,
+       "p": 0.7655,
+       "up_calls": 267,
+       "down_calls": 19
       },
       "High|d5": {
-       "n": 477,
-       "right": 293,
-       "wrong": 184,
-       "hit": 61.4,
-       "exp": 57.2,
-       "edge": 4.3,
-       "p": 0.3922,
-       "up_calls": 441,
-       "down_calls": 36
+       "n": 461,
+       "right": 286,
+       "wrong": 175,
+       "hit": 62.0,
+       "exp": 57.3,
+       "edge": 4.8,
+       "p": 0.344,
+       "up_calls": 434,
+       "down_calls": 27
       },
       "Moderate or High|d1": {
-       "n": 731,
+       "n": 733,
        "right": 389,
-       "wrong": 342,
-       "hit": 53.2,
+       "wrong": 344,
+       "hit": 53.1,
        "exp": 53.3,
-       "edge": -0.1,
-       "p": 0.9724,
-       "up_calls": 580,
-       "down_calls": 151
+       "edge": -0.2,
+       "p": 0.8969,
+       "up_calls": 583,
+       "down_calls": 150
       },
       "Moderate or High|d5": {
-       "n": 1146,
-       "right": 660,
-       "wrong": 486,
-       "hit": 57.6,
-       "exp": 55.2,
-       "edge": 2.4,
-       "p": 0.4487,
-       "up_calls": 921,
-       "down_calls": 225
+       "n": 1150,
+       "right": 656,
+       "wrong": 494,
+       "hit": 57.0,
+       "exp": 55.1,
+       "edge": 1.9,
+       "p": 0.5496,
+       "up_calls": 929,
+       "down_calls": 221
       },
       "Any strength|d1": {
-       "n": 1125,
-       "right": 568,
+       "n": 1132,
+       "right": 575,
        "wrong": 557,
-       "hit": 50.5,
+       "hit": 50.8,
        "exp": 52.2,
-       "edge": -1.7,
-       "p": 0.2469,
-       "up_calls": 785,
+       "edge": -1.4,
+       "p": 0.3309,
+       "up_calls": 792,
        "down_calls": 340
       },
       "Any strength|d5": {
-       "n": 1762,
-       "right": 947,
-       "wrong": 815,
-       "hit": 53.7,
+       "n": 1780,
+       "right": 960,
+       "wrong": 820,
+       "hit": 53.9,
        "exp": 53.5,
-       "edge": 0.3,
-       "p": 0.9187,
-       "up_calls": 1234,
-       "down_calls": 528
+       "edge": 0.4,
+       "p": 0.8724,
+       "up_calls": 1254,
+       "down_calls": 526
       }
      }
     }
    },
    "gold": {
-    "source": "walk-forward: the table's data-picked parts re-picked on 2000-2013, scored 2013-2026",
+    "source": "walk-forward: the table's data-picked parts re-picked on 2000-2006, scored 2013-2026",
     "rows": {
      "Low|d1": {
-      "n": 768,
-      "right": 368,
-      "wrong": 400,
-      "hit": 47.9,
-      "exp": 49.6,
-      "edge": -1.7,
-      "p": 0.3348,
-      "up_calls": 381,
-      "down_calls": 387
+      "n": 671,
+      "right": 352,
+      "wrong": 319,
+      "hit": 52.5,
+      "exp": 53.0,
+      "edge": -0.5,
+      "p": 0.7822,
+      "up_calls": 571,
+      "down_calls": 100
      },
      "Low|d5": {
-      "n": 1222,
-      "right": 574,
-      "wrong": 648,
-      "hit": 47.0,
-      "exp": 49.5,
-      "edge": -2.5,
-      "p": 0.4277,
-      "up_calls": 604,
-      "down_calls": 618
+      "n": 1069,
+      "right": 560,
+      "wrong": 509,
+      "hit": 52.4,
+      "exp": 53.9,
+      "edge": -1.5,
+      "p": 0.6544,
+      "up_calls": 905,
+      "down_calls": 164
      },
      "Moderate|d1": {
-      "n": 255,
-      "right": 136,
-      "wrong": 119,
-      "hit": 53.3,
-      "exp": 50.5,
-      "edge": 2.8,
-      "p": 0.3781,
-      "up_calls": 135,
-      "down_calls": 120
+      "n": 303,
+      "right": 167,
+      "wrong": 136,
+      "hit": 55.1,
+      "exp": 52.9,
+      "edge": 2.3,
+      "p": 0.452,
+      "up_calls": 274,
+      "down_calls": 29
      },
      "Moderate|d5": {
-      "n": 393,
-      "right": 190,
-      "wrong": 203,
-      "hit": 48.3,
-      "exp": 49.9,
-      "edge": -1.6,
-      "p": 0.7778,
-      "up_calls": 207,
-      "down_calls": 186
+      "n": 488,
+      "right": 268,
+      "wrong": 220,
+      "hit": 54.9,
+      "exp": 53.2,
+      "edge": 1.7,
+      "p": 0.7295,
+      "up_calls": 436,
+      "down_calls": 52
      },
      "High|d1": {
-      "n": 80,
-      "right": 48,
-      "wrong": 32,
-      "hit": 60.0,
-      "exp": 52.9,
-      "edge": 7.1,
-      "p": 0.2175,
-      "up_calls": 75,
-      "down_calls": 5
+      "n": 138,
+      "right": 84,
+      "wrong": 54,
+      "hit": 60.9,
+      "exp": 53.5,
+      "edge": 7.4,
+      "p": 0.0867,
+      "up_calls": 138,
+      "down_calls": 0
      },
      "High|d5": {
-      "n": 126,
-      "right": 83,
-      "wrong": 43,
-      "hit": 65.9,
-      "exp": 52.3,
-      "edge": 13.6,
-      "p": 0.1685,
-      "up_calls": 119,
-      "down_calls": 7
+      "n": 209,
+      "right": 133,
+      "wrong": 76,
+      "hit": 63.6,
+      "exp": 53.3,
+      "edge": 10.3,
+      "p": 0.1771,
+      "up_calls": 209,
+      "down_calls": 0
      },
      "Moderate or High|d1": {
-      "n": 335,
-      "right": 184,
-      "wrong": 151,
-      "hit": 54.9,
-      "exp": 51.1,
+      "n": 441,
+      "right": 251,
+      "wrong": 190,
+      "hit": 56.9,
+      "exp": 53.1,
       "edge": 3.8,
-      "p": 0.1693,
-      "up_calls": 210,
-      "down_calls": 125
+      "p": 0.1134,
+      "up_calls": 412,
+      "down_calls": 29
      },
      "Moderate or High|d5": {
-      "n": 519,
-      "right": 273,
-      "wrong": 246,
-      "hit": 52.6,
-      "exp": 50.5,
-      "edge": 2.1,
-      "p": 0.6631,
-      "up_calls": 326,
-      "down_calls": 193
+      "n": 697,
+      "right": 401,
+      "wrong": 296,
+      "hit": 57.5,
+      "exp": 53.2,
+      "edge": 4.3,
+      "p": 0.3034,
+      "up_calls": 645,
+      "down_calls": 52
      },
      "Any strength|d1": {
-      "n": 1103,
-      "right": 552,
-      "wrong": 551,
-      "hit": 50.0,
-      "exp": 50.1,
-      "edge": -0.0,
-      "p": 0.9787,
-      "up_calls": 591,
-      "down_calls": 512
+      "n": 1112,
+      "right": 603,
+      "wrong": 509,
+      "hit": 54.2,
+      "exp": 53.0,
+      "edge": 1.2,
+      "p": 0.4174,
+      "up_calls": 983,
+      "down_calls": 129
      },
      "Any strength|d5": {
-      "n": 1741,
-      "right": 847,
-      "wrong": 894,
-      "hit": 48.7,
-      "exp": 49.8,
-      "edge": -1.1,
-      "p": 0.6711,
-      "up_calls": 930,
-      "down_calls": 811
+      "n": 1766,
+      "right": 961,
+      "wrong": 805,
+      "hit": 54.4,
+      "exp": 53.6,
+      "edge": 0.8,
+      "p": 0.7641,
+      "up_calls": 1550,
+      "down_calls": 216
      }
     }
    },
    "silver": {
-    "source": "walk-forward: the table's data-picked parts re-picked on 2000-2013, scored 2013-2026",
+    "source": "walk-forward: the table's data-picked parts re-picked on 2000-2006, scored 2013-2026",
     "rows": {
      "Low|d1": {
-      "n": 929,
-      "right": 501,
-      "wrong": 428,
-      "hit": 53.9,
-      "exp": 51.7,
-      "edge": 2.3,
-      "p": 0.1639,
-      "up_calls": 811,
-      "down_calls": 118
+      "n": 968,
+      "right": 476,
+      "wrong": 492,
+      "hit": 49.2,
+      "exp": 49.2,
+      "edge": -0.1,
+      "p": 0.9677,
+      "up_calls": 288,
+      "down_calls": 680
      },
      "Low|d5": {
-      "n": 1157,
-      "right": 604,
-      "wrong": 553,
-      "hit": 52.2,
-      "exp": 51.7,
-      "edge": 0.5,
-      "p": 0.8887,
-      "up_calls": 1004,
-      "down_calls": 153
+      "n": 1229,
+      "right": 617,
+      "wrong": 612,
+      "hit": 50.2,
+      "exp": 49.2,
+      "edge": 1.0,
+      "p": 0.7473,
+      "up_calls": 366,
+      "down_calls": 863
      },
      "Moderate|d1": {
-      "n": 539,
-      "right": 280,
-      "wrong": 259,
-      "hit": 51.9,
-      "exp": 52.1,
-      "edge": -0.2,
-      "p": 0.9655,
-      "up_calls": 539,
-      "down_calls": 0
+      "n": 269,
+      "right": 140,
+      "wrong": 129,
+      "hit": 52.0,
+      "exp": 51.5,
+      "edge": 0.6,
+      "p": 0.8546,
+      "up_calls": 245,
+      "down_calls": 24
      },
      "Moderate|d5": {
-      "n": 684,
-      "right": 363,
-      "wrong": 321,
-      "hit": 53.1,
-      "exp": 51.8,
-      "edge": 1.2,
-      "p": 0.7699,
-      "up_calls": 684,
-      "down_calls": 0
+      "n": 325,
+      "right": 171,
+      "wrong": 154,
+      "hit": 52.6,
+      "exp": 52.0,
+      "edge": 0.6,
+      "p": 0.9199,
+      "up_calls": 297,
+      "down_calls": 28
      },
      "High|d1": {
-      "n": 368,
-      "right": 197,
-      "wrong": 171,
-      "hit": 53.5,
-      "exp": 52.2,
-      "edge": 1.3,
-      "p": 0.6378,
-      "up_calls": 368,
+      "n": 528,
+      "right": 295,
+      "wrong": 233,
+      "hit": 55.9,
+      "exp": 52.1,
+      "edge": 3.7,
+      "p": 0.0883,
+      "up_calls": 528,
       "down_calls": 0
      },
      "High|d5": {
-      "n": 467,
-      "right": 252,
-      "wrong": 215,
-      "hit": 54.0,
-      "exp": 51.9,
-      "edge": 2.1,
-      "p": 0.6821,
-      "up_calls": 467,
+      "n": 656,
+      "right": 366,
+      "wrong": 290,
+      "hit": 55.8,
+      "exp": 51.3,
+      "edge": 4.5,
+      "p": 0.3019,
+      "up_calls": 656,
       "down_calls": 0
      },
      "Moderate or High|d1": {
-      "n": 907,
-      "right": 477,
-      "wrong": 430,
-      "hit": 52.6,
-      "exp": 52.2,
-      "edge": 0.4,
-      "p": 0.7992,
-      "up_calls": 907,
-      "down_calls": 0
+      "n": 797,
+      "right": 435,
+      "wrong": 362,
+      "hit": 54.6,
+      "exp": 51.9,
+      "edge": 2.7,
+      "p": 0.1291,
+      "up_calls": 773,
+      "down_calls": 24
      },
      "Moderate or High|d5": {
-      "n": 1151,
-      "right": 615,
-      "wrong": 536,
-      "hit": 53.4,
-      "exp": 51.8,
-      "edge": 1.6,
-      "p": 0.6265,
-      "up_calls": 1151,
-      "down_calls": 0
+      "n": 981,
+      "right": 537,
+      "wrong": 444,
+      "hit": 54.7,
+      "exp": 51.6,
+      "edge": 3.2,
+      "p": 0.3672,
+      "up_calls": 953,
+      "down_calls": 28
      },
      "Any strength|d1": {
-      "n": 1836,
-      "right": 978,
-      "wrong": 858,
-      "hit": 53.3,
-      "exp": 51.9,
-      "edge": 1.4,
-      "p": 0.2424,
-      "up_calls": 1718,
-      "down_calls": 118
+      "n": 1765,
+      "right": 911,
+      "wrong": 854,
+      "hit": 51.6,
+      "exp": 50.4,
+      "edge": 1.2,
+      "p": 0.3222,
+      "up_calls": 1061,
+      "down_calls": 704
      },
      "Any strength|d5": {
-      "n": 2308,
-      "right": 1219,
-      "wrong": 1089,
-      "hit": 52.8,
-      "exp": 51.8,
-      "edge": 1.0,
-      "p": 0.6579,
-      "up_calls": 2155,
-      "down_calls": 153
+      "n": 2210,
+      "right": 1154,
+      "wrong": 1056,
+      "hit": 52.2,
+      "exp": 50.2,
+      "edge": 2.0,
+      "p": 0.4002,
+      "up_calls": 1319,
+      "down_calls": 891
      }
     }
    }
@@ -5057,15 +4845,15 @@
        "failed": 18,
        "hit": 55,
        "base": 41,
-       "p": 0.0469
+       "p": 0.0481
       },
       "h2": {
        "worked": 19,
        "failed": 14,
        "hit": 58,
        "base": 37,
-       "p": 0.0136,
-       "q": 0.2992
+       "p": 0.0134,
+       "q": 0.2412
       },
       "verdict": "held after 2013"
      },
@@ -5075,15 +4863,15 @@
        "failed": 18,
        "hit": 45,
        "base": 38,
-       "p": 0.2536
+       "p": 0.2537
       },
       "h2": {
        "worked": 18,
        "failed": 15,
        "hit": 55,
        "base": 39,
-       "p": 0.049,
-       "q": 0.539
+       "p": 0.0489,
+       "q": 0.4401
       },
       "verdict": "held after 2013"
      }
@@ -5096,36 +4884,36 @@
      "spx": {
       "h1": {
        "worked": 78,
-       "failed": 44,
-       "hit": 64,
-       "base": 56,
-       "p": 0.0382
+       "failed": 45,
+       "hit": 63,
+       "base": 55,
+       "p": 0.0455
       },
       "h2": {
        "worked": 71,
        "failed": 40,
        "hit": 64,
        "base": 62,
-       "p": 0.3985,
-       "q": 0.691
+       "p": 0.4,
+       "q": 0.5731
       },
       "verdict": "leaned the right way after 2013, not significant"
      },
      "sensex": {
       "h1": {
        "worked": 87,
-       "failed": 51,
+       "failed": 52,
        "hit": 63,
        "base": 57,
-       "p": 0.094
+       "p": 0.1108
       },
       "h2": {
        "worked": 71,
        "failed": 54,
        "hit": 57,
        "base": 58,
-       "p": 0.6272,
-       "q": 0.8117
+       "p": 0.6233,
+       "q": 0.748
       },
       "verdict": "failed after 2013"
      }
@@ -5148,8 +4936,8 @@
        "failed": 3,
        "hit": 50,
        "base": 63,
-       "p": 0.8586,
-       "q": 0.8586
+       "p": 0.8589,
+       "q": 0.8589
       },
       "verdict": "failed after 2013"
      },
@@ -5158,100 +4946,16 @@
        "worked": 9,
        "failed": 0,
        "hit": 100,
-       "base": 61,
-       "p": 0.0109
+       "base": 60,
+       "p": 0.0108
       },
       "h2": {
        "worked": 3,
        "failed": 3,
        "hit": 50,
        "base": 60,
-       "p": 0.8228,
-       "q": 0.8586
-      },
-      "verdict": "failed after 2013"
-     }
-    },
-    {
-     "id": "ta_s24_62_mrigashira_monday",
-     "title": "Mrigashira on Monday",
-     "tone": "Bullish",
-     "strength_h1": "Low",
-     "spx": {
-      "h1": {
-       "worked": 15,
-       "failed": 8,
-       "hit": 65,
-       "base": 56,
-       "p": 0.2373
-      },
-      "h2": {
-       "worked": 11,
-       "failed": 6,
-       "hit": 65,
-       "base": 62,
-       "p": 0.5307,
-       "q": 0.7297
-      },
-      "verdict": "leaned the right way after 2013, not significant"
-     },
-     "sensex": {
-      "h1": {
-       "worked": 19,
-       "failed": 5,
-       "hit": 79,
-       "base": 57,
-       "p": 0.0204
-      },
-      "h2": {
-       "worked": 12,
-       "failed": 7,
-       "hit": 63,
-       "base": 59,
-       "p": 0.4472,
-       "q": 0.7027
-      },
-      "verdict": "leaned the right way after 2013, not significant"
-     }
-    },
-    {
-     "id": "ta_s24_90_uttara_ashadha_monday",
-     "title": "Uttara Ashadha on Monday",
-     "tone": "Bearish",
-     "strength_h1": "Low",
-     "spx": {
-      "h1": {
-       "worked": 11,
-       "failed": 8,
-       "hit": 58,
-       "base": 45,
-       "p": 0.1828
-      },
-      "h2": {
-       "worked": 7,
-       "failed": 15,
-       "hit": 32,
-       "base": 40,
-       "p": 0.8341,
-       "q": 0.8586
-      },
-      "verdict": "failed after 2013"
-     },
-     "sensex": {
-      "h1": {
-       "worked": 14,
-       "failed": 8,
-       "hit": 64,
-       "base": 43,
-       "p": 0.041
-      },
-      "h2": {
-       "worked": 7,
-       "failed": 14,
-       "hit": 33,
-       "base": 42,
-       "p": 0.8375,
-       "q": 0.8586
+       "p": 0.8233,
+       "q": 0.8589
       },
       "verdict": "failed after 2013"
      }
@@ -5267,15 +4971,15 @@
        "failed": 2,
        "hit": 87,
        "base": 62,
-       "p": 0.037
+       "p": 0.0361
       },
       "h2": {
        "worked": 14,
        "failed": 2,
        "hit": 88,
        "base": 73,
-       "p": 0.155,
-       "q": 0.6508
+       "p": 0.1578,
+       "q": 0.5397
       },
       "verdict": "leaned the right way after 2013, not significant"
      },
@@ -5285,15 +4989,15 @@
        "failed": 3,
        "hit": 81,
        "base": 62,
-       "p": 0.0913
+       "p": 0.0884
       },
       "h2": {
        "worked": 12,
        "failed": 5,
        "hit": 71,
        "base": 65,
-       "p": 0.4083,
-       "q": 0.691
+       "p": 0.4053,
+       "q": 0.5731
       },
       "verdict": "leaned the right way after 2013, not significant"
      }
@@ -5309,15 +5013,15 @@
        "failed": 15,
        "hit": 61,
        "base": 57,
-       "p": 0.413
+       "p": 0.4104
       },
       "h2": {
        "worked": 27,
        "failed": 9,
        "hit": 75,
        "base": 65,
-       "p": 0.142,
-       "q": 0.6508
+       "p": 0.1429,
+       "q": 0.5397
       },
       "verdict": "leaned the right way after 2013, not significant"
      },
@@ -5327,15 +5031,15 @@
        "failed": 11,
        "hit": 73,
        "base": 59,
-       "p": 0.0483
+       "p": 0.0481
       },
       "h2": {
        "worked": 20,
        "failed": 17,
        "hit": 54,
        "base": 60,
-       "p": 0.8307,
-       "q": 0.8586
+       "p": 0.8306,
+       "q": 0.8589
       },
       "verdict": "failed after 2013"
      }
@@ -5351,15 +5055,15 @@
        "failed": 8,
        "hit": 56,
        "base": 39,
-       "p": 0.1111
+       "p": 0.1127
       },
       "h2": {
        "worked": 6,
        "failed": 10,
        "hit": 38,
        "base": 31,
-       "p": 0.3729,
-       "q": 0.691
+       "p": 0.3753,
+       "q": 0.5731
       },
       "verdict": "leaned the right way after 2013, not significant"
      },
@@ -5369,15 +5073,15 @@
        "failed": 7,
        "hit": 65,
        "base": 42,
-       "p": 0.0298
+       "p": 0.0301
       },
       "h2": {
        "worked": 7,
        "failed": 8,
        "hit": 47,
        "base": 38,
-       "p": 0.3158,
-       "q": 0.691
+       "p": 0.3176,
+       "q": 0.5731
       },
       "verdict": "leaned the right way after 2013, not significant"
      }
@@ -5393,15 +5097,15 @@
        "failed": 15,
        "hit": 50,
        "base": 41,
-       "p": 0.1975
+       "p": 0.1998
       },
       "h2": {
        "worked": 12,
        "failed": 15,
        "hit": 44,
        "base": 34,
-       "p": 0.1775,
-       "q": 0.6508
+       "p": 0.1799,
+       "q": 0.5397
       },
       "verdict": "leaned the right way after 2013, not significant"
      },
@@ -5411,15 +5115,15 @@
        "failed": 13,
        "hit": 58,
        "base": 42,
-       "p": 0.0485
+       "p": 0.048
       },
       "h2": {
        "worked": 10,
        "failed": 15,
        "hit": 40,
        "base": 38,
-       "p": 0.504,
-       "q": 0.7297
+       "p": 0.5063,
+       "q": 0.651
       },
       "verdict": "leaned the right way after 2013, not significant"
      }
@@ -5431,37 +5135,37 @@
      "strength_h1": "Moderate",
      "spx": {
       "h1": {
-       "worked": 170,
+       "worked": 171,
        "failed": 115,
        "hit": 60,
        "base": 56,
-       "p": 0.1214
+       "p": 0.1114
       },
       "h2": {
        "worked": 164,
        "failed": 96,
        "hit": 63,
        "base": 62,
-       "p": 0.4081,
-       "q": 0.691
+       "p": 0.4139,
+       "q": 0.5731
       },
       "verdict": "leaned the right way after 2013, not significant"
      },
      "sensex": {
       "h1": {
-       "worked": 190,
-       "failed": 111,
+       "worked": 189,
+       "failed": 110,
        "hit": 63,
        "base": 57,
-       "p": 0.0263
+       "p": 0.0255
       },
       "h2": {
        "worked": 169,
        "failed": 115,
        "hit": 60,
        "base": 58,
-       "p": 0.2922,
-       "q": 0.691
+       "p": 0.2884,
+       "q": 0.5731
       },
       "verdict": "leaned the right way after 2013, not significant"
      }
@@ -5477,15 +5181,15 @@
        "failed": 4,
        "hit": 80,
        "base": 57,
-       "p": 0.0265
+       "p": 0.0267
       },
       "h2": {
        "worked": 13,
        "failed": 7,
        "hit": 65,
        "base": 60,
-       "p": 0.4081,
-       "q": 0.691
+       "p": 0.407,
+       "q": 0.5731
       },
       "verdict": "leaned the right way after 2013, not significant"
      },
@@ -5495,35 +5199,35 @@
        "failed": 4,
        "hit": 81,
        "base": 59,
-       "p": 0.0297
+       "p": 0.0301
       },
       "h2": {
        "worked": 15,
        "failed": 5,
        "hit": 75,
        "base": 57,
-       "p": 0.0767,
-       "q": 0.5625
+       "p": 0.0763,
+       "q": 0.4578
       },
       "verdict": "leaned the right way after 2013, not significant"
      }
     }
    ],
-   "n_tests": 22,
+   "n_tests": 18,
    "held": 2,
    "pooled": {
     "spx": {
-     "right": 347,
-     "exp": 326.6,
-     "p": 0.0747
+     "right": 329,
+     "exp": 307.2,
+     "p": 0.0488
     },
     "sensex": {
-     "right": 344,
-     "exp": 333.6,
-     "p": 0.3876
+     "right": 325,
+     "exp": 313.5,
+     "p": 0.3258
     }
    },
-   "leaned": 16,
+   "leaned": 14,
    "held_both": [
     "Three Saturday in Shukla Paksh"
    ],
@@ -5590,20 +5294,20 @@
    "gold": {
     "kept": [],
     "kept_clean": [],
-    "base": 53.8,
+    "base": 54.9,
     "rows": {
      "Model call (2+ points from normal), all layers": {
-      "n": 425,
-      "right": 200,
-      "wrong": 225,
-      "hit": 47.1,
-      "exp": 49.8,
-      "edge": -2.7,
-      "p": 0.2617,
-      "up_calls": 217,
-      "down_calls": 208
+      "n": 434,
+      "right": 217,
+      "wrong": 217,
+      "hit": 50.0,
+      "exp": 52.0,
+      "edge": -2.0,
+      "p": 0.4104,
+      "up_calls": 337,
+      "down_calls": 97
      },
-     "Model call, kept layers (chosen on 2013-2026: not a clean test)": {
+     "Model call, kept layers (chosen on 2010-2012)": {
       "n": 0,
       "right": 0,
       "wrong": 0,
@@ -5614,7 +5318,7 @@
       "up_calls": 0,
       "down_calls": 0
      },
-     "Model call, layers chosen on 2000-2012 only": {
+     "Model call, layers chosen on 2010-2012 only": {
       "n": 0,
       "right": 0,
       "wrong": 0,
@@ -5626,26 +5330,26 @@
       "down_calls": 0
      },
      "Model up calls only": {
-      "n": 217,
-      "right": 121,
-      "wrong": 96,
-      "hit": 55.8,
-      "exp": 53.0,
-      "edge": 2.8,
-      "p": 0.4138,
-      "up_calls": 217,
+      "n": 337,
+      "right": 173,
+      "wrong": 164,
+      "hit": 51.3,
+      "exp": 54.1,
+      "edge": -2.8,
+      "p": 0.3228,
+      "up_calls": 337,
       "down_calls": 0
      },
      "Model down calls only": {
-      "n": 208,
-      "right": 79,
-      "wrong": 129,
-      "hit": 38.0,
-      "exp": 46.5,
-      "edge": -8.5,
-      "p": 0.0143,
+      "n": 97,
+      "right": 44,
+      "wrong": 53,
+      "hit": 45.4,
+      "exp": 44.6,
+      "edge": 0.8,
+      "p": 0.9182,
       "up_calls": 0,
-      "down_calls": 208
+      "down_calls": 97
      },
      "Model: down calls only at 5+ points": {
       "n": 0,
@@ -5659,114 +5363,110 @@
       "down_calls": 0
      },
      "Model call, 5 sessions": {
-      "n": 1593,
-      "right": 804,
-      "wrong": 789,
-      "hit": 50.5,
-      "exp": 50.3,
-      "edge": 0.1,
-      "p": 0.9578,
-      "up_calls": 924,
-      "down_calls": 669
+      "n": 1314,
+      "right": 699,
+      "wrong": 615,
+      "hit": 53.2,
+      "exp": 52.4,
+      "edge": 0.8,
+      "p": 0.8041,
+      "up_calls": 963,
+      "down_calls": 351
      },
      "Label and model agree": {
-      "n": 425,
-      "right": 200,
-      "wrong": 225,
-      "hit": 47.1,
-      "exp": 49.8,
-      "edge": -2.7,
-      "p": 0.2617,
-      "up_calls": 217,
-      "down_calls": 208
+      "n": 157,
+      "right": 86,
+      "wrong": 71,
+      "hit": 54.8,
+      "exp": 54.1,
+      "edge": 0.7,
+      "p": 0.9359,
+      "up_calls": 157,
+      "down_calls": 0
      },
      "Label and model disagree: the label's call": {
-      "n": 0,
-      "right": 0,
-      "wrong": 0,
-      "hit": null,
-      "exp": null,
-      "edge": null,
-      "p": null,
-      "up_calls": 0,
-      "down_calls": 0
+      "n": 71,
+      "right": 37,
+      "wrong": 34,
+      "hit": 52.1,
+      "exp": 51.3,
+      "edge": 0.8,
+      "p": 0.905,
+      "up_calls": 37,
+      "down_calls": 34
      },
      "Label and model disagree: the model's call": {
-      "n": 0,
-      "right": 0,
-      "wrong": 0,
-      "hit": null,
-      "exp": null,
-      "edge": null,
-      "p": null,
-      "up_calls": 0,
-      "down_calls": 0
+      "n": 71,
+      "right": 34,
+      "wrong": 37,
+      "hit": 47.9,
+      "exp": 48.7,
+      "edge": -0.8,
+      "p": 0.905,
+      "up_calls": 34,
+      "down_calls": 37
      }
     }
    },
    "silver": {
-    "kept": [
-     "table"
-    ],
-    "kept_clean": [
-     "table"
-    ],
-    "base": 54.6,
+    "kept": [],
+    "kept_clean": [],
+    "base": 54.4,
     "rows": {
      "Model call (2+ points from normal), all layers": {
-      "n": 407,
-      "right": 215,
-      "wrong": 192,
-      "hit": 52.8,
-      "exp": 50.6,
-      "edge": 2.2,
-      "p": 0.3975,
-      "up_calls": 257,
-      "down_calls": 150
+      "n": 83,
+      "right": 49,
+      "wrong": 34,
+      "hit": 59.0,
+      "exp": 51.6,
+      "edge": 7.5,
+      "p": 0.186,
+      "up_calls": 83,
+      "down_calls": 0
      },
-     "Model call, kept layers (chosen on 2013-2026: not a clean test)": {
-      "n": 407,
-      "right": 215,
-      "wrong": 192,
-      "hit": 52.8,
-      "exp": 50.6,
-      "edge": 2.2,
-      "p": 0.3975,
-      "up_calls": 257,
-      "down_calls": 150
+     "Model call, kept layers (chosen on 2010-2012)": {
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
-     "Model call, layers chosen on 2000-2012 only": {
-      "n": 407,
-      "right": 215,
-      "wrong": 192,
-      "hit": 52.8,
-      "exp": 50.6,
-      "edge": 2.2,
-      "p": 0.3975,
-      "up_calls": 257,
-      "down_calls": 150
+     "Model call, layers chosen on 2010-2012 only": {
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Model up calls only": {
-      "n": 257,
-      "right": 133,
-      "wrong": 124,
-      "hit": 51.8,
-      "exp": 51.7,
-      "edge": 0.0,
-      "p": 1.0,
-      "up_calls": 257,
+      "n": 83,
+      "right": 49,
+      "wrong": 34,
+      "hit": 59.0,
+      "exp": 51.6,
+      "edge": 7.5,
+      "p": 0.186,
+      "up_calls": 83,
       "down_calls": 0
      },
      "Model down calls only": {
-      "n": 150,
-      "right": 82,
-      "wrong": 68,
-      "hit": 54.7,
-      "exp": 48.7,
-      "edge": 5.9,
-      "p": 0.1625,
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
       "up_calls": 0,
-      "down_calls": 150
+      "down_calls": 0
      },
      "Model: down calls only at 5+ points": {
       "n": 0,
@@ -5780,26 +5480,26 @@
       "down_calls": 0
      },
      "Model call, 5 sessions": {
-      "n": 2110,
-      "right": 1057,
-      "wrong": 1053,
-      "hit": 50.1,
-      "exp": 50.7,
-      "edge": -0.6,
-      "p": 0.7909,
-      "up_calls": 1378,
-      "down_calls": 732
+      "n": 1992,
+      "right": 943,
+      "wrong": 1049,
+      "hit": 47.3,
+      "exp": 50.3,
+      "edge": -3.0,
+      "p": 0.2309,
+      "up_calls": 1304,
+      "down_calls": 688
      },
      "Label and model agree": {
-      "n": 150,
-      "right": 82,
-      "wrong": 68,
-      "hit": 54.7,
-      "exp": 48.7,
-      "edge": 5.9,
-      "p": 0.1625,
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
       "up_calls": 0,
-      "down_calls": 150
+      "down_calls": 0
      },
      "Label and model disagree: the label's call": {
       "n": 0,
@@ -5827,216 +5527,205 @@
    },
    "spx": {
     "kept": [
-     "table",
-     "bigmove",
-     "NYSE gochara"
+     "USA gochara",
+     "NYSE gochara",
+     "NYSE chandra",
+     "USA tara",
+     "NYSE tara",
+     "jup-ven"
     ],
     "kept_clean": [
-     "bigmove",
+     "USA gochara",
      "NYSE gochara",
-     "USA chandra",
      "NYSE chandra",
-     "USA tara"
+     "USA tara",
+     "NYSE tara",
+     "jup-ven"
     ],
-    "base": 52.8,
+    "base": 54.1,
     "rows": {
      "Model call (2+ points from normal), all layers": {
       "n": 1033,
-      "right": 526,
-      "wrong": 507,
-      "hit": 50.9,
-      "exp": 50.3,
-      "edge": 0.6,
-      "p": 0.6922,
-      "up_calls": 553,
-      "down_calls": 480
+      "right": 530,
+      "wrong": 503,
+      "hit": 51.3,
+      "exp": 51.7,
+      "edge": -0.4,
+      "p": 0.7965,
+      "up_calls": 659,
+      "down_calls": 374
      },
-     "Model call, kept layers (chosen on 2013-2026: not a clean test)": {
-      "n": 634,
-      "right": 359,
-      "wrong": 275,
-      "hit": 56.6,
-      "exp": 52.1,
-      "edge": 4.5,
-      "p": 0.0207,
-      "up_calls": 385,
-      "down_calls": 249
+     "Model call, kept layers (chosen on 2010-2012)": {
+      "n": 890,
+      "right": 449,
+      "wrong": 441,
+      "hit": 50.4,
+      "exp": 51.8,
+      "edge": -1.4,
+      "p": 0.3994,
+      "up_calls": 583,
+      "down_calls": 307
      },
-     "Model call, layers chosen on 2000-2012 only": {
-      "n": 859,
-      "right": 430,
-      "wrong": 429,
-      "hit": 50.1,
-      "exp": 51.6,
-      "edge": -1.5,
-      "p": 0.3647,
-      "up_calls": 519,
-      "down_calls": 340
+     "Model call, layers chosen on 2010-2012 only": {
+      "n": 890,
+      "right": 449,
+      "wrong": 441,
+      "hit": 50.4,
+      "exp": 51.8,
+      "edge": -1.4,
+      "p": 0.3994,
+      "up_calls": 583,
+      "down_calls": 307
      },
      "Model up calls only": {
-      "n": 553,
-      "right": 317,
-      "wrong": 236,
-      "hit": 57.3,
-      "exp": 57.0,
-      "edge": 0.4,
-      "p": 0.897,
-      "up_calls": 553,
+      "n": 659,
+      "right": 375,
+      "wrong": 284,
+      "hit": 56.9,
+      "exp": 56.8,
+      "edge": 0.1,
+      "p": 0.9438,
+      "up_calls": 659,
       "down_calls": 0
      },
      "Model down calls only": {
-      "n": 480,
-      "right": 209,
-      "wrong": 271,
-      "hit": 43.5,
-      "exp": 42.7,
-      "edge": 0.9,
-      "p": 0.7103,
+      "n": 374,
+      "right": 155,
+      "wrong": 219,
+      "hit": 41.4,
+      "exp": 42.8,
+      "edge": -1.3,
+      "p": 0.6357,
       "up_calls": 0,
-      "down_calls": 480
+      "down_calls": 374
      },
      "Model: down calls only at 5+ points": {
-      "n": 149,
-      "right": 62,
-      "wrong": 87,
-      "hit": 41.6,
-      "exp": 42.5,
-      "edge": -0.8,
-      "p": 0.8676,
+      "n": 66,
+      "right": 31,
+      "wrong": 35,
+      "hit": 47.0,
+      "exp": 42.6,
+      "edge": 4.4,
+      "p": 0.5303,
       "up_calls": 0,
-      "down_calls": 149
+      "down_calls": 66
      },
      "Model call, 5 sessions": {
-      "n": 1946,
-      "right": 1026,
-      "wrong": 920,
-      "hit": 52.7,
-      "exp": 50.1,
-      "edge": 2.6,
-      "p": 0.2736,
-      "up_calls": 998,
-      "down_calls": 948
+      "n": 1943,
+      "right": 1016,
+      "wrong": 927,
+      "hit": 52.3,
+      "exp": 51.5,
+      "edge": 0.8,
+      "p": 0.7531,
+      "up_calls": 1155,
+      "down_calls": 788
      },
      "Label and model agree": {
-      "n": 457,
-      "right": 246,
-      "wrong": 211,
-      "hit": 53.8,
-      "exp": 49.7,
-      "edge": 4.1,
-      "p": 0.0781,
-      "up_calls": 211,
-      "down_calls": 246
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Label and model disagree: the label's call": {
-      "n": 271,
-      "right": 135,
-      "wrong": 136,
-      "hit": 49.8,
-      "exp": 49.2,
-      "edge": 0.6,
-      "p": 0.8534,
-      "up_calls": 100,
-      "down_calls": 171
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Label and model disagree: the model's call": {
-      "n": 271,
-      "right": 136,
-      "wrong": 135,
-      "hit": 50.2,
-      "exp": 50.8,
-      "edge": -0.6,
-      "p": 0.8534,
-      "up_calls": 171,
-      "down_calls": 100
-     },
-     "Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)": {
-      "n": 1012,
-      "right": 513,
-      "wrong": 499,
-      "hit": 50.7,
-      "exp": 49.8,
-      "edge": 0.9,
-      "p": 0.5807,
-      "up_calls": 517,
-      "down_calls": 495
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Label and model agree, clean walk-forward": {
-      "n": 478,
-      "right": 249,
-      "wrong": 229,
-      "hit": 52.1,
-      "exp": 51.5,
-      "edge": 0.5,
-      "p": 0.8166,
-      "up_calls": 300,
-      "down_calls": 178
+      "n": 330,
+      "right": 166,
+      "wrong": 164,
+      "hit": 50.3,
+      "exp": 53.3,
+      "edge": -3.0,
+      "p": 0.2879,
+      "up_calls": 247,
+      "down_calls": 83
      }
     }
    },
    "sensex": {
-    "kept": [
-     "table"
-    ],
-    "kept_clean": [
-     "table"
-    ],
-    "base": 53.5,
+    "kept": [],
+    "kept_clean": [],
+    "base": 51.5,
     "rows": {
      "Model call (2+ points from normal), all layers": {
-      "n": 997,
-      "right": 524,
-      "wrong": 473,
-      "hit": 52.6,
-      "exp": 49.1,
-      "edge": 3.4,
-      "p": 0.0295,
-      "up_calls": 428,
-      "down_calls": 569
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
-     "Model call, kept layers (chosen on 2013-2026: not a clean test)": {
-      "n": 956,
-      "right": 505,
-      "wrong": 451,
-      "hit": 52.8,
-      "exp": 49.4,
-      "edge": 3.4,
-      "p": 0.0325,
-      "up_calls": 428,
-      "down_calls": 528
+     "Model call, kept layers (chosen on 2010-2012)": {
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
-     "Model call, layers chosen on 2000-2012 only": {
-      "n": 956,
-      "right": 505,
-      "wrong": 451,
-      "hit": 52.8,
-      "exp": 49.4,
-      "edge": 3.4,
-      "p": 0.0325,
-      "up_calls": 428,
-      "down_calls": 528
+     "Model call, layers chosen on 2010-2012 only": {
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Model up calls only": {
-      "n": 428,
-      "right": 251,
-      "wrong": 177,
-      "hit": 58.6,
-      "exp": 55.8,
-      "edge": 2.9,
-      "p": 0.2414,
-      "up_calls": 428,
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
       "down_calls": 0
      },
      "Model down calls only": {
-      "n": 569,
-      "right": 273,
-      "wrong": 296,
-      "hit": 48.0,
-      "exp": 44.2,
-      "edge": 3.8,
-      "p": 0.0686,
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
       "up_calls": 0,
-      "down_calls": 569
+      "down_calls": 0
      },
      "Model: down calls only at 5+ points": {
       "n": 0,
@@ -6050,26 +5739,26 @@
       "down_calls": 0
      },
      "Model call, 5 sessions": {
-      "n": 2233,
-      "right": 1221,
-      "wrong": 1012,
-      "hit": 54.7,
-      "exp": 51.1,
-      "edge": 3.6,
-      "p": 0.1213,
-      "up_calls": 1325,
-      "down_calls": 908
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Label and model agree": {
-      "n": 997,
-      "right": 524,
-      "wrong": 473,
-      "hit": 52.6,
-      "exp": 49.1,
-      "edge": 3.4,
-      "p": 0.0295,
-      "up_calls": 428,
-      "down_calls": 569
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Label and model disagree: the label's call": {
       "n": 0,
@@ -6093,40 +5782,29 @@
       "up_calls": 0,
       "down_calls": 0
      },
-     "Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)": {
-      "n": 897,
-      "right": 460,
-      "wrong": 437,
-      "hit": 51.3,
-      "exp": 51.6,
-      "edge": -0.3,
-      "p": 0.8515,
-      "up_calls": 580,
-      "down_calls": 317
-     },
      "Label and model agree, clean walk-forward": {
-      "n": 897,
-      "right": 460,
-      "wrong": 437,
-      "hit": 51.3,
-      "exp": 51.6,
-      "edge": -0.3,
-      "p": 0.8515,
-      "up_calls": 580,
-      "down_calls": 317
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      }
     }
    }
   },
   "big": {
    "gold": {
-    "warned": 282,
-    "warned_big": 11,
-    "warned_pct": 3.9,
-    "other": 3197,
-    "other_big": 207,
-    "other_pct": 6.5,
-    "p": 0.0873
+    "warned": 883,
+    "warned_big": 54,
+    "warned_pct": 6.1,
+    "other": 2596,
+    "other_big": 164,
+    "other_pct": 6.3,
+    "p": 0.8307
    },
    "silver": {
     "warned": 0,
@@ -6138,22 +5816,22 @@
     "p": null
    },
    "spx": {
-    "warned": 870,
-    "warned_big": 41,
-    "warned_pct": 4.7,
-    "other": 2609,
-    "other_big": 138,
-    "other_pct": 5.3,
-    "p": 0.5049
+    "warned": 712,
+    "warned_big": 38,
+    "warned_pct": 5.3,
+    "other": 2767,
+    "other_big": 141,
+    "other_pct": 5.1,
+    "p": 0.7949
    },
    "sensex": {
-    "warned": 908,
-    "warned_big": 66,
-    "warned_pct": 7.3,
-    "other": 2490,
-    "other_big": 77,
-    "other_pct": 3.1,
-    "p": 0.0
+    "warned": 0,
+    "warned_big": 0,
+    "warned_pct": null,
+    "other": 3398,
+    "other_big": 143,
+    "other_pct": 4.2,
+    "p": null
    }
   },
   "volatility_factors": {
@@ -6204,48 +5882,48 @@
     "up_share": 52,
     "rows": {
      "Model call (2+ points from normal), all layers": {
-      "n": 17,
-      "right": 8,
-      "wrong": 9,
-      "hit": 47.1,
-      "exp": 49.9,
-      "edge": -2.8,
-      "p": 1.0,
-      "up_calls": 8,
-      "down_calls": 9
+      "n": 11,
+      "right": 7,
+      "wrong": 4,
+      "hit": 63.6,
+      "exp": 49.5,
+      "edge": 14.2,
+      "p": 0.3823,
+      "up_calls": 4,
+      "down_calls": 7
      },
      "Model up calls only": {
-      "n": 8,
-      "right": 4,
-      "wrong": 4,
-      "hit": 50.0,
+      "n": 4,
+      "right": 3,
+      "wrong": 1,
+      "hit": 75.0,
       "exp": 52.0,
-      "edge": -2.0,
-      "p": 1.0,
-      "up_calls": 8,
+      "edge": 23.0,
+      "p": 0.6262,
+      "up_calls": 4,
       "down_calls": 0
      },
      "Model down calls only": {
-      "n": 9,
+      "n": 7,
       "right": 4,
-      "wrong": 5,
-      "hit": 44.4,
+      "wrong": 3,
+      "hit": 57.1,
       "exp": 48.0,
-      "edge": -3.6,
-      "p": 1.0,
+      "edge": 9.1,
+      "p": 0.717,
       "up_calls": 0,
-      "down_calls": 9
+      "down_calls": 7
      },
      "Table label, any strength": {
-      "n": 19,
-      "right": 11,
-      "wrong": 8,
-      "hit": 57.9,
-      "exp": 50.7,
-      "edge": 7.2,
-      "p": 0.6481,
-      "up_calls": 13,
-      "down_calls": 6
+      "n": 10,
+      "right": 4,
+      "wrong": 6,
+      "hit": 40.0,
+      "exp": 52.0,
+      "edge": -12.0,
+      "p": 0.5355,
+      "up_calls": 10,
+      "down_calls": 0
      },
      "Table label, Low": {
       "n": 6,
@@ -6259,26 +5937,26 @@
       "down_calls": 0
      },
      "Table label, Moderate or High": {
-      "n": 13,
-      "right": 9,
-      "wrong": 4,
-      "hit": 69.2,
-      "exp": 50.2,
-      "edge": 19.1,
-      "p": 0.2665,
-      "up_calls": 7,
-      "down_calls": 6
+      "n": 4,
+      "right": 2,
+      "wrong": 2,
+      "hit": 50.0,
+      "exp": 52.0,
+      "edge": -2.0,
+      "p": 1.0,
+      "up_calls": 4,
+      "down_calls": 0
      },
      "Label and model agree": {
-      "n": 13,
-      "right": 7,
-      "wrong": 6,
-      "hit": 53.8,
-      "exp": 50.2,
-      "edge": 3.7,
+      "n": 3,
+      "right": 2,
+      "wrong": 1,
+      "hit": 66.7,
+      "exp": 52.0,
+      "edge": 14.7,
       "p": 1.0,
-      "up_calls": 7,
-      "down_calls": 6
+      "up_calls": 3,
+      "down_calls": 0
      }
     }
    },
@@ -6287,48 +5965,48 @@
     "up_share": 62,
     "rows": {
      "Model call (2+ points from normal), all layers": {
-      "n": 16,
-      "right": 11,
-      "wrong": 5,
-      "hit": 68.8,
-      "exp": 51.5,
-      "edge": 17.2,
-      "p": 0.1993,
-      "up_calls": 9,
-      "down_calls": 7
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      },
      "Model up calls only": {
-      "n": 9,
-      "right": 7,
-      "wrong": 2,
-      "hit": 77.8,
-      "exp": 62.1,
-      "edge": 15.7,
-      "p": 0.4976,
-      "up_calls": 9,
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
       "down_calls": 0
      },
      "Model down calls only": {
-      "n": 7,
-      "right": 4,
-      "wrong": 3,
-      "hit": 57.1,
-      "exp": 37.9,
-      "edge": 19.2,
-      "p": 0.4382,
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
       "up_calls": 0,
-      "down_calls": 7
+      "down_calls": 0
      },
      "Table label, any strength": {
-      "n": 21,
-      "right": 15,
-      "wrong": 6,
-      "hit": 71.4,
-      "exp": 54.0,
-      "edge": 17.4,
-      "p": 0.1177,
-      "up_calls": 14,
-      "down_calls": 7
+      "n": 10,
+      "right": 8,
+      "wrong": 2,
+      "hit": 80.0,
+      "exp": 62.1,
+      "edge": 17.9,
+      "p": 0.3367,
+      "up_calls": 10,
+      "down_calls": 0
      },
      "Table label, Low": {
       "n": 6,
@@ -6342,26 +6020,26 @@
       "down_calls": 0
      },
      "Table label, Moderate or High": {
-      "n": 15,
-      "right": 10,
-      "wrong": 5,
-      "hit": 66.7,
-      "exp": 50.8,
-      "edge": 15.9,
-      "p": 0.2871,
-      "up_calls": 8,
-      "down_calls": 7
+      "n": 4,
+      "right": 3,
+      "wrong": 1,
+      "hit": 75.0,
+      "exp": 62.1,
+      "edge": 12.9,
+      "p": 1.0,
+      "up_calls": 4,
+      "down_calls": 0
      },
      "Label and model agree": {
-      "n": 16,
-      "right": 11,
-      "wrong": 5,
-      "hit": 68.8,
-      "exp": 51.5,
-      "edge": 17.2,
-      "p": 0.1993,
-      "up_calls": 9,
-      "down_calls": 7
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
+      "down_calls": 0
      }
     }
    },
@@ -6370,81 +6048,81 @@
     "up_share": 35,
     "rows": {
      "Model call (2+ points from normal), all layers": {
-      "n": 3,
-      "right": 3,
-      "wrong": 0,
-      "hit": 100.0,
-      "exp": 54.9,
-      "edge": 45.1,
-      "p": 0.2284,
-      "up_calls": 1,
-      "down_calls": 2
+      "n": 12,
+      "right": 7,
+      "wrong": 5,
+      "hit": 58.3,
+      "exp": 52.5,
+      "edge": 5.9,
+      "p": 0.7671,
+      "up_calls": 5,
+      "down_calls": 7
      },
      "Model up calls only": {
-      "n": 1,
-      "right": 1,
-      "wrong": 0,
-      "hit": 100.0,
+      "n": 5,
+      "right": 2,
+      "wrong": 3,
+      "hit": 40.0,
       "exp": 35.3,
-      "edge": 64.7,
-      "p": 0.3529,
-      "up_calls": 1,
+      "edge": 4.7,
+      "p": 1.0,
+      "up_calls": 5,
       "down_calls": 0
      },
      "Model down calls only": {
+      "n": 7,
+      "right": 5,
+      "wrong": 2,
+      "hit": 71.4,
+      "exp": 64.7,
+      "edge": 6.7,
+      "p": 1.0,
+      "up_calls": 0,
+      "down_calls": 7
+     },
+     "Table label, any strength": {
+      "n": 24,
+      "right": 12,
+      "wrong": 12,
+      "hit": 50.0,
+      "exp": 43.9,
+      "edge": 6.1,
+      "p": 0.5301,
+      "up_calls": 17,
+      "down_calls": 7
+     },
+     "Table label, Low": {
+      "n": 20,
+      "right": 10,
+      "wrong": 10,
+      "hit": 50.0,
+      "exp": 45.6,
+      "edge": 4.4,
+      "p": 0.8153,
+      "up_calls": 13,
+      "down_calls": 7
+     },
+     "Table label, Moderate or High": {
+      "n": 4,
+      "right": 2,
+      "wrong": 2,
+      "hit": 50.0,
+      "exp": 35.3,
+      "edge": 14.7,
+      "p": 0.6175,
+      "up_calls": 4,
+      "down_calls": 0
+     },
+     "Label and model agree": {
       "n": 2,
       "right": 2,
       "wrong": 0,
       "hit": 100.0,
-      "exp": 64.7,
-      "edge": 35.3,
-      "p": 0.5433,
-      "up_calls": 0,
-      "down_calls": 2
-     },
-     "Table label, any strength": {
-      "n": 24,
-      "right": 10,
-      "wrong": 14,
-      "hit": 41.7,
-      "exp": 47.5,
-      "edge": -5.9,
-      "p": 0.6698,
-      "up_calls": 14,
-      "down_calls": 10
-     },
-     "Table label, Low": {
-      "n": 19,
-      "right": 7,
-      "wrong": 12,
-      "hit": 36.8,
-      "exp": 47.7,
-      "edge": -10.8,
-      "p": 0.3475,
-      "up_calls": 11,
-      "down_calls": 8
-     },
-     "Table label, Moderate or High": {
-      "n": 5,
-      "right": 3,
-      "wrong": 2,
-      "hit": 60.0,
-      "exp": 47.1,
-      "edge": 12.9,
-      "p": 0.654,
-      "up_calls": 3,
-      "down_calls": 2
-     },
-     "Label and model agree": {
-      "n": 3,
-      "right": 3,
-      "wrong": 0,
-      "hit": 100.0,
-      "exp": 54.9,
-      "edge": 45.1,
-      "p": 0.2284,
-      "up_calls": 1,
-      "down_calls": 2
+      "exp": 35.3,
+      "edge": 64.7,
+      "p": 0.1246,
+      "up_calls": 2,
+      "down_calls": 0
      }
     }
    },
@@ -6486,36 +6164,36 @@
       "down_calls": 0
      },
      "Table label, any strength": {
-      "n": 28,
-      "right": 10,
-      "wrong": 18,
-      "hit": 35.7,
-      "exp": 35.0,
-      "edge": 0.7,
-      "p": 1.0,
-      "up_calls": 28,
-      "down_calls": 0
+      "n": 27,
+      "right": 15,
+      "wrong": 12,
+      "hit": 55.6,
+      "exp": 52.8,
+      "edge": 2.8,
+      "p": 0.8412,
+      "up_calls": 11,
+      "down_calls": 16
      },
      "Table label, Low": {
-      "n": 14,
-      "right": 5,
-      "wrong": 9,
-      "hit": 35.7,
-      "exp": 35.0,
-      "edge": 0.7,
-      "p": 1.0,
-      "up_calls": 14,
-      "down_calls": 0
+      "n": 27,
+      "right": 15,
+      "wrong": 12,
+      "hit": 55.6,
+      "exp": 52.8,
+      "edge": 2.8,
+      "p": 0.8412,
+      "up_calls": 11,
+      "down_calls": 16
      },
      "Table label, Moderate or High": {
-      "n": 14,
-      "right": 5,
-      "wrong": 9,
-      "hit": 35.7,
-      "exp": 35.0,
-      "edge": 0.7,
-      "p": 1.0,
-      "up_calls": 14,
+      "n": 0,
+      "right": 0,
+      "wrong": 0,
+      "hit": null,
+      "exp": null,
+      "edge": null,
+      "p": null,
+      "up_calls": 0,
       "down_calls": 0
      },
      "Label and model agree": {
@@ -6551,12 +6229,12 @@
   "watch_split": {
    "gold": {
     "split": "2013-11-20",
-    "n_leads": 23,
-    "n_held": 14,
-    "pooled_obs": 388,
-    "pooled_exp": 379.7,
-    "pooled_lift": 1.02,
-    "pooled_p": 0.34183600959644245
+    "n_leads": 24,
+    "n_held": 15,
+    "pooled_obs": 547,
+    "pooled_exp": 531.2,
+    "pooled_lift": 1.03,
+    "pooled_p": 0.25339685962751884
    },
    "silver": {
     "split": "2013-11-20",
@@ -6565,7 +6243,7 @@
     "pooled_obs": 330,
     "pooled_exp": 363.7,
     "pooled_lift": 0.91,
-    "pooled_p": 0.965137117637765
+    "pooled_p": 0.9635380135426017
    }
   }
  },
@@ -6576,8 +6254,8 @@
    "where": "both calendars",
    "supported": true,
    "title": "Table labels are leans, not day calls; Low labels are now shown in grey",
-   "evidence": "Out of sample (walk-forward, every day 2013-2026: S&P and Sensex labels from rules picked on 2000-2013 only; gold and silver with their data-picked parts re-picked on 2000-2013): S&P Low 46.8% right vs 50.1% by chance, Moderate or High 55.5% vs 53.9% (p 0.3945), all labels 52.4% vs 52.5%; Sensex Low 45.4% right vs 50.2% by chance, Moderate or High 53.2% vs 53.3% (p 0.9724), all labels 50.5% vs 52.2%; Gold Low 47.9% right vs 49.6% by chance, Moderate or High 54.9% vs 51.1% (p 0.1693), all labels 50.0% vs 50.1%; Silver Low 53.9% right vs 51.7% by chance, Moderate or High 52.6% vs 52.2% (p 0.7992), all labels 53.3% vs 51.9%. Pooled edge: Low -0.9 points, Moderate or High +1.0 points; no strength beats chance in any market. The good figures in the published table (S&P Moderate or High 53.9% vs 49.8%, Sensex 54.6% vs 50.1%) come from choosing and scoring the rules on the same years.",
-   "november": "S&P 4 of 10; Sensex 8 of 10; Gold 5 of 10; Silver 4 of 9 (Low labels: S&P 2 of 6; Sensex 5 of 6; Gold 4 of 8)"
+   "evidence": "Retrospective evaluation (every day 2013-2026: S&P and Sensex labels from rules picked on 2000-2013 only; gold and silver features frozen before 2007): S&P Low 45.3% right vs 50.1% by chance, Moderate or High 56.2% vs 53.9% (p 0.2091), all labels 52.3% vs 52.5%; Sensex Low 46.6% right vs 50.2% by chance, Moderate or High 53.1% vs 53.3% (p 0.8969), all labels 50.8% vs 52.2%; Gold Low 52.5% right vs 53.0% by chance, Moderate or High 56.9% vs 53.1% (p 0.1134), all labels 54.2% vs 53.0%; Silver Low 49.2% right vs 49.2% by chance, Moderate or High 54.6% vs 51.9% (p 0.1291), all labels 51.6% vs 50.4%. Pooled edge: Low -1.6 points, Moderate or High +2.0 points; no strength beats chance in any market. The good figures in the published table (S&P Moderate or High 53.9% vs 49.7%, Sensex 54.4% vs 50.0%) come from choosing and scoring the rules on the same years.",
+   "november": "S&P 4 of 10; Sensex 8 of 10; Gold 7 of 14; Silver 7 of 12 (Low labels: S&P 2 of 6; Sensex 5 of 6; Gold 5 of 11; Silver 7 of 12)"
   },
   {
    "id": "model",
@@ -6585,8 +6263,8 @@
    "where": "both calendars",
    "supported": true,
    "title": "Combined model: its probabilities stay, but they are no longer coloured as calls",
-   "evidence": "Walk-forward 2013-2026 (fitted on earlier years; S&P and Sensex also with labels from rules picked on 2000-2013): S&P 50.7% right vs 49.8% by chance (p 0.5807, 1012 calls); Sensex 51.3% right vs 51.6% by chance (p 0.8515, 897 calls); Gold 47.1% right vs 49.8% by chance (p 0.2617, 425 calls); Silver 52.8% right vs 50.6% by chance (p 0.3975, 407 calls). Up calls look right more often only because markets rise more often: S&P up 57.3% vs 57.0%, down 43.5% vs 42.7%; Sensex up 58.6% vs 55.8%, down 48.0% vs 44.2%; Gold up 55.8% vs 53.0%, down 38.0% vs 46.5%; Silver up 51.8% vs 51.7%, down 54.7% vs 48.7%. Model v1.0 (gold, a source model, 2000-2026): 53.8% vs 53.6% (p 0.868).",
-   "november": "S&P 4 of 8; Sensex 4 of 5; Gold 1 of 1; Model v1.0 Gold 4 of 13"
+   "evidence": "Retrospective validation from 2013. Fits begin in 2007. Index tables excluded. Sensex baseline only. S&P 51.3% right vs 51.7% by chance (p 0.7965, 1033 calls); Gold 50.0% right vs 52.0% by chance (p 0.4104, 434 calls); Silver 59.0% right vs 51.6% by chance (p 0.186, 83 calls). Directional calls: S&P up 56.9% vs 56.8%, down 41.4% vs 42.8%; Gold up 51.3% vs 54.1%, down 45.4% vs 44.6%. Model v1.0 (gold, a source model, 2000-2026): 53.8% vs 53.6% (p 0.868).",
+   "november": "S&P 3 of 4; Gold 4 of 5; Model v1.0 Gold 4 of 13"
   },
   {
    "id": "big_days",
@@ -6604,8 +6282,8 @@
     ]
    },
    "title": "Big days: only Venus retrograde (S&P and Sensex) and Jupiter-Pluto 5/9 (S&P) pass a clean test; the other volatility factors are in sample only, and the model's big-day chance is shown as untested",
-   "evidence": "Walk-forward 2013-2026, days the model flags (2+ points above normal) vs other days: S&P big on 4.7% vs 5.3% (p 0.5049, 870 flagged days); Sensex big on 7.3% vs 3.1% (p 0.0, 908 flagged days); Gold big on 3.9% vs 6.5% (p 0.0873, 282 flagged days); Silver never flags a day. The volatility factors on their own: S&P 2000-2012: 12.0% big on factor days vs 8.9% (p 0.0033); S&P 2013-2026: 6.4% big on factor days vs 4.2% (p 0.004); Sensex 2000-2012: 22.8% big on factor days vs 13.2% (p 0.0); Sensex 2013-2026: 7.3% big on factor days vs 2.6% (p 0.0). Clean test (tools/bigday_clean_test.py: the same choice made on 2000-2013 only, scored 2013-2026): S&P picks Venus retrograde, Jupiter-Pluto 5/9; 44 big days vs 31.0 expected (x1.42, p 0.0163; without Feb-May 2020 x1.6, p 0.0024; without 2025 x1.25, p 0.1158). Sensex: nothing is picked by 2013, but the S&P's two factors lift Sensex big days x1.5 (p 0.0113). Gold x0.68, silver x0.88: no.",
-   "november": "S&P 5 big days, 0 flagged by the model, 2 on volatility-factor days (10 factor days); Sensex 2 big days, 2 flagged by the model, 2 on volatility-factor days (9 factor days); Gold 8 big days, 1 flagged by the model; Silver 8 big days, 0 flagged by the model"
+   "evidence": "Walk-forward 2013-2026, days the model flags (2+ points above normal) vs other days: S&P big on 5.3% vs 5.1% (p 0.7949, 712 flagged days); Sensex never flags a day; Gold big on 6.1% vs 6.3% (p 0.8307, 883 flagged days); Silver never flags a day. The volatility factors on their own: S&P 2000-2012: 12.0% big on factor days vs 8.9% (p 0.0033); S&P 2013-2026: 6.4% big on factor days vs 4.2% (p 0.004); Sensex 2000-2012: 22.8% big on factor days vs 13.2% (p 0.0); Sensex 2013-2026: 7.3% big on factor days vs 2.6% (p 0.0). Clean test (tools/bigday_clean_test.py: the same choice made on 2000-2013 only, scored 2013-2026): S&P picks Venus retrograde, Jupiter-Pluto 5/9; 44 big days vs 31.0 expected (x1.42, p 0.0163; without Feb-May 2020 x1.6, p 0.0024; without 2025 x1.25, p 0.1158). Sensex: nothing is picked by 2013, but the S&P's two factors lift Sensex big days x1.5 (p 0.0113). Gold x0.68, silver x0.88: no.",
+   "november": "S&P 5 big days, 0 flagged by the model, 2 on volatility-factor days (10 factor days); Sensex 2 big days, 0 flagged by the model, 2 on volatility-factor days (9 factor days); Gold 8 big days, 0 flagged by the model; Silver 8 big days, 0 flagged by the model"
   },
   {
    "id": "solar_return_days",
@@ -6621,7 +6299,7 @@
    "supported": true,
    "title": "Deep-dive leans are not calls; November confirms it",
    "evidence": "No month's deep dive has a test that passes the multiple-testing correction, and the nominal counts are below what chance gives",
-   "november": "9 of 30 right (30.0% vs 38.9% by chance)"
+   "november": "10 of 32 right (31.2% vs 40.7% by chance)"
   },
   {
    "id": "watch_windows",
@@ -6630,7 +6308,7 @@
    "where_note": "the 2027 calendar shows no watch windows",
    "supported": true,
    "title": "Gold and silver big-move watch windows are marked 'no proven lift'",
-   "evidence": "gold: 14 of 23 leads held in the second half; there 388 big days vs 379.7 expected (lift 1.02, p 0.34); silver: 3 of 17 leads held in the second half; there 330 big days vs 363.7 expected (lift 0.91, p 0.97)",
+   "evidence": "gold: 15 of 24 leads held in the second half; there 547 big days vs 531.2 expected (lift 1.03, p 0.25); silver: 3 of 17 leads held in the second half; there 330 big days vs 363.7 expected (lift 0.91, p 0.96)",
    "november": "Gold 3 big of 4 watch days; Silver 0 big of 0 watch days"
   },
   {
@@ -6638,7 +6316,7 @@
    "applied": false,
    "supported": true,
    "title": "Span rules (Venus-Rahu and Moon-Rahu 6/8) are a lean over the whole span, not a call for each day",
-   "evidence": "Each S&P / Sensex table rule scored as a day-by-day call, 2000-2026: 1 of 20 pass the correction (q < 0.10): Three Saturday in Shukla Paksh on the Sensex (52.6% vs 44.7%); the table's records count each span once, from the close before it to its end",
+   "evidence": "Each S&P / Sensex table rule scored as a day-by-day call, 2000-2026: 1 of 18 pass the correction (q < 0.10): Three Saturday in Shukla Paksh on the Sensex (52.6% vs 44.7%); the table's records count each span once, from the close before it to its end",
    "november": "Moon-Rahu 6/8 31 Oct\u201302 Nov Sensex +1.66% (passed); Moon-Rahu 6/8 31 Oct\u201302 Nov S&P -0.51% (failed); Moon-Rahu 6/8 04 Nov\u201307 Nov Sensex +5.34% (passed); Moon-Rahu 6/8 04 Nov\u201307 Nov S&P -2.54% (failed); Venus-Rahu 6/8 05 Nov\u201322 Nov Sensex +8.56% (passed); Venus-Rahu 6/8 05 Nov\u201322 Nov S&P -10.12% (failed); Moon-Rahu 6/8 27 Nov\u201327 Nov Sensex -1.17% (failed); Moon-Rahu 6/8 27 Nov\u201327 Nov S&P +1.60% (passed)"
   }
  ]

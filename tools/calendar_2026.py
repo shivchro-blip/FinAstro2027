@@ -2470,7 +2470,8 @@ def miss_html(mt):
         if x["gone_states"]:
             new += f" <span class='s'>(ended: {E('; '.join(x['gone_states']))})</span>"
         o.append(f"<tr class='{'' if bad else 's'}'><td class='n'>{dt.date.fromisoformat(x['date']):%a %d %b}</td><td>{E(x['market'].title())}</td>"
-                 f"<td>{E(x['label'])}</td><td class='n'><span class='{'t-up' if x['move'] > 0 else 't-dn'}'>{x['move']:+.2f}%</span></td>"
+                 f"<td>{E(x['label'])}" + (f"<div class='s'>published then: {E(x['published'])}</div>" if x.get("published") else "")
+                 + f"<div class='s'>{E(x.get('why', ''))}</div></td><td class='n'><span class='{'t-up' if x['move'] > 0 else 't-dn'}'>{x['move']:+.2f}%</span></td>"
                  f"<td class='{'bad' if bad else 'ok'}'>{E(x['result'])}</td><td class='s'>{new}</td></tr>")
     o.append("</tbody></table></div>")
     for m, recs in mt["candidates"].items():
@@ -2495,9 +2496,13 @@ def miss_html(mt):
                 if not watch else
                 f"<li><b>{len(watch)} state(s) to watch:</b> {E('; '.join(w['market'] + ': ' + w['state'] for w in watch))}. They lean against the call in both halves "
                 "with q under 0.10. They are not rules: a rule needs a source, then a check on new data.</li>")
-             + "<li><b>The real reason is the label itself.</b> Gold's call was Bullish Low all month from one rule (U2, Mercury with the Sun). "
-               "Low labels are at chance on new data (November review), so a run of rights while gold drifted up turned into a run of wrongs when it fell.</li>"
-               "<li><b>What did change before the fall:</b> Saturn and Jupiter both went stationary (8–12 Dec) and Saturn turned direct, Jupiter retrograde. "
+             + "<li><b>The real reason is the call itself.</b> Gold's December call came from the same rules all month "
+               f"({E('; '.join(sorted({w.strip() for x in mt['days'] if x['market'] == 'gold' for w in x.get('why', '').split(';') if w.strip()})))}), each at chance on its own. "
+               "A fixed bullish call is right while gold drifts up and wrong when it falls; it carries no timing.</li>"
+             + ("<li><b>The labels were rebuilt on 15 Dec.</b> The full refresh brought your karaka rule K-B1 (added 9 Dec) into the signal table, so 2–15 Dec "
+                "now read Bullish Moderate where the calendar showed Bullish Low at the time. The table scores the rebuilt labels; the published ones are shown "
+                "under them.</li>" if any(x.get("published") for x in mt["days"]) else "")
+             + "<li><b>What did change before the fall:</b> Saturn and Jupiter both went stationary (8–12 Dec) and Saturn turned direct, Jupiter retrograde. "
                "On 26 years of gold, stationary Jupiter sessions rose 49% vs 53% and two slow planets stationary at once rose more often, not less: no edge.</li>"
                "<li>This table updates every time a day is scored, so a state that keeps turning up in misses will show here first.</li></ul></div>")
     o.append(f"<p class='s'>{E(mt['method'])} Made {E(mt['made'])}.</p>")
