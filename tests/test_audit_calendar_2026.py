@@ -10,6 +10,7 @@ import collections
 import datetime as dt
 import importlib.util
 import json
+import os
 import pathlib
 import re
 import sys
@@ -19,7 +20,8 @@ import pytest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT))
-PAGE = ROOT / "reports" / "calendar_2026-11-24_to_2026-12-31_ET.html"
+REPORTS = ROOT / ("build/pdfref" if os.environ.get("FINASTRO_TEST_BUILD") == "1" else "reports")
+PAGE = REPORTS / "calendar_2026-11-24_to_2026-12-31_ET.html"
 DATA = ROOT / "build" / "pdfref" / "calendar_2026-11-24_to_2026-12-31_ET.json"
 
 
@@ -256,7 +258,7 @@ def test_ids_unique_and_internal_links_resolve(page_html):
     assert not dup
     links = set(re.findall(r"href=[\"']#([^\"']+)[\"']", page_html))
     assert links and links <= set(ids)
-    other = ROOT / "reports" / "calendar_2027_NY_master.html"
+    other = REPORTS / "calendar_2027_NY_master.html"
     ids27 = set(re.findall(r"\bid=[\"']([^\"']+)[\"']", other.read_text(encoding="utf-8")))
     assert set(re.findall(r"href=[\"']calendar_2027_NY_master\.html#([^\"']+)[\"']", page_html)) <= ids27
 

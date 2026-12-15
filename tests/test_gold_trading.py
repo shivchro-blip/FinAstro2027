@@ -8,13 +8,15 @@ import csv
 import datetime as dt
 import importlib.util
 import json
+import os
 import pathlib
 
 import pytest
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RES = ROOT / "build" / "pdfref" / "gold_trading_test_ET.json"
-PAGE = ROOT / "reports" / "calendar_2026-11-24_to_2026-12-31_ET.html"
+REPORTS = ROOT / ("build/pdfref" if os.environ.get("FINASTRO_TEST_BUILD") == "1" else "reports")
+PAGE = REPORTS / "calendar_2026-11-24_to_2026-12-31_ET.html"
 
 
 def _export():

@@ -1,5 +1,7 @@
 # Phase 2C independent review • PR 94
 
+See the [final integration record](Phase2C_Integration.md) for the reconciled dependency order, updated catalogue and completed calendar checks. Earlier measurements below are historical.
+
 ## Research log • 14–15 December 2026
 
 Continuation of FinAstro_Research_Log.md and [Phase 2A/B](Phase2.md). The reference commit is 8c25d43. Keep the original reports, historical model measurements and frozen calls as archival records. Use the regenerated evidence below for the changed calculations. No optimization or merge authorized.
