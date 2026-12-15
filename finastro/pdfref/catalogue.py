@@ -827,8 +827,23 @@ win("ta_s34a11_saturn_jupiter_sagittarius", "Saturn with Jupiter in Sagittarius"
     "Saturn and Jupiter both in Sagittarius.", lambda s: s["Saturn"].sign == "Sagittarius" == s["Jupiter"].sign, ("Saturn", "Jupiter"), SIGNCALC)
 win("ta_s34a12_rahu_cancer_no_benefic", "Rahu in Cancer without any benefic", (S(34, 12, 155, "A"),), "Gold can rally", GOLD,
     "Rahu in Cancer, no benefic in Cancer.", lambda s: s["Rahu"].sign == "Cancer" and not [b for b in GRAHA_BEN if s[b].sign == "Cancer"], ("Rahu",), SIGNCALC)
+
+
+def _b1_contacts(s):
+    if s["Sun"].nak != "Anuradha":
+        return False
+    return tuple(aspected_by_any(s, "Sun", GRAHA_BEN)) or False
+
+
+# A contact can change just before the star expires, even in the same hour.
+_b1_contacts.boundaries = [lambda s: s["Sun"].nak] + [
+    lambda s, b=b: s[b].sign_i for b in ("Sun", *GRAHA_BEN)
+]
+_b1_contacts.boundary_resolution = dt.timedelta(seconds=1)
+
+
 win("ta_s34b01_sun_anuradha_benefic", "Sun on Anuradha with or aspected by benefic", (S(34, 1, 156, "B 'When gold can fall?'"),), "Gold can fall", GOLD,
-    "Sun in Anuradha with a benefic in the sign or aspecting it.", lambda s: s["Sun"].nak == "Anuradha" and tuple(aspected_by_any(s, "Sun", GRAHA_BEN)) or False, ("Sun",), NAKCALC)
+    "Sun in Anuradha with a benefic in the sign or aspecting it.", _b1_contacts, ("Sun",), NAKCALC)
 win("ta_s34b03_saturn_or_mercury_gemini", "Saturn or Mercury in Gemini", (S(34, 3, 156, "B"),), "Gold Bearish", GOLD,
     "Saturn or Mercury in Gemini.", lambda s: tuple(b for b in ("Saturn", "Mercury") if s[b].sign == "Gemini") or False, (), SIGNCALC,
     existing=("cfg_gold_bearish_02_saturn_or_mercury_in_gemini",))
