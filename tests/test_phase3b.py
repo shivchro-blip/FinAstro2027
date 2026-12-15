@@ -106,3 +106,40 @@ def test_exclusion_from_net_and_model(monkeypatch):
     e = bt.score(dict(rule_id=B1.id, day=None, start=event.start, end=event.end, tone="Bearish"))
     assert (e["entry_date"], e["exit_date"], e["outcome"]) == ("2022-12-02", "2022-12-09", "FLAT")
     assert e["n_days"] == 5 and e["ret"] == 0.06
+
+
+def test_historical_component_ledger():
+    with (DOC / "phase3b_u4_deduplication_ledger.csv").open(encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 1529
+    assert sum(int(x["fall_count_before"]) for x in rows) == 1224
+    assert sum(int(x["fall_count_after"]) for x in rows) == 1081
+    changes = Counter()
+    for x in rows:
+        before, after = x["tone_before"], x["tone_after"]
+        if before != after:
+            changes[before, after] += 1
+        for field in ("entry_date", "exit_date", "raw_pct", "end"):
+            assert x[field+"_before"] == x[field+"_after"]
+        if "Sun with Ketu" not in x["fall_before"]:
+            assert before == after
+            continue
+        start, end = (dt.datetime.fromisoformat(x[k]).astimezone(UTC) for k in ("start", "end_after"))
+        _, rise, fall = user_rules.sun_state(engine.snapshot(start + (end-start)/2))
+        assert "; ".join(fall) == x["fall_after"]
+        assert ("Bullish" if len(rise)>len(fall) else "Bearish" if len(rise)<len(fall) else "Neutral") == after
+    assert changes == {("Bearish", "Neutral"): 49, ("Neutral", "Bullish"): 30}
+    assert Counter(x["outcome_after"] for x in rows) == {"WORKED":508, "FAILED":417, "FLAT":195, "NOT SCORED":409}
+
+
+def test_b1_historical_ledger():
+    with (DOC / "phase3b_b1_boundary_ledger.csv").open(encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    assert len(rows) == 38
+    assert Counter(x["changed"] for x in rows) == {"":36, "end":1, "added":1}
+    for x in rows:
+        if x["changed"] == "added":
+            assert x["outcome_after"] == "FLAT"
+        else:
+            assert x["outcome_after"] == x["outcome_before"]
+            assert x["raw_pct_before"] == x["raw_pct_after"]

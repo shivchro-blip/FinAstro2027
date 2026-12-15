@@ -24,3 +24,7 @@ The published U3 result remains 60/134 on 157 records, B1 10/26 on 37. U3 annual
 Two implementation reviews remain. B1 misses 20:17:29–20:21:03 ET on 2 December 2022, a flat five-session extra fragment. Test and declare competing primitive boundaries before a separately authorized change. The U4 node alias changes 79 hypothetical component directions in 1,529 segments. No extra daily net vote. Preserve shared seventh aspects, K-S2 and historical outputs. See Phase3B_Implementation_Findings.md.
 
 Run bash run.sh from the evidence package as described in README.md. Two isolated runs agreed across 30 files. The registry has 12 research-only propositions for 2027. Keep the freeze independent of production and do not promote any signal. Await independent review.
+
+## Correction review
+
+The preceding text records the original retrospective result. [Phase3B_Remediation.md](Phase3B_Remediation.md) documents the subsequent replay, including 38 historical B1 segments. The original report and research data remain unchanged.
