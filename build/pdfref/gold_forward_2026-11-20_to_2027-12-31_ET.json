@@ -3,9 +3,56 @@
  "time_zone": "America/New_York",
  "best_rules": [
   "ta_s34a09_mars_aspected_saturn_jupiter_retro",
+  "user_k_b1_karaka_good_sign",
   "user_u2_mercury"
  ],
  "best_windows": [
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-11-16T14:13:35+00:00",
+   "end": "2026-12-16T04:55:18+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 29.6,
+   "facts": {
+    "value": "Sun in Scorpio (friend); Mars in Leo (friend); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun on Anuradha with or aspected by benefic [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bearish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ]
+   }
+  },
   {
    "rule_id": "user_u2_mercury",
    "title": "U2 - Mercury with the Sun",
@@ -24,13 +71,20 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) [Bearish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
      "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
      "Sun on Anuradha with or aspected by benefic [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Saturn with / aspecting the Sun [Bearish]",
@@ -38,6 +92,56 @@
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bearish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2026-12-16T04:55:18+00:00",
+   "end": "2027-01-14T15:40:46+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 29.4,
+   "facts": {
+    "value": "Sun in Sagittarius (friend); Mars in Leo (friend); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Moon darshan on Saturday (gold) [Bearish]",
+     "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) [Bearish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -59,17 +163,76 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Moon darshan on Saturday (gold) [Bearish]",
      "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) [Bearish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Saturn with / aspecting the Sun [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-01-14T15:40:46+00:00",
+   "end": "2027-01-24T20:01:52+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 10.2,
+   "facts": {
+    "value": "Mars in Leo (friend); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Mercury rises in West [Bearish]",
+     "Moon darshan on Saturday (gold) [Bearish]",
+     "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) [Bearish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ],
+    "failed": [
+     "Venus in Jyeshtha with or aspected by benefic [Bearish]"
     ]
    }
   },
@@ -91,14 +254,23 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
      "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Mercury rises in West [Bearish]",
      "Moon darshan on Saturday (gold) [Bearish]",
      "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) [Bearish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) [Bearish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
@@ -106,7 +278,61 @@
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
     ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ],
     "failed": [
+     "Venus in Jyeshtha with or aspected by benefic [Bearish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-01-24T20:01:52+00:00",
+   "end": "2027-03-09T18:43:35+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 43.9,
+   "facts": {
+    "value": "Mars in Leo (friend); Jupiter in Cancer (exalted)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) [Bullish]",
+     "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) [Bearish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ],
+    "failed": [
+     "Sun enters Aquarius on a Friday [Bullish]",
      "Venus in Jyeshtha with or aspected by benefic [Bearish]"
     ]
    }
@@ -129,20 +355,71 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
      "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) [Bullish]",
      "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) [Bearish]",
      "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
      "User Sun model: net rise vs fall signals [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]"
     ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ],
     "failed": [
      "Sun enters Aquarius on a Friday [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-03-09T18:43:35+00:00",
+   "end": "2027-03-15T01:30:28+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 5.3,
+   "facts": {
+    "value": "Jupiter in Cancer (exalted)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -164,13 +441,65 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
      "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U4 - Saturn with / aspecting the Sun [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-03-15T01:30:28+00:00",
+   "end": "2027-04-14T09:58:35+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 30.4,
+   "facts": {
+    "value": "Sun in Pisces (friend); Jupiter in Cancer (exalted)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars retrograde [Bullish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -192,13 +521,60 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Rahu in Dhanishta (market and bullion risk) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Saturn with / aspecting the Sun [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-04-14T09:58:35+00:00",
+   "end": "2027-04-26T06:17:20+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 11.8,
+   "facts": {
+    "value": "Sun in Aries (exalted); Jupiter in Cancer (exalted)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -220,10 +596,107 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
      "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-04-26T06:17:20+00:00",
+   "end": "2027-05-15T06:50:09+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 19.0,
+   "facts": {
+    "value": "Sun in Aries (exalted); Mars in Leo (friend); Jupiter in Cancer (exalted)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mercury rises in West [Bearish]",
+     "Moon darshan (first sighting) on Monday or Friday [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-05-15T06:50:09+00:00",
+   "end": "2027-06-25T23:49:13+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 41.7,
+   "facts": {
+    "value": "Mars in Leo (friend); Jupiter in Cancer (exalted)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Moon darshan on Saturday (gold) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Saturn or Mercury in Gemini [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]",
+     "Venus in Rohini [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -245,14 +718,26 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Saturn or Mercury in Gemini [Bearish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Venus with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Saturn with / aspecting the Sun [Bearish]",
      "User Sun model: net rise vs fall signals [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
     ]
    }
   },
@@ -274,11 +759,18 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
      "Saturn or Mercury in Gemini [Bearish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
      "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Venus with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
@@ -288,6 +780,142 @@
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]",
      "Venus in Punarvasu [Bearish]",
      "Venus in Rohini [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-06-25T23:49:13+00:00",
+   "end": "2027-07-04T23:04:41+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 9.0,
+   "facts": {
+    "value": "Mars in Leo (friend); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Saturn or Mercury in Gemini [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-07-04T23:04:41+00:00",
+   "end": "2027-07-17T00:19:13+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 12.1,
+   "facts": {
+    "value": "Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Saturn or Mercury in Gemini [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]",
+     "Venus in Punarvasu [Bearish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-07-17T00:19:13+00:00",
+   "end": "2027-08-17T08:44:03+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 31.4,
+   "facts": {
+    "value": "Sun in Cancer (friend); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Saturn or Mercury in Gemini [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]",
+     "Venus in Punarvasu [Bearish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -309,16 +937,74 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Saturn or Mercury in Gemini [Bearish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
      "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Venus with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
      "User Sun model: net rise vs fall signals [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-08-17T08:44:03+00:00",
+   "end": "2027-09-17T08:40:46+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 31.0,
+   "facts": {
+    "value": "Sun in Leo (own); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Mercury rises in West [Bearish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ],
+    "failed": [
+     "Rise of Jupiter [Bearish]"
     ]
    }
   },
@@ -340,15 +1026,68 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Mercury rises in West [Bearish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U2 - Venus with / aspecting the Sun [Bullish]",
      "U4 - Rahu with / aspecting the Sun (incl. Sun with Ketu) [Bearish]",
      "User Sun model: net rise vs fall signals [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-09-17T08:40:46+00:00",
+   "end": "2027-10-07T19:59:03+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 20.5,
+   "facts": {
+    "value": "Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Moon darshan (first sighting) on Monday or Friday [Bullish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Jupiter with / aspecting the Sun [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "failed": [
+     "Rise of Jupiter [Bearish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -370,14 +1109,70 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Jupiter with / aspecting the Sun [Bullish]",
      "U2 - Venus with / aspecting the Sun [Bullish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
     ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ],
     "failed": [
      "Rise of Jupiter [Bearish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-10-07T19:59:03+00:00",
+   "end": "2027-11-16T20:29:03+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 40.0,
+   "facts": {
+    "value": "Mars in Scorpio (own); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Moon darshan (first sighting) on Monday or Friday [Bullish]",
+     "Moon darshan on Saturday (gold) [Bearish]",
+     "New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in Libra aspected by (or with) malefics [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -399,12 +1194,22 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
      "Sun in Libra aspected by (or with) malefics [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - Venus with / aspecting the Sun [Bullish]",
      "U4 - Saturn with / aspecting the Sun [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
     ]
    }
   },
@@ -426,17 +1231,107 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Moon darshan on Saturday (gold) [Bearish]",
      "New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
      "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
      "U2 - Venus with / aspecting the Sun [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "User Sun model: net rise vs fall signals [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-11-16T20:29:03+00:00",
+   "end": "2027-11-18T03:15:56+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 1.3,
+   "facts": {
+    "value": "Sun in Scorpio (friend); Mars in Scorpio (own); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-11-18T03:15:56+00:00",
+   "end": "2027-11-26T13:15:00+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 8.4,
+   "facts": {
+    "value": "Sun in Scorpio (friend); Mars in Sagittarius (friend); Jupiter in Leo (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun on Anuradha with or aspected by benefic [Bearish]",
+     "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - Venus with / aspecting the Sun [Bullish]",
+     "User Sun model: net rise vs fall signals [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -458,16 +1353,107 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Moon darshan (first sighting) on Monday or Friday [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
      "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
      "Sun on Anuradha with or aspected by benefic [Bearish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "User Sun model: net rise vs fall signals [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-11-26T13:15:00+00:00",
+   "end": "2027-12-16T11:09:22+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 19.9,
+   "facts": {
+    "value": "Sun in Scorpio (friend); Mars in Sagittarius (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Moon darshan (first sighting) on Monday or Friday [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Saturn or Rahu nakshatra (user note) [Bearish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun on Anuradha with or aspected by benefic [Bearish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-12-16T11:09:22+00:00",
+   "end": "2027-12-27T07:35:09+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 10.9,
+   "facts": {
+    "value": "Sun in Sagittarius (friend); Mars in Sagittarius (friend)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
+     "Rahu & Mars together in any sign [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   },
@@ -489,15 +1475,64 @@
    "hist": "176/291 (60% vs base 57%), avg +0.62%, right in 20/26 yrs",
    "conc": {
     "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mars, Saturn or Jupiter retrograde (user note, karakas) [Bullish]",
      "Mercury rises in West [Bearish]",
      "Rahu & Mars together in any sign [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
      "Sun and Moon on the same degree (new moon) [Bullish]",
      "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
      "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
      "U2 - waxing Moon with / aspecting the Sun [Bullish]",
      "U4 - Saturn with / aspecting the Sun [Bearish]",
      "User Sun model: net rise vs fall signals [Bullish]",
      "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bearish]"
+    ],
+    "best": [
+     "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) [Bullish]"
+    ]
+   }
+  },
+  {
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "start": "2027-12-27T07:35:09+00:00",
+   "end": "2028-01-14T21:54:22+00:00",
+   "bodies": [
+    "Sun",
+    "Mars",
+    "Jupiter"
+   ],
+   "days": 18.6,
+   "facts": {
+    "value": "Sun in Sagittarius (friend); Mars in Capricorn (exalted)"
+   },
+   "verdict": "Favourable for rising gold prices (Bullish)",
+   "hist": "194/336 (58% vs base 57%), avg +0.74%, right in 19/26 yrs",
+   "conc": {
+    "other": [
+     "Ketu in a watery sign (user note, karakas) [Bearish]",
+     "Mercury rises in West [Bearish]",
+     "Rahu & Mars together in any sign [Bullish]",
+     "Rahu or Saturn in a watery sign (user note, karakas) [Bullish]",
+     "Sun and Moon on the same degree (new moon) [Bullish]",
+     "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) [Bullish]",
+     "Sun in a Venus, Mercury or Jupiter nakshatra (user note) [Bullish]",
+     "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) [Bearish]",
+     "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) [Bullish]",
+     "U2 - waxing Moon with / aspecting the Sun [Bullish]",
+     "U4 - Saturn with / aspecting the Sun [Bearish]",
+     "User Sun model: net rise vs fall signals [Bullish]",
+     "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bearish]"
+    ],
+    "best": [
+     "U2 - Mercury with the Sun [Bullish]"
     ]
    }
   }
@@ -506,13 +1541,16 @@
   {
    "frm": "2026-11-20",
    "to": "2026-12-01",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2026-12-02",
    "to": "2026-12-15",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -520,13 +1558,16 @@
   {
    "frm": "2026-12-16",
    "to": "2026-12-21",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2026-12-22",
    "to": "2027-01-09",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -534,13 +1575,16 @@
   {
    "frm": "2027-01-10",
    "to": "2027-01-13",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-01-14",
    "to": "2027-01-27",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -548,13 +1592,16 @@
   {
    "frm": "2027-01-28",
    "to": "2027-02-12",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-02-13",
    "to": "2027-02-23",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -562,13 +1609,16 @@
   {
    "frm": "2027-02-24",
    "to": "2027-03-11",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-03-12",
    "to": "2027-03-14",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -576,13 +1626,16 @@
   {
    "frm": "2027-03-15",
    "to": "2027-04-04",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-04-05",
    "to": "2027-04-13",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -590,13 +1643,16 @@
   {
    "frm": "2027-04-14",
    "to": "2027-04-21",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-04-22",
    "to": "2027-05-05",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -604,13 +1660,16 @@
   {
    "frm": "2027-05-06",
    "to": "2027-05-14",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-05-15",
    "to": "2027-05-22",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -618,13 +1677,16 @@
   {
    "frm": "2027-05-23",
    "to": "2027-06-14",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-06-15",
    "to": "2027-07-16",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -632,13 +1694,16 @@
   {
    "frm": "2027-07-17",
    "to": "2027-07-29",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-07-30",
    "to": "2027-08-13",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -646,13 +1711,16 @@
   {
    "frm": "2027-08-14",
    "to": "2027-08-16",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-08-17",
    "to": "2027-08-30",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -660,13 +1728,16 @@
   {
    "frm": "2027-08-31",
    "to": "2027-09-16",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-09-17",
    "to": "2027-09-20",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -674,13 +1745,16 @@
   {
    "frm": "2027-09-21",
    "to": "2027-10-17",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-10-18",
    "to": "2027-10-20",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -688,13 +1762,16 @@
   {
    "frm": "2027-10-21",
    "to": "2027-11-04",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-11-05",
    "to": "2027-11-16",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -702,13 +1779,16 @@
   {
    "frm": "2027-11-17",
    "to": "2027-11-25",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-11-26",
    "to": "2027-12-14",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -716,13 +1796,16 @@
   {
    "frm": "2027-12-15",
    "to": "2027-12-15",
-   "up": [],
+   "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)"
+   ],
    "down": []
   },
   {
    "frm": "2027-12-16",
    "to": "2027-12-31",
    "up": [
+    "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
     "U2 - Mercury with the Sun"
    ],
    "down": []
@@ -902,6 +1985,72 @@
    "status": "At chance",
    "best": false,
    "upcoming": 7
+  },
+  "user_k_b1_karaka_good_sign": {
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "status": "Consistent",
+   "best": true,
+   "upcoming": 20
+  },
+  "user_k_b2_sun_aspected_by_benefic": {
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 20
+  },
+  "user_k_b3_sun_with_benefic_friendly_sign": {
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 5
+  },
+  "user_k_b4_mars_saturn_jupiter_retrograde": {
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 5
+  },
+  "user_k_b5_rahu_or_saturn_watery": {
+   "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 2
+  },
+  "user_k_b6_karaka_trine_or_with_rahu": {
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 6
+  },
+  "user_k_s1_karaka_bad_sign": {
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 8
+  },
+  "user_k_s2_karaka_aspected_by_saturn_ketu": {
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 10
+  },
+  "user_k_s3_karaka_with_saturn_ketu": {
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 7
+  },
+  "user_k_s4_ketu_watery": {
+   "title": "Ketu in a watery sign (user note, karakas)",
+   "status": "Too few to judge (1/4, leans wrong)",
+   "best": false,
+   "upcoming": 1
+  },
+  "user_k_s5_karaka_trine_or_with_ketu": {
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "status": "At chance",
+   "best": false,
+   "upcoming": 11
   },
   "doc26_gold_bull_11_venus_rohini": {
    "title": "Venus in Rohini",

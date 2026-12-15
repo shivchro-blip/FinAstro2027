@@ -95,3 +95,6 @@ build/pdfref/backtest/days_*.json.gz
 # --- Nitya Yoga Research Engine: local database, raw downloads and run artifacts (rebuildable; see nitya_yoga/documentation)
 build/nitya_yoga/
 !reports/nitya_yoga_dashboard.html
+
+# --- gold trading test: the Aurum engine environment and exported CSVs (gold_trading/) ---
+build/gold_trading/

@@ -1,5 +1,7 @@
 # FinAstro 2027
 
+**How to run things (gold swing calls, calendars, refresh, tests): see [HELP.md](HELP.md).**
+
 A Vedic financial-astrology calendar for 2027, rebuilt from the structure of
 *Parth Prophecies 2026* but computed rather than transcribed.
 
