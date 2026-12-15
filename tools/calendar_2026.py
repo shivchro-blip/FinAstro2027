@@ -2296,7 +2296,10 @@ def gt_html(gt):
     o.append("<div class='callout'><b>What it means, in plain words</b><ul>"
              f"<li><b>One thing passed: the gold calls marked Moderate or High.</b> Trading only those turned $100,000 into ${mh['final']:,}, "
              f"with a worst fall of just {abs(mh['worst_drop_pct']):.0f}%, while being in the market on only about one day in five. "
-             f"It beat {mh['chance']['share_beaten']:.0f}% of the look-alikes and made money in both halves (stronger before 2020).</li>"
+             f"It beat {mh['chance']['share_beaten']:.0f}% of the look-alikes and made money in both halves ("
+             + ("stronger before 2020" if mh["sharpe_by_period"]["2013-2019"] > 1.25 * mh["sharpe_by_period"]["2020-2026"]
+                else "stronger from 2020" if mh["sharpe_by_period"]["2020-2026"] > 1.25 * mh["sharpe_by_period"]["2013-2019"] else "about equally")
+             + ").</li>"
              f"<li><b>It is promising, not proven.</b> We tested four astrology strategies here, and many more ideas over the project, so one good result can still be luck. "
              "Paper-trade it (write down each trade, no money) through 2027 before using real money.</li>"
              f"<li><b>Your karaka rules looked good overall (${kk['final']:,}) but are not stable:</b> all the gain came in 2013–2019; from 2020 they lost.</li>"
