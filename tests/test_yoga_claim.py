@@ -6,6 +6,7 @@ arithmetic, the published record (build/pdfref/yoga_claim_ET.json) and its place
 import datetime as dt
 import importlib.util
 import json
+import os
 import pathlib
 import re
 import sys
@@ -15,7 +16,8 @@ import pytest
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 JS = ROOT / "build" / "pdfref" / "yoga_claim_ET.json"
-PAGE = ROOT / "reports" / "calendar_2026-11-24_to_2026-12-31_ET.html"
+REPORTS = ROOT / ("build/pdfref" if os.environ.get("FINASTRO_TEST_BUILD") == "1" else "reports")
+PAGE = REPORTS / "calendar_2026-11-24_to_2026-12-31_ET.html"
 PAGE_DATA = ROOT / "build" / "pdfref" / "calendar_2026-11-24_to_2026-12-31_ET.json"
 
 

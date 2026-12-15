@@ -6,11 +6,13 @@ traditional timing rules (tools/western_timing_rules.py) are loaded, summarised 
 import datetime as dt
 import importlib.util
 import json
+import os
 import pathlib
 import re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-PAGE = ROOT / "reports" / "calendar_2026-11-24_to_2026-12-31_ET.html"
+REPORTS = ROOT / ("build/pdfref" if os.environ.get("FINASTRO_TEST_BUILD") == "1" else "reports")
+PAGE = REPORTS / "calendar_2026-11-24_to_2026-12-31_ET.html"
 WT = ROOT / "build" / "pdfref" / "western_timing_rules_ET.json"
 
 
@@ -76,7 +78,7 @@ def test_page_layout_and_script():
     assert "class='hero'" in h and "class='links'" in h and "id='totop'" in h
     js = h[h.rindex("<script>"):]
     assert js.count("(function(){") == js.count(";(function(){") >= 3
-    p27 = (ROOT / "reports" / "calendar_2027_NY_master.html").read_text(encoding="utf-8")
+    p27 = (REPORTS / "calendar_2027_NY_master.html").read_text(encoding="utf-8")
     assert 'class="hero"' in p27 and '<tbody id="t">' in p27 and 'id="cnt"' in p27
 
 

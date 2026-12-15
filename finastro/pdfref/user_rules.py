@@ -73,6 +73,10 @@ def _contacts(group, waxing_moon):
         if "Rahu" in group and s["Ketu"].sign_i == s["Sun"].sign_i:
             hits.append("Rahu aspects via 7th (Sun with Ketu)")
         return "; ".join(dict.fromkeys(hits)) or False
+    bodies = ("Sun", *group) + (("Moon",) if waxing_moon else ())
+    p.boundaries = [lambda s, b=b: s[b].sign_i for b in bodies]
+    if waxing_moon:
+        p.boundaries.append(lambda s: s.paksha)
     return p
 
 

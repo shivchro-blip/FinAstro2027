@@ -12,8 +12,7 @@ Steps, in the order the user approved (27 Nov 2026):
   5. N1-N5, T2, T3, T5-T7  Annual rules: Aries-ingress and lunation charts (Tajika Nilakanthi, Prakirna 36-43;
      Hayanaratna 1.7) and the NYSE annual return (Hayanaratna 1.7, 4, 5, 6).
 
-Method: PROJECT_KNOWLEDGE section 6 (tools/backtest_market.py) for daily and monthly rules: entry = last close
-before the event, windows of 3+ days to the last close inside (clipped to the Nov-Nov year), instants on the
+Method: PROJECT_KNOWLEDGE section 6 (tools/backtest_market.py) for daily and monthly rules: index day rules enter at the first session open on or after the date, timed rules use the prior close, windows of 3+ days to the last close inside (clipped to the Nov-Nov year), instants on the
 5-session move, |move| < 0.5% FLAT, base = same-length moves in the same Nov-Nov year, one-sided binomial p,
 Benjamini-Hochberg q per market. Annual rules have one case a year, so they are compared with the other years
 (up-rate and mean) instead of a same-year base. Sidereal Lahiri, mean node, whole-sign houses; Vedic (Parashari)
@@ -273,7 +272,7 @@ class Mkt(BM.Market):
             b = a + e.get("h", BM.H)
         if b >= len(self.D) or self.D[b] > self.p1 + dt.timedelta(days=10):
             return None
-        return dict(entry=self.D[a], n=b - a, ret=(self.C[b] / self.C[a] - 1) * 100, year=y)
+        return self.result(a, b, y, bool(e.get("day")) and self.key in ("spx", "sensex"))
 
 
 def markets():

@@ -176,7 +176,7 @@ def rule_changes(a, b):
         else:
             B.configure_metal(metal)
         B.P0, B.P1 = a - dt.timedelta(days=1), b + dt.timedelta(days=1)
-        for e in B.collect(ctxs):
+        for e in B.effective_events(ctxs):
             if e["tone"] not in ("Bullish", "Bearish") or e["day"] is not None:          # Mixed / Neutral rules are not scored
                 continue
             st = status.get((metal, e["rule_id"]), "")

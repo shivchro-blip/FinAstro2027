@@ -15,8 +15,7 @@ signal and its size the strength (3+ High, 2 Moderate, 1 Low). Instants and sing
 calendar rows count for the 5 sessions they were scored on; windows (including calendar windows such as
 Three Saturdays in Shukla Paksha, a whole fortnight) while they last. Robust big-move factors
 (market_summary_2000-2026_ET.json) are shown as Volatile on days with no direction call.
-Check of the selection itself: picked the same way on 2000-2013, these rules gave 61.8% vs
-59.2% (S&P) and 57.3% vs 56.4% (Sensex) on 2013-2026 - a small edge, not significant.
+These full-sample labels are descriptive and excluded from the combined model.
 Writes build/pdfref/market_signals_2026-11-23_to_2027-12-31_ET.html (+ .json).
 """
 from __future__ import annotations
@@ -55,16 +54,17 @@ def rec(r):
     return f"{r['worked']}/{r['worked'] + r['failed']} ({r['hit_rate']}% vs {r['base_rate']}%, p {r['p_value']})"
 
 
-def sessions_from(d, n=5):
+def sessions_from(d, n=5, *, closed=()):
     out, x = [], d
     while len(out) < n:
-        if x.weekday() < 5:
+        if x.weekday() < 5 and x not in closed:
             out.append(x)
         x += dt.timedelta(days=1)
     return out
 
 
 def main():
+    from forward_daybyday import CLOSED
     mb = json.load(open(OUT / "market_backtest_2000-2026_ET.json"))
     cb = json.load(open(OUT / "calendar_rules_backtest_2000-2026_ET.json"))
     ms = json.load(open(OUT / "market_summary_2000-2026_ET.json"))
@@ -86,8 +86,8 @@ def main():
         if not r:
             continue
         f0, t0 = dt.date.fromisoformat(f["frm"]), dt.date.fromisoformat(f["to"])
-        days = sessions_from(f0) if (t0 - f0).days < 2 else [f0 + dt.timedelta(days=i) for i in range((t0 - f0).days + 1)]
         for k in NAMES:
+            days = sessions_from(f0, closed=CLOSED[k]) if (t0 - f0).days < 2 else [f0 + dt.timedelta(days=i) for i in range((t0 - f0).days + 1)]
             for d in days:
                 calls[k][d].append(f["rule_id"])
     for f in cb.get("forward_2027", []):
@@ -100,7 +100,7 @@ def main():
                 days = [d0 + dt.timedelta(days=i) for i in range((d1 - d0).days + 1)]
             else:                                              # a single day, scored on the next 5 sessions
                 start = d0 + dt.timedelta(days=(7 - d0.weekday()) % 7) if d0.weekday() >= 5 else d0
-                days = sessions_from(start)
+                days = sessions_from(start, closed=CLOSED[k])
             for d in days:
                 calls[k][d].append(f["rule_id"])
     vol = {k: collections.defaultdict(list) for k in NAMES}
@@ -114,7 +114,7 @@ def main():
         days = []
         d = A
         while d <= B:
-            if d.weekday() < 5:
+            if d.weekday() < 5 and d not in CLOSED[k]:
                 ids = list(dict.fromkeys(calls[k].get(d, [])))
                 net = sum(PTS[rules[i]["st"]] * (1 if rules[i]["tone"] == "Bullish" else -1) for i in ids)
                 vv = list(dict.fromkeys(vol[k].get(d, [])))
@@ -167,7 +167,7 @@ caption{{text-align:left;font-weight:700;font-size:16px;padding:0 0 10px}}
 th,td{{border-bottom:1px solid #d0d7de;padding:8px 10px;text-align:left;vertical-align:top}} th{{background:#f6f8fa}}
 td:nth-child(-n+3){{white-space:nowrap}} .s{{font-size:12px;color:#57606a}}
 </style></head><body>{tables}
-<p class="s">Only rules that beat chance in both halves of 2000–2026 on both indices are used. Picked this way on 2000–2013, they were right 61.8% vs 59.2% (S&amp;P) and 57.3% vs 56.4% (Sensex) on 2013–2026: a small edge, not proven. Volatile = more ±2% days than usual, either direction.</p>
+<p class="s">Only rules that beat chance in both halves of 2000–2026 on both indices are used. These labels are descriptive. They do not enter the combined model. Volatile = more ±2% days than usual, either direction.</p>
 </body></html>"""
 
 

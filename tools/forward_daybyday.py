@@ -18,7 +18,7 @@ For each day:
     dashas were tested and parked, user 24 Nov 2026);
   * Solar return (the NYSE monthly solar-return astrologer): forecasts covering the day, transit rules active, and the Mars-Jupiter-node lead;
   * the combined probability (tools/combined_probability.py) for each market: up that day, up over the next
-    5 sessions, a big day - from all layers and from the kept layers, fitted on 2000 - 23 Nov 2026.
+    5 sessions, a big day - from all layers and from the kept layers, fitted on mature observations from 2007.
 Writes build/pdfref/daybyday_<start>_to_<end>_ET.{html,json}. Market prices and astrology only.
 """
 from __future__ import annotations
@@ -99,7 +99,7 @@ def catalogue(a, b):
             B.configure_metal(metal)
         B.P0 = dt.datetime.combine(a - dt.timedelta(days=7), dt.time(0), ET)
         B.P1 = dt.datetime.combine(b + dt.timedelta(days=1), dt.time(0), ET)
-        for e in B.collect(ctxs):
+        for e in B.effective_events(ctxs):
             if e["tone"] in ("Bullish", "Bearish", "Mixed", "Neutral"):
                 evs.append((metal, e))
     DR = load(ROOT / "tools" / "day_report.py", "drp")
@@ -244,7 +244,10 @@ def build(a, b):
     from finastro.pdfref import bs41_model as M
 
     skyf = OUT / f"sky_changes_{a}_to_{b}_ET.json"
-    if not skyf.exists():
+    dependencies = [ROOT / "tools" / "sky_changes.py", ROOT / "tools" / "backtest_gold.py",
+                    OUT / "market_backtest_2000-2026_ET.json"]
+    dependencies.extend(OUT.glob("*_backtest_2000-11-20_to_2026-11-20_ET.json"))
+    if not skyf.exists() or any(p.stat().st_mtime > skyf.stat().st_mtime for p in dependencies):
         subprocess.run([sys.executable, "tools/sky_changes.py", str(a), str(b)], cwd=ROOT, check=True)
     sky_ev = collections.defaultdict(list)
     seen = set()
@@ -269,23 +272,29 @@ def build(a, b):
     print("combined probability model ...")
     data = CP.build(min(b, FIT_END))
     cj = json.load(open(OUT / "combined_probability_60d_ET.json"))
+    if cj.get("method") != "phase2":
+        raise ValueError("Rebuild combined_probability.py before forecasting")
     models = {}
     for mk in MKS:
-        layers = CP.LAYERS[mk]
+        layers = CP.RESEARCH[mk]
         models[mk] = {}
         for t in CP.TARGETS:
-            tr = [r for r in data[mk] if r["d"] <= fit_end and (t != "up5" or (r["end5"] and r["end5"] <= fit_end))]
-            kept = cj["markets"][mk]["kept"][t]
-            models[mk][t] = (CP.fit(tr, layers, t), CP.fit(tr, kept, t) if kept else None)
+            if fit_end < CP.SPLIT:
+                raise ValueError("Training and selection must finish before prediction")
+            tr = CP.fold(data[mk], t, CP.FIT_FROM, fit_end + dt.timedelta(days=1))
+            _, kept = CP.select(data[mk], layers, t)
+            models[mk][t] = (CP.fit(tr, layers, t, "st_wf"), CP.fit(tr, kept, t, "st_wf") if kept else None)
     actual = {mk: {r["d"]: r for r in data[mk]} for mk in MKS}
     pub = {mk: table_rows(OUT / f"{mk}_signals_2026-11-22_to_2027-12-31_ET.json") for mk in ("gold", "silver")}
     for mk in ("spx", "sensex"):
         pub[mk] = table_rows(OUT / "market_signals_2026-11-23_to_2027-12-31_ET.json", mk)
     pub_from = {"gold": dt.date(2026, 11, 22), "silver": dt.date(2026, 11, 22), "spx": dt.date(2026, 11, 23), "sensex": dt.date(2026, 11, 23)}
+    frozen = {}
     lab = {}                                                   # before the tables were published: the same rules, rebuilt
     for mk in ("gold", "silver"):
         h = json.load(gzip.open(OUT / "backtest" / f"{mk}_label_history.json.gz", "rt", encoding="utf-8"))
-        lab[mk] = {dt.date.fromisoformat(k): tuple(v) for k, v in h["in_sample"].items()}
+        frozen[mk] = CP.frozen_labels(h, b)
+        lab[mk] = frozen[mk]
     mh = CP.market_history(min(b, dt.date(2026, 11, 22)))
     lab.update(mh)
     for mk in MKS:
@@ -360,15 +369,9 @@ def build(a, b):
         for mk in MKS:
             if not weekday or d in CLOSED[mk]:
                 continue
-            st = {"table": CP.tbl_state(lab[mk].get(d))}
-            if mk == "gold":
-                st["v1"] = CP.v1_state(r1["bias"])
-            if mk in ("spx", "sensex"):
-                st["bigmove"] = "on" if d in vol.get(mk, set()) else "off"
-            if mk == "spx":
-                st.update(ved)
+            st = CP.predictive_state(mk, d, frozen.get(mk, {}), CP.v1_state(r1["bias"]), ved)
             r = dict(st=st)
-            prob[mk] = dict(st=st, all={t: round(CP.predict(models[mk][t][0], r) * 100, 1) for t in CP.TARGETS},
+            prob[mk] = dict(st=dict({"table": "excluded"}, **st), all={t: round(CP.predict(models[mk][t][0], r) * 100, 1) for t in CP.TARGETS},
                             kept={t: round(CP.predict(models[mk][t][1], r) * 100, 1) if models[mk][t][1] else None for t in CP.TARGETS},
                             base={t: round(models[mk][t][0]["base"] * 100, 1) for t in CP.TARGETS})
             ac = actual[mk].get(d)
@@ -388,7 +391,7 @@ def build(a, b):
                          mjn=mjn, prob=prob))
         d += dt.timedelta(days=1)
     sr = [dict(period=f["period"], status=f["score"]["status"], detail=f["score"].get("detail", "")) for f in json.load(open(OUT / "author_forecasts_ET.json"))["forecasts"]]
-    res = dict(start=str(a), end=str(b), fit_end=str(fit_end), days=days, sr_scores=sr, dctest={f"{k[0]} {k[1]}": v for k, v in dctest.items()}, atests=atests, solar_month=nyse["forecast"],
+    res = dict(validation=CP.validation_text(cj), start=str(a), end=str(b), fit_end=str(fit_end), days=days, sr_scores=sr, dctest={f"{k[0]} {k[1]}": v for k, v in dctest.items()}, atests=atests, solar_month=nyse["forecast"],
                mjn=dict(episodes=len(mjn_hist), falls15=falls15, base=ts["mjn_base"]), kept={mk: cj["markets"][mk]["kept"] for mk in MKS},
                skill={mk: {t: cj["markets"][mk]["walk_forward"][t] for t in CP.TARGETS} for mk in MKS})
     if any("actual" in pr for x in days for pr in x["prob"].values()):
@@ -428,7 +431,7 @@ def score(days, AF):
                     if v is not None:
                         add(name, mk, h, 1 if v >= b + 2 else -1 if v <= b - 2 else 0, ac)
             for h, t in (("d1", "up1"), ("d5", "up5")):
-                add("Combined lean, every day (above / below base)", mk, h, 1 if pr["all"][t] > pr["base"][t] else -1, ac)
+                add("Combined lean, every day (above / below base)", mk, h, pr["all"][t] - pr["base"][t], ac)
             tl = x["tally"][mk]
             both("Supported catalogue rules (net bullish - bearish)", mk, len(tl["bull"]) - len(tl["bear"]), ac)
             cal = sum(1 if c["verdict"].startswith("Bullish") else -1 if c["verdict"].startswith("Bearish") else 0 for c in x["calendar"] if c["market"] == mk)
@@ -572,8 +575,8 @@ details details{margin:4px 0} details details>summary{cursor:pointer;color:#0969
     o = [f"<!doctype html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Day by Day</title><style>{css}</style></head><body>",
          f"<h1>Day by day, {res['start']} – {res['end']}: transits, every rule and every analysis{' – checked against the markets' if res.get('score') else ''}</h1>",
          "<p class='s'>US Eastern dates; sidereal Lahiri, mean node, whole-sign drishti. Probabilities come from the combined model "
-         f"(all layers, fitted on 2000 – {res['fit_end']}); green / red = 2+ points above / below the market's base rate. Over 2013–2026 that model "
-         "was right 51–55% of the time: read the probabilities as leanings, not certainties. Rules count as <b>supported</b> when their 26-year status "
+         f"(eligible layers fitted from 2007 through {res['fit_end']}). {res['validation']} Published signals are display only. "
+         "Rules count as <b>supported</b> when their 26-year status "
          "is Strongest, Supported or Consistent. Market prices and astrology only.</p>"]
     if res.get("score"):
         o.append(score_html(res))

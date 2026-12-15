@@ -20,8 +20,10 @@ two calendars are not kept, user 27 Nov 2026).
 """
 from __future__ import annotations
 
+import bisect
 import collections
 import datetime as dt
+import functools
 import json
 import pathlib
 import re
@@ -49,6 +51,7 @@ YOGAS = ["Vishkambha", "Priti", "Ayushman", "Saubhagya", "Shobhana", "Atiganda",
 PHASE = {"New Moon": 0, "First Quarter": 90, "Full Moon": 180, "Last Quarter": 270}
 
 
+@functools.lru_cache(maxsize=750000)
 def lon(x, b, sid=True):
     if b in T.BODY:
         return T.pos(x, b, sid)[0]
@@ -297,22 +300,22 @@ def score_class(times, MK):
         rec = {}
         for h in (1, 5):
             evs = [T.ev(t, "Bullish", None, h=h) for t in times]
-            rows = [(e, s) for e in evs if (s := mk.score(e))]
-            up = BM.aggregate(rows, mk)
-            dn = BM.aggregate([(dict(e, tone="Bearish"), s) for e, s in rows], mk)
+            rows = [(e, s) for e in evs if (s := mk.score(e)) and s["exit"] < mk.p1]
+            up = BM.aggregate(rows, mk, mk.p0, mk.p1)
+            dn = BM.aggregate([(dict(e, tone="Bearish"), s) for e, s in rows], mk, mk.p0, mk.p1)
             dec = up["worked"] + up["failed"]
             p2 = min(1.0, 2 * min(up["p_value"] or 1, dn["p_value"] or 1)) if dec else None
             rec[f"h{h}"] = dict(n=up["n"], up=up["worked"], down=up["failed"], up_pct=up["hit_rate"], base=up["base_rate"],
                                 mean=round(statistics.fmean([s["ret"] for _, s in rows]), 2) if rows else None, p2=round(p2, 4) if p2 is not None else None)
         # big days: |1-session move| above that Nov-Nov year's 90th percentile
-        thr, big, tot = {}, 0, 0
+        thr, big, tot = vars(mk).setdefault("_big_thresholds", {}), 0, 0
         for t in times:
             s = mk.score(T.ev(t, "Bullish", None, h=1))
-            if not s or not (mk.p0 <= s["entry"] < mk.p1):
+            if not s or not (mk.p0 <= s["exit"] < mk.p1):
                 continue
             y = s["year"]
             if y not in thr:
-                mv = sorted(abs(mk.C[i + 1] / mk.C[i] - 1) * 100 for i in range(1, len(mk.D) - 1) if BM.nov_year(mk.D[i]) == y)
+                mv = sorted(abs(mk.C[i + 1] / mk.C[i] - 1) * 100 for i in range(1, len(mk.D) - 1) if mk.p0 <= mk.D[i+1] < mk.p1 and BM.nov_year(mk.D[i+1]) == y)
                 thr[y] = mv[int(len(mv) * 0.9)] if mv else 99
             tot += 1
             big += abs(s["ret"]) > thr[y]
@@ -519,13 +522,13 @@ def checks(per_day, classes, cache, MK, unclassified):
     up = dn = 0
     for t in times:
         x = t.astimezone(ET)
-        sday = x.date() + (dt.timedelta(days=1) if x.time() >= dt.time(16, 0) else dt.timedelta(0))
-        i = max(j for j in range(len(mk.D)) if mk.D[j] < sday) if mk.D[0] < sday else None
-        if i is None or i + 5 >= len(mk.D) or not (mk.p0 <= mk.D[i] < mk.p1) or sday > mk.p1:
+        sday = x.date() + (dt.timedelta(days=1) if x.time() >= mk.early.get(x.date(), dt.time(16, 0)) else dt.timedelta(0))
+        i = bisect.bisect_left(mk.D, sday) - 1
+        if i < 1 or i + 5 >= len(mk.D) or not (mk.p0 <= mk.D[i+1] and mk.D[i+5] < mk.p1):
             continue
         r = (mk.C[i + 5] / mk.C[i] - 1) * 100
-        up += r > 0.5
-        dn += r < -0.5
+        up += r >= BM.FLAT
+        dn += r <= -BM.FLAT
     st = classes[key]["stats"]["spx"]["h5"]
     add("Independent recount of one result from raw prices", (up, dn) == (st["up"], st["down"]),
         f"{classes[key]['label']} S&P 5 sessions: recount {up} up / {dn} down vs tool {st['up']} / {st['down']}")
@@ -543,7 +546,7 @@ def load_tool(name):
     return m
 
 
-def month_days(a, b, nsl):
+def month_days(a, b, nsl, batch=None):
     """Day data for a range beyond the 2026 calendar (January 2027): the same layers, built with forward_daybyday.build,
     plus the Solar return day call and month reading, Paap Kartari spans, gold notes and the new-source items."""
     cachef = OUT / "backtest" / f"days_{a}_to_{b}.json.gz"
@@ -553,9 +556,12 @@ def month_days(a, b, nsl):
         print("reusing", cachef.name)
         add_notes(c["days"])
         return c["days"], c["items"], c["context"]
-    FD = load_tool("forward_daybyday")
-    res = FD.build(a, b)
-    days = res["days"]
+    if batch is None:
+        days = load_tool("forward_daybyday").build(a, b)["days"]
+    else:
+        days = [x for x in batch if str(a) <= x["date"] <= str(b)]
+        if len(days) != (b-a).days+1:
+            raise ValueError("Incomplete forecast batch")
     SRG = load_tool("solar_return_generate")
     _, ms = SRG.NC.backtest("A")
     SRG.START_DATES[:] = [m["start"].astimezone(ET).date() for m in ms]
@@ -693,9 +699,14 @@ def main():
     if not want or "dec" in want:                            # every week from 1 Dec to 31 Dec 2026, from the 2026 calendar
         for a, b in chunks(dt.date(2026, 12, 1), dt.date(2026, 12, 31)):
             week(a, b, cal["days"], nsl["calendar"]["items"], MK, cache)
+    # All 2027 months share one fit cutoff. Compute the year once. Never
+    # combine November 2026 with this batch because its fit ends in October.
+    batch = None
+    if "--year-batch" in sys.argv:
+        batch = load_tool("forward_daybyday").build(dt.date(2027,1,1), dt.date(2027,12,31))["days"]
     for tok, (a, b) in MONTHS_2027.items():                  # 2027 months, built with the same layers
         if not want or tok in want:
-            days, items, context = month_days(a, b, nsl)
+            days, items, context = month_days(a, b, nsl, batch)
             for wa, wb in chunks(a, b):
                 week(wa, wb, days, items, MK, cache, context)
     if not want or "nov" in want:                            # November 2026, scored afterwards against what markets did

@@ -88,7 +88,7 @@ def active_rules(day):
         else:
             B.configure_metal(metal)
         B.P0, B.P1 = p0, p1
-        for e in B.collect(ctxs):
+        for e in B.effective_events(ctxs):
             if e["tone"] not in ("Bullish", "Bearish", "Mixed", "Neutral"):
                 continue
             if e["day"] is not None:

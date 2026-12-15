@@ -37,9 +37,8 @@ def set_tuning(out_dir):
         return
     rec = {r["id"]: r for r in json.load(open(f)).get("recommendations", [])}
     if rec.get("labels", {}).get("applied") and rec.get("model", {}).get("applied"):
-        TUNE.update(on=True, note=("After the November 2026 review (2026 calendar, section “November review”): Low labels are leans, not day calls, and the model's "
-                                   "percentages are no longer coloured. Tested out of sample (2013–2026, everything chosen on earlier years), neither the labels nor the model "
-                                   "beat chance on any market; treat both as leanings."))
+        TUNE.update(on=True, note="Published labels are display only. Historical results are retrospective. "
+                    + rec["model"].get("evidence", "") + " Future probabilities remain unverified.")
     ok = rec.get("big_days", {}).get("vol_ok")
     if ok is not None and (pathlib.Path(out_dir) / "bigday_clean_test_ET.json").exists():
         TUNE["vol_ok"] = ok
@@ -62,8 +61,10 @@ def _cell(st):
         return "<td class='s'>–</td>"
     f1 = " ⚑" if (h1["p2"] or 1) < 0.05 else ""
     c5 = (" class='up'" if h5["up_pct"] > h5["base"] else " class='dn'") if (h5["p2"] or 1) < 0.05 else ""
-    return (f"<td class='s'>next: {h1['up_pct']}% up vs {h1['base']}%{f1}<br><span{c5}>5 sessions: {h5['up_pct']}% vs {h5['base']}%</span>"
-            f"<br>big day {bg['pct']}% (10% normal)</td>")
+    five = f"{h5['up_pct']}% vs {h5['base']}%" if h5["up_pct"] is not None else "no decisive outcomes"
+    big = f"{bg['pct']}%" if bg["pct"] is not None else "unavailable"
+    return (f"<td class='s'>next: {h1['up_pct']}% up vs {h1['base']}%{f1}<br><span{c5}>5 sessions: {five}</span>"
+            f"<br>big day {big} (10% normal)</td>")
 
 
 GRID_KINDS = ("exact degree aspect",)          # found on tools/sky_changes.py's 10-minute grid: the moment is up to 10 minutes earlier

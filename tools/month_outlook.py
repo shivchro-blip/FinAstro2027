@@ -47,8 +47,8 @@ SHORT = {"spx": "S&P", "sensex": "Sensex", "gold": "Gold", "silver": "Silver"}
 ON = {"spx": "the S&P", "sensex": "the Sensex", "gold": "gold", "silver": "silver"}
 TZ = {"spx": ET, "sensex": IST}
 HOURS = {"spx": (dt.time(9, 30), dt.time(16, 0)), "sensex": (dt.time(9, 15), dt.time(15, 30))}
-CLEAN = {"spx": "Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)",
-         "sensex": "Model call, clean walk-forward (labels from rules picked on 2000-2013; fitted on 2000-2013)",
+CLEAN = {"spx": "Model call (2+ points from normal), all layers",
+         "sensex": "Model call (2+ points from normal), all layers",
          "gold": "Model call (2+ points from normal), all layers", "silver": "Model call (2+ points from normal), all layers"}
 KEEP = ("date", "weekday", "closed", "early", "signals", "prob", "tally", "calendar", "v1", "author", "mjn", "sr_call", "sr_month", "vol", "watch")
 BEN, NOBEN = "with a benefic aspect", "without a benefic aspect"
@@ -354,7 +354,7 @@ def verdicts(o, mname):
         sp = m["spans"]
         L, md = m["label_any"], m["model"]["record"]
         items = [dict(topic="Table labels", call=show_spans(sp),
-                      worth=f"out of sample this market's labels were right {L['hit']}% of the time vs {L['exp']}% by chance: leanings, not calls", level="none")]
+                      worth=f"in retrospective validation this market's labels were right {L['hit']}% of the time vs {L['exp']}% by chance: leanings, not calls", level="none")]
         if mk in ("spx", "sensex"):
             seen = {}
             for s_ in sp:
@@ -384,7 +384,8 @@ def verdicts(o, mname):
                                         "B117 prints no direction (bearish is inferred from B116), so its record is not graded as support", level="none"))
         lean = m["model"]["lean"]
         items.append(dict(topic="Combined model", call=f"{lean.get('down', 0)} sessions lean down, {lean.get('up', 0)} up, {lean.get('none', 0)} near normal",
-                          worth=f"clean walk-forward 2013–2026 {md['hit']}% vs {md['exp']}% by chance: no edge", level="none"))
+                          worth=(f"Retrospective one-session calls from 2013, {md['hit']}% vs {md['exp']}% chance (n={md['n']})"
+                                 if md["n"] else "No directional calls in retrospective validation"), level="none"))
         if mk == "gold":
             v1 = o["model_v1"]
             items.append(dict(topic="Model v1.0", call=", ".join(f"{k_} {v}" for k_, v in v1["bias"].items()) + " sessions",

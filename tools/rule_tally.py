@@ -168,7 +168,7 @@ def forward_events(days):
     grid = Grid(utc(y - 1, 6, 1), utc(y + 1, 6, 30))
     ctxs = [Ctx(grid, Sky.load(ROOT / "build" / f"astronomy_{yy}.json"), yy) for yy in (y - 1, y, y + 1) if (ROOT / "build" / f"astronomy_{yy}.json").exists()]
     out = []
-    for e in B.collect(ctxs):
+    for e in B.effective_events(ctxs):
         if e["tone"] in ("Bullish", "Bearish") and (e["start"].date() > P1 - dt.timedelta(days=8)):
             out.append(dict(rule_id=e["rule_id"], title=e["title"], tone=e["tone"], start=e["start"].isoformat(),
                             end=e["end"].isoformat() if e["end"] else None, day=e["day"].isoformat() if e["day"] else None))

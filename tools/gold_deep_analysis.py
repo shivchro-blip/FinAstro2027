@@ -77,7 +77,7 @@ def main():
     grid = Grid(utc(a.year - 1, 6, 1), utc(b.year + 1, 6, 30))
     years = sorted({a.year, b.year, b.year + 1})
     ctxs = [Ctx(grid, Sky.load(ROOT / "build" / f"astronomy_{y}.json"), y) for y in years if (ROOT / "build" / f"astronomy_{y}.json").exists()]
-    evs = B.collect(ctxs)
+    evs = B.effective_events(ctxs)
     d26 = json.load(open(OUT / "gold_backtest_2000-11-20_to_2026-11-20_ET.json"))
     r26 = {p["rule_id"]: p for p in d26["rules"]}
     for p in r26.values():
