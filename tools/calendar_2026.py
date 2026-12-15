@@ -2489,7 +2489,7 @@ def miss_html(mt):
             verdict = "watch: leans against the call in both halves" if r["watch"] else "at chance"
             o.append(f"<tr><td>{E(r['state'])}</td><td class='s'>{E(r['in_rules'] or 'not in our rules')}</td>"
                      f"<td class='n'>{a['up_pct']:.0f}% <span class='s'>({a['up']}/{a['n']})</span></td><td class='n'>{a['base_pct']:.0f}%</td>"
-                     f"<td class='n'>{r['first'].get('up_pct', 0):.0f}% / {r['second'].get('up_pct', 0):.0f}%</td><td class='n'>×{r['vol_ratio']}</td>"
+                     f"<td class='n'>{' / '.join(f'{h['up_pct']:.0f}%' if h.get('n') else '–' for h in (r['first'], r['second']))}</td><td class='n'>×{r['vol_ratio']}</td>"
                      f"<td class='n'>{r['episodes']}</td><td class='n'>{r['q']:.2f}</td><td class='{'ok' if r['watch'] else 's'}'>{verdict}</td></tr>")
         o.append("</tbody></table></div>")
     watch = mt["watch"]
