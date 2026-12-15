@@ -1380,6 +1380,123 @@
     "tools/calendar_2026.py",
     "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
    ]
+  },
+  {
+   "date": "2026-12-09",
+   "pr": "95",
+   "topic": "User's gold karaka rules (Sun, Jupiter, Mars; 6 bullish, 5 bearish): checked against the project, added to the catalogue and backtested on COMEX gold 2000-2026",
+   "analysis": "None of the eleven existed in this form (nearest: TA S34 A1 Mars retrograde, A4 Rahu-Mars together, A12 Rahu in Cancer, user notes U2/U4). Added as K-B1..K-S5 in finastro/pdfref/user_rules.py (BPHS natural friendships for friendly/inimical signs; project dignity table; whole-sign drishti, Ketu without aspect; trine = 5th/9th sign). Scored by the gold report's 26-year episode backtest (tools/backtest_gold.py --years 26) and a daily-factor test (tools/gold_karaka_rules.py: sessions with the rule on vs the same year's up share, halves, BH, retrograde count, net score).",
+   "result": "All eleven at chance: daily lowest BH q 0.97; 26-year episodes 39-60% against 42-61% chance (best K-S1 46% vs 42%, p 0.15). K-B1 is on 87.8% of sessions and K-S1 74.0%, so the dignity rules overlap almost always. More retrograde planets did not help. Net score 50.5% vs 50.2%. Shown on every day card with records; none enters the gold signals. Conflicts with U4 (Sun with Rahu), TA S34 A3 and B6/B8 recorded on each rule.",
+   "files": [
+    "Reference_materials/user_notes_gold_karakas.md",
+    "finastro/pdfref/user_rules.py",
+    "tools/gold_karaka_rules.py",
+    "build/pdfref/gold_karaka_rules_ET.json",
+    "build/pdfref/gold_backtest_2000-11-20_to_2026-11-20_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_all_findings.py"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "pr": "95",
+   "topic": "Gold December 2026 calendar updated: day-by-day gold view with the karaka rules, prices to 8 Dec",
+   "analysis": "New 'Gold in December' section in the 2026 calendar: each December day's gold label, model chance over 5 sessions, Model v1.0, the karaka rules on, other gold rules with a supported record, dated gold notes (big-move watch, Saturn direct, Jupiter retrograde, BS 42.6 window, gold Jupiter note) and the settled move. December so far now covers gold and silver too.",
+   "result": "Gold +3.58% for December to 2026-12-08 (3,665.8 -> 3,797.1); the Bullish Low label (U2, at chance out of sample) was right on all 5 labelled sessions, 2 of them with moves of 0.5% or more. Karaka rules: K-B1, K-B4, K-B5 bullish and K-S4/K-S5 bearish on most days; all at chance.",
+   "files": [
+    "tools/calendar_2026.py",
+    "tools/december_postmortem.py",
+    "build/pdfref/december_postmortem_ET.json",
+    "reports/calendar_2026-11-24_to_2026-12-31_ET.html"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "pr": "95",
+   "topic": "Gold fell about 2.6% on 10 Dec 2026 under a Bullish Low label: the astrological reading",
+   "analysis": "Astrology only (no news). The day's sky, active gold rules and Model v1.0 from the 2026 calendar, timed against gold's hourly path (Yahoo GC=F); checks since 2000 of gold on Saturn and Jupiter station sessions, Saturn-Jupiter double stations and Moon-Saturn square sessions.",
+   "result": "Settlement 3,801.8 on 9 Dec to about 3,704 (Yahoo close, -2.6%); silver -4.8%. The label rested on U2 (Mercury with the Sun, at chance); Model v1.0 was neutral/mixed with the Sun's aspects and ashtakavarga against. The sky: Saturn stationary (direct 18:31 ET) and Jupiter, a gold karaka, stationary (retrograde 12 Dec), so the user's K-B4 retrograde rule switched off; Jupiter afflicted (Magha, with Mars, malefic vedha from 6 Dec); Rahu in Dhanishta, Ketu in Cancer with the Sun 5th from it; the day's high at the Moon-Mars trine (08:40 ET), then selling with the Moon in Mula under Saturn's 10th aspect into the Moon-Saturn square (14:20 ET). After the fact only: since 2000 gold fell on 8 of 25 Saturn direct-station sessions (no 2% fall), 9 of 23 Jupiter retrograde ones; Moon-Saturn square sessions down 45% vs 47%; the three Saturn-Jupiter double stations moved +0.08%, +2.17%, -0.85%. No tested rule called the fall; 2% falls occur on 3.8% of sessions.",
+   "files": [
+    "build/pdfref/calendar_2026-11-24_to_2026-12-31_ET.json"
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "pr": "95",
+   "topic": "Gold, Fri 11 Dec 2026: the astrological reading for the session (18:00 ET 10 Dec - 17:00 ET 11 Dec), written before it",
+   "analysis": "Same method as the 10 Dec reading: the calendar's label and model, the gold rules active, the session's sky in ET, and gold's record since 2000 on each factor (Saturn direct-station sessions, Moon apogee, Mercury-Saturn trine, the Moon in Purva Ashadha, the session after a 2% fall).",
+   "result": "Calendar: Bullish Low (U2, at chance), model 53.4% vs 52.7% normal, Model v1.0 neutral. Leaning up: Saturn turns direct at 18:31 ET inside the session (gold rose on 12 of 15 sessions holding a Saturn direct station, 80% vs 53%, p about 0.04 before allowing for the factors looked at; 17 of 25 counting weekend stations on the next session); Saturn's vedha leaves Purva Ashadha, where the Moon sits all session (Venus's nakshatra, on Venus's day, Venus in own sign; Moon in Purva Ashadha sessions 58.9% vs 53.3%, p about 0.08); Moon apogee 01:45 ET (55.6% vs 53.1%). Caution: Jupiter, a karaka, stationary (retrograde 12 Dec 19:58 ET), so no retrograde Mars/Saturn/Jupiter (K-B4 off); Neptune stations 12 Dec (big-move watch, in sample only); Jupiter's afflictions and Ketu's states continue. After a 2% fall gold rose next session 54.0% vs 53.5%: no rebound edge. Net: a mild lean up with volatility risk; nothing tested makes it a call. To be scored after the settlement.",
+   "files": [
+    "build/pdfref/calendar_2026-11-24_to_2026-12-31_ET.json"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "pr": "95",
+   "topic": "Gold and silver readings scored (10 and 11 Dec 2026) and the reading for Mon 14 Dec",
+   "analysis": "COMEX settlements from the price files (10 Dec) and Yahoo's daily bar for 11 Dec (provisional until the settlement file updates); hourly paths against the sky. The readings are kept in build/pdfref/gold_day_readings.json and scored in the calendar's Gold December section. Monday's factors checked on gold 2000-2026: first session after a Jupiter retrograde station, Moon-Rahu conjunction sessions, Shani Chandra dwidwadash, Moon and Rahu in one nakshatra.",
+   "result": "Correction: 10 Dec settled 3,745.8 (-1.47%), not about 3,704 (-2.6%, a post-settlement trade); silver -3.44% (not -4.8%). The calendar's Bullish Low was wrong; the after-the-fact reading (down) does not count as a forecast. 11 Dec (reading: mild lean up with volatility risk): gold about 3,750 (+0.1%), flat under the 0.5% rule, direction as read; range about 2.7% (3,663-3,763), the low near 22:00 ET after Saturn's station, the turn up near the Moon's apogee (01:45 ET), a dip to 3,704 at 10:00 ET, then back. Silver flat (+0.02%). Mon 14 Dec: no lean; Jupiter-retrograde next session 11/23 up (48% vs 53%), Moon-Rahu conjunction 51% vs 53%, first Shani Chandra dwidwadash session 51% vs 53%, Moon and Rahu in one nakshatra 50% vs 53%: all at chance. Calendar gold Bullish Low, silver Bullish High (retrograde Jupiter, 62% vs 54%, p 0.052; silver labels at chance out of sample).",
+   "files": [
+    "build/pdfref/gold_day_readings.json",
+    "tools/calendar_2026.py",
+    "build/pdfref/december_postmortem_ET.json"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "pr": "95",
+   "topic": "Edge check with quant-trading-math (51bodila/quant-trading-math, vendored)",
+   "analysis": "Repo fit checked: FinAstro2027 (research on whether calls beat chance) fits the library's statistics and research levels; vedic-gold-master's trading/ subsystem would fit its sizing and execution levels; OrderFlow is empty. Vendored qtmath (MIT, commit 19e5237) into third_party/qtmath; upstream tests 226 passed. tools/edge_check.py turns every day-by-day call list of the November review into a strategy (call x session move), and judges it with qtmath's check_strategy (Sharpe, PSR, deflated Sharpe with n_trials 128) and a chance test (same calls on random sessions of the same window, 2,000 draws; BH).",
+   "result": "128 lists: none passes the deflated Sharpe (0 real, 0 promising; luck Sharpe about 0.8). Clean lists: 2 of 38 beat chance at p < 0.05 (1.9 expected), 0 after BH. S&P clean model Sharpe +0.03 vs chance +0.05 (p 0.51); Sensex clean model Sharpe +0.22 vs chance +0.16 (p 0.41); gold model Sharpe -0.31 vs chance -0.02 (p 0.86); silver Sharpe +0.04 vs chance +0.04 (p 0.49); gold v1 Sharpe +0.50 vs chance +0.45 (p 0.37). In-sample S&P/Sensex labels and rules beat chance (40 at p < 0.05), as expected of rules chosen on those years. Same verdict as the hit-rate review: no direction edge out of sample.",
+   "files": [
+    "third_party/qtmath/",
+    "tools/edge_check.py",
+    "build/pdfref/edge_check_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_edge_check.py",
+    "requirements.txt"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "pr": "95",
+   "topic": "Edge check with quant-trading-math removed (user)",
+   "analysis": "The user asked to remove the quant-trading-math integration: third_party/qtmath, tools/edge_check.py, its JSON, test, calendar section and docs were taken out (commit 8636afa reverted).",
+   "result": "Removed. The edge check's finding is kept in this log only (the entry of 12 Dec 2026): no call list passed the deflated Sharpe; clean lists 2 of 38 at p < 0.05 (1.9 expected), 0 after BH.",
+   "files": [
+    "third_party/qtmath/",
+    "tools/edge_check.py",
+    "build/pdfref/edge_check_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_edge_check.py",
+    "requirements.txt"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "pr": "95",
+   "topic": "Gold trading test: our gold calls traded through the Aurum engine (zero-was-here/tradingbot)",
+   "analysis": "Compared zero-was-here/tradingbot (Aurum) and andywarui/xaubot; chose Aurum (xaubot's own reports contradict its README). Installed Aurum at commit 49f073d in its own venv (all but 3 bit-exact hash tests pass under newer pandas/numpy). Exported COMEX gold daily bars and daily calls (walk-forward label, label Moderate/High only, v1, karaka net) from 20 Nov 2013; traded $100k with Aurum's vol-target sizer, risk manager and costs; luck test by sliding each call sequence (300 rotations); Sharpe by 2013-19 / 2020-26; a raw check without the engine (1,000 rotations).",
+   "result": "Calendar gold label, Moderate and High only: $100k -> $143,187 (+2.79%/yr, worst fall -8.9%, Sharpe 0.61; 2013-19 0.93, 2020-26 0.36; better than 100.0% of look-alikes: promising: paper-trade it). Your gold karaka rules (net): $100k -> $167,234 (+4.02%/yr, worst fall -18.1%, Sharpe 0.59; 2013-19 1.29, 2020-26 -0.37; better than 97.0% of look-alikes: not stable: the gain came in one period only). Calendar gold label (every strength): $100k -> $90,296 (-0.78%/yr, worst fall -22.3%, Sharpe -0.14; 2013-19 0.0, 2020-26 -0.48; better than 55.7% of look-alikes: no better than luck). Gold model v1 (Brihat Samhita + Shadbala): $100k -> $106,379 (+0.47%/yr, worst fall -17.8%, Sharpe 0.11; 2013-19 0.41, 2020-26 -0.36; better than 34.7% of look-alikes: no better than luck). Just hold gold (always long): $100k -> $171,575 (+4.22%/yr, worst fall -15.6%, Sharpe 0.54; 2013-19 -0.0, 2020-26 0.86). Price trend only (Aurum's tsmom, no astrology): $100k -> $95,437 (-0.36%/yr, worst fall -17.3%, Sharpe -0.06; 2013-19 -0.36, 2020-26 0.18). Verdict: the gold Moderate/High labels are promising, not proven (paper-trade through 2027); karaka unstable (gain before 2020 only); everyday labels and v1 no better than luck.",
+   "files": [
+    "gold_trading/",
+    "build/pdfref/gold_trading_test_ET.json",
+    "tools/calendar_2026.py",
+    "tests/test_gold_trading.py",
+    ".gitignore"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "pr": "95",
+   "topic": "Gold and silver, Mon 14 Dec 2026 scored; reading for Tue 15 Dec",
+   "analysis": "Yahoo daily and hourly COMEX bars for 14 Dec (close at 16:59 ET), hourly path against the sky; Tuesday's factors backtested on gold 2000-2026 (share up vs the same year's base): Moon-Mars opposition sessions, Moon 7th from Mars, Moon 7th from Mars and Jupiter, Moon in Shatabhisha, Moon in Aquarius, last Scorpio-Sun session, Sun gandanta, Tuesdays, and two price-only checks after falls.",
+   "result": "14 Dec: gold 3,686.5 (-1.53%), silver 42.03 (about -2.9%). Reading: no lean (not scored); calendar gold Bullish Low wrong, silver Bullish High wrong. Path: high 3,770 Sun 19:00 ET, slide overnight, main fall 09:00-12:00 ET into the Moon-Rahu conjunction (11:10) and Moon into Aquarius (12:06), low 3,676, then flat; both factors at chance since 2000. Yahoo revised 11 Dec: gold 3,753.4 -> 3,743.7 (the 13:20 settlement; 11 Dec now -0.06%, flat, direction against the 'up' reading); silver 43.88 -> 43.29, which matches no 11 Dec trade in Yahoo's intraday data (43.6-43.9): likely a data error, left as downloaded. 15 Dec: no lean; every factor at chance (Moon-Mars opposition 54% vs 53%; Moon opposite Mars and Jupiter 20/46, 43% vs 54%, p 0.23; Shatabhisha 51%; Tuesdays 52%; after a 1.5% fall 55% vs 53%); last Scorpio-Sun session 9/26 up (35% vs 53%, p 0.09), unsourced and one of ten tried. Calendar gold Bullish Low (no trade), silver Bullish High; 16 Dec gold no signal.",
+   "files": [
+    "build/pdfref/gold_day_readings.json",
+    "build/pdfref/backtest/*.csv",
+    "build/pdfref/december_postmortem_ET.json"
+   ]
   }
  ]
 }

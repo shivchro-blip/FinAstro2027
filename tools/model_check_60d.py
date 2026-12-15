@@ -228,7 +228,7 @@ def write(res):
         blocks += (f"<details><summary><b>{m['name']}</b>: {m['move']:+.1f}% over the window; big days {v['big']} of {v['days']} volatility-factor days vs {v['other_big']} of {v['other_days']} other days</summary>"
                    f"<div class='wrap'><table><thead><tr><th>Day</th><th>Our label</th><th>Day's move</th><th>Next 5 sessions</th><th></th></tr></thead><tbody>{rows}</tbody></table></div></details>")
     page = f"""<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Model Check 60 Days</title><style>{css}</style></head><body>
-<h1>Our model over the last 60 days ({dt.date.fromisoformat(res['start']):%d %b} – {dt.date.fromisoformat(res['end']):%d %b %Y})</h1>
+<h1>Retrospective display labels ({dt.date.fromisoformat(res['start']):%d %b} – {dt.date.fromisoformat(res['end']):%d %b %Y})</h1>
 <p class="m">Descriptive labels include full-sample rule choices. Returns use prior closes over one or five sessions. These are separate from source day-rule tests and the frozen probability model.</p>
 <div class="wrap"><table><thead><tr><th>Market</th><th>Label</th><th>Days</th><th>Right, same day</th><th>Right, next 5 sessions</th><th>Average day</th><th>Up days</th></tr></thead><tbody>{srows}</tbody></table></div>
 <h2>Day by day</h2>{blocks}

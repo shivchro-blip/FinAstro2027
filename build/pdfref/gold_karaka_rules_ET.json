@@ -1,0 +1,780 @@
+{
+ "window": [
+  "2000-11-20",
+  "2026-11-20"
+ ],
+ "sessions": 6526,
+ "rules": {
+  "K-B1": {
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign",
+   "tone": "Bullish",
+   "share_of_sessions": 87.8,
+   "daily": {
+    "all": {
+     "n": 5686,
+     "right": 2994,
+     "hit": 52.7,
+     "chance": 53.0,
+     "p": 0.6644,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 2830,
+     "right": 1522,
+     "hit": 53.8,
+     "chance": 53.9,
+     "p": 0.9397
+    },
+    "second": {
+     "n": 2856,
+     "right": 1472,
+     "hit": 51.5,
+     "chance": 52.0,
+     "p": 0.6046
+    },
+    "rule05": {
+     "n": 3095,
+     "right": 1690,
+     "hit": 54.6,
+     "chance": 53.1,
+     "p": 0.0975
+    }
+   },
+   "episodes": {
+    "count": 32,
+    "all": {
+     "n": 31,
+     "right": 22,
+     "hit": 71.0,
+     "chance": 68.6,
+     "p": 0.9062
+    },
+    "first": {
+     "n": 15,
+     "right": 10,
+     "hit": 66.7,
+     "chance": 65.3,
+     "p": 1.0
+    },
+    "second": {
+     "n": 16,
+     "right": 12,
+     "hit": 75.0,
+     "chance": 71.6,
+     "p": 0.9781
+    }
+   }
+  },
+  "K-B2": {
+   "title": "Sun aspected by a benefic (Jupiter or the waxing Moon)",
+   "tone": "Bullish",
+   "share_of_sessions": 25.9,
+   "daily": {
+    "all": {
+     "n": 1670,
+     "right": 900,
+     "hit": 53.9,
+     "chance": 53.0,
+     "p": 0.4792,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 847,
+     "right": 454,
+     "hit": 53.6,
+     "chance": 53.7,
+     "p": 0.9777
+    },
+    "second": {
+     "n": 823,
+     "right": 446,
+     "hit": 54.2,
+     "chance": 52.3,
+     "p": 0.2843
+    },
+    "rule05": {
+     "n": 889,
+     "right": 496,
+     "hit": 55.8,
+     "chance": 53.1,
+     "p": 0.1139
+    }
+   },
+   "episodes": {
+    "count": 231,
+    "all": {
+     "n": 192,
+     "right": 115,
+     "hit": 59.9,
+     "chance": 57.3,
+     "p": 0.5112
+    },
+    "first": {
+     "n": 99,
+     "right": 57,
+     "hit": 57.6,
+     "chance": 59.4,
+     "p": 0.7824
+    },
+    "second": {
+     "n": 93,
+     "right": 58,
+     "hit": 62.4,
+     "chance": 55.1,
+     "p": 0.1837
+    }
+   }
+  },
+  "K-B3": {
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun",
+   "tone": "Bullish",
+   "share_of_sessions": 15.8,
+   "daily": {
+    "all": {
+     "n": 1026,
+     "right": 549,
+     "hit": 53.5,
+     "chance": 52.9,
+     "p": 0.7228,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 487,
+     "right": 258,
+     "hit": 53.0,
+     "chance": 54.0,
+     "p": 0.6675
+    },
+    "second": {
+     "n": 539,
+     "right": 291,
+     "hit": 54.0,
+     "chance": 51.9,
+     "p": 0.3477
+    },
+    "rule05": {
+     "n": 559,
+     "right": 316,
+     "hit": 56.5,
+     "chance": 53.1,
+     "p": 0.1075
+    }
+   },
+   "episodes": {
+    "count": 83,
+    "all": {
+     "n": 68,
+     "right": 42,
+     "hit": 61.8,
+     "chance": 55.6,
+     "p": 0.3539
+    },
+    "first": {
+     "n": 34,
+     "right": 17,
+     "hit": 50.0,
+     "chance": 57.8,
+     "p": 0.4476
+    },
+    "second": {
+     "n": 34,
+     "right": 25,
+     "hit": 73.5,
+     "chance": 53.4,
+     "p": 0.0261
+    }
+   }
+  },
+  "K-B4": {
+   "title": "Mars, Saturn or Jupiter retrograde",
+   "tone": "Bullish",
+   "share_of_sessions": 58.4,
+   "daily": {
+    "all": {
+     "n": 3785,
+     "right": 2004,
+     "hit": 52.9,
+     "chance": 53.0,
+     "p": 0.9504,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 1999,
+     "right": 1063,
+     "hit": 53.2,
+     "chance": 53.8,
+     "p": 0.5649
+    },
+    "second": {
+     "n": 1786,
+     "right": 941,
+     "hit": 52.7,
+     "chance": 52.1,
+     "p": 0.6213
+    },
+    "rule05": {
+     "n": 2073,
+     "right": 1138,
+     "hit": 54.9,
+     "chance": 53.2,
+     "p": 0.1275
+    }
+   },
+   "episodes": {
+    "count": 32,
+    "all": {
+     "n": 32,
+     "right": 21,
+     "hit": 65.6,
+     "chance": 71.3,
+     "p": 0.5284
+    },
+    "first": {
+     "n": 20,
+     "right": 13,
+     "hit": 65.0,
+     "chance": 73.6,
+     "p": 0.4385
+    },
+    "second": {
+     "n": 12,
+     "right": 8,
+     "hit": 66.7,
+     "chance": 67.5,
+     "p": 1.0
+    }
+   }
+  },
+  "K-B5": {
+   "title": "Rahu or Saturn in a watery sign",
+   "tone": "Bullish",
+   "share_of_sessions": 42.4,
+   "daily": {
+    "all": {
+     "n": 2752,
+     "right": 1438,
+     "hit": 52.3,
+     "chance": 52.3,
+     "p": 0.9703,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 999,
+     "right": 535,
+     "hit": 53.6,
+     "chance": 53.4,
+     "p": 0.9391
+    },
+    "second": {
+     "n": 1753,
+     "right": 903,
+     "hit": 51.5,
+     "chance": 51.7,
+     "p": 0.8978
+    },
+    "rule05": {
+     "n": 1525,
+     "right": 842,
+     "hit": 55.2,
+     "chance": 52.6,
+     "p": 0.0411
+    }
+   },
+   "episodes": {
+    "count": 7,
+    "all": {
+     "n": 7,
+     "right": 7,
+     "hit": 100.0,
+     "chance": 78.1,
+     "p": 0.2789
+    },
+    "first": {
+     "n": 4,
+     "right": 4,
+     "hit": 100.0,
+     "chance": 82.2,
+     "p": 0.7607
+    },
+    "second": {
+     "n": 3,
+     "right": 3,
+     "hit": 100.0,
+     "chance": 72.7,
+     "p": 0.6247
+    }
+   }
+  },
+  "K-B6": {
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu",
+   "tone": "Bullish",
+   "share_of_sessions": 58.8,
+   "daily": {
+    "all": {
+     "n": 3811,
+     "right": 2022,
+     "hit": 53.1,
+     "chance": 52.9,
+     "p": 0.8875,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 1859,
+     "right": 996,
+     "hit": 53.6,
+     "chance": 53.6,
+     "p": 1.0
+    },
+    "second": {
+     "n": 1952,
+     "right": 1026,
+     "hit": 52.6,
+     "chance": 52.3,
+     "p": 0.846
+    },
+    "rule05": {
+     "n": 2135,
+     "right": 1173,
+     "hit": 54.9,
+     "chance": 53.1,
+     "p": 0.0915
+    }
+   },
+   "episodes": {
+    "count": 83,
+    "all": {
+     "n": 76,
+     "right": 46,
+     "hit": 60.5,
+     "chance": 59.1,
+     "p": 0.8819
+    },
+    "first": {
+     "n": 37,
+     "right": 24,
+     "hit": 64.9,
+     "chance": 63.9,
+     "p": 1.0
+    },
+    "second": {
+     "n": 39,
+     "right": 22,
+     "hit": 56.4,
+     "chance": 54.5,
+     "p": 0.9327
+    }
+   }
+  },
+  "K-S1": {
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign",
+   "tone": "Bearish",
+   "share_of_sessions": 74.0,
+   "daily": {
+    "all": {
+     "n": 4792,
+     "right": 2265,
+     "hit": 47.3,
+     "chance": 47.1,
+     "p": 0.841,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 2449,
+     "right": 1149,
+     "hit": 46.9,
+     "chance": 46.7,
+     "p": 0.8743
+    },
+    "second": {
+     "n": 2343,
+     "right": 1116,
+     "hit": 47.6,
+     "chance": 47.5,
+     "p": 0.9169
+    },
+    "rule05": {
+     "n": 2654,
+     "right": 1224,
+     "hit": 46.1,
+     "chance": 46.8,
+     "p": 0.4622
+    }
+   },
+   "episodes": {
+    "count": 49,
+    "all": {
+     "n": 46,
+     "right": 19,
+     "hit": 41.3,
+     "chance": 39.0,
+     "p": 0.8459
+    },
+    "first": {
+     "n": 22,
+     "right": 8,
+     "hit": 36.4,
+     "chance": 30.4,
+     "p": 0.6743
+    },
+    "second": {
+     "n": 24,
+     "right": 11,
+     "hit": 45.8,
+     "chance": 46.8,
+     "p": 1.0
+    }
+   }
+  },
+  "K-S2": {
+   "title": "Sun, Mars or Jupiter aspected by Saturn (Ketu casts no aspect)",
+   "tone": "Bearish",
+   "share_of_sessions": 66.3,
+   "daily": {
+    "all": {
+     "n": 4303,
+     "right": 2007,
+     "hit": 46.6,
+     "chance": 46.9,
+     "p": 0.779,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 2294,
+     "right": 1039,
+     "hit": 45.3,
+     "chance": 45.9,
+     "p": 0.5784
+    },
+    "second": {
+     "n": 2009,
+     "right": 968,
+     "hit": 48.2,
+     "chance": 48.0,
+     "p": 0.8728
+    },
+    "rule05": {
+     "n": 2397,
+     "right": 1073,
+     "hit": 44.8,
+     "chance": 46.7,
+     "p": 0.0593
+    }
+   },
+   "episodes": {
+    "count": 71,
+    "all": {
+     "n": 68,
+     "right": 25,
+     "hit": 36.8,
+     "chance": 37.9,
+     "p": 0.9472
+    },
+    "first": {
+     "n": 30,
+     "right": 8,
+     "hit": 26.7,
+     "chance": 31.6,
+     "p": 0.6664
+    },
+    "second": {
+     "n": 38,
+     "right": 17,
+     "hit": 44.7,
+     "chance": 42.8,
+     "p": 0.9318
+    }
+   }
+  },
+  "K-S3": {
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu",
+   "tone": "Bearish",
+   "share_of_sessions": 39.9,
+   "daily": {
+    "all": {
+     "n": 2582,
+     "right": 1208,
+     "hit": 46.8,
+     "chance": 47.3,
+     "p": 0.6482,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 1178,
+     "right": 542,
+     "hit": 46.0,
+     "chance": 46.8,
+     "p": 0.598
+    },
+    "second": {
+     "n": 1404,
+     "right": 666,
+     "hit": 47.4,
+     "chance": 47.6,
+     "p": 0.9133
+    },
+    "rule05": {
+     "n": 1374,
+     "right": 639,
+     "hit": 46.5,
+     "chance": 47.0,
+     "p": 0.7061
+    }
+   },
+   "episodes": {
+    "count": 60,
+    "all": {
+     "n": 58,
+     "right": 24,
+     "hit": 41.4,
+     "chance": 38.5,
+     "p": 0.7394
+    },
+    "first": {
+     "n": 25,
+     "right": 8,
+     "hit": 32.0,
+     "chance": 33.9,
+     "p": 1.0
+    },
+    "second": {
+     "n": 33,
+     "right": 16,
+     "hit": 48.5,
+     "chance": 42.0,
+     "p": 0.5397
+    }
+   }
+  },
+  "K-S4": {
+   "title": "Ketu in a watery sign",
+   "tone": "Bearish",
+   "share_of_sessions": 24.0,
+   "daily": {
+    "all": {
+     "n": 1557,
+     "right": 751,
+     "hit": 48.2,
+     "chance": 47.7,
+     "p": 0.6979,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 776,
+     "right": 359,
+     "hit": 46.3,
+     "chance": 45.2,
+     "p": 0.5638
+    },
+    "second": {
+     "n": 781,
+     "right": 392,
+     "hit": 50.2,
+     "chance": 50.2,
+     "p": 1.0
+    },
+    "rule05": {
+     "n": 894,
+     "right": 423,
+     "hit": 47.3,
+     "chance": 47.5,
+     "p": 0.9401
+    }
+   },
+   "episodes": {
+    "count": 4,
+    "all": {
+     "n": 4,
+     "right": 1,
+     "hit": 25.0,
+     "chance": 27.3,
+     "p": 1.0
+    },
+    "first": {
+     "n": 2,
+     "right": 0,
+     "hit": 0.0,
+     "chance": 0.0,
+     "p": 1.0
+    },
+    "second": {
+     "n": 2,
+     "right": 1,
+     "hit": 50.0,
+     "chance": 54.6,
+     "p": 1.0
+    }
+   }
+  },
+  "K-S5": {
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu",
+   "tone": "Bearish",
+   "share_of_sessions": 55.9,
+   "daily": {
+    "all": {
+     "n": 3622,
+     "right": 1704,
+     "hit": 47.0,
+     "chance": 46.8,
+     "p": 0.814,
+     "q": 0.9703
+    },
+    "first": {
+     "n": 1784,
+     "right": 815,
+     "hit": 45.7,
+     "chance": 46.1,
+     "p": 0.7115
+    },
+    "second": {
+     "n": 1838,
+     "right": 889,
+     "hit": 48.4,
+     "chance": 47.5,
+     "p": 0.4727
+    },
+    "rule05": {
+     "n": 1987,
+     "right": 906,
+     "hit": 45.6,
+     "chance": 46.6,
+     "p": 0.3737
+    }
+   },
+   "episodes": {
+    "count": 78,
+    "all": {
+     "n": 75,
+     "right": 32,
+     "hit": 42.7,
+     "chance": 39.8,
+     "p": 0.6771
+    },
+    "first": {
+     "n": 38,
+     "right": 13,
+     "hit": 34.2,
+     "chance": 36.0,
+     "p": 0.9473
+    },
+    "second": {
+     "n": 37,
+     "right": 19,
+     "hit": 51.4,
+     "chance": 43.8,
+     "p": 0.4074
+    }
+   }
+  }
+ },
+ "retrograde_count": {
+  "0": {
+   "n": 2702,
+   "up": 53.3,
+   "chance": 53.1,
+   "p": 0.809
+  },
+  "1": {
+   "n": 2672,
+   "up": 52.6,
+   "chance": 53.0,
+   "p": 0.6868
+  },
+  "2": {
+   "n": 1075,
+   "up": 53.3,
+   "chance": 53.2,
+   "p": 0.9565
+  },
+  "3": {
+   "n": 29,
+   "up": 58.6,
+   "chance": 49.2,
+   "p": 0.4086
+  }
+ },
+ "net": {
+  "-3": {
+   "n": 204,
+   "up": 55.9,
+   "chance": 53.5,
+   "p": 0.5486,
+   "first_up": 62.5,
+   "second_up": 47.8
+  },
+  "-2": {
+   "n": 683,
+   "up": 54.5,
+   "chance": 53.3,
+   "p": 0.5768,
+   "first_up": 54.9,
+   "second_up": 54.1
+  },
+  "-1": {
+   "n": 1217,
+   "up": 51.9,
+   "chance": 53.2,
+   "p": 0.3894,
+   "first_up": 53.1,
+   "second_up": 50.3
+  },
+  "0": {
+   "n": 1460,
+   "up": 52.9,
+   "chance": 53.3,
+   "p": 0.7833,
+   "first_up": 53.0,
+   "second_up": 52.8
+  },
+  "1": {
+   "n": 1389,
+   "up": 52.5,
+   "chance": 52.4,
+   "p": 0.9477,
+   "first_up": 52.7,
+   "second_up": 52.3
+  },
+  "2": {
+   "n": 964,
+   "up": 54.4,
+   "chance": 53.1,
+   "p": 0.4487,
+   "first_up": 56.9,
+   "second_up": 51.9
+  },
+  "3": {
+   "n": 561,
+   "up": 52.2,
+   "chance": 53.2,
+   "p": 0.6843,
+   "first_up": 49.1,
+   "second_up": 54.2
+  }
+ },
+ "net_call": {
+  "all": {
+   "n": 5018,
+   "hit": 50.5,
+   "chance": 50.2,
+   "p": 0.7544
+  },
+  "first": {
+   "n": 2485,
+   "hit": 49.8,
+   "chance": 50.2,
+   "p": 0.7405
+  },
+  "second": {
+   "n": 2533,
+   "hit": 51.1,
+   "chance": 50.3,
+   "p": 0.4308
+  }
+ },
+ "lowest_q": {
+  "rule": "K-B1",
+  "q": 0.9703
+ },
+ "held_both_halves_daily": [
+  "K-S1"
+ ]
+}
