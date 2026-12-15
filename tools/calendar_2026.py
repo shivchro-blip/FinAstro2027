@@ -1208,8 +1208,10 @@ def _dd_cell(st):
         return "<td class='s'>–</td>"
     flag = " class='t-up'" if (h5["p2"] or 1) < 0.05 and h5["up_pct"] > h5["base"] else " class='t-dn'" if (h5["p2"] or 1) < 0.05 else ""
     f1 = " ⚑" if (h1["p2"] or 1) < 0.05 else ""
-    return (f"<td class='s'>next: {h1['up_pct']}% up vs {h1['base']}%{f1}<br><span{flag}>5 sessions: {h5['up_pct']}% vs {h5['base']}%</span>"
-            f"<br>big day {bg['pct']}% (10% normal)</td>")
+    five = f"{h5['up_pct']}% vs {h5['base']}%" if h5["up_pct"] is not None else "no decisive outcomes"
+    big = f"{bg['pct']}%" if bg["pct"] is not None else "unavailable"
+    return (f"<td class='s'>next: {h1['up_pct']}% up vs {h1['base']}%{f1}<br><span{flag}>5 sessions: {five}</span>"
+            f"<br>big day {big} (10% normal)</td>")
 
 
 def dd_day(dd, date):

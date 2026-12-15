@@ -140,6 +140,7 @@ def tbl_state(lab):
 def market_history(end):
     f = CACHE / "market_label_history.json.gz"
     records = [OUT / f"{prefix}_backtest_2000-2026_ET.json" for prefix in ("market", "calendar_rules")]
+    records.append(ROOT / "tools" / "model_check_60d.py")
     if f.exists() and all(p.stat().st_mtime <= f.stat().st_mtime for p in records):
         h = json.load(gzip.open(f, "rt", encoding="utf-8"))
         if h.get("to", "") >= str(end):
@@ -396,7 +397,7 @@ th{background:#f6f8fa} td.n{text-align:right;font-variant-numeric:tabular-nums;w
            "negative = worse). <b>Calls</b>: up when the probability is 2+ points above the base rate, down when 2+ below. <b>Kept</b> layers improved the "
            "forecast of that target on their own over 2010–2012 (fitted on 2007–2009), chosen before looking at the 60 days.</p>"]
     out.append("<h2>Bottom line, last 60 days</h2><div class='wrap'><table><thead><tr><th>Market</th><th>Forecast</th><th>Market went up</th>"
-               "<th>Combined call right (all layers)</th><th>Kept layers only</th><th>Same model 2013–2026, kept layers</th><th>Skill 2013–2026 (kept)</th></tr></thead><tbody>")
+               "<th>Combined call right (all layers)</th><th>Kept layers only</th><th>Validation 2013–2026, kept or all if none</th><th>Validation skill (same layers)</th></tr></thead><tbody>")
     for mk, m in res["markets"].items():
         for t in ("up1", "up5"):
             a, k, wk = m["window"][t]["all"], m["window"][t]["kept"], m["walk_forward"][t]["kept"] or m["walk_forward"][t]["all"]

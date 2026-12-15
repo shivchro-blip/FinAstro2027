@@ -135,3 +135,12 @@ def test_postmortem_uses_early_close():
     dates = [dt.date(2026,12,24),dt.date(2026,12,28)]
     t = dt.datetime.fromisoformat("2026-12-24T13:01:00-05:00")
     assert pm.session_day("spx",t,dates)==1
+
+
+def test_missing_five_session_rate_is_not_printed_as_a_percentage():
+    import calendar_2026, deep_dive_render
+    st = dict(h1=dict(up_pct=48,base=49,p2=.7), h5=dict(up_pct=None,base=None,p2=None),
+              big=dict(pct=None))
+    for renderer in (calendar_2026._dd_cell,deep_dive_render._cell):
+        rendered = renderer(st)
+        assert "None%" not in rendered and "no decisive outcomes" in rendered

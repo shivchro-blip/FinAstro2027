@@ -76,7 +76,7 @@ STEPS = [
     ["tools/jupiter_saturn_gold.py"],
     ["tools/new_sources_test.py"],
     ["tools/new_sources_leftover.py"],
-    ["tools/week_deep_dive.py", "nov", "dec", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov27", "dec27", "--year-batch"],
+    ["tools/week_deep_dive.py", "nov", "jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov27", "dec27", "--year-batch"],
     ["tools/deep_dive_bigday_check.py"],               # big-day classes that passed a week's correction: global correction, recount, halves, S&P 1928-2000
     ["tools/bigday_clean_test.py"],                    # big-day volatility factors chosen on 2000-2013 only, scored 2013-2026 (read by the review and calendars)
     ["tools/november_review.py"],                      # November 2026 scored against the markets; its changes are applied by the two calendars
@@ -88,6 +88,8 @@ STEPS = [
     ["tools/tithi_study.py"],                          # every tithi on the S&P and Sensex, tithi spans and sunrise tithis (read by the 2026 calendar)
     ["tools/western_timing_rules.py"],                 # the five traditional timing rules (outside forecast; read by the 2026 calendar)
     ["tools/calendar_2026.py"],
+    ["tools/week_deep_dive.py", "dec"],              # consume the freshly built December probabilities
+    ["tools/calendar_2026.py"],                        # include the corrected December weeks
     ["tools/doc_dec2026_coverage.py"],                 # every December entry of the 2026 document against the calendar (re-runs the calendar if it changed)
     ["tools/december_postmortem.py"],                  # December so far: calendar vs market, and the Sensex 2-3 Dec post-mortem (re-runs the calendar if it changed)
     ["tools/rule_tally.py", "2026-11-20", "2026-11-23"],

@@ -69,6 +69,24 @@ def compare(build, dest):
             rows.append(dict(market=m,period=p,target=t,before_n=x['new_n'],before_skill=x['new_skill_pct'],
                              after_n=r['n'],after_skill=r['skill'],brier=r['brier'],base_brier=r['brier_base']))
     write(dest/'phase2c_model.csv',rows)
+    comparative = []
+    for metal in ('gold', 'silver', 'market'):
+        name = index if metal == 'market' else f'{metal}_backtest_2000-11-20_to_2026-11-20_ET.json'
+        for mk in (('spx', 'sensex') if metal == 'market' else (metal,)):
+            records = []
+            for source in (old, new):
+                records.append({r['rule_id']: (r[mk] if metal == 'market' else r)
+                                for r in read(source/name)['rules']})
+            for rid in sorted(records[0].keys() | records[1].keys()):
+                row = dict(market=mk, rule=rid)
+                for prefix, lookup in zip(('before', 'after'), records):
+                    rec = lookup.get(rid) or {}
+                    row[prefix+'_wins'] = rec.get('worked')
+                    row[prefix+'_decided'] = rec['worked']+rec['failed'] if 'worked' in rec else None
+                    row[prefix+'_base'] = rec.get('base_rate')
+                comparative.append(row)
+    write(dest/'phase2c_rules.csv',comparative)
+    changes = []
     for m in ('gold','silver'):
         end = dt.date(2027,12,31)
         frozen = cp.frozen_labels(read(cache/f'{m}_label_history.json.gz'),end)
@@ -76,6 +94,7 @@ def compare(build, dest):
         dates = [end-dt.timedelta(days=i) for i in range((end-dt.date(2026,11,23)).days+1)]
         sessions = [d for d in dates if d.weekday()<5 and d not in CLOSED[m]]
         print(m, sum(cp.tbl_state(pub.get(d))!=cp.tbl_state(frozen.get(d)) for d in sessions), 'different of',len(sessions))
+        prior = {x['date']:x for f in old.glob('*_2027_calls_ET.json') for x in read(f)['days']}
         seen = set()
         for f in sorted(cache.glob('days_2027-*.json.gz')):
             for x in read(f)['days']:
@@ -83,9 +102,14 @@ def compare(build, dest):
                 if m in x['prob']:
                     assert x['prob'][m]['st']['table']==cp.tbl_state(frozen.get(d)), (m,d)
                     seen.add(d)
-        if seen:
-            assert seen == {d for d in sessions if d.year==2027}
+                    old_p = prior[str(d)]['prob'][m]
+                    new_p = x['prob'][m]
+                    changes.append(dict(market=m,date=d,before_input=old_p['st']['table'],
+                                        after_input=new_p['st']['table'], before_up5=old_p['all']['up5'],
+                                        after_up5=new_p['all']['up5']))
+        assert seen == {d for d in sessions if d.year==2027}, "Incomplete 2027 day caches"
         print(m,len(seen),'calendar sessions checked')
+    write(dest/'phase2c_forecasts.csv',changes)
 
 
 if __name__ == '__main__':

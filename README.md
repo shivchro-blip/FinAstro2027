@@ -1,5 +1,10 @@
 # FinAstro 2027
 
+> **Research status** — See [Phase 2C results and reproduction steps](docs/Phase2C.md).
+> Checked-in generated reports and calls under build/ and reports/ are historical snapshots.
+> Their model inputs, accuracy claims and index entry prices may be superseded.
+> Regenerate in a separate checkout to preserve the published record.
+
 A Vedic financial-astrology calendar for 2027, rebuilt from the structure of
 *Parth Prophecies 2026* but computed rather than transcribed.
 
