@@ -143,3 +143,18 @@ def test_b1_historical_ledger():
         else:
             assert x["outcome_after"] == x["outcome_before"]
             assert x["raw_pct_before"] == x["raw_pct_after"]
+
+
+def test_fractional_grid_endpoint_advances(monkeypatch):
+    lo = dt.datetime(2022, 12, 3, 1, 17, 29, tzinfo=UTC)
+    calls = []
+
+    def sample(t):
+        assert t > lo
+        calls.append(t)
+        return t
+
+    monkeypatch.setattr(engine, "snapshot", sample)
+    edge = engine._refine(lambda t: t > lo, lo, lo + dt.timedelta(seconds=1.5),
+                          False, dt.timedelta(seconds=1))
+    assert calls == [edge] and edge == lo + dt.timedelta(seconds=1)

@@ -44,3 +44,9 @@ One of 306 gold report rows changes detail, one of 2,295 master events changes p
 ## Review boundaries
 
 See [the catalogue audit](Phase3B_Boundary_Audit.md) for separate risks and [Phase3C_Draft.md](Phase3C_Draft.md) for an unexecuted protocol. Do not treat the draft or unsupported hypotheses as permission to trade, remove a rule or change parameters. No independent 65% result. Run python tools/fetch_ephe.py and python -m pytest -q tests. For replay, use separate disposable trees on the same Phase 2C inputs. Run python tools/backtest_gold.py --years 26 on both. Verify locked probability feature dictionaries before reusing their historical probability outputs. Default forward_daybyday fits models, and month_outlook may overwrite future calls. Use the isolated, guarded scripts in the accompanying review package for the no-refit comparison.
+
+## Additional regression and display evidence
+
+See [the 2027 sky changes](phase3b_sky_delta.csv). The feed shows directional components only. Three previously bearish stretches become neutral and one neutral becomes bullish. Six endpoints disappear and two appear. The total goes from 16,238 to 16,234. Three of 36 gold tracker best windows change only the accompanying list of other signals. Preserve all these display changes independently of the signal tables. No new B1 session or individual U4 activation.
+
+The final precision guard handles a fractional right endpoint that leaves a bracket longer than one but shorter than two seconds. Flooring could repeat the lower bound. Advance to the next whole second in that case. The historical and calendar replay grids start on whole seconds, making this guard unreachable in those runs. The focused test uses a 1.5-second bracket. All regression tests also check the locked research archive against its internal manifest.
