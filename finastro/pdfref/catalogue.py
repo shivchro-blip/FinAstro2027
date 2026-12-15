@@ -805,7 +805,11 @@ def _sun_star_unaspected(naks, benefic_bad=True):
         if s["Sun"].nak not in naks:
             return False
         ben = aspected_by_any(s, "Sun", GRAHA_BEN)
-        mal = aspected_by_any(s, "Sun", GRAHA_MAL[1:])
+        # A10 attribution only. The opposite node geometry already supplies
+        # Rahu when the Sun is opposite Ketu. Keep actual Ketu conjunctions.
+        mal = aspected_by_any(s, "Sun", ("Mars", "Saturn", "Rahu"))
+        if s["Ketu"].sign_i == s["Sun"].sign_i:
+            mal.append("Ketu")
         if benefic_bad and ben:
             return False
         return f"{s['Sun'].nak}; malefic with/aspecting: {', '.join(mal) or 'none'}"
@@ -815,7 +819,10 @@ def _sun_star_unaspected(naks, benefic_bad=True):
 win("ta_s34a10_sun_bharani_krittika_punarvasu_pushya", "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic", (S(34, 10, 155, "A"),),
     "Gold can rally - More Bullish if aspected by malefic", GOLD, "Sun in one of the four nakshatras with no benefic (Mercury, Jupiter, Venus) with or aspecting it.",
     _sun_star_unaspected(("Bharani", "Krittika", "Punarvasu", "Pushya")), ("Sun",),
-    NAKCALC + " Benefic contact = same sign or whole-sign drishti.")
+    NAKCALC + " Production reading: benefic contact includes same sign or whole-sign drishti. A10 lists Ketu by conjunction only.",
+    quals=("Times show astronomical activity. Gold scores use the preceding close and the last in-window close "
+           "for spans of at least 72 hours with at least two trading steps. Otherwise the fifth observed "
+           "session close determines the outcome, even after expiry. Future scores remain pending.",))
 win("ta_s34a11_saturn_jupiter_sagittarius", "Saturn with Jupiter in Sagittarius", (S(34, 11, 155, "A"),), "Gold can rally", GOLD,
     "Saturn and Jupiter both in Sagittarius.", lambda s: s["Saturn"].sign == "Sagittarius" == s["Jupiter"].sign, ("Saturn", "Jupiter"), SIGNCALC)
 win("ta_s34a12_rahu_cancer_no_benefic", "Rahu in Cancer without any benefic", (S(34, 12, 155, "A"),), "Gold can rally", GOLD,

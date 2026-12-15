@@ -1130,7 +1130,7 @@ def day_html(x, sr, res):
         for r in rs:
             recs = "; ".join(f"{SHORT.get(k, k)}: {v['text']} [{v['status']}]" for k, v in r["record"].items() if v) or "no scored record"
             good = any(v and v["status"] in GOOD for v in r["record"].values())
-            body += (f"<tr><td>{chip(r['tone'], tone(r['tone']))}</td><td>{'<b>' if good else ''}{E(r['title'])}{'</b>' if good else ''}</td><td class='s'>{E(r['kind'])}<br>{E(r['span'])}</td>"
+            body += (f"<tr><td>{chip(r['tone'], tone(r['tone']))}</td><td>{'<b>' if good else ''}{E(r['title'])}{'</b>' if good else ''}</td><td class='s'>{E(r['kind'])}<br>{E(r['span'])}{E(' · ' + r['score_label']) if 'score_label' in r else ''}</td>"
                      f"<td class='s'>{E(recs)}</td><td class='s'>{E(r['refs'])}</td></tr>")
         o.append(f"<details class='sub'><summary>{label}: {len(rs)} active, {ng} with a supported record</summary><div class='wrap'><table><thead><tr><th>Tone</th><th>Rule</th>"
                  f"<th>When</th><th>Record 2000–2026 [status]</th><th>Source</th></tr></thead><tbody>{body}</tbody></table></div></details>")
@@ -2345,14 +2345,16 @@ def gk_html(gk, days, today, b, recs=None):
          "<p class='s'>Karakas of gold: Sun, Jupiter, Mars. Six bullish and five bearish transit rules, added to the catalogue as K-B1 … K-S5 (finastro/pdfref/user_rules.py), "
          "so they appear in every day card's gold rules with their records. None of them was in the project before in this form; nearest were Mars retrograde (TA S34 A1), "
          "Rahu and Mars together (TA S34 A4), Rahu in Cancer (TA S34 A12) and your earlier Sun notes U2 / U4. Friendly and inimical signs follow the natural friendships (BPHS Ch.3); "
-         "aspects are whole-sign drishti (Ketu casts none, so “aspected by Ketu” is its conjunction); trine = the 5th or 9th sign. Tested on COMEX gold, "
+         "K-S2 uses whole-sign drishti (Saturn 3/7/10, Ketu 7), while K-S3 uses conjunctions; trine = the 5th or 9th sign. Tested on COMEX gold, "
          f"{E(gk['window'][0])} – {E(gk['window'][1])} ({gk['sessions']} sessions). Built by tools/gold_karaka_rules.py.</p>",
          "<div class='wrap'><table><thead><tr><th>Rule</th><th class='n'>Sessions on</th><th class='n'>Session up / down as stated vs chance</th><th class='n'>2000–13 / 2013–26</th>"
          "<th class='n'>Episodes (§6) right vs chance</th><th class='n'>Gold report record (26 years)</th><th class='n'>BH q</th></tr></thead><tbody>"]
     for k, v in r.items():
         a, f, s_, e = v["daily"]["all"], v["daily"]["first"], v["daily"]["second"], v["episodes"]["all"]
         rec = (recs or {}).get(("gold", GK_IDS[k]), {}).get("text", "–")
-        o.append(f"<tr><td><b>{k}</b> {chip(v['tone'], tone(v['tone']))}<div class='s'>{E(v['title'])}</div></td><td class='n'>{v['share_of_sessions']}%</td>"
+        # Older archived study files label K-S2 as Saturn-only.
+        title = "Sun, Mars or Jupiter aspected by Saturn (3/7/10) or Ketu (7)" if k == "K-S2" else v["title"]
+        o.append(f"<tr><td><b>{k}</b> {chip(v['tone'], tone(v['tone']))}<div class='s'>{E(title)}</div></td><td class='n'>{v['share_of_sessions']}%</td>"
                  f"<td class='n'>{a['hit']}% vs {a['chance']}% <span class='s'>(p {a['p']})</span></td><td class='n s'>{f['hit']} / {f['chance']} · {s_['hit']} / {s_['chance']}</td>"
                  f"<td class='n'>{e['right']}/{e['n']} = {e['hit']}% vs {e['chance']}%</td><td class='n s'>{E(rec)}</td><td class='n'>{a['q']:.2f}</td></tr>")
     dose = gk["retrograde_count"]
