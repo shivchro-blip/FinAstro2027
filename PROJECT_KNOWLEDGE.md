@@ -11,7 +11,7 @@ The work is logged entry by entry in `build/pdfref/analysis_log.json`, which is 
 | Time zone | US Eastern (America/New_York, EST/EDT) in every report; IST only alongside in the NY master calendar |
 | Zodiac | Sidereal, Lahiri ayanamsa (Swiss Ephemeris, `ephe/`), geocentric |
 | Nodes | Mean node; Rahu and Ketu always retrograde |
-| Aspects | Whole-sign graha drishti: every planet 7th; Mars 4/8, Jupiter 5/9, Saturn 3/10; Rahu 7th only; Ketu by conjunction only |
+| Aspects | Whole-sign graha drishti: every planet 7th; Mars 4/8, Jupiter 5/9, Saturn 3/10; Rahu 7th only. Ketu by conjunction for A10 attribution and gold sky summaries. Shared detector and historical K-S2 retain Ketu 7th. See [Phase 3A](docs/Phase3A.md) |
 | "With / together" | The same sidereal sign |
 | Hindu day | New York sunrise (Mumbai for Indian festival and darshan cross-checks) |
 | Darshan | First sunset with elongation ≥ 12° and Moon age ≥ 20 h |
@@ -960,7 +960,7 @@ Results, as the share of calls right:
 - **Already in the project?** Not in this form. The nearest existing rules: Mars retrograde (TA S34 A1), Rahu and Mars together (A4), Rahu in Cancer (A12), U2 and U4.
 - **How they were made computable:**
   - Friendship: BPHS Ch.3 natural friendships; debilitation overrides friendship.
-  - Aspects: the project's whole-sign drishti. Ketu casts no aspect, so "aspected by Ketu" is its conjunction. Venus cannot aspect the Sun.
+  - Aspects: the project's whole-sign drishti. Original note treated Ketu as conjunction only. The tested K-S2 implementation includes Ketu 7th. K-S3 tests conjunction separately. See [Phase 3A](docs/Phase3A.md). Venus cannot aspect the Sun.
   - Trine: the 5th or 9th sign.
 - **Results on COMEX gold, 2000–2026:**
   - Every rule is at chance, both day by day (lowest BH q 0.97) and in the 26-year episode backtest.

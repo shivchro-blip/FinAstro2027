@@ -65,6 +65,7 @@ from zoneinfo import ZoneInfo
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
+from finastro.pdfref import a10
 from finastro.sky import Sky, parse  # noqa: E402
 from finastro.pdfref.detect import Ctx, NAK_LORD, aspects, windows  # noqa: E402
 from finastro.pdfref.engine import Grid, name, snapshot, utc, value_windows  # noqa: E402
@@ -289,6 +290,9 @@ def score(e):
         a = entry_idx(t=s)
     a = max(a, I0)
     day_rule = e["day"] is not None
+    if e["rule_id"] == a10.RULE and (a >= I1 or a + H > I1):
+        # A fallback can run beyond the study cutoff. Expose no future sessions.
+        e["score_timing"] = a10.plan(e["start"], e["end"], D[:I1 + 1], H)
     if a >= I1:
         e.update(outcome="NO DATA", ret=None, mode="instant", fwd={})
         return e
@@ -330,6 +334,14 @@ def score(e):
         seg = [price] + CL[a+1:b + 1]
         e["max_up"] = round((max(seg) / price - 1) * 100, 2)
         e["max_dn"] = round((min(seg) / price - 1) * 100, 2)
+    if e["rule_id"] == a10.RULE:
+        # Record the scorer's actual decision, including any study-boundary clipping.
+        e["score_timing"] = dict(
+            active_from=e["start"].astimezone(ET).isoformat(), active_until=e["end"].astimezone(ET).isoformat(),
+            score_mode=mode, entry_session=D[a].isoformat(),
+            score_sessions=[x.isoformat() for x in D[a + 1:b + 1]],
+            maturity_session=None if still_open else D[b].isoformat(),
+            status="clipped" if still_open else "observed")
     e["mode"], e["ret"], e["still_open"] = mode, round(ret, 2), still_open
     e["year"] = year_of(a + 1 if a < I1 else a)
     e["eval_from"], e["eval_to"] = a, b
@@ -935,6 +947,9 @@ def write(events, per, moves, net):
         o = e.get("outcome", "")
         cls = {"WORKED": "bullish", "FAILED": "bearish", "FLAT": "mixed"}.get(o, "")
         when = (e["day"].strftime("%a %d %b %Y") if e["day"] else et(e["start"]) + (f" → {et(e['end'])}" if e["end"] else ""))
+        if e["rule_id"] == a10.RULE:
+            maturity = e.get("score_timing", {}).get("maturity_session") or "pending"
+            when = f"Active (ET): {when}. Outcome close: {maturity}"
         if e["open_start"] or e["start"] < P0:
             when += " (began before the backtest period)"
         fw = " ".join(f"{n}d {fmt_ret(e['fwd'].get(n))}" for n in SENS if e.get("fwd", {}).get(n) is not None)

@@ -70,7 +70,9 @@ def positions(day):
 
 def active_rules(day):
     """Catalogue events active on the day for the gold, silver and general-market rule sets."""
+    from finastro.pdfref import a10
     B = load(ROOT / "tools" / "backtest_gold.py", "bt")
+    gold_dates = B.D  # keep the original gold list before configure_metal rebinds D
     out = []
     p0 = dt.datetime.combine(day - dt.timedelta(days=7), dt.time(0), ET)
     p1 = dt.datetime.combine(day + dt.timedelta(days=1), dt.time(0), ET)
@@ -91,7 +93,9 @@ def active_rules(day):
         for e in B.effective_events(ctxs):
             if e["tone"] not in ("Bullish", "Bearish", "Mixed", "Neutral"):
                 continue
-            if e["day"] is not None:
+            if e["rule_id"] == a10.RULE:
+                ok, kind = a10.active(e["start"], e["end"], day), "window"
+            elif e["day"] is not None:
                 ok, kind = e["day"] == day, "day rule"
             elif e["end"] and (e["end"] - e["start"]).days >= 1:
                 ok, kind = e["start"] < d1 and e["end"] >= d0, "window"
@@ -102,9 +106,13 @@ def active_rules(day):
                 out.append(dict(set=metal, rule_id=e["rule_id"], title=e["title"], tone=e["tone"], refs="; ".join(e["refs"]), kind=kind,
                                 start=e["start"].astimezone(ET).strftime("%d %b %H:%M") if e["start"] else str(e["day"]),
                                 end=e["end"].astimezone(ET).strftime("%d %b %H:%M") if e["end"] else ""))
+                if e["rule_id"] == a10.RULE:
+                    out[-1]["score_timing"], out[-1]["score_label"] = a10.describe(e["start"], e["end"], gold_dates, day)
     seen, uniq = set(), []
     for x in out:
         k = (x["set"], x["rule_id"], x["tone"], x["kind"])
+        if x["rule_id"] == a10.RULE:
+            k += (x["score_timing"]["active_from"],)
         if k not in seen:
             seen.add(k)
             uniq.append(x)
@@ -248,7 +256,7 @@ def write(res):
     def good(a):
         return any(v and v["status"] in ("Strongest", "Supported", "Consistent") for v in a["record"].values())
     rrows = "".join(f"<tr class='{('bullish' if a['tone'] == 'Bullish' else 'bearish' if a['tone'] == 'Bearish' else 'mixed') if good(a) else ''}'><td>{a['set']}</td><td><b>{html.escape(a['title'])}</b>"
-                    f"<div class='s'>{html.escape(a['refs'])}</div></td><td>{a['tone']}</td><td class='s'>{a['kind']}<br>{a['start']}{' – ' + a['end'] if a['end'] else ''}</td><td class='s'>{rtxt(a)}</td></tr>"
+                    f"<div class='s'>{html.escape(a['refs'])}</div></td><td>{a['tone']}</td><td class='s'>{a['kind']}<br>{a['start']}{' – ' + a['end'] if a['end'] else ''}{html.escape(' · ' + a['score_label']) if 'score_label' in a else ''}</td><td class='s'>{rtxt(a)}</td></tr>"
                     for a in sorted(res["rules"], key=lambda a: (not good(a), a["set"], a["title"])))
     crow = "".join(f"<tr><td>{c['market']}</td><td><b>{html.escape(c['rule_id'])}</b><div class='s'>{html.escape(c['provenance'] or '')}</div></td><td class='s'>{html.escape(c['verdict'][:140])}</td>"
                    f"<td class='s'>{html.escape(c['record'])}</td></tr>" for c in res["calendar"])

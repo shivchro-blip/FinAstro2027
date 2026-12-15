@@ -115,7 +115,8 @@ def calendar_pins(master):
         return 2211, 11, "a329c1c2df9204486ad904358c202b13"
     assert sum(map(bool, rows)) == 86
     assert len(set().union(*rows)) == 11
-    return 2295, 12, "ddf58940cc3c6527cca94bae90f761b1"
+    # Phase 3A clarifies the K-S2 convention and A10 calculation text.
+    return 2295, 12, "c8d24b045504bac7c4d9ae585348bf7d"
 
 
 def test_ics_uids_are_unique_and_every_event_is_there(ics_events, master, calendar_pins):

@@ -170,9 +170,9 @@ HOW THE WORDS WERE MADE COMPUTABLE
   Own and exaltation come first and debilitation overrides friendship (Mars in Cancer is debilitated, not in a
   friend's sign). Neutral signs count for neither rule.
 * Aspect: whole-sign graha drishti, the project convention (every planet 7th; Mars 4/8, Jupiter 5/9, Saturn 3/10;
-  Rahu 7th only; Ketu by conjunction only). So in K-B2 Venus (never more than ~47 deg from the Sun) cannot aspect
-  it and the benefics that can are Jupiter (5/7/9) and the waxing Moon (7th); in K-S2 Ketu casts no aspect under
-  the convention, so its part is the conjunction already in K-S3 and K-S2 is Saturn's 3/7/10.
+  the shared detector gives both nodes house 7). K-B2 uses Jupiter and the waxing Moon.
+  K-S2 historically uses Saturn 3/7/10 and Ketu 7. K-S3 separately tests conjunctions.
+  The gold-note convention for Ketu differs from this K-S2 implementation. See docs/Phase3A.md.
 * "Friendly sign" in K-B3 is read as friendly to the Sun (or the Sun's own / exaltation sign): the Sun and
   Jupiter or Venus share a sign whose lord is the Sun's friend, or Leo or Aries.
 * Trine: the 5th or 9th sign (whole sign). Conjunct: the same sidereal sign.
@@ -196,7 +196,7 @@ WATERY = ("Cancer", "Scorpio", "Pisces")
 FRIEND_NOTE = ("Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; "
                "Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; "
                "debilitation overrides friendship; neutral signs count for neither.")
-ASPECT_NOTE_K = ("Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; "
+ASPECT_NOTE_K = ("Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; "
                  "trine = 5th or 9th sign.")
 CONFLICT_DIGNITY = ("Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; "
                     "TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish.")
@@ -300,8 +300,8 @@ for _id, _title, _verdict, _rule_txt, _pred, _bodies, _quals in (
     ("user_k_s1_karaka_bad_sign", "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)", "Favourable for falling or suppressed gold prices (Bearish)",
      "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.", _k_dignity(False), KARAKAS, (FRIEND_NOTE, CONFLICT_DIGNITY)),
     ("user_k_s2_karaka_aspected_by_saturn_ketu", "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)", "Favourable for falling or suppressed gold prices (Bearish)",
-     "Saturn (3rd/7th/10th) aspecting the Sun, Mars or Jupiter from another sign; Ketu casts no aspect under the project convention.", _k_contact(("Saturn", "Ketu"), "aspect"),
-     KARAKAS + ("Saturn",), (ASPECT_NOTE_K, "Agrees with U4 for Saturn on the Sun.")),
+     "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.", _k_contact(("Saturn", "Ketu"), "aspect"),
+     KARAKAS + ("Saturn", "Ketu"), (ASPECT_NOTE_K, "Agrees with U4 for Saturn on the Sun.")),
     ("user_k_s3_karaka_with_saturn_ketu", "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)", "Favourable for falling or suppressed gold prices (Bearish)",
      "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.", _k_contact(("Saturn", "Ketu"), "conjunct"), KARAKAS + ("Saturn", "Ketu"),
      (ASPECT_NOTE_K, CONFLICT_RAHU)),

@@ -84,7 +84,9 @@ def catalogue(a, b):
     from finastro.sky import Sky
     from finastro.pdfref.detect import Ctx
     from finastro.pdfref.engine import Grid, utc
+    from finastro.pdfref import a10
     B = load(ROOT / "tools" / "backtest_gold.py", "bt")
+    gold_dates = B.D  # keep the original gold list before configure_metal rebinds D
     grid = Grid(utc(a.year - 1, 6, 1), utc(b.year + 1, 6, 30))
     ctxs = [Ctx(grid, Sky.load(ROOT / "build" / f"astronomy_{y}.json"), y) for y in (a.year - 1, a.year, a.year + 1)
             if (ROOT / "build" / f"astronomy_{y}.json").exists()]
@@ -111,7 +113,9 @@ def catalogue(a, b):
         d1 = d0 + dt.timedelta(days=1)
         seen = set()
         for metal, e in evs:
-            if e["day"] is not None:
+            if e["rule_id"] == a10.RULE:
+                ok, kind = a10.active(e["start"], e["end"], d), "window"
+            elif e["day"] is not None:
                 ok, kind = e["day"] == d, "day rule"
             elif e["end"] and (e["end"] - e["start"]).days >= 1:
                 ok, kind = e["start"] < d1 and e["end"] >= d0, "window"
@@ -121,6 +125,8 @@ def catalogue(a, b):
             if not ok:
                 continue
             k = (metal, e["rule_id"], e["tone"], kind)
+            if e["rule_id"] == a10.RULE:
+                k += (e["start"],)  # preserve separate intraday segments
             if k in seen:
                 continue
             seen.add(k)
@@ -132,6 +138,8 @@ def catalogue(a, b):
             else:
                 for mk in ("spx", "sensex"):
                     r["record"][mk] = rec.get((mk, e["rule_id"])) or rec.get((mk, f"{e['rule_id']}::{e['tone']}"))
+            if e["rule_id"] == a10.RULE:
+                r["score_timing"], r["score_label"] = a10.describe(e["start"], e["end"], gold_dates, d)
             per[d].append(r)
         d += dt.timedelta(days=1)
     return per
@@ -715,7 +723,7 @@ details details{margin:4px 0} details details>summary{cursor:pointer;color:#0969
             for r in rs:
                 recs = "; ".join(f"{k}: {v['text']} [{v['status']}]" for k, v in r["record"].items() if v) or "no record"
                 good = any(v and v["status"] in GOOD for v in r["record"].values())
-                body += (f"<tr><td class='{tone_cls(r['tone'])}'>{E(r['tone'])}</td><td>{'<b>' if good else ''}{E(r['title'])}{'</b>' if good else ''}</td><td class='s'>{E(r['kind'])}<br>{E(r['span'])}</td>"
+                body += (f"<tr><td class='{tone_cls(r['tone'])}'>{E(r['tone'])}</td><td>{'<b>' if good else ''}{E(r['title'])}{'</b>' if good else ''}</td><td class='s'>{E(r['kind'])}<br>{E(r['span'])}{E(' · ' + r['score_label']) if 'score_label' in r else ''}</td>"
                          f"<td class='s'>{E(recs)}</td><td class='s'>{E(r['refs'])}</td></tr>")
             ngood = sum(1 for r in rs if any(v and v["status"] in GOOD for v in r["record"].values()))
             o.append(f"<details><summary>{label}: {len(rs)} active, {ngood} with a supported record</summary><div class='wrap'><table><thead><tr><th>Tone</th><th>Rule</th><th>When</th>"

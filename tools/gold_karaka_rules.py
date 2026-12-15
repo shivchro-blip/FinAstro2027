@@ -44,7 +44,7 @@ RULES = {
     "K-B5": ("Bullish", "Rahu or Saturn in a watery sign", U._k_in_watery(("Rahu", "Saturn"))),
     "K-B6": ("Bullish", "Sun, Mars or Jupiter in trine with or conjunct Rahu", U._k_contact(("Rahu",), "trine_or_conjunct")),
     "K-S1": ("Bearish", "Sun, Jupiter or Mars in debilitation or an inimical sign", U._k_dignity(False)),
-    "K-S2": ("Bearish", "Sun, Mars or Jupiter aspected by Saturn (Ketu casts no aspect)", U._k_contact(("Saturn", "Ketu"), "aspect")),
+    "K-S2": ("Bearish", "Sun, Mars or Jupiter aspected by Saturn (3/7/10) or Ketu (7)", U._k_contact(("Saturn", "Ketu"), "aspect")),
     "K-S3": ("Bearish", "Sun, Mars or Jupiter conjunct Saturn or Ketu", U._k_contact(("Saturn", "Ketu"), "conjunct")),
     "K-S4": ("Bearish", "Ketu in a watery sign", U._k_in_watery(("Ketu",))),
     "K-S5": ("Bearish", "Sun, Mars or Jupiter in trine with or conjunct Ketu", U._k_contact(("Ketu",), "trine_or_conjunct")),
