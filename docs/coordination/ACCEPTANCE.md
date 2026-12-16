@@ -39,3 +39,6 @@ Both calendar integration jobs: PASS (execution only, 49877571768). Protected ou
 
 ## Review update — 63d7196
 Baseline historical capture execution PASS (artifact exists); content count/hash reported by Work, independent replay pending. Integration artifact review reported by Work; scoped execution PASS remains, full protected/frozen compatibility BLOCKED. D9 implementation strengthened, actual execution and scientific correctness BLOCKED. Performance regression risk identified, controlled performance gate BLOCKED. No other final gates advanced.
+
+## Review update — 6782ba3
+D9 start verification workflow execution PASS (49892956584); scoped scientific start evidence reported by Work, independent reviewer replay pending. Durable calendar ledger artifact exists; full reconciliation and interval correctness BLOCKED. No final gate or merge approval.
