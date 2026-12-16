@@ -1,0 +1,3 @@
+# Independent review — Chat
+Initial review: PR 98 remains draft. Latest implementation observed 2261f1f adds dedicated historical/calendar capture and comparison jobs. This is tooling, not verified scientific reconciliation. Previous regression and astronomy workflows passed at 54468ca; midpoint skipped. Prior baseline calendar success does not establish candidate success. Runtime backend/flags and geometry-aware matching remain unverified. Inspect actual artifacts before accepting results.
+Reviewer updates this file with findings, exact tested SHA, evidence links, corrective actions and gate decisions. Work should read it before each new unit. User approval is required for merge; no approval is implied by a PASS on an individual gate.
