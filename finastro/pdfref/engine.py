@@ -218,10 +218,11 @@ def _refine(fn, lo: dt.datetime, hi: dt.datetime, v_lo, resolution=RESOLUTION) -
         raise ValueError("invalid refinement bracket or resolution")
     while hi - lo > resolution:
         mid = lo + (hi - lo) / 2
-        mid = mid.replace(microsecond=0)
+        if resolution >= dt.timedelta(seconds=1):
+            mid = mid.replace(microsecond=0)
         # A fractional grid endpoint can leave 1 < width < 2 seconds.
         # Flooring the midpoint must still advance the lower bound.
-        if mid <= lo:
+        if mid <= lo and resolution >= dt.timedelta(seconds=1):
             mid += dt.timedelta(seconds=1)
         if not lo < mid < hi:
             mid = lo + (hi - lo) / 2
@@ -289,7 +290,7 @@ def value_windows(grid: Grid, fn) -> list[Window]:
     for t in _samples(grid, fn):
         v = fn(snapshot(t))
         if v != prev_v:
-            edge = _refine(fn, prev_t, t, prev_v)
+            edge = _refine(fn, prev_t, t, prev_v, getattr(fn, "boundary_resolution", RESOLUTION))
             out.append(Window(cur_start, edge, prev_v, open_start=cur_open))
             cur_start, cur_open = edge, False
         prev_t, prev_v = t, v
