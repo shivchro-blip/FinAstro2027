@@ -34,6 +34,7 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+from finastro import ephem as E
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -206,10 +207,10 @@ def author_rules(d):
     fl_s = swe.FLG_SWIEPH | swe.FLG_SIDEREAL | swe.FLG_SPEED
     jd = swe.julday(d.year, d.month, d.day, 19)
     B = {"Sun": swe.SUN, "Mercury": swe.MERCURY, "Venus": swe.VENUS, "Mars": swe.MARS, "Jupiter": swe.JUPITER, "Rahu": swe.MEAN_NODE, "Uranus": swe.URANUS}
-    x = {b: swe.calc_ut(jd, k, fl_s)[0][0] % 360 for b, k in B.items()}
+    x = {b: E.calc_ut_checked(jd, k, fl_s)[0][0] % 360 for b, k in B.items()}
     x["Ketu"] = (x["Rahu"] + 180) % 360
-    mars_spd = swe.calc_ut(jd, swe.MARS, fl_s)[0][3]
-    mer_t = swe.calc_ut(jd, swe.MERCURY, swe.FLG_SWIEPH)[0][0] % 360
+    mars_spd = E.calc_ut_checked(jd, swe.MARS, fl_s)[0][3]
+    mer_t = E.calc_ut_checked(jd, swe.MERCURY, swe.FLG_SWIEPH)[0][0] % 360
 
     def sep(a, b):
         return abs((a - b + 180) % 360 - 180)
