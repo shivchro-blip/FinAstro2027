@@ -79,3 +79,20 @@ def test_ephemeris_hash_validation_fails_closed(monkeypatch, tmp_path):
     (tmp_path / "test.se1").unlink()
     with pytest.raises(RuntimeError, match="required file missing"):
         E._verify_ephe_files(str(tmp_path))
+
+
+@pytest.mark.parametrize("module", ["calendar_2026", "forward_daybyday"])
+def test_report_ephemeris_alias_and_working_directory(module, tmp_path):
+    script = """
+import importlib.util, sys, html
+from pathlib import Path
+p = Path(sys.argv[1])
+spec = importlib.util.spec_from_file_location("report_under_test", p)
+m = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(m)
+from finastro import ephem
+assert m.EPHE is ephem
+assert m.E is html.escape
+assert m.EPHE.init() == "swisseph_files"
+"""
+    subprocess.check_call([sys.executable, "-c", script, str(ROOT / "tools" / (module + ".py"))], cwd=tmp_path)
