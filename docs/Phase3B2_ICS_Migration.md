@@ -25,3 +25,24 @@ a different hash seed. Original ICS archives and feed URLs must be preserved.
 7. Preserve exact old archives and a rollback mapping.
 
 No subscribed calendar has been migrated by this research PR.
+
+## Identity policy and unresolved collisions
+
+Preserve a published UID for a verified continuing occurrence, including time
+or attribution corrections; increment SEQUENCE when publishing a revision.
+For splits, explicitly designate a continuing occurrence or retire the old UID
+and assign new ones. For merges, retain at most one verified continuing UID;
+retire all others. Removed events require cancellation records and client tests.
+Never infer continuity from a title alone. Equivalent UTC instants must compare
+equal in any future canonical identity registry.
+
+The master/moon exporter currently assigns duplicate suffixes in input order,
+and hashes boundaries in stored identities. Changing that scheme without a
+published-UID registry could orphan subscriptions. Leave it unchanged pending
+an archive-backed mapping. Fast-trigger identity currently includes item text;
+reattribution therefore needs explicit continuity mapping. No live migration
+or client round-trip has been executed.
+
+The read-only inventory job records tracked archive hashes, duplicate UIDs and
+exporter source locations. The historical 29 gold / 23 silver counts still
+require original generated inputs and independent legacy-seed reproduction.

@@ -80,3 +80,6 @@ This checkpoint is documentation only; no calculations repeated.
 - Cache schema v2, 1999 input coverage, atomic sidecars, deterministic JSON/gzip and market label history content validation implemented (dba0dfd, eb55ee7).
 - Interrupted publication and recovery regression added (6bf9df3); bounded cache CI with JUnit artifact (6e8f0ce).
 - Migration: regenerate derived caches lacking v2 sidecars in isolated staging; do not replace frozen archives. Actual backend/runtime flags, full dependency closure, metal label histories, astronomy/report caches and cross-process numerical replay remain unverified. Workstream incomplete; CI pending.
+
+## Workstream D checkpoint
+Read-only ICS archive/exporter inventory, order/cwd fast UID regression and migration policy added. Master/moon order-dependent collision suffixes and boundary-derived IDs remain unchanged pending archive-backed continuity mapping. Original 29/23 counts and client migration remain unverified; new CI pending.

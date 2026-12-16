@@ -31,3 +31,19 @@ def test_watch_item_change_changes_identity():
     assert a == f.fast_uid("gold", "2027-01-20", "Saturn Moon window")
     assert a != f.fast_uid("gold", "2027-01-20", "Venus window")
     assert a != f.fast_uid("gold", "2027-01-21", "Saturn Moon window")
+
+
+def test_fast_uid_order_and_cwd(tmp_path):
+    script = """
+import sys
+sys.path.insert(0, sys.argv[1])
+from fast_trigger_analysis import fast_uid
+items = ["Saturn Moon window", "Venus window"]
+if sys.argv[2] == "reverse":
+    items.reverse()
+print(sorted(fast_uid("gold", "2027-01-20", item) for item in items))
+"""
+    results = [subprocess.check_output([sys.executable, "-c", script, str(ROOT/"tools"), order],
+        cwd=cwd, env=dict(os.environ, PYTHONHASHSEED=seed), text=True)
+        for cwd,order,seed in [(ROOT,"forward","1"),(tmp_path,"reverse","137")]]
+    assert results[0] == results[1]
