@@ -64,14 +64,13 @@ def _contacts(group, waxing_moon):
                 hits.append(f"{b} conjunct (same sign)")
             elif aspects(s, b, "Sun"):
                 n = s.sign_dist(b, "Sun")
-                hits.append(f"{b} aspects ({n}{ {1: 'st', 2: 'nd', 3: 'rd'}.get(n, 'th') } from {b})")
+                alias = " (Sun with Ketu)" if b == "Rahu" and n == 7 else ""
+                hits.append(f"{b} aspects ({n}{ {1: 'st', 2: 'nd', 3: 'rd'}.get(n, 'th') } from {b}){alias}")
         if waxing_moon and s.paksha == "Shukla":
             if s["Moon"].sign_i == s["Sun"].sign_i:
                 hits.append("waxing Moon conjunct (same sign)")
             elif aspects(s, "Moon", "Sun"):
                 hits.append("waxing Moon aspects (7th)")
-        if "Rahu" in group and s["Ketu"].sign_i == s["Sun"].sign_i:
-            hits.append("Rahu aspects via 7th (Sun with Ketu)")
         return "; ".join(dict.fromkeys(hits)) or False
     bodies = ("Sun", *group) + (("Moon",) if waxing_moon else ())
     p.boundaries = [lambda s, b=b: s[b].sign_i for b in bodies]
@@ -137,9 +136,9 @@ def sun_state(s):
         if s[b].sign_i == s["Sun"].sign_i:
             fall.append(f"{b} with Sun [U4]")
         elif aspects(s, b, "Sun"):
-            fall.append(f"{b} aspects Sun [U4]")
-    if s["Ketu"].sign_i == s["Sun"].sign_i:
-        fall.append("Sun with Ketu = Rahu's 7th aspect [U4]")
+            # A description may have two names, but represents one vote.
+            alias = " (7th, Sun with Ketu)" if b == "Rahu" else ""
+            fall.append(f"{b} aspects Sun{alias} [U4]")
     return (s["Sun"].nak, tuple(rise), tuple(fall))
 
 

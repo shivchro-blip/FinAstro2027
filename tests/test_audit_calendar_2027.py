@@ -115,8 +115,8 @@ def calendar_pins(master):
         return 2211, 11, "a329c1c2df9204486ad904358c202b13"
     assert sum(map(bool, rows)) == 86
     assert len(set().union(*rows)) == 11
-    # Phase 3A clarifies the K-S2 convention and A10 calculation text.
-    return 2295, 12, "c8d24b045504bac7c4d9ae585348bf7d"
+    # Phase 3B replaces one duplicate U4 description in the rebuilt table.
+    return 2295, 12, "e5bd201ca6bcfee0cdbdc6e3b5a5e3ea"
 
 
 def test_ics_uids_are_unique_and_every_event_is_there(ics_events, master, calendar_pins):
@@ -172,6 +172,12 @@ def test_main_table_marks_windows_clipped_by_the_scan(page, master):
 def test_main_table_rows_are_pinned(page, calendar_pins):
     body = re.search(r'<tbody id="t">(.*?)</tbody>', page, re.S).group(1)
     assert hashlib.md5(body.encode()).hexdigest() == calendar_pins[2]
+    if calendar_pins[0] == 2295:
+        single = "Rahu aspects (7th from Rahu) (Sun with Ketu)"
+        old = "Rahu aspects (7th from Rahu); Rahu aspects via 7th (Sun with Ketu)"
+        assert body.count(single) == 1 and old not in body
+        # Reconstruct the Phase 3A table to reject unrelated changes.
+        assert hashlib.md5(body.replace(single, old).encode()).hexdigest() == "c8d24b045504bac7c4d9ae585348bf7d"
 
 
 def test_filter_controls_are_labelled(page):

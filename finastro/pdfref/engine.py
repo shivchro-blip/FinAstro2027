@@ -181,10 +181,14 @@ class Grid:
         return [snapshot(t) for t in self.times]
 
 
-def _refine(fn, lo: dt.datetime, hi: dt.datetime, v_lo) -> dt.datetime:
-    while hi - lo > RESOLUTION:
+def _refine(fn, lo: dt.datetime, hi: dt.datetime, v_lo, resolution=RESOLUTION) -> dt.datetime:
+    while hi - lo > resolution:
         mid = lo + (hi - lo) / 2
         mid = mid.replace(microsecond=0)
+        # A fractional grid endpoint can leave 1 < width < 2 seconds.
+        # Flooring the midpoint must still advance the lower bound.
+        if mid <= lo:
+            mid += dt.timedelta(seconds=1)
         if fn(snapshot(mid)) == v_lo:
             lo = mid
         else:
@@ -204,7 +208,9 @@ def _samples(times, fn):
         cur = snapshot(right)
         changed = [key for key in keys if key(prev) != key(cur)]
         if len(changed) > 1:
-            edges = {_refine(key, left, right, key(prev)) for key in changed}
+            # Preserve distinct sub-resolution contact sets for opt-in rules.
+            precision = getattr(fn, "boundary_resolution", RESOLUTION)
+            edges = {_refine(key, left, right, key(prev), precision) for key in changed}
             yield from sorted(t for t in edges if left < t < right)
         yield right
         left, prev = right, cur
