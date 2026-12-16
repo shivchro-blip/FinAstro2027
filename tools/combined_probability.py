@@ -48,6 +48,7 @@ OUT = ROOT / "build" / "pdfref"
 CACHE = OUT / "backtest"
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
+from finastro.cache_identity import compatible, write_json_cache
 from model_check_60d import BIG, NAME, load, market_labels, prices, robust_vol, table_rows  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
@@ -140,8 +141,9 @@ def tbl_state(lab):
 def market_history(end):
     f = CACHE / "market_label_history.json.gz"
     records = [OUT / f"{prefix}_backtest_2000-2026_ET.json" for prefix in ("market", "calendar_rules")]
-    records.append(ROOT / "tools" / "model_check_60d.py")
-    if f.exists() and all(p.stat().st_mtime <= f.stat().st_mtime for p in records):
+    records.extend(ROOT / p for p in ("tools/model_check_60d.py", "tools/combined_probability.py", "finastro/cache_identity.py", "config/conventions.yaml", "finastro/ephe_manifest.py", "finastro/ephem.py", "requirements.txt"))
+    paths = tuple(str(p.relative_to(ROOT)) for p in records)
+    if compatible(f, ROOT, paths)[0]:
         h = json.load(gzip.open(f, "rt", encoding="utf-8"))
         if h.get("to", "") >= str(end):
             return {mk: {dt.date.fromisoformat(k): tuple(v) for k, v in h[mk].items()} for mk in ("spx", "sensex")}
@@ -150,8 +152,7 @@ def market_history(end):
         ml = market_labels(dt.date(y, 1, 1), min(dt.date(y, 12, 31), end))
         for mk in out:
             out[mk].update(ml[mk])
-    with gzip.open(f, "wt", encoding="utf-8") as fh:
-        json.dump(dict(to=str(end), **{mk: {str(k): list(v) for k, v in out[mk].items()} for mk in out}), fh)
+    write_json_cache(f, dict(to=str(end), **{mk: {str(k): list(v) for k, v in out[mk].items()} for mk in out}), ROOT, paths)
     return out
 
 
