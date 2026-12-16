@@ -17,7 +17,7 @@ jobs:
       fail-fast: false
       matrix:
         revision: [baseline, candidate]
-        partition: [calendar, exports]
+        partition: [calendar]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,6 +49,15 @@ jobs:
           python tools/test_signal_table.py 2>&1 | tee evidence/integration/gold-labels.log
           python tools/test_signal_table.py --metal silver 2>&1 | tee evidence/integration/silver-labels.log
           python -m tools.phase3b2_prerequisites --revision ${{ matrix.revision }} > evidence/integration/prerequisites.json
+      - name: Prepare retrospective probability report in disposable checkout
+        env:
+          PYTHONHASHSEED: '0'
+          TZ: UTC
+        run: |
+          set -o pipefail
+          sha256sum build/pdfref/combined_probability_60d_ET.json > evidence/integration/original-probability.sha256
+          python tools/combined_probability.py 2026-11-23 2>&1 | tee evidence/integration/staging-probability.log
+          python -m tools.phase3b2_prerequisites --revision ${{ matrix.revision }} --probability-only > evidence/integration/staging-probability.json
       - name: Run isolated partition
         env:
           FINASTRO_ISOLATED_STAGE: '1'

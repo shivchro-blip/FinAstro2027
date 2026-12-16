@@ -1,4 +1,4 @@
-"""Isolated integration smoke partitions; never publish or train models."""
+"""Isolated integration smoke partitions; never publish; retrospective fitting is confined to disposable staging."""
 import argparse
 import hashlib
 import json
@@ -35,7 +35,9 @@ def main():
             r=subprocess.run(["/usr/bin/time","-v",sys.executable,*cmd],cwd=ROOT,stdout=log,stderr=subprocess.STDOUT)
         rows.append(dict(command=cmd,returncode=r.returncode,seconds=time.monotonic()-start))
         (a.output/"steps.json").write_text(json.dumps(rows,indent=2))
-        if r.returncode: break
+        if r.returncode:
+            print((a.output/f"step-{i}.log").read_text()[-12000:], flush=True)
+            break
     after=inventory()
     (a.output/"after.json").write_text(json.dumps(after,sort_keys=True,indent=2))
     changed=[k for k in sorted(before.keys()|after.keys()) if before.get(k)!=after.get(k)]

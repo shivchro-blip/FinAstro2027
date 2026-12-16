@@ -5,6 +5,24 @@ import hashlib
 import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+def verify_probability(path, end="2026-11-23"):
+    import datetime as dt
+    if not path.is_file():
+        raise RuntimeError("Missing combined probability prerequisite: "+str(path))
+    data=json.loads(path.read_text())
+    if data.get("method")!="phase2":
+        raise RuntimeError("Incompatible combined probability method; expected phase2")
+    expected={"end":end,"start":str(dt.date.fromisoformat(end)-dt.timedelta(days=60)),
+              "fit_from":"2007-01-01","selection":"2010-01-01","validation":"2013-01-01"}
+    if any(data.get(k)!=v for k,v in expected.items()):
+        raise RuntimeError("Stale or incompatible combined probability dates")
+    if set(data.get("markets",{}))!={"gold","silver","spx","sensex"}:
+        raise RuntimeError("Incomplete combined probability markets")
+    for market in data["markets"].values():
+        if set(market.get("weights",{}))!={"up1","up5","big"}:
+            raise RuntimeError("Incomplete combined probability weights")
+    return {"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"metadata":expected,"method":"phase2"}
+
 def verify(root, revision):
     root=Path(root)
     cache=root/"build/pdfref/backtest"
@@ -39,4 +57,7 @@ def verify(root, revision):
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--revision",choices=["baseline","candidate"],required=True)
-    print(json.dumps(verify(ROOT,p.parse_args().revision),indent=2,sort_keys=True))
+    p.add_argument("--probability-only",action="store_true")
+    a=p.parse_args()
+    result=verify_probability(ROOT/"build/pdfref/combined_probability_60d_ET.json") if a.probability_only else verify(ROOT,a.revision)
+    print(json.dumps(result,indent=2,sort_keys=True))
