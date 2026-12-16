@@ -33,3 +33,6 @@ No merge, deployment, optimization or Phase 3C research authorized. Update with 
 
 ## Review update — 551585f
 Calendar raw dataset counts and four compressed SHA256 checksums: PASS (independent reviewer downloaded and recalculated; artifacts 17041480637/17041955776). This supersedes prior blocked checksum replay only. Full provenance, committed comparator replay, durable ledgers, D9 independent roots, original probes, historical capture, candidate integration, final regression and all remaining scientific/financial gates: BLOCKED. Work-reported delta triage is not independent verification.
+
+## Review update — eb8f184
+Both calendar integration jobs: PASS (execution only, 49877571768). Protected output hashes and full integration acceptance remain BLOCKED pending artifact inspection. Baseline historical capture job: PASS (execution only, 49886761304); candidate running and dataset provenance/counts pending. D9 verification implementation inspected; scientific gate BLOCKED (queued, start-only and missing explicit case assertions). All other final gates unchanged.
