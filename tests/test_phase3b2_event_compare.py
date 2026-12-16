@@ -21,3 +21,12 @@ def test_duplicates_and_rules():
 
 def test_ambiguous():
     assert compare([row(0,10),row(1,11)],[row(2,12),row(3,13)])["components"]=={"unexplained":1}
+
+def test_missing_calendar_timestamps_not_forced():
+    a={"rule_ids":["R"],"date_time":{"date_ET":"2027-01-01"},"uid":"a"}
+    b={**a,"uid":"b"}
+    assert compare([a],[b])["components"]=={"unmatched_baseline":1,"unmatched_candidate":1}
+
+def test_exact_duplicate_multiplicity():
+    a=row(0,10)
+    assert compare([a,a],[a,a])["components"]=={"unchanged":2}
