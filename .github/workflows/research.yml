@@ -18,4 +18,15 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements.txt -r nitya_yoga/requirements.txt pytest
       - run: python tools/fetch_ephe.py
-      - run: python -m pytest -q tests
+      - run: |
+          set -o pipefail
+          mkdir -p evidence
+          python -m pip freeze > evidence/dependencies.txt
+          sha256sum ephe/*.se1 > evidence/ephemeris.sha256
+          python -m pytest -q tests --junitxml=evidence/regression.xml 2>&1 | tee evidence/regression.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regression-evidence
+          path: evidence/
+
