@@ -46,7 +46,8 @@ ET = ZoneInfo("America/New_York")
 IST = ZoneInfo("Asia/Kolkata")
 NYC = (40.7069, -74.0113)
 MUM = (18.9300, 72.8330)
-swe.set_sid_mode(swe.SIDM_LAHIRI)
+from finastro import ephem as E
+E.init()
 
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 LORD = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
@@ -77,12 +78,12 @@ def from_jd(x):
 
 
 def pos(x, b, sid=True):
-    r = swe.calc_ut(x, BODY[b] if b in BODY else b, FL | (swe.FLG_SIDEREAL if sid else 0))[0]
+    r = E.calc_ut_checked(x, BODY[b] if b in BODY else b, FL | (swe.FLG_SIDEREAL if sid else 0))[0]
     return r[0] % 360, r[1], r[3]
 
 
 def node(x):
-    return swe.calc_ut(x, swe.MEAN_NODE, FL | swe.FLG_SIDEREAL)[0][0] % 360
+    return E.calc_ut_checked(x, swe.MEAN_NODE, FL | swe.FLG_SIDEREAL)[0][0] % 360
 
 
 def sep(a, b):
