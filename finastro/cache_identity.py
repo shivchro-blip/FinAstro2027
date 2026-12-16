@@ -4,13 +4,18 @@ Avoids trusting file modification time alone. Does not modify frozen archives.
 """
 from __future__ import annotations
 import hashlib
+import gzip
+import os
+import tempfile
 import json
 from pathlib import Path
 
-SCHEMA="market-event-cache-v1"
+SCHEMA="scientific-cache-v2"
 SOURCES=(
     "config/conventions.yaml",
     "finastro/ephe_manifest.py",
+    "finastro/cache_identity.py",
+    "requirements.txt",
     "finastro/ephem.py",
     "finastro/sky.py",
     "finastro/pdfref/engine.py",
@@ -35,7 +40,7 @@ def source_signature(root: Path, paths=None) -> dict:
     """Digest every upstream generator and astronomy layer by actual bytes."""
     root=Path(root)
     if paths is None:
-        paths=(*SOURCES, *(f"build/astronomy_{y}.json" for y in range(2000,2028)))
+        paths=(*SOURCES, *(f"build/astronomy_{y}.json" for y in range(1999,2028)))
     hashes={}
     for relative in sorted(paths):
         f=root/relative
@@ -59,9 +64,7 @@ def manifest_path(cache_file: Path) -> Path:
 def write_manifest(cache_file: Path, root: Path, paths=None):
     meta=manifest_for(cache_file,root,paths)
     path=manifest_path(cache_file)
-    temp=path.with_suffix(path.suffix+".tmp")
-    temp.write_text(json.dumps(meta,sort_keys=True,indent=2)+"\n",encoding="utf-8")
-    temp.replace(path)
+    atomic_bytes(path, (json.dumps(meta,sort_keys=True,indent=2)+"\n").encode("utf-8"))
 
 
 def compatible(cache_file: Path, root: Path, paths=None) -> tuple[bool,str]:
@@ -84,3 +87,24 @@ def require_compatible(cache_file: Path, root: Path, paths=None):
     valid,why=compatible(cache_file,root,paths)
     if not valid:
         raise RuntimeError(f"Unverifiable market event cache: {why}")
+
+
+def atomic_bytes(path: Path, data: bytes):
+    """Unique temporary file; interrupted writes never replace the destination."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    fd, name = tempfile.mkstemp(prefix=path.name+".", dir=path.parent)
+    try:
+        with os.fdopen(fd, "wb") as stream:
+            stream.write(data)
+            stream.flush()
+            os.fsync(stream.fileno())
+        os.replace(name, path)
+    finally:
+        if os.path.exists(name):
+            os.unlink(name)
+
+
+def write_json_cache(path: Path, payload, root: Path, paths):
+    data = json.dumps(payload, sort_keys=True, separators=(",", ":"), allow_nan=False).encode("utf-8")
+    atomic_bytes(path, gzip.compress(data, mtime=0))
+    write_manifest(path, root, paths)
