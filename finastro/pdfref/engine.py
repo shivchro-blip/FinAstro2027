@@ -249,8 +249,10 @@ def _primitive_state(s):
             if hasattr(p, attr):
                 result[(body, attr)] = getattr(p, attr)
     for attr in ("tithi", "paksha", "yoga"):
-        if hasattr(s, attr):
+        try:
             result[("panchang", attr)] = getattr(s, attr)
+        except (AttributeError, KeyError):
+            pass
     return result
 
 
