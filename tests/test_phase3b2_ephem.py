@@ -64,3 +64,18 @@ print(json.dumps({b:d[b] for b in sorted(d)},sort_keys=True))
     two = subprocess.check_output([sys.executable, "-c", script, "Rahu,Mars,Moon,Sun"],
                                   cwd=ROOT, env=env, text=True)
     assert one == two
+
+def test_production_manifest_matches_downloader():
+    from finastro.ephe_manifest import EPHE_FILES
+    from tools.fetch_ephe import FILES
+    assert EPHE_FILES == FILES
+
+
+def test_ephemeris_hash_validation_fails_closed(monkeypatch, tmp_path):
+    monkeypatch.setattr(E, "EPHE_FILES", {"test.se1": "0" * 64})
+    (tmp_path / "test.se1").write_bytes(b"wrong")
+    with pytest.raises(RuntimeError, match="checksum mismatch"):
+        E._verify_ephe_files(str(tmp_path))
+    (tmp_path / "test.se1").unlink()
+    with pytest.raises(RuntimeError, match="required file missing"):
+        E._verify_ephe_files(str(tmp_path))

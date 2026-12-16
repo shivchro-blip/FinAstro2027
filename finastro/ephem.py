@@ -6,12 +6,14 @@ node type and ephemeris backend are set in exactly one place.
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import os
 from dataclasses import dataclass
 
 import swisseph as swe
 
 from .config import CONF
+from .ephe_manifest import EPHE_FILES
 
 UTC = dt.timezone.utc
 
@@ -58,6 +60,24 @@ _CONFIGURED_PATH = None
 _REPO_EPHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ephe")
 
 
+def _verify_ephe_files(path: str) -> dict[str, str]:
+    """Validate that the supplied files are the reviewed scientific inputs."""
+    checksums = {}
+    for name, expected in EPHE_FILES.items():
+        file = os.path.join(path, name)
+        if not os.path.isfile(file):
+            raise RuntimeError(f"Swiss Ephemeris required file missing: {file}")
+        digest = hashlib.sha256()
+        with open(file, "rb") as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(chunk)
+        actual = digest.hexdigest()
+        if actual != expected:
+            raise RuntimeError(f"Swiss Ephemeris checksum mismatch for {name}: {actual} != {expected}")
+        checksums[name] = actual
+    return checksums
+
+
 def init() -> str:
     """Initialize Swiss Ephemeris deterministically for this process.
 
@@ -73,10 +93,7 @@ def init() -> str:
 
     if not os.path.isdir(path):
         raise RuntimeError(f"Swiss Ephemeris directory is missing: {path}; run tools/fetch_ephe.py")
-    required = ("sepl_18.se1", "semo_18.se1", "seas_18.se1")
-    missing = [name for name in required if not os.path.isfile(os.path.join(path, name))]
-    if missing:
-        raise RuntimeError(f"Swiss Ephemeris files missing from {path}: {', '.join(missing)}")
+    _verify_ephe_files(path)
 
     swe.set_ephe_path(path)
     swe.set_sid_mode(SIDM[CONF["ayanamsha"]])
