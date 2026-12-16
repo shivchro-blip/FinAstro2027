@@ -1,0 +1,66 @@
+"""Fail-closed ephemeris backend and process isolation tests.
+
+These tests must run with the pinned ephemeris files fetched by CI.
+"""
+import datetime as dt
+import os
+import subprocess
+import sys
+from pathlib import Path
+
+import pytest
+import swisseph as swe
+
+from finastro import ephem as E
+
+UTC = dt.timezone.utc
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_required_swiss_files_and_returned_flags():
+    assert E.init() == "swisseph_files"
+    jd = E.to_jd(dt.datetime(2027, 1, 15, tzinfo=UTC))
+    for body in (swe.SUN, swe.MOON, swe.MARS, swe.MEAN_NODE):
+        vals, returned = E.calc_ut_checked(jd, body, swe.FLG_SIDEREAL | swe.FLG_SPEED)
+        assert returned & swe.FLG_SWIEPH
+        assert 0 <= vals[0] < 360
+
+
+def test_cannot_request_moshier_implicitly():
+    E.init()
+    with pytest.raises(RuntimeError, match="Moshier"):
+        E.calc_ut_checked(E.to_jd(dt.datetime(2027, 1, 15, tzinfo=UTC)), swe.SUN,
+                          swe.FLG_MOSEPH)
+
+
+def test_actual_fallback_cannot_be_ignored(monkeypatch):
+    E.init()
+    monkeypatch.setattr(E.swe, "calc_ut", lambda *args: ((0, 0, 1, 0, 0, 0), swe.FLG_MOSEPH))
+    with pytest.raises(RuntimeError, match="fallback"):
+        E.calc_ut_checked(E.to_jd(dt.datetime(2027, 1, 15, tzinfo=UTC)),
+                          swe.SUN, swe.FLG_SIDEREAL)
+
+
+def test_changed_ephemeris_path_is_rejected(monkeypatch, tmp_path):
+    E.init()
+    monkeypatch.setenv(E.CONF["ephemeris"]["se_ephe_path_env"], str(tmp_path))
+    with pytest.raises(RuntimeError, match="path changed"):
+        E.init()
+
+
+def test_fresh_process_execution_order_deterministic():
+    script = """
+import datetime as dt, json, sys
+from finastro import ephem as E
+t = dt.datetime(2027,1,15,12,tzinfo=dt.timezone.utc)
+order = sys.argv[1].split(',')
+d = {b: E.position(t,b).lon for b in order}
+print(json.dumps({b:d[b] for b in sorted(d)},sort_keys=True))
+"""
+    env = dict(os.environ)
+    env.pop(E.CONF["ephemeris"]["se_ephe_path_env"], None)
+    one = subprocess.check_output([sys.executable, "-c", script, "Sun,Moon,Mars,Rahu"],
+                                  cwd=ROOT, env=env, text=True)
+    two = subprocess.check_output([sys.executable, "-c", script, "Rahu,Mars,Moon,Sun"],
+                                  cwd=ROOT, env=env, text=True)
+    assert one == two
