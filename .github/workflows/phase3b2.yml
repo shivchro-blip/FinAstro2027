@@ -17,7 +17,7 @@ concurrency:
 
 jobs:
   boundary-midpoints:
-    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'phase3b2/astronomical-integrity'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
