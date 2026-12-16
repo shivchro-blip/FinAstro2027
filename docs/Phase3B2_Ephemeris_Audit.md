@@ -16,3 +16,6 @@ before production changes.
 **Not yet established:** complete cold/warm/process-order equivalence
 across every standalone script and report. The source-code call inventory
 is not proof of execution-order independence.
+
+## Independent root offsets, 2026-12-16
+Original Phase 3B sky.py (direct Swiss, no FinAstro imports) vs production solar windows, 1,261 windows: baseline |offset| max 28.94 s (median ≈9.8 s), candidate max 1.00 s (median ≈0.36 s, whole-second rounding), zero session changes. All 15 new or >60 s moved metal-capture boundaries within 1 s of an independent sign/nakshatra root; K-B2 2006 end equals the full-Moon root (04:48:07.568 ET). Scope: these windows and cases only, not catalogue-wide completeness.
