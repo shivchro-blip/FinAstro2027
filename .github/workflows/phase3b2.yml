@@ -37,7 +37,7 @@ jobs:
           set -o pipefail
           mkdir -p evidence/boundary
           python -m pip freeze > evidence/boundary/dependencies.txt
-          python tools/phase3b2_midpoint_audit.py --output evidence/boundary 2>&1 | tee evidence/boundary/execution.log
+          python -m tools.phase3b2_midpoint_audit --output evidence/boundary 2>&1 | tee evidence/boundary/execution.log
       - name: Archive all findings, including failing probes
         if: always()
         uses: actions/upload-artifact@v4
