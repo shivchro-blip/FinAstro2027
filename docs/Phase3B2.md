@@ -75,3 +75,8 @@ This checkpoint is documentation only; no calculations repeated.
 - Equal endpoint primitive states can conceal reversible crossings. No completeness certification is justified.
 - Commits a735c4370ed5058721e9705eaa30dae5e1126bae and e5175e0df0635d21fd8f62888c58c6cf25dcb8db honor opt-in final boundary resolution and add seven subsecond/reversed-bracket cases. New CI pending.
 - Full 7,018 probe reconciliation, independent roots, K-B2 specific verification, new discrepancy ledger and catalogue-wide coverage remain outstanding.
+
+## Workstream C checkpoint
+- Cache schema v2, 1999 input coverage, atomic sidecars, deterministic JSON/gzip and market label history content validation implemented (dba0dfd, eb55ee7).
+- Interrupted publication and recovery regression added (6bf9df3); bounded cache CI with JUnit artifact (6e8f0ce).
+- Migration: regenerate derived caches lacking v2 sidecars in isolated staging; do not replace frozen archives. Actual backend/runtime flags, full dependency closure, metal label histories, astronomy/report caches and cross-process numerical replay remain unverified. Workstream incomplete; CI pending.
