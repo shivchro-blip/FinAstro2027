@@ -113,8 +113,12 @@ def main():
     if "--prices" in sys.argv:
         run(["tools/fetch_prices.py"])
     for s in STEPS:
-        if s == ["tools/backtest_market.py"] and not (ROOT / "build/pdfref/backtest/market_events_2000-2026.json.gz").exists():
-            run(["tools/market_events.py"])
+        if s == ["tools/backtest_market.py"]:
+            from finastro.cache_identity import compatible
+            valid, why = compatible(ROOT / "build/pdfref/backtest/market_events_2000-2026.json.gz", ROOT)
+            if not valid:
+                print("Market event cache invalid:", why, flush=True)
+                run(["tools/market_events.py"])
         feeds = {"tools/doc_dec2026_coverage.py": "doc_dec2026_coverage_ET.json", "tools/december_postmortem.py": "december_postmortem_ET.json"}
         f = ROOT / "build/pdfref" / feeds[s[0]] if s[0] in feeds else None
         before = f.read_bytes() if f and f.exists() else None
