@@ -43,3 +43,13 @@ Phase 3B.2 has been completed.
 Do not refit Aurum or other production models, adjust predictive weights,
 rewrite original forecasts, replace archived records, or merge the PR.
 Record every new CI run and attach its precise head SHA.
+
+## Additional implementation checkpoint
+
+- Source and full 2000–2027 astronomy input digests are now verified
+  before reusing the historical general-market event cache.
+- An unversioned cache explicitly requires regeneration, rather than
+  being silently reused. A staged regeneration has **not yet been executed**.
+- Cache compatibility tests cover missing metadata, changed source inputs,
+  corrupted cache bytes and unavailable astronomy inputs.
+- The complete model/forecast cache lineage remains unverified.

@@ -27,7 +27,7 @@ import collections
 import csv
 import datetime as dt
 import gzip
-from finastro.cache_identity import require_compatible
+import sys
 import html
 import importlib.util
 import json
@@ -36,6 +36,8 @@ import pathlib
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from finastro.cache_identity import require_compatible
 OUT = ROOT / "build" / "pdfref"
 CACHE = OUT / "backtest" / "market_events_2000-2026.json.gz"
 P0, P1 = dt.date(2000, 11, 20), dt.date(2026, 11, 20)
