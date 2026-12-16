@@ -83,3 +83,6 @@ This checkpoint is documentation only; no calculations repeated.
 
 ## Workstream D checkpoint
 Read-only ICS archive/exporter inventory, order/cwd fast UID regression and migration policy added. Master/moon order-dependent collision suffixes and boundary-derived IDs remain unchanged pending archive-backed continuity mapping. Original 29/23 counts and client migration remain unverified; new CI pending.
+
+## Workstream F — integration checkpoint
+Latest verified pre-integration CI: 49831159692 (289 passed, 1 skipped, 2 warnings), 49831159813 (32 targeted and 3 cache tests passed; inventories passed). Added isolated baseline/candidate calendar, fast-trigger, export and regression partitions with per-step logs, resource usage and tracked-output hash manifests. These are smoke partitions, not the complete refresh. Model-building and forecast-freezing steps are excluded deliberately; historical replay, dependent weekly/monthly generation, Nitya Yoga and full protected archive verification remain outstanding. No new integration results claimed until actual logs are inspected.
