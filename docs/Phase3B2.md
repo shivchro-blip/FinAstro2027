@@ -69,3 +69,9 @@ then complete cache provenance/cold-warm replay, ICS migration verification,
 isolated four-market historical impact, frozen forecast comparison, final
 Phase 3C protocol and evidence package. No Phase 3C financial research or merge.
 This checkpoint is documentation only; no calculations repeated.
+
+## Workstream B — independent review checkpoint
+- Existing 500-case replay uses the production predicate and snapshot; it is a detector concordance check, not independent astronomical validation.
+- Equal endpoint primitive states can conceal reversible crossings. No completeness certification is justified.
+- Commits a735c4370ed5058721e9705eaa30dae5e1126bae and e5175e0df0635d21fd8f62888c58c6cf25dcb8db honor opt-in final boundary resolution and add seven subsecond/reversed-bracket cases. New CI pending.
+- Full 7,018 probe reconciliation, independent roots, K-B2 specific verification, new discrepancy ledger and catalogue-wide coverage remain outstanding.
