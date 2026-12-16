@@ -31,3 +31,23 @@ def test_missing_astro_input_is_explicit(tmp_path):
     (tmp_path/"events.gz").write_bytes(b"foo")
     with pytest.raises(FileNotFoundError,match="Required cache input"):
         C.source_signature(tmp_path,("build/astronomy_2027.json",))
+
+
+def test_deterministic_cache_and_interrupted_publication(tmp_path, monkeypatch):
+    (tmp_path/"source").write_text("fixed")
+    paths=("source",)
+    cache=tmp_path/"cache.gz"
+    C.write_json_cache(cache, {"b":2,"a":1}, tmp_path, paths)
+    first=cache.read_bytes()
+    C.write_json_cache(cache, {"a":1,"b":2}, tmp_path, paths)
+    assert cache.read_bytes()==first
+    assert C.compatible(cache,tmp_path,paths)[0]
+    with monkeypatch.context() as m:
+        def fail(*args):
+            raise OSError("interrupted")
+        m.setattr(C, "write_manifest", fail)
+        with pytest.raises(OSError,match="interrupted"):
+            C.write_json_cache(cache, {"a":3}, tmp_path, paths)
+    assert not C.compatible(cache,tmp_path,paths)[0]
+    C.write_json_cache(cache, {"a":3}, tmp_path, paths)
+    assert C.compatible(cache,tmp_path,paths)[0]
