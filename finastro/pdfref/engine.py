@@ -189,6 +189,8 @@ def _refine(fn, lo: dt.datetime, hi: dt.datetime, v_lo, resolution=RESOLUTION) -
         mid = mid.replace(microsecond=0)
         # A fractional grid endpoint can leave 1 < width < 2 seconds.
         # Flooring the midpoint must still advance the lower bound.
+        if mid <= lo:
+            mid += dt.timedelta(seconds=1)
         if not lo < mid < hi:
             mid = lo + (hi - lo) / 2
         if not lo < mid < hi:
