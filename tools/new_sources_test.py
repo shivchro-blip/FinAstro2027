@@ -47,7 +47,6 @@ IST = ZoneInfo("Asia/Kolkata")
 NYC = (40.7069, -74.0113)
 MUM = (18.9300, 72.8330)
 from finastro import ephem as E
-E.init()
 
 SIGNS = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
 LORD = ["Mars", "Venus", "Mercury", "Moon", "Sun", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Saturn", "Jupiter"]
