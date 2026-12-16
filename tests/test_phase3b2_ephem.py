@@ -96,3 +96,33 @@ assert m.E is html.escape
 assert m.EPHE.init() == "swisseph_files"
 """
     subprocess.check_call([sys.executable, "-c", script, str(ROOT / "tools" / (module + ".py"))], cwd=tmp_path)
+
+
+def test_relative_ephemeris_path_still_checked_after_cwd_change(monkeypatch, tmp_path):
+    """The fast re-entry path must not hide a relative value that now resolves elsewhere."""
+    E.init()
+    key = E.CONF["ephemeris"]["se_ephe_path_env"]
+    configured = Path(E._CONFIGURED_PATH)
+    monkeypatch.chdir(configured.parent)
+    monkeypatch.setenv(key, configured.name)          # same directory, relative spelling
+    assert E.init() == "swisseph_files"
+    monkeypatch.chdir(tmp_path)                       # same raw value, different meaning
+    with pytest.raises(RuntimeError, match="path changed"):
+        E.init()
+
+
+def test_sampling_fast_path_preserves_windows():
+    """Partitioning reuses boundary-key values between steps; outputs must be unchanged."""
+    from finastro.pdfref import engine
+    t0 = dt.datetime(2015, 11, 2, 20, tzinfo=dt.timezone(dt.timedelta(hours=-5)))
+    grid = engine.Grid(t0, t0 + dt.timedelta(hours=3))
+    def venus_mars(s):
+        return s["Venus"].sign_i == s["Mars"].sign_i
+    venus_mars.boundaries = [lambda s: s["Venus"].sign_i, lambda s: s["Mars"].sign_i]
+    w = engine.value_windows(grid, venus_mars)
+    # Venus entered Virgo 21:01:04.3 ET and Mars 21:38:04.9 ET (independent Swiss roots):
+    # one hour step holds a reversible false gap that equal endpoints would hide.
+    vals = [x.value for x in w]
+    assert vals == [True, False, True]
+    assert w[1].start.astimezone(t0.tzinfo).strftime("%H:%M:%S") == "21:01:05"
+    assert w[1].end.astimezone(t0.tzinfo).strftime("%H:%M:%S") == "21:38:05"

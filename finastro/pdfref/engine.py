@@ -268,18 +268,22 @@ def _samples(times, fn):
     keys = getattr(fn, "boundaries", ())
     left = times[0]
     prev = snapshot(left)
+    prev_values = [key(prev) for key in keys]
     for index, right in enumerate(times[1:]):
         cur = snapshot(right)
-        edges = set(competing[index])
-        changed = [key for key in keys if key(prev) != key(cur)]
-        if len(changed) > 1:
-            # Preserve distinct sub-resolution contact sets for opt-in rules.
-            precision = getattr(fn, "boundary_resolution", RESOLUTION)
-            edges.update(_refine(key, left, right, key(prev), precision)
-                         for key in changed)
-        yield from sorted(t for t in edges if left < t < right)
+        cur_values = [key(cur) for key in keys]
+        changed = [(key, before) for key, before, after in zip(keys, prev_values, cur_values)
+                   if before != after]
+        if len(changed) > 1 or competing[index]:
+            edges = set(competing[index])
+            if len(changed) > 1:
+                # Preserve distinct sub-resolution contact sets for opt-in rules.
+                precision = getattr(fn, "boundary_resolution", RESOLUTION)
+                edges.update(_refine(key, left, right, before, precision)
+                             for key, before in changed)
+            yield from sorted(t for t in edges if left < t < right)
         yield right
-        left, prev = right, cur
+        left, prev, prev_values = right, cur, cur_values
 
 
 def value_windows(grid: Grid, fn) -> list[Window]:

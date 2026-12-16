@@ -48,3 +48,14 @@ def test_nearest_root_offset():
              {"root": "2015-11-02T21:38:04.944-05:00", "body": "Mars"}]
     n = m.nearest(roots, "2015-11-02T21:38:05-05:00")
     assert n["body"] == "Mars" and 0 < n["offset_s"] < 1
+
+
+def test_probe_screen_one_year_has_no_omissions():
+    """Candidate engine covers every flagged midpoint state of 2006 (baseline omitted 19 of 21)."""
+    spec2 = importlib.util.spec_from_file_location(
+        "screen", Path(__file__).resolve().parents[1] / "tools" / "phase3b2_probe_screen.py")
+    s = importlib.util.module_from_spec(spec2)
+    spec2.loader.exec_module(s)
+    r = s.screen(2006, 2007)
+    assert (r["probes"], r["flagged"], r["window_predicates"]) == (227, 21, 588)
+    assert r["omitted"] == 0

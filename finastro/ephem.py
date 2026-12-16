@@ -57,6 +57,7 @@ _PADA_ARC = _NAK_ARC / 4.0
 _INITIALISED = False
 _BACKEND = None
 _CONFIGURED_PATH = None
+_CONFIGURED_RAW = None  # raw environment value seen at initialization (fast re-entry check)
 _REPO_EPHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ephe")
 
 
@@ -84,8 +85,14 @@ def init() -> str:
     The historical files are required for production calculations.  A requested
     Swiss-file calculation must never silently fall back to Moshier.
     """
-    global _INITIALISED, _BACKEND, _CONFIGURED_PATH
-    path = os.path.abspath(os.environ.get(CONF["ephemeris"]["se_ephe_path_env"]) or _REPO_EPHE)
+    global _INITIALISED, _BACKEND, _CONFIGURED_PATH, _CONFIGURED_RAW
+    raw = os.environ.get(CONF["ephemeris"]["se_ephe_path_env"])
+    # Fast re-entry: an unchanged unset or absolute value cannot resolve to a
+    # different directory. Relative values still take the full check below,
+    # because their meaning depends on the current working directory.
+    if _INITIALISED and raw == _CONFIGURED_RAW and (raw is None or os.path.isabs(raw)):
+        return _BACKEND
+    path = os.path.abspath(raw or _REPO_EPHE)
     if _INITIALISED:
         if path != _CONFIGURED_PATH:
             raise RuntimeError("Swiss Ephemeris path changed after initialization; start a fresh process")
@@ -106,6 +113,7 @@ def init() -> str:
         if not returned & swe.FLG_SWIEPH:
             raise RuntimeError(f"Swiss Ephemeris unexpectedly used a non-file backend for body {body}")
     _CONFIGURED_PATH = path
+    _CONFIGURED_RAW = raw
     _BACKEND = "swisseph_files"
     _INITIALISED = True
     return _BACKEND
