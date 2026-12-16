@@ -30,3 +30,6 @@ No merge, deployment, optimization or Phase 3C research authorized. Update with 
 | Historical capture and full provenance | BLOCKED | Historical jobs running |
 | Full calendar integration | BLOCKED | Candidate running |
 | Scientific reconciliation and all remaining final gates | BLOCKED | No independent primitive verification yet |
+
+## Review update — 551585f
+Calendar raw dataset counts and four compressed SHA256 checksums: PASS (independent reviewer downloaded and recalculated; artifacts 17041480637/17041955776). This supersedes prior blocked checksum replay only. Full provenance, committed comparator replay, durable ledgers, D9 independent roots, original probes, historical capture, candidate integration, final regression and all remaining scientific/financial gates: BLOCKED. Work-reported delta triage is not independent verification.
