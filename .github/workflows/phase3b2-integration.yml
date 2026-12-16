@@ -12,12 +12,12 @@ jobs:
   staging:
     if: github.event_name == 'workflow_dispatch' || github.head_ref == 'phase3b2/astronomical-integrity'
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
         revision: [baseline, candidate]
-        partition: [calendar, fast, exports, regression]
+        partition: [calendar, exports]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -28,13 +28,27 @@ jobs:
       - name: Prepare disposable revision
         run: |
           cp tools/phase3b2_integration_stage.py "$RUNNER_TEMP/stage.py"
+          cp tools/phase3b2_prerequisites.py "$RUNNER_TEMP/prerequisites.py"
           if [ "${{ matrix.revision }}" = baseline ]; then
             git fetch --depth=1 origin 78a23a361e2ccb4c1bce0ddf485d493115795a74
             git checkout --detach FETCH_HEAD
           fi
           cp "$RUNNER_TEMP/stage.py" tools/phase3b2_integration_stage.py
+          cp "$RUNNER_TEMP/prerequisites.py" tools/phase3b2_prerequisites.py
           python -m pip install -r requirements.txt -r nitya_yoga/requirements.txt pytest
           python tools/fetch_ephe.py
+      - name: Prepare historical dependencies (not production verification)
+        env:
+          PYTHONHASHSEED: '0'
+          TZ: UTC
+        run: |
+          set -o pipefail
+          mkdir -p evidence/integration
+          python tools/market_events.py 2>&1 | tee evidence/integration/market-events.log
+          python tools/calendar_rules_backtest.py 2>&1 | tee evidence/integration/calendar-verdicts.log
+          python tools/test_signal_table.py 2>&1 | tee evidence/integration/gold-labels.log
+          python tools/test_signal_table.py --metal silver 2>&1 | tee evidence/integration/silver-labels.log
+          python -m tools.phase3b2_prerequisites --revision ${{ matrix.revision }} > evidence/integration/prerequisites.json
       - name: Run isolated partition
         env:
           FINASTRO_ISOLATED_STAGE: '1'

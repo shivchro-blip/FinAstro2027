@@ -51,3 +51,9 @@ def test_deterministic_cache_and_interrupted_publication(tmp_path, monkeypatch):
     assert not C.compatible(cache,tmp_path,paths)[0]
     C.write_json_cache(cache, {"a":3}, tmp_path, paths)
     assert C.compatible(cache,tmp_path,paths)[0]
+
+
+def test_staging_missing_prerequisites(tmp_path):
+    from tools.phase3b2_prerequisites import verify
+    with pytest.raises(RuntimeError, match="Missing historical prerequisites:.*market_events"):
+        verify(tmp_path, "candidate")
