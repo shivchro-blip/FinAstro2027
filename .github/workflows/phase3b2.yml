@@ -78,3 +78,30 @@ jobs:
           path: evidence/determinism/
           retention-days: 30
           if-no-files-found: warn
+
+  static-integrity-inventory:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == 'phase3b2/astronomical-integrity'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - name: Inventory catalogue and direct Swiss calls
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir -p evidence/static
+          python -m tools.phase3b2_static_audit --output evidence/static 2>&1 | tee evidence/static/execution.log
+      - name: Upload traceability evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: phase3b2-static-integrity
+          path: evidence/static/
+          retention-days: 30
+          if-no-files-found: warn
