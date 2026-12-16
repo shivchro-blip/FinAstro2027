@@ -31,7 +31,7 @@ Phase 3B.2 has been completed.
 | Prior 500 flagged midpoints | VERIFIED PASS for recorded sample only | Run 49817312626 |
 | All 7,018 original probes | NOT VERIFIED | Original generation needs independent replay |
 | Full catalogue completeness | NOT VERIFIED | Additional root and non-catalogue checks outstanding |
-| Ephemeris hash pinning | IMPLEMENTED | Final-commit regression pending |
+| Ephemeris hash pinning | VERIFIED PASS for tested scope | Runs 49818347194 and 49818347198 |
 | Historical 1792 natal backend | BLOCKED FOR SCIENTIFIC REVIEW | Before Swiss file range; preserve legacy positions |
 | Cross-process deterministic cache compatibility | NOT VERIFIED | Requires cache-specific migration |
 | Stable fast-trigger UID | IMPLEMENTED | Subscriber migration still needed |
@@ -53,3 +53,19 @@ Record every new CI run and attach its precise head SHA.
 - Cache compatibility tests cover missing metadata, changed source inputs,
   corrupted cache bytes and unavailable astronomy inputs.
 - The complete model/forecast cache lineage remains unverified.
+
+## Checkpoint recovery — 2026-12-16
+
+Implementation head: `376b5446db25ddc6bb994c55f8c951595fdb5ce2`.
+Actual runner logs: 49818347194: 278 passed, 1 skipped, 2 warnings;
+49818347198: 22 ephemeris/ICS tests passed, 500/500 recorded midpoint
+probes resolved across 73 rule IDs. Static inventory: 745 catalogue entries,
+678 mapped factories, 674 unregistered predicates, 71 direct Swiss calls.
+Inventory is not independent validation. Both workflows succeeded.
+
+Resume with independent primitive-boundary coverage and full original probe
+reconciliation, remaining direct Swiss calls and historical natal backend,
+then complete cache provenance/cold-warm replay, ICS migration verification,
+isolated four-market historical impact, frozen forecast comparison, final
+Phase 3C protocol and evidence package. No Phase 3C financial research or merge.
+This checkpoint is documentation only; no calculations repeated.
