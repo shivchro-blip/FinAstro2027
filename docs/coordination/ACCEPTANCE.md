@@ -1,0 +1,20 @@
+# Phase 3B.2 coordination acceptance
+This is a tracking index, not a replacement for the original authorization or detailed research log. PASS requires actual evidence at an applicable revision; FAIL means demonstrated failure; BLOCKED means missing evidence.
+| Gate | Initial status |
+|---|---|
+| Regression at 54468ca | PASS (workflow) |
+| Regression at final code SHA | BLOCKED |
+| Both calendar integration partitions | BLOCKED |
+| Raw dataset capture and provenance | BLOCKED |
+| Historical/major/moon event ledgers | BLOCKED |
+| Original 500 observations and 7018 probes reconciled | BLOCKED |
+| Independent primitive boundaries and new discrepancies | BLOCKED |
+| Deterministic ephemeris and historical backend | BLOCKED |
+| Cache and numerical reproducibility | BLOCKED |
+| ICS identity and migration | BLOCKED |
+| Historical financial impact and prior research reassessment | BLOCKED |
+| Full production integration and performance | BLOCKED |
+| Frozen archive and production weight compatibility | BLOCKED |
+| Phase 3C protocol only | BLOCKED |
+| Final evidence package and independent review | BLOCKED |
+No merge, deployment, optimization or Phase 3C research authorized. Update with evidence links and exact code SHA; do not infer PASS from absence of errors.
