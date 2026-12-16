@@ -18,3 +18,15 @@ This is a tracking index, not a replacement for the original authorization or de
 | Phase 3C protocol only | BLOCKED |
 | Final evidence package and independent review | BLOCKED |
 No merge, deployment, optimization or Phase 3C research authorized. Update with evidence links and exact code SHA; do not infer PASS from absence of errors.
+
+## Review update — 2026-12-16
+| Scoped gate | Status | Evidence |
+|---|---|---|
+| Regression at 2261f1f | PASS | 49886761068 workflow success; Work reports 300 passed |
+| Targeted astronomy/cache/ICS at 2261f1f | PASS | 49886761086 targeted jobs; midpoint skipped |
+| Calendar capture jobs | PASS | 49886761304 both calendar jobs successful; artifacts exist |
+| Calendar contents/checksums independent reviewer replay | BLOCKED | Work reports verified; reviewer has not downloaded in this turn |
+| Calendar structural ledger durable publication | BLOCKED | Local equivalent only |
+| Historical capture and full provenance | BLOCKED | Historical jobs running |
+| Full calendar integration | BLOCKED | Candidate running |
+| Scientific reconciliation and all remaining final gates | BLOCKED | No independent primitive verification yet |
