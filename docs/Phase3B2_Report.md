@@ -1,6 +1,6 @@
 # FinAstro2027 — Phase 3B.2 Astronomical Integrity: Final Report
 
-**Status: implementation self-assessment, not independent acceptance.** Draft PR #98 (`phase3b2/astronomical-integrity`) stays draft and unmerged. Baseline main 78a23a3. Code revision assessed: f053e89 (plus documentation-only commits after it). Evidence is from local container runs on 16–17 Dec 2026 UTC unless a GitHub Actions run is cited. Reviewer-owned files (TASKS, REVIEW, ACCEPTANCE) are not edited; this matrix does not replace their findings.
+**Status: implementation self-assessment, not independent acceptance.** Draft PR #98 (`phase3b2/astronomical-integrity`) stays draft and unmerged. Baseline main 78a23a3. Code revision assessed: f053e89 (later commits add only the A2/A6 evidence tool, its tests and documents). Evidence is from local container runs on 16–17 Dec 2026 UTC unless a GitHub Actions run is cited. Reviewer-owned files (TASKS, REVIEW, ACCEPTANCE) are not edited; this matrix does not replace their findings.
 
 ## 1. Summary
 
@@ -12,7 +12,7 @@ Phase 3B.2 found and fixed three classes of astronomical defect and showed they 
 
 **Financial and research impact (no refit, identical prices):** every recorded conclusion is unchanged. S&P 500 and Sensex stay at chance; the gold and silver label tables (and so the gold Moderate/High trading-test input) are identical; U1, A10, U3, B1, the Mercury/Revati/Pushya/Anuradha/Ardra subsets and the combined probability are unchanged. Three marginal threshold effects are reported as provisional sensitivity: one S&P rule status, the Sensex walk-forward selection (15 → 14 rules, still at chance) and one silver rule verdict (Mixed → Failed).
 
-**Production:** both trees refreshed end to end. 2027 monthly calls: 0 signal or strength changes. 2027 master calendar +3 events, moon layer +12. Three page-regression pins change and need your approval to update. Nothing outside `build/pdfref/` and `reports/` changes.
+**Production:** baseline, candidate and the final code revision (f053e89) each refreshed end to end; the final run completed every production step unaided. 2027 monthly calls: 0 signal or strength changes. 2027 master calendar +3 events, moon layer +12. Three page-regression pins change and need your approval to update. Nothing outside `build/pdfref/` and `reports/` changes.
 
 ## 2. Workstream results (details in the linked documents)
 
@@ -53,18 +53,32 @@ PASS = supported by actual applicable evidence; FAIL = demonstrated defect or un
 | E2 | Live client migration | BLOCKED | — | — | ICS Migration | no live feed exists; not authorized | Google/Apple/Outlook round trips; user decision on 2027 master UID scheme |
 | F1 | Historical financial impact quantified | PASS | 85167ba vs 78a23a3 | unchanged scorers, identical prices | `phase3b2_financial_impact.json`, CI replay 49912063269 | see Financial Impact | risk-adjusted measures and intervals not added (pooled outcomes are not independent trades) |
 | G1 | Prior research reassessed | PASS (A10 aspect-only partial) | 85167ba, f053e89 | event-level comparison, original pipeline replay, independent `sky.py` replay | Research Reassessment | all conclusions unchanged; `sky.py` windows and solar boundaries byte-identical to archive | Phase 3A A10 aspect-only generator not in repo; Phase 3A stats by input identity |
-| H1 | Full production integration | FAIL (approval) | 85167ba+fix; final refresh f053e89 §4 | end-to-end refresh | Integration | all steps run; 3 pinned tests fail by design | update pins after approval |
+| H1 | Full production integration | FAIL (approval) | f053e89 | end-to-end refresh of baseline, candidate and final revision | Integration, `phase3b2_final_refresh.json` | 80/80 production steps; post-test steps rc 0; 3 pinned tests fail by design | update the 3 pins after your approval |
 | I1 | Frozen archives and weights protected | PASS | both | before/after SHA-256 inventories | `int_*.sha256` in evidence ZIP | only `build/pdfref/`, `reports/` change; no frozen call file exists yet for 2027 months | open 2027 call files would be rewritten by a post-merge refresh |
-| J1 | Performance assessed | PASS (measured), BLOCKED (controlled repeat) | 85167ba, ee446f5 | refresh timings, detector profile | Integration | 1.67× refresh; detector 2.55× → 2.0× after ee446f5 | dedicated runner needed for repeated controlled runs |
+| J1 | Performance assessed | PASS (measured), BLOCKED (controlled repeat) | 85167ba, ee446f5, f053e89 | refresh timings, detector profile | Integration, §4 | refresh 1.67× (candidate), 1.62× (final); detector 2.55× → 2.0× after ee446f5 | dedicated runner needed for repeated controlled runs |
 | K1 | CI reliability | BLOCKED | — | workflow inspection | CI Reliability | proposal only; protection API 403 | owner to confirm required checks |
 | L1 | Phase 3C protocol only | PASS | — | document | Phase 3C Protocol | written; no outcomes inspected | — |
-| M1 | Final regression at final code | see §4 | f053e89 | `pytest tests/` on committed outputs and in the final refresh | §4 | 328 passed, 1 skipped (committed outputs) | CI run on the pushed head pending |
+| M1 | Final regression at final code | PASS (committed outputs); FAIL by design in the refreshed tree | f053e89 code, branch head tree | `pytest tests/` locally and in CI | §4 | 330 passed, 1 skipped at the branch head; refreshed tree 326 passed, 3 pinned failures | CI on the newly pushed head to be confirmed |
 | M2 | Independent final review | BLOCKED | — | — | — | no separate reviewer in this session | reviewer to update ACCEPTANCE.md |
 
 **Phase 3B.2 is not complete**: A4 and H1 are FAIL and E2, K1 and M2 are BLOCKED. Each needs either your decision (A4, E2, H1 pins, K1) or an independent reviewer (M2).
 
-## 4. Final-revision refresh
-See the appended section produced after the f053e89 full refresh.
+## 4. Final-revision refresh (f053e89)
+
+A disposable clone of f053e894474534748507e2a5aeb11a5e8fc47e09 with the pinned `ephe/` files ran `tools/refresh_all.py` end to end (no `--prices`), 17 Dec 2026 01:23–03:45 UTC, local container, 4 vCPU; the A2/A6 screens ran alongside for part of it, so timings are uncontrolled. Evidence: `phase3b2_final_refresh.json`; inventories, step timings and logs in the evidence ZIP.
+
+| Check | Result |
+|---|---|
+| Steps | 80/80 production steps completed without intervention, including the 1792 NYSE chart step (`new_sources_test.py`) that failed before the C fix; only the test step failed |
+| Test step | 326 passed, 3 failed: the same three page-regression pins as the candidate (2027 calendar 2,298 events and its table hash; Sensex December record 586/360) |
+| Post-test steps (run by hand because pytest stops the script) | `publish_reports.py` rc 0; `check_phase2c_integration.py` rc 0, ICS events 2,298 |
+| Market events and label history | byte-identical to the candidate refresh (161,502 events); so `ee446f5` (performance) and `f053e89` (direct callers) change neither |
+| 2027 monthly calls (12 files) | 0 signal or strength changes and 0 changed days against the candidate; against the baseline 0 signal or strength changes, tally text on 107 days |
+| Other outputs, candidate → final | 57 identical, 103 stamp-only, 19 content: the expected direct-caller ticks (Jupiter–Saturn, NYSE/USA charts, Solar return, Jupiter's Magha ingress 12:02 → 12:03 IST), live Yahoo quotes, Markdown/HTML stamps, cache sidecars, `finastro/ephem.py` |
+| Protected areas | only `build/pdfref/` (171) and `reports/` (3) tracked files change; docs, `gold_trading/`, `nitya_yoga/`, prices, `ephe/` and the analysis log unchanged |
+| Wall time | 8,495 s (baseline 5,253 s, 1.62×; candidate 8,763 s); `market_events` 3,875 s (baseline 2,274 s) |
+
+At the branch head (this commit's tree, committed outputs) `pytest tests/` gives 330 passed, 1 skipped. CI on 21244a6 (the last pushed head before this batch): regression 326 passed, 1 skipped; astronomical verification, historical fixed-scoring replay, independent D9 roots, isolated integration and research integrity all succeeded.
 
 ## 5. Decisions needed from you
 1. D9/single-primitive resolution: keep 30 s, or authorise 1 s with a versioned replay.

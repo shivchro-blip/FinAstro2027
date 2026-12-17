@@ -63,3 +63,8 @@ Uncontrolled: both refreshes started together on the same 4-vCPU container and c
 | `build_pdf_calendar.py` | 24 | 50 | 2.11 |
 
 The controlled measurement remains the single-process detector profile of 16 Dec (one year of every detector: baseline 8.5 s, 85167ba 21.7 s, ee446f5 17.0 s, 208,077 rows identical). The cost comes from bisecting competing edges to 1 s and the extra key evaluations; it is the price of the accuracy fix. A controlled repeated benchmark on a fixed runner class is still outstanding (BLOCKED: needs a dedicated runner; this container is shared).
+
+
+## Final code revision (f053e89), 17 Dec 2026
+
+Full refresh of a disposable clone at f053e894474534748507e2a5aeb11a5e8fc47e09: 80/80 production steps completed unaided in 8,495 s wall (baseline 5,253 s); the test step failed only on the three known pins (326 passed, 3 failed); `publish_reports.py` and `check_phase2c_integration.py` then ran with rc 0 (ICS events 2,298). Against the candidate refresh: market events (161,502) and label history byte-identical, 2027 call files unchanged, 19 other files differ only through the direct-caller fix, live quotes, stamps, cache sidecars and code. Only `build/pdfref/` and `reports/` tracked files change. Details: `phase3b2_final_refresh.json` and Report §4.
