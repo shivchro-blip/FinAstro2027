@@ -84,7 +84,7 @@ At the branch head (this commit's tree, committed outputs) `pytest tests/` gives
 1. ~~D9/single-primitive resolution~~ — decided 17 Dec 2026: keep the 30 s `RESOLUTION`; no replay.
 2. ~~Approve updating the three page-regression pins~~ — approved 17 Dec 2026 and done: refreshed f053e89 outputs committed with pins 2,298 events, table 799e8b67…, Sensex 586/360.
 3. ~~ICS UID scheme~~ — decided 17 Dec 2026: keep content-hash UIDs for the 2027 master; a fresh import replaces an old one.
-4. After a merge, refreshing before 31 Dec rewrites the open 2027 monthly call files (signals unchanged on this evidence).
+4. ~~Open 2027 call files~~ — decided 17 Dec 2026: after the merge, run `python tools/refresh_all.py` on main before 31 Dec so the open 2027 call files are rebuilt from the merged code before January freezes (signals unchanged on this evidence). Not run until the merge is approved.
 5. CI gating proposal (`Phase3B2_CI_Reliability.md`).
 6. Merge of PR #98 — only on your explicit approval.
 

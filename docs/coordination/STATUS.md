@@ -101,3 +101,6 @@ Dependency mapping: direct inspection of both historical JSON arrays confirms ze
 
 ## B2-EVIDENCE-16 — 2027 master ICS UID scheme decided
 2026-12-17 UTC. User decision ("Keep content-hash IDs"): the 2027 master keeps `sha1(rule ids + start + end)` UIDs; 958 unchanged, 1,340 new, 2,298 unique. No live feed exists, so no client migration; documented re-import guidance in `docs/Phase3B2_ICS_Migration.md`. E2 recorded as PASS (scheme decided; live round trips not applicable). Remaining BLOCKED: K1 (CI gating, owner to confirm required checks), M2 (independent review). PR #98 remains draft.
+
+## B2-EVIDENCE-17 — post-merge refresh decided
+2026-12-17 UTC. User decision ("Refresh after merge"): once PR #98 is merged, run `tools/refresh_all.py` on main before 31 Dec 2026 so the open 2027 call files are rebuilt from the merged code before January's calls freeze; frozen files are never rewritten. Not executed: the merge itself still needs explicit user approval, and M2 (independent review) and K1 (CI gating) remain BLOCKED. PR #98 remains draft.
