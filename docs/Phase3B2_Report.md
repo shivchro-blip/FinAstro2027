@@ -38,7 +38,7 @@ PASS = supported by actual applicable evidence; FAIL = demonstrated defect or un
 | A1 | Original 500 discrepancies reconciled | PASS | 2261f1f detectors; f053e89 unchanged engine | midpoint audit + full screen | `phase3b2_original_probe_inventory.json`, `phase3b2_probe_screen.json` | baseline 0/500, candidate 500/500; baseline omissions = original 500 rows exactly | — |
 | A2 | Original 7,018 probes accounted for | PASS | 78a23a3 and f053e89 engines | re-enumerated hourly screen; enumeration variants; extra probes evaluated on both engines | `phase3b2_probe_screen.json`, `phase3b2_probe_count_reconciliation.json` | 7,016 + 2 boundary-ending probes = 7,018 exactly; the 2 flag no predicate | original enumeration script not in repo; convention inferred from an exact count match |
 | A3 | Independent boundary verification | PASS (scoped) | 85167ba/f053e89 | direct swisseph roots (sign, nakshatra, pada) | ledgers above | 211/215 fragments both ends ≤ 1 s; 179/180 late starts on a root; 106/106 sampled boundaries ≤ 1 s | roots cover Sun–Saturn and Rahu; Uranus/Neptune/Pluto, aspects, tithi not independently rooted |
-| A4 | D9 full intervals | FAIL (policy) | same | independent navamsa roots | `phase3b2_d9_ends.json` | starts 11/11 ≤ 1 s; ends 5 ≤ 1 s, 6 late 3.7–27.6 s (identical at baseline) | user decision on the 30 s `RESOLUTION` for single-primitive transitions, then a versioned replay |
+| A4 | D9 full intervals | PASS (policy accepted) | same | independent navamsa roots | `phase3b2_d9_ends.json` | starts 11/11 ≤ 1 s; ends 5 ≤ 1 s, 6 late 3.7–27.6 s (identical at baseline), within the 30 s `RESOLUTION` | you chose on 17 Dec to keep 30 s for single-primitive transitions; boundaries may be up to 30 s late by design, no replay |
 | A5 | K-B2 2006 case | PASS | 2261f1f | independent roots | Boundary Integrity | 04:31:03–04:48:08 ET; end = full-Moon root | source wording on eligible benefics not authenticated |
 | A6 | Entry, station, eclipse and bespoke detectors (157) | PASS (scoped) | 78a23a3 and f053e89 engines | reversal probe screen (45 rules), independent instant and crossing roots (24), eclipse maxima (16), layer-only and no-detector classification (72) | `phase3b2_detector_screen.json` | baseline omits 13 hidden Moon vedha states, candidate 0; 2,717 instants and crossings matched one-to-one; eclipses ≤ 0.5 s | sunrise/sunset/tithi/karana/combustion layers not independently re-derived |
 | B1 | Historical reconciliation, full accounting | PASS | 85167ba vs 78a23a3 | one-to-one ledger + split pass | `phase3b2_event_reconciliation.json` | 35,145 exact; 125,892 ≤ 60 s; 180 late starts; 35 splits; 215 fragments; 0 unmatched baseline; tones unchanged | built from local regenerated exports, content-equal to the committed main copy |
@@ -61,7 +61,7 @@ PASS = supported by actual applicable evidence; FAIL = demonstrated defect or un
 | M1 | Final regression at final code | PASS | f053e89 code, branch head with refreshed outputs | `pytest tests/` locally on committed outputs and with `FINASTRO_TEST_BUILD=1`, and in CI | §4 | 331 passed, 1 skipped; build-copy page tests 37 passed | CI on the pushed head to be confirmed |
 | M2 | Independent final review | BLOCKED | — | — | — | no separate reviewer in this session | reviewer to update ACCEPTANCE.md |
 
-**Phase 3B.2 is not complete**: A4 is FAIL and E2, K1 and M2 are BLOCKED. Each needs either your decision (A4, E2, K1) or an independent reviewer (M2).
+**Phase 3B.2 is not complete**: no row is FAIL; E2, K1 and M2 are BLOCKED. They need your decision (E2, K1) or an independent reviewer (M2).
 
 ## 4. Final-revision refresh (f053e89)
 
@@ -81,7 +81,7 @@ A disposable clone of f053e894474534748507e2a5aeb11a5e8fc47e09 with the pinned `
 At the branch head (this commit's tree, committed outputs) `pytest tests/` gives 330 passed, 1 skipped. CI on 21244a6 (the last pushed head before this batch): regression 326 passed, 1 skipped; astronomical verification, historical fixed-scoring replay, independent D9 roots, isolated integration and research integrity all succeeded.
 
 ## 5. Decisions needed from you
-1. D9/single-primitive resolution: keep 30 s, or authorise 1 s with a versioned replay.
+1. ~~D9/single-primitive resolution~~ — decided 17 Dec 2026: keep the 30 s `RESOLUTION`; no replay.
 2. ~~Approve updating the three page-regression pins~~ — approved 17 Dec 2026 and done: refreshed f053e89 outputs committed with pins 2,298 events, table 799e8b67…, Sensex 586/360.
 3. ICS: keep content-hash UIDs for the 2027 master (1,337 change on this fix) or move to a stable rule-plus-date identity; live migration only once a feed exists.
 4. After a merge, refreshing before 31 Dec rewrites the open 2027 monthly call files (signals unchanged on this evidence).
