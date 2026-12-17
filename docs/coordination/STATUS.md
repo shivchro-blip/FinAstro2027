@@ -98,3 +98,6 @@ Dependency mapping: direct inspection of both historical JSON arrays confirms ze
 
 ## B2-EVIDENCE-15 — 30 s resolution policy decided
 2026-12-17 UTC. User decision ("Keep 30 seconds"): the engine keeps `RESOLUTION = 30 s` for single-primitive transitions; competing transitions keep 1 s refinement. No code change and no replay. A4 is recorded as PASS (policy accepted): six D9 ends late 3.7–27.6 s and single-primitive instants up to 30 s late are within policy. Self-assessment now has no FAIL row; E2 (live ICS migration), K1 (CI gating) and M2 (independent review) remain BLOCKED. PR #98 remains draft.
+
+## B2-EVIDENCE-16 — 2027 master ICS UID scheme decided
+2026-12-17 UTC. User decision ("Keep content-hash IDs"): the 2027 master keeps `sha1(rule ids + start + end)` UIDs; 958 unchanged, 1,340 new, 2,298 unique. No live feed exists, so no client migration; documented re-import guidance in `docs/Phase3B2_ICS_Migration.md`. E2 recorded as PASS (scheme decided; live round trips not applicable). Remaining BLOCKED: K1 (CI gating, owner to confirm required checks), M2 (independent review). PR #98 remains draft.

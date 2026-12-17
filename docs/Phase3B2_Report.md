@@ -50,7 +50,7 @@ PASS = supported by actual applicable evidence; FAIL = demonstrated defect or un
 | D1 | Cache identity and atomic publication | PASS (market events, label history) | 85167ba | sidecar checks, tests | Cache Determinism; `test_phase3b2_cache.py` | stale/unversioned caches rejected | other caches not migrated |
 | D2 | Cold/warm numerical reproducibility | PASS (astronomy layers, event exports) | both | rebuild comparison | Cache Determinism; reconcile self-test | 29 layers identical; baseline export content = committed copy | full cold/warm matrix for every cache not run |
 | E1 | 29/23 instability reproduced and fixed | PASS | 85167ba | archives from git, two-seed regeneration | `phase3b2_ics_continuity.json` | legacy 29/29, 23/23 change; candidate 0; 52/52 formula match | — |
-| E2 | Live client migration | BLOCKED | — | — | ICS Migration | no live feed exists; not authorized | Google/Apple/Outlook round trips; user decision on 2027 master UID scheme |
+| E2 | 2027 master UID scheme and live client migration | PASS (scheme decided); live round trips not applicable | a4bf04b outputs | decision record; UID uniqueness test | ICS Migration, `test_audit_calendar_2027.py` | you chose on 17 Dec to keep content-hash UIDs (`sha1(rule ids + start + end)`); 2,298 unique UIDs, 958 unchanged, 1,340 new | no live feed exists, so there is nothing to migrate; anyone who imported the old .ics will see the 1,337 shifted events (plus 3 new) as new entries and should re-import rather than merge |
 | F1 | Historical financial impact quantified | PASS | 85167ba vs 78a23a3 | unchanged scorers, identical prices | `phase3b2_financial_impact.json`, CI replay 49912063269 | see Financial Impact | risk-adjusted measures and intervals not added (pooled outcomes are not independent trades) |
 | G1 | Prior research reassessed | PASS (A10 aspect-only partial) | 85167ba, f053e89 | event-level comparison, original pipeline replay, independent `sky.py` replay | Research Reassessment | all conclusions unchanged; `sky.py` windows and solar boundaries byte-identical to archive | Phase 3A A10 aspect-only generator not in repo; Phase 3A stats by input identity |
 | H1 | Full production integration | PASS | f053e89 outputs, pins updated with your approval (17 Dec) | end-to-end refresh of baseline, candidate and final revision; refreshed outputs committed with the new pins | Integration, `phase3b2_final_refresh.json` | 80/80 production steps; post-test steps rc 0; pins now 2,298 events, table 799e8b67…, Sensex 586/360 | the 12 open 2027 call files are among the committed outputs (signals unchanged; tally text and freeze stamps) |
@@ -61,7 +61,7 @@ PASS = supported by actual applicable evidence; FAIL = demonstrated defect or un
 | M1 | Final regression at final code | PASS | f053e89 code, branch head with refreshed outputs | `pytest tests/` locally on committed outputs and with `FINASTRO_TEST_BUILD=1`, and in CI | §4 | 331 passed, 1 skipped; build-copy page tests 37 passed | CI on the pushed head to be confirmed |
 | M2 | Independent final review | BLOCKED | — | — | — | no separate reviewer in this session | reviewer to update ACCEPTANCE.md |
 
-**Phase 3B.2 is not complete**: no row is FAIL; E2, K1 and M2 are BLOCKED. They need your decision (E2, K1) or an independent reviewer (M2).
+**Phase 3B.2 is not complete**: no row is FAIL; K1 and M2 are BLOCKED. K1 needs the repository owner to confirm required checks; M2 needs an independent reviewer.
 
 ## 4. Final-revision refresh (f053e89)
 
@@ -83,7 +83,7 @@ At the branch head (this commit's tree, committed outputs) `pytest tests/` gives
 ## 5. Decisions needed from you
 1. ~~D9/single-primitive resolution~~ — decided 17 Dec 2026: keep the 30 s `RESOLUTION`; no replay.
 2. ~~Approve updating the three page-regression pins~~ — approved 17 Dec 2026 and done: refreshed f053e89 outputs committed with pins 2,298 events, table 799e8b67…, Sensex 586/360.
-3. ICS: keep content-hash UIDs for the 2027 master (1,337 change on this fix) or move to a stable rule-plus-date identity; live migration only once a feed exists.
+3. ~~ICS UID scheme~~ — decided 17 Dec 2026: keep content-hash UIDs for the 2027 master; a fresh import replaces an old one.
 4. After a merge, refreshing before 31 Dec rewrites the open 2027 monthly call files (signals unchanged on this evidence).
 5. CI gating proposal (`Phase3B2_CI_Reliability.md`).
 6. Merge of PR #98 — only on your explicit approval.
