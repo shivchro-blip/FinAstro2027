@@ -5,7 +5,7 @@
 | Item | Evidence | Self-assessed status |
 |---|---|---|
 | Original 500 flagged probes | Midpoint audit: baseline 0/500 resolved, candidate 500/500 (73 rule IDs) | PASS (scoped) |
-| Full 7,018-probe screen | Re-enumerated 7,016 probes; candidate omits 0/513 flagged states; baseline omissions equal the original 500 exactly | PASS for the screen's primitive set; 2-probe count gap unexplained |
+| Full 7,018-probe screen | Re-enumerated 7,016 probes; candidate omits 0/513 flagged states; baseline omissions equal the original 500 exactly | PASS for the screen's primitive set; 2-probe count gap explained (enumeration convention, no flagged state) |
 | D9 11 large start shifts | B2-EVIDENCE-06: all 11 candidate starts equal the right endpoint of the 1-s independent entry bracket | PASS (starts) |
 | D9 11 cases, full interval | Independent navamsa roots from the regenerated 2027 moon layer: 11/11 candidate starts within 1 s (two after a 3–4 minute exit and re-entry); ends: 5 within 1 s, 6 late by 3.7–27.6 s, identical to baseline | Starts PASS; ends OPEN (30 s resolution policy) |
 | K-B2 2006-01-14 | Candidate detects 04:31:03–04:48:08 ET; start = Moon ingress root (+0.02 s), end = independent full-Moon root 04:48:07.568 ET | PASS |
@@ -23,7 +23,7 @@
 | Omitted by the window engine (rules) | **500 (73)** | **0 (0)** |
 | Run time | 84 s | 106 s |
 
-All 500 baseline omissions equal the original `phase3b_boundary_screen.csv` rows exactly (rule, hour, sub-interval and midpoint value). The original reported 7,018 probes; the 2-probe difference is unexplained and leaves the flagged and omitted sets unchanged. Evidence: [phase3b2_probe_screen.json](phase3b2_probe_screen.json). Separately, `tools/phase3b2_midpoint_audit.py` on the 500 recorded probes gives baseline 0/500 resolved and candidate 500/500 resolved.
+All 500 baseline omissions equal the original `phase3b_boundary_screen.csv` rows exactly (rule, hour, sub-interval and midpoint value). The original reported 7,018 probes. The difference is explained (17 Dec, [phase3b2_probe_count_reconciliation.json](phase3b2_probe_count_reconciliation.json)): the original kept an edge that bisects to the closing hour boundary as a probe end. Five hours have such an edge, giving exactly 7,018. The two extra probes (2020-07-30 07:45:37–08:00:00 UTC, Moon navamsa; 2021-06-11 09:00:38–10:00:00 UTC, Venus navamsa) flag none of the 588 predicates on either engine, so the flagged and omitted sets are unchanged. Evidence: [phase3b2_probe_screen.json](phase3b2_probe_screen.json). Separately, `tools/phase3b2_midpoint_audit.py` on the 500 recorded probes gives baseline 0/500 resolved and candidate 500/500 resolved.
 
 A random sample of 60 candidate gold events (120 boundaries; 106 have a sign or nakshatra root nearby) lies within 1.0 s of independent Swiss roots. At baseline, 99 of the 106 were 1–28 s late.
 
@@ -56,3 +56,21 @@ This 30-s policy predates Phase 3B.2 and is unchanged. Lowering it to 1 s would 
 No paired row changes tone. Independent check (direct swisseph, pinned hashes and returned flags verified, Sun–Rahu only; Uranus, Neptune and Pluto not modelled): 211 of the 215 new fragments have both ends within 1 s of a single-body sign, nakshatra or pada (navamsa) root and the other 4 have one end on such a root (the other end involves Herschel or a Moon aspect); 179 of the 180 late-start pairs have the candidate start within 1 s of a root with exactly one or two roots between the baseline and candidate starts, as expected for an exit and re-entry hidden inside a 30-minute grid step; the remaining one (`ta_d9_moon_pluto`, 2004-11-02) depends on Pluto. 169 of the 215 fragments and 177 of the 180 late starts are D9 (navamsa) rules.
 
 This resolves the 8,299 "unexplained" many-to-many components of the 16 Dec comparison: they were artefacts of grouping by interval overlap (adjacent windows of dense Moon and D9 rules chained into one component), not unexplained events. Every one of the 250 extra candidate rows is accounted for (35 split halves + 215 fragments), and none of the 161,252 baseline rows is lost.
+
+## Workstream A6 — the 157 detectors outside the window factories (17 Dec 2026)
+
+Local container, not CI. Tool `tools/phase3b2_detector_screen.py`, tests `tests/test_phase3b2_detector_screen.py`, evidence [phase3b2_detector_screen.json](phase3b2_detector_screen.json). Baseline engine 78a23a3, candidate engine f053e89; 2000–2027.
+
+| Group | Rules | Method | Baseline | Candidate |
+|---|---:|---|---|---|
+| Entries factories | 20 | hidden-reversal probe screen (the 7,016 probes of A1) | 0 flagged | 0 flagged |
+| Sarvatobhadra vedha windows | 25 | same screen; predicate captured per context | **13 hidden Moon vedha states omitted** in 5 rules | 0 omitted (16 flagged, all detected) |
+| Stations, conjunctions, overtaking, Sankranti | 19 | engine instants vs independent `brentq` roots on Swiss of-date speed, wrapped longitude difference, Sun sidereal longitude | 1,026/1,026 matched one-to-one, 0 missed, all ≤ 30 s (engine late, mean 9–16 s) | same counts; Sankrantis ≤ 1 s, more stations ≤ 1 s |
+| Eclipses | 16 | layer maxima vs `swe.lun_eclipse_when` / `swe.sol_eclipse_when_glob` | 64/64 lunar, 62/62 solar ≤ 0.5 s | identical layers |
+| Sankranti-derived bespoke | 3 | consume the verified Sankranti instants | — | — |
+| Single-instant evaluation | 38 | daily factories at NY sunrise and other sunrise/sunset/lunation lookups; no boundary refinement; layers identical across revisions | by construction unchanged | by construction unchanged |
+| Astronomy-layer spans | 20 | combustion (date-only records by design), Moon darshan at layer sunsets | unchanged | unchanged |
+| Window-engine bespoke | 7 | inherit the engine fix; predicates not extracted for the screen | not screened | not screened |
+| No detector | 9 | not computable | — | — |
+
+The vedha finding extends the original defect: the same hidden-reversal omission affected Moon vedha rules that the Phase 3B screen could not see (their predicate is built per context), and the Phase 3B.2 engine change removes it. The omitted rows (Venus–Moon ×3, Mercury–Moon ×3, Jupiter–Moon ×1, plus the mutual forms) are in the evidence file. Instants stay subject to the 30 s `RESOLUTION` policy (decision A4). Remaining limits: 7 bespoke window-engine rules are unscreened, and sunrise, sunset and combustion layer values are not independently re-derived in this phase.

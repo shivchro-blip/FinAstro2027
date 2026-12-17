@@ -1,0 +1,502 @@
+{
+ "workstream": "A6",
+ "executed": "2026-12-17 UTC, local container, not CI",
+ "tool": "tools/phase3b2_detector_screen.py",
+ "revisions": {
+  "baseline": "78a23a3",
+  "candidate": "f053e89 (engine identical to 85167ba)"
+ },
+ "scope": "157 catalogue rules outside the 588 window factories",
+ "coverage": {
+  "reversal probe screen (7,016 probes, 2000-2027)": {
+   "rules": 45,
+   "detail": "20 entries factories, 25 Sarvatobhadra vedha window rules (predicate built per context, captured by intercepting catalogue.windows)"
+  },
+  "independent instant roots (2000-2027)": {
+   "rules": 19,
+   "detail": "6 station, 5 conjunction, 2 overtaking, 6 Sankranti rules; engine primitives crossings()/conjunction_instants() vs brentq roots on Swiss of-date speed, wrapped longitude difference and Sun sidereal longitude"
+  },
+  "independent eclipse maxima (2000-2027)": {
+   "rules": 16,
+   "detail": "astronomy-layer eclipse maxima vs swe.lun_eclipse_when / swe.sol_eclipse_when_glob"
+  },
+  "sankranti-derived bespoke": {
+   "rules": 3,
+   "ids": [
+    "ta_s36a21_15_then_45_muhurta_saturday",
+    "ta_s27_yearly_majority",
+    "ta_s30_yearly_cabinet"
+   ],
+   "detail": "consume the Sankranti instants verified above (cabinet also uses spans)"
+  },
+  "single-instant evaluation, no boundary refinement": {
+   "rules": 38,
+   "detail": "29 daily factories at New York sunrise, 4 kshay-tithi lambdas, Paush Wednesdays, Rahu kaal Thursday, Chaitra pratipada, Vaisakh adhik, Sun-then-Moon eclipse; read sunrise/sunset/lunation records from astronomy layers identical across revisions (Cache Determinism)"
+  },
+  "astronomy-layer spans (date precision)": {
+   "rules": 20,
+   "detail": "13 combustion rules, 6 Moon darshan rules, Moon joins combust Mercury; combustion records are date_only by design, darshan evaluated at layer sunsets"
+  },
+  "window-engine bespoke, not individually screened": {
+   "rules": 7,
+   "ids": [
+    "ta_s24_16_purnima_lt_5_ghadi",
+    "ta_s23_panchak",
+    "ta_s28_bhadra",
+    "ta_s36_stambhi_mars",
+    "kd_032_hemisphere_dates",
+    "bs_42_14a_lunation_benefic_gold",
+    "bs_42_06_sun_leo_store_gold_silver"
+   ],
+   "detail": "use spans/windows/crossings (inherit the engine fix) but their predicates were not extracted for the probe screen"
+  },
+  "no detector": {
+   "rules": 9,
+   "detail": "not computable from the sources; nothing to screen"
+  }
+ },
+ "instants": {
+  "baseline": {
+   "station Jupiter": {
+    "engine": 50,
+    "independent": 50,
+    "matched": 50,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.772,
+    "median_abs_s": 10.721,
+    "within_1s": 0,
+    "within_30s": 50,
+    "mean_signed_s": 12.991
+   },
+   "station Mercury": {
+    "engine": 176,
+    "independent": 176,
+    "matched": 176,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.946,
+    "median_abs_s": 14.358,
+    "within_1s": 6,
+    "within_30s": 176,
+    "mean_signed_s": 14.192
+   },
+   "station Saturn": {
+    "engine": 55,
+    "independent": 55,
+    "matched": 55,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.849,
+    "median_abs_s": 16.51,
+    "within_1s": 0,
+    "within_30s": 55,
+    "mean_signed_s": 15.864
+   },
+   "station Pluto": {
+    "engine": 56,
+    "independent": 56,
+    "matched": 56,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 29.082,
+    "median_abs_s": 16.976,
+    "within_1s": 2,
+    "within_30s": 56,
+    "mean_signed_s": 15.172
+   },
+   "conjunction Sun-Mercury": {
+    "engine": 177,
+    "independent": 177,
+    "matched": 177,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.936,
+    "median_abs_s": 16.098,
+    "within_1s": 5,
+    "within_30s": 177,
+    "mean_signed_s": 14.936
+   },
+   "conjunction Sun-Neptune": {
+    "engine": 28,
+    "independent": 28,
+    "matched": 28,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.401,
+    "median_abs_s": 12.917,
+    "within_1s": 1,
+    "within_30s": 28,
+    "mean_signed_s": 12.904
+   },
+   "conjunction Mercury-Venus": {
+    "engine": 69,
+    "independent": 69,
+    "matched": 69,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.783,
+    "median_abs_s": 15.054,
+    "within_1s": 0,
+    "within_30s": 69,
+    "mean_signed_s": 13.944
+   },
+   "conjunction Venus-Neptune": {
+    "engine": 30,
+    "independent": 30,
+    "matched": 30,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.977,
+    "median_abs_s": 11.948,
+    "within_1s": 2,
+    "within_30s": 30,
+    "mean_signed_s": 12.895
+   },
+   "conjunction Mercury-Neptune": {
+    "engine": 36,
+    "independent": 36,
+    "matched": 36,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.912,
+    "median_abs_s": 15.968,
+    "within_1s": 1,
+    "within_30s": 36,
+    "mean_signed_s": 14.73
+   },
+   "conjunction Mars-Jupiter": {
+    "engine": 13,
+    "independent": 13,
+    "matched": 13,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 25.578,
+    "median_abs_s": 5.064,
+    "within_1s": 2,
+    "within_30s": 13,
+    "mean_signed_s": 9.535
+   },
+   "sankranti (Sun sign)": {
+    "engine": 336,
+    "independent": 336,
+    "matched": 336,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.417,
+    "median_abs_s": 13.73,
+    "within_1s": 18,
+    "within_30s": 336,
+    "mean_signed_s": 13.402
+   }
+  },
+  "candidate": {
+   "station Jupiter": {
+    "engine": 50,
+    "independent": 50,
+    "matched": 50,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.772,
+    "median_abs_s": 7.784,
+    "within_1s": 15,
+    "within_30s": 50,
+    "mean_signed_s": 9.291
+   },
+   "station Mercury": {
+    "engine": 176,
+    "independent": 176,
+    "matched": 176,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.946,
+    "median_abs_s": 9.959,
+    "within_1s": 46,
+    "within_30s": 176,
+    "mean_signed_s": 11.106
+   },
+   "station Saturn": {
+    "engine": 55,
+    "independent": 55,
+    "matched": 55,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.849,
+    "median_abs_s": 10.151,
+    "within_1s": 12,
+    "within_30s": 55,
+    "mean_signed_s": 11.136
+   },
+   "station Pluto": {
+    "engine": 56,
+    "independent": 56,
+    "matched": 56,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 29.082,
+    "median_abs_s": 5.401,
+    "within_1s": 14,
+    "within_30s": 56,
+    "mean_signed_s": 9.726
+   },
+   "conjunction Sun-Mercury": {
+    "engine": 177,
+    "independent": 177,
+    "matched": 177,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.936,
+    "median_abs_s": 16.098,
+    "within_1s": 5,
+    "within_30s": 177,
+    "mean_signed_s": 14.936
+   },
+   "conjunction Sun-Neptune": {
+    "engine": 28,
+    "independent": 28,
+    "matched": 28,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.401,
+    "median_abs_s": 12.917,
+    "within_1s": 1,
+    "within_30s": 28,
+    "mean_signed_s": 12.904
+   },
+   "conjunction Mercury-Venus": {
+    "engine": 69,
+    "independent": 69,
+    "matched": 69,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.783,
+    "median_abs_s": 15.054,
+    "within_1s": 0,
+    "within_30s": 69,
+    "mean_signed_s": 13.944
+   },
+   "conjunction Venus-Neptune": {
+    "engine": 30,
+    "independent": 30,
+    "matched": 30,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.977,
+    "median_abs_s": 11.948,
+    "within_1s": 2,
+    "within_30s": 30,
+    "mean_signed_s": 12.895
+   },
+   "conjunction Mercury-Neptune": {
+    "engine": 36,
+    "independent": 36,
+    "matched": 36,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.912,
+    "median_abs_s": 15.968,
+    "within_1s": 1,
+    "within_30s": 36,
+    "mean_signed_s": 14.73
+   },
+   "conjunction Mars-Jupiter": {
+    "engine": 13,
+    "independent": 13,
+    "matched": 13,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 25.578,
+    "median_abs_s": 5.064,
+    "within_1s": 2,
+    "within_30s": 13,
+    "mean_signed_s": 9.535
+   },
+   "sankranti (Sun sign)": {
+    "engine": 336,
+    "independent": 336,
+    "matched": 336,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 1.0,
+    "median_abs_s": 0.5,
+    "within_1s": 336,
+    "within_30s": 336,
+    "mean_signed_s": 0.494
+   }
+  }
+ },
+ "eclipses": {
+  "lunar": {
+   "engine": 65,
+   "independent": 64,
+   "matched": 64,
+   "extra": [
+    "2028-01-12T04:13:07+00:00"
+   ],
+   "missed": [],
+   "max_abs_s": 0.493,
+   "median_abs_s": 0.25,
+   "within_1s": 64,
+   "within_30s": 64,
+   "mean_signed_s": 0.016
+  },
+  "solar": {
+   "engine": 63,
+   "independent": 62,
+   "matched": 62,
+   "extra": [
+    "2028-01-26T15:07:50+00:00"
+   ],
+   "missed": [],
+   "max_abs_s": 0.498,
+   "median_abs_s": 0.263,
+   "within_1s": 62,
+   "within_30s": 62,
+   "mean_signed_s": -0.084
+  }
+ },
+ "reversal": {
+  "baseline": {
+   "probes": 7016,
+   "entry_rules": 20,
+   "vedha_rules": 25,
+   "flagged": 16,
+   "flagged_by_kind": {
+    "window": 16
+   },
+   "flagged_rules": 7,
+   "omitted": 13,
+   "omitted_by_rule": {
+    "ta_s32e_venus_moon": 3,
+    "ta_s35b07_moon_venus_mutual_vedha": 3,
+    "ta_s32e_mercury_moon": 3,
+    "ta_s35a13_mercury_moon_mutual_vedha": 3,
+    "ta_s32e_jupiter_moon": 1
+   },
+   "omitted_rows": [
+    {
+     "id": "ta_s32e_venus_moon",
+     "kind": "window",
+     "hour_utc": "2001-01-16T20:00:00+00:00",
+     "from_utc": "2001-01-16T20:00:47+00:00",
+     "until_utc": "2001-01-16T20:15:26+00:00",
+     "midpoint_value": "Venus in Shatabhisha vedhas Swati (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35b07_moon_venus_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2001-01-16T20:00:00+00:00",
+     "from_utc": "2001-01-16T20:00:47+00:00",
+     "until_utc": "2001-01-16T20:15:26+00:00",
+     "midpoint_value": "Moon in Swati vedhas Shatabhisha (Front side) where Venus is; Venus in Shatabhisha vedhas Swati (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s32e_venus_moon",
+     "kind": "window",
+     "hour_utc": "2001-05-30T18:00:00+00:00",
+     "from_utc": "2001-05-30T18:21:49+00:00",
+     "until_utc": "2001-05-30T18:29:08+00:00",
+     "midpoint_value": "Venus in Ashwini vedhas Purva Phalguni (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35b07_moon_venus_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2001-05-30T18:00:00+00:00",
+     "from_utc": "2001-05-30T18:21:49+00:00",
+     "until_utc": "2001-05-30T18:29:08+00:00",
+     "midpoint_value": "Moon in Purva Phalguni vedhas Ashwini (Front side) where Venus is; Venus in Ashwini vedhas Purva Phalguni (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s32e_mercury_moon",
+     "kind": "window",
+     "hour_utc": "2002-01-30T20:00:00+00:00",
+     "from_utc": "2002-01-30T20:09:24+00:00",
+     "until_utc": "2002-01-30T20:50:02+00:00",
+     "midpoint_value": "False"
+    },
+    {
+     "id": "ta_s35a13_mercury_moon_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2002-01-30T20:00:00+00:00",
+     "from_utc": "2002-01-30T20:09:24+00:00",
+     "until_utc": "2002-01-30T20:50:02+00:00",
+     "midpoint_value": "False"
+    },
+    {
+     "id": "ta_s32e_venus_moon",
+     "kind": "window",
+     "hour_utc": "2009-07-08T23:00:00+00:00",
+     "from_utc": "2009-07-08T23:10:46+00:00",
+     "until_utc": "2009-07-08T23:52:54+00:00",
+     "midpoint_value": "Venus in Krittika vedhas Shravana (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35b07_moon_venus_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2009-07-08T23:00:00+00:00",
+     "from_utc": "2009-07-08T23:10:46+00:00",
+     "until_utc": "2009-07-08T23:52:54+00:00",
+     "midpoint_value": "Moon in Shravana vedhas Krittika (Front side) where Venus is; Venus in Krittika vedhas Shravana (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s32e_mercury_moon",
+     "kind": "window",
+     "hour_utc": "2017-02-18T13:00:00+00:00",
+     "from_utc": "2017-02-18T13:36:08+00:00",
+     "until_utc": "2017-02-18T13:40:18+00:00",
+     "midpoint_value": "Mercury in Dhanishta vedhas Vishakha (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35a13_mercury_moon_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2017-02-18T13:00:00+00:00",
+     "from_utc": "2017-02-18T13:36:08+00:00",
+     "until_utc": "2017-02-18T13:40:18+00:00",
+     "midpoint_value": "Mercury in Dhanishta vedhas Vishakha (Front side) where Moon is; Moon in Vishakha vedhas Dhanishta (Front side) where Mercury is"
+    },
+    {
+     "id": "ta_s32e_mercury_moon",
+     "kind": "window",
+     "hour_utc": "2023-06-27T09:00:00+00:00",
+     "from_utc": "2023-06-27T09:13:24+00:00",
+     "until_utc": "2023-06-27T09:47:54+00:00",
+     "midpoint_value": "Mercury in Mrigashira vedhas Chitra (Left side) where Moon is"
+    },
+    {
+     "id": "ta_s35a13_mercury_moon_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2023-06-27T09:00:00+00:00",
+     "from_utc": "2023-06-27T09:13:24+00:00",
+     "until_utc": "2023-06-27T09:47:54+00:00",
+     "midpoint_value": "Mercury in Mrigashira vedhas Chitra (Left side) where Moon is; Moon in Chitra vedhas Mrigashira (Right side) where Mercury is"
+    },
+    {
+     "id": "ta_s32e_jupiter_moon",
+     "kind": "window",
+     "hour_utc": "2025-06-13T17:00:00+00:00",
+     "from_utc": "2025-06-13T17:50:58+00:00",
+     "until_utc": "2025-06-13T17:59:24+00:00",
+     "midpoint_value": "Jupiter in Mrigashira vedhas Uttara Ashadha (Front side) where Moon is"
+    }
+   ]
+  },
+  "candidate": {
+   "probes": 7016,
+   "entry_rules": 20,
+   "vedha_rules": 25,
+   "flagged": 16,
+   "flagged_by_kind": {
+    "window": 16
+   },
+   "flagged_rules": 7,
+   "omitted": 0,
+   "omitted_by_rule": {},
+   "omitted_rows": []
+  }
+ },
+ "findings": [
+  "Instants: every engine station, conjunction, overtaking and Sankranti instant 2000-2027 matches one independent root (1,026 per engine, 0 missed, 0 extra); all within 30 s (the RESOLUTION policy) with positive mean signed error (engine late, 9-16 s); candidate Sankrantis within 1 s and more stations within 1 s, through the competing-edge refinement.",
+  "Eclipses: 64/64 lunar and 62/62 solar maxima within 0.5 s; the single extra of each is a January 2028 eclipse carried in the 2027 layer, beyond the independent search range.",
+  "Reversal screen: entries factories flag no hidden state; the baseline engine omits 13 hidden Moon vedha states in 5 rules (Venus-Moon, Mercury-Moon, Jupiter-Moon and their mutual forms); the candidate omits 0. This is the same defect class as the 500 window omissions, now shown in rules the original screen could not see, and fixed by the same change."
+ ]
+}

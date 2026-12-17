@@ -1,0 +1,132 @@
+{
+ "workstream": "A2",
+ "executed": "2026-12-17 UTC, local container",
+ "revisions": {
+  "baseline": "78a23a3",
+  "candidate": "f053e89"
+ },
+ "question": "original Phase 3B screen reported 7,018 probes; re-enumeration gives 7,016",
+ "enumeration_variants": {
+  "drop_hour_edges": 7016,
+  "keep_hour_edges": 7018,
+  "keep_duplicate_edges": 27126,
+  "include_hour_bounds": 51195
+ },
+ "hours_with_edge_on_hour_boundary": [
+  "2000-12-02T14:00:00+00:00",
+  "2001-03-29T15:00:00+00:00",
+  "2020-07-30T07:00:00+00:00",
+  "2021-06-11T09:00:00+00:00",
+  "2026-03-09T03:00:00+00:00"
+ ],
+ "explanation": "7,018 is reproduced exactly when an edge that bisects to the closing hour boundary is kept as a probe end. Five hours have such an edge; in three the hour has no other interior edge pair, so only two extra probes arise.",
+ "extra_probes_baseline": [
+  {
+   "hour": "2000-12-02T14:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'sign')",
+    "('Moon', 'nav')"
+   ],
+   "note": "boundary edge kept but probe count unchanged",
+   "n_base": 0,
+   "n_keep": 1
+  },
+  {
+   "hour": "2001-03-29T15:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'nak')",
+    "('Moon', 'nav')"
+   ],
+   "note": "boundary edge kept but probe count unchanged",
+   "n_base": 0,
+   "n_keep": 1
+  },
+  {
+   "hour": "2020-07-30T07:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'nav')"
+   ],
+   "probe": [
+    "2020-07-30T07:45:37+00:00",
+    "2020-07-30T08:00:00+00:00"
+   ],
+   "flagged": []
+  },
+  {
+   "hour": "2021-06-11T09:00:00+00:00",
+   "edges_at_boundary": [
+    "('Venus', 'nav')"
+   ],
+   "probe": [
+    "2021-06-11T09:00:38+00:00",
+    "2021-06-11T10:00:00+00:00"
+   ],
+   "flagged": []
+  },
+  {
+   "hour": "2026-03-09T03:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'sign')",
+    "('Moon', 'nav')"
+   ],
+   "note": "boundary edge kept but probe count unchanged",
+   "n_base": 0,
+   "n_keep": 1
+  }
+ ],
+ "extra_probes_candidate": [
+  {
+   "hour": "2000-12-02T14:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'sign')",
+    "('Moon', 'nav')"
+   ],
+   "note": "boundary edge kept but probe count unchanged",
+   "n_base": 0,
+   "n_keep": 1
+  },
+  {
+   "hour": "2001-03-29T15:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'nak')",
+    "('Moon', 'nav')"
+   ],
+   "note": "boundary edge kept but probe count unchanged",
+   "n_base": 0,
+   "n_keep": 1
+  },
+  {
+   "hour": "2020-07-30T07:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'nav')"
+   ],
+   "probe": [
+    "2020-07-30T07:45:37+00:00",
+    "2020-07-30T08:00:00+00:00"
+   ],
+   "flagged": []
+  },
+  {
+   "hour": "2021-06-11T09:00:00+00:00",
+   "edges_at_boundary": [
+    "('Venus', 'nav')"
+   ],
+   "probe": [
+    "2021-06-11T09:00:38+00:00",
+    "2021-06-11T10:00:00+00:00"
+   ],
+   "flagged": []
+  },
+  {
+   "hour": "2026-03-09T03:00:00+00:00",
+   "edges_at_boundary": [
+    "('Moon', 'sign')",
+    "('Moon', 'nav')"
+   ],
+   "note": "boundary edge kept but probe count unchanged",
+   "n_base": 0,
+   "n_keep": 1
+  }
+ ],
+ "conclusion": "the two extra probes flag none of the 588 window predicates on either engine; the flagged (513) and omitted (500 baseline, 0 candidate) sets are unchanged; the count gap is an enumeration convention, not a missed case"
+}
