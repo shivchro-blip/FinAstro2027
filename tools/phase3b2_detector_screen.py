@@ -9,7 +9,7 @@ Read-only. Three parts, each run against whichever tree is first on PYTHONPATH:
   predicate is captured by intercepting ``catalogue.windows`` for one call.
 * ``instants``: every engine instant used by the station (6), conjunction (5),
   overtaking (2) and Sankranti (6) rules, 2000-2027, compared one-to-one with
-  independent Swiss Ephemeris roots (``scipy.optimize.brentq`` on the of-date
+  independent Swiss Ephemeris roots (bisection to 1e-9 day on the of-date
   (tropical) speed, as the engine's retrograde flag defines stations,
   wrapped longitude difference and the Sun's sidereal longitude; sidereal
   Lahiri, pinned files, returned flags checked).
@@ -32,7 +32,6 @@ ROOT = Path.cwd()
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import swisseph as swe  # noqa: E402
-from scipy.optimize import brentq  # noqa: E402
 
 from finastro import ephem  # noqa: E402
 from finastro.pdfref import catalogue  # noqa: E402
@@ -67,13 +66,26 @@ def calc(x, body, flags=FLAGS):
     return v
 
 
+def bisect_root(fn, lo, hi, tol=1e-9):
+    """Sign-change root by plain bisection (no third-party solver needed in CI)."""
+    flo = fn(lo)
+    while hi - lo > tol:
+        mid = (lo + hi) / 2
+        fm = fn(mid)
+        if (fm < 0) == (flo < 0):
+            lo, flo = mid, fm
+        else:
+            hi = mid
+    return (lo + hi) / 2
+
+
 def roots(fn, a, b, step, jump=90):
     out, x0, f0 = [], a, fn(a)
     x = a + step
     while x <= b + 1e-9:
         f1 = fn(x)
         if (f0 < 0) != (f1 < 0) and abs(f0 - f1) < jump:
-            out.append(brentq(fn, x0, x, xtol=1e-9))
+            out.append(bisect_root(fn, x0, x))
         x0, f0 = x, f1
         x += step
     return out

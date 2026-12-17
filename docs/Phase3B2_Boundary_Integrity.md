@@ -65,7 +65,7 @@ Local container, not CI. Tool `tools/phase3b2_detector_screen.py`, tests `tests/
 |---|---:|---|---|---|
 | Entries factories | 20 | hidden-reversal probe screen (the 7,016 probes of A1) | 0 flagged | 0 flagged |
 | Sarvatobhadra vedha windows | 25 | same screen; predicate captured per context | **13 hidden Moon vedha states omitted** in 5 rules | 0 omitted (16 flagged, all detected) |
-| Stations, conjunctions, overtaking, Sankranti | 19 | engine instants vs independent `brentq` roots on Swiss of-date speed, wrapped longitude difference, Sun sidereal longitude | 1,026/1,026 matched one-to-one, 0 missed, all ≤ 30 s (engine late, mean 9–16 s) | same counts; Sankrantis ≤ 1 s, more stations ≤ 1 s |
+| Stations, conjunctions, overtaking, Sankranti | 19 | engine instants vs independent bisection roots on Swiss of-date speed, wrapped longitude difference, Sun sidereal longitude | 1,026/1,026 matched one-to-one, 0 missed, all ≤ 30 s (engine late, mean 9–16 s) | same counts; Sankrantis ≤ 1 s, more stations ≤ 1 s |
 | Eclipses | 16 | layer maxima vs `swe.lun_eclipse_when` / `swe.sol_eclipse_when_glob` | 64/64 lunar, 62/62 solar ≤ 0.5 s | identical layers |
 | Sankranti-derived bespoke | 3 | consume the verified Sankranti instants | — | — |
 | Single-instant evaluation | 38 | daily factories at NY sunrise and other sunrise/sunset/lunation lookups; no boundary refinement; layers identical across revisions | by construction unchanged | by construction unchanged |
