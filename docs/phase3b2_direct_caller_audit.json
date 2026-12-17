@@ -287,5 +287,105 @@
    "explicit_moshier": 14,
    "first": null
   }
+ },
+ "after_fix_calc_ut_auto": {
+  "nyse_charts.py": {
+   "calls": 39767,
+   "silent_fallback": 0,
+   "explicit_moshier": 63,
+   "first": null
+  },
+  "author_forecasts.py": {
+   "calls": 275034,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "global_predictions.py": {
+   "calls": 277151,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "solar_return_engine.py": {
+   "calls": 125313,
+   "silent_fallback": 0,
+   "explicit_moshier": 191,
+   "first": null
+  },
+  "dasha_transits.py": {
+   "calls": 194,
+   "silent_fallback": 0,
+   "explicit_moshier": 85,
+   "first": null
+  },
+  "combined_probability.py": {
+   "calls": 379012,
+   "silent_fallback": 0,
+   "explicit_moshier": 13530,
+   "first": null
+  },
+  "dasha_combinations.py": {
+   "calls": 1730470,
+   "silent_fallback": 0,
+   "explicit_moshier": 49734,
+   "first": null
+  },
+  "kartari_test.py": {
+   "calls": 620,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "kartari_jan2027.py": {
+   "calls": 2492,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "doc_dec2026_check.py": {
+   "calls": 3585884,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "jupiter_saturn_gold.py": {
+   "calls": 164058,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "yoga_claim.py": {
+   "calls": 202404,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "western_timing_rules.py": {
+   "calls": 2413044,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  }
+ },
+ "after_fix_output_changes": {
+  "identical_after_stripping_stamps": [
+   "author_forecasts",
+   "combined_probability_60d",
+   "dasha_combinations",
+   "dasha_transits",
+   "doc_dec2026_check",
+   "global_predictions",
+   "kartari_jan2027",
+   "kartari_test",
+   "yoga_claim",
+   "western_timing_rules",
+   "market_label_history (content)"
+  ],
+  "changed": {
+   "jupiter_saturn_gold": "21 future event times move by 4-22 s",
+   "nyse_usa_charts": "12 displayed arc-minutes tick over (e.g. return Sun 27 17' -> 27 18', ascendant 28 38' -> 28 39')",
+   "solar_return_engine": "ascendant 28 38' -> 28 39'; two 2027 monthly return times move by 1 minute (16:02 -> 16:03 on 2027-01-20, 06:21 -> 06:20 on 2027-03-21)"
+  }
  }
 }

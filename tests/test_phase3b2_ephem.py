@@ -147,3 +147,28 @@ def test_pre_1800_reference_charts_use_explicit_audited_moshier():
         E.calc_ut_before_pinned_files(E.PINNED_FILE_START_JD, swe.SUN, fl)
     # the first date the explicit interface refuses is served by the Swiss files
     assert E.calc_ut_checked(E.PINNED_FILE_START_JD, swe.SUN, fl)[1] & swe.FLG_SWIEPH
+
+
+def test_calc_ut_auto_routes_by_pinned_coverage():
+    """Tool drop-in: Swiss files from 1800, explicit Moshier before, nodes always checked."""
+    import swisseph as swe
+    from finastro import ephem as E
+    fl = swe.FLG_SWIEPH | swe.FLG_SPEED | swe.FLG_SIDEREAL
+    assert E.calc_ut_auto(2461400.5, swe.MARS, fl)[1] & swe.FLG_SWIEPH          # Dec 2026
+    old = E.calc_ut_auto(2369916.4243, swe.MOON, fl)                           # USA 1776
+    assert old[1] & swe.FLG_MOSEPH
+    node = E.calc_ut_auto(2369916.4243, swe.MEAN_NODE, fl)
+    assert node[1] & swe.FLG_SWIEPH
+    assert node[0][0] == swe.calc_ut(2369916.4243, swe.MEAN_NODE, fl)[0][0]
+
+
+def test_direct_tools_do_not_call_swisseph_unchecked():
+    """No production tool may call swisseph.calc_ut directly (silent Moshier fallback)."""
+    import pathlib
+    import re
+    root = pathlib.Path(__file__).resolve().parents[1]
+    allowed = {"phase3b2_swe_audit_hook.py", "phase3b2_metal_capture_compare.py",
+               "phase3b2_d9_roots.py", "phase3b2_kb2_roots.py"}  # independent checkers: own path, pinned hashes, flag checks
+    offenders = [p.name for p in sorted((root / "tools").glob("*.py"))
+                 if p.name not in allowed and re.search(r"\bswe\.calc_ut\(", p.read_text(encoding="utf-8"))]
+    assert offenders == [], offenders

@@ -166,6 +166,18 @@ def calc_ut_before_pinned_files(jd: float, body: int, flags: int):
     return vals, returned
 
 
+def calc_ut_auto(jd: float, body: int, flags: int = swe.FLG_SWIEPH | swe.FLG_SPEED):
+    """Drop-in for ``swisseph.calc_ut`` in tools: pinned Swiss files, checked.
+
+    Before the pinned files (the 1776/1792 reference charts) planets use the
+    explicit audited Moshier route; the analytic lunar nodes stay on the checked
+    path, which serves them with the Swiss flag at any date.
+    """
+    if jd >= PINNED_FILE_START_JD or body in (swe.MEAN_NODE, swe.TRUE_NODE):
+        return calc_ut_checked(jd, body, flags)
+    return calc_ut_before_pinned_files(jd, body, flags)
+
+
 def node_body() -> int:
     return swe.MEAN_NODE if CONF["node"] == "mean" else swe.TRUE_NODE
 

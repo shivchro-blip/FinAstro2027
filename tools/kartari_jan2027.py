@@ -25,6 +25,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -48,7 +52,7 @@ def conditions(t):
     swe.set_sid_mode(swe.SIDM_LAHIRI)
     u = t.astimezone(UTC)
     jd = swe.julday(u.year, u.month, u.day, u.hour + u.minute / 60)
-    lon = {b: swe.calc_ut(jd, k, FL)[0][0] % 360 for b, k in (("Mercury", swe.MERCURY), ("Sun", swe.SUN), ("Jupiter", swe.JUPITER), ("Venus", swe.VENUS))}
+    lon = {b: calc_ut_auto(jd, k, FL)[0][0] % 360 for b, k in (("Mercury", swe.MERCURY), ("Sun", swe.SUN), ("Jupiter", swe.JUPITER), ("Venus", swe.VENUS))}
     ms = int(lon["Mercury"] // 30)
     comb = abs((lon["Mercury"] - lon["Sun"] + 180) % 360 - 180) <= 14
     ben = [b for b, hs in ASPECT.items() if (ms - int(lon[b] // 30)) % 12 + 1 in hs]

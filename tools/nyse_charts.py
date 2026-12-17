@@ -32,6 +32,10 @@ import pathlib
 import statistics
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -62,7 +66,7 @@ def from_jd(x):
 
 
 def lon(x, body, sid):
-    return swe.calc_ut(x, BODIES[body], swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0]
+    return calc_ut_auto(x, BODIES[body], swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0]
 
 
 def chart(x, lat, lng, sid):
