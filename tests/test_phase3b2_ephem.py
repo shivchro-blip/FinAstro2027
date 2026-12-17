@@ -168,7 +168,8 @@ def test_direct_tools_do_not_call_swisseph_unchecked():
     import re
     root = pathlib.Path(__file__).resolve().parents[1]
     allowed = {"phase3b2_swe_audit_hook.py", "phase3b2_metal_capture_compare.py",
-               "phase3b2_d9_roots.py", "phase3b2_kb2_roots.py"}  # independent checkers: own path, pinned hashes, flag checks
+               "phase3b2_d9_roots.py", "phase3b2_kb2_roots.py",
+               "phase3b2_detector_screen.py"}  # independent checkers: own path, pinned hashes, flag checks
     offenders = [p.name for p in sorted((root / "tools").glob("*.py"))
                  if p.name not in allowed and re.search(r"\bswe\.calc_ut\(", p.read_text(encoding="utf-8"))]
     assert offenders == [], offenders

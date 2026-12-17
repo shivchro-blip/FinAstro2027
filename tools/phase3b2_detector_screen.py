@@ -133,6 +133,54 @@ def part_instants(y0, y1):
     return res
 
 
+def part_bespoke(y0, y1):
+    """Engine primitives behind the window-engine bespoke rules vs independent roots.
+
+    Panchak (Moon from 293 1/3 deg sidereal), Stambhi Mars (Mars sign), equinoxes
+    (tropical Sun 0/180), lunations (elongation 0/180) and the Sun's Leo ingress
+    (covered by the Sankranti check). Mars stations are also measured against the
+    nearest sign boundary: a hidden double crossing needs a station on a cusp.
+    """
+    from finastro.pdfref.catalogue import PANCHAK_START
+    ephem.init()
+    swe.set_sid_mode(swe.SIDM_LAHIRI)
+    acc = collections.defaultdict(lambda: dict(eng=[], ind=[]))
+    station_cusp = []
+    for y in range(y0, y1):
+        g = Grid(dt.datetime(y, 1, 1, tzinfo=UTC), dt.datetime(y + 1, 1, 1, tzinfo=UTC))
+        a, b = jd(g.start), jd(g.end)
+        cases = {
+            "panchak (Moon 293 1/3 deg and 0 deg)": (
+                lambda s: s["Moon"].lon >= PANCHAK_START,
+                [lambda x: (calc(x, "Moon")[0] - PANCHAK_START + 180) % 360 - 180,
+                 lambda x: (calc(x, "Moon")[0] + 180) % 360 - 180], 0.1),
+            "stambhi Mars (Mars sign)": (
+                lambda s: s["Mars"].sign, [lambda x: (calc(x, "Mars")[0] + 15) % 30 - 15], 1.0),
+            "equinox (tropical Sun 0/180)": (
+                lambda s: int(ephem.position(s.t, "Sun", sidereal=False).lon // 180),
+                [lambda x: (calc(x, "Sun", swe.FLG_SWIEPH)[0] + 90) % 180 - 90], 1.0),
+            "lunation (elongation 0/180)": (
+                lambda s: int(((s["Moon"].lon - s["Sun"].lon) % 360) // 180),
+                [lambda x: ((calc(x, "Moon")[0] - calc(x, "Sun")[0]) + 90) % 180 - 90], 0.25),
+        }
+        for name, (fn, fs, step) in cases.items():
+            acc[name]["eng"] += [t for t, _, _ in EN.crossings(g, fn)]
+            for f in fs:
+                acc[name]["ind"] += [from_jd(x) for x in roots(f, a, b, step, jump=15)]
+        for x in roots(lambda x: calc(x, "Mars", swe.FLG_SWIEPH | swe.FLG_SPEED)[3], a, b, 0.5):
+            lon = calc(x, "Mars")[0]
+            station_cusp.append(dict(utc=from_jd(x).isoformat(), deg_from_cusp=round(min(lon % 30, 30 - lon % 30), 4)))
+        EN.snapshot.cache_clear()
+    res = {}
+    for k, v in acc.items():
+        err, extra, missed = match(v["eng"], v["ind"])
+        res[k] = summarize(err, extra, missed, len(v["eng"]), len(v["ind"]))
+    res["Mars stations nearest sign cusp"] = dict(stations=len(station_cusp),
+                                                  min_deg=min((r["deg_from_cusp"] for r in station_cusp), default=None),
+                                                  rows=station_cusp)
+    return res
+
+
 def _capture_vedha(rule, ctx):
     got = {}
     real = catalogue.windows
@@ -256,13 +304,14 @@ def part_eclipses(y0, y1):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--part", choices=("instants", "reversal", "eclipses"), required=True)
+    ap.add_argument("--part", choices=("instants", "reversal", "eclipses", "bespoke"), required=True)
     ap.add_argument("--years", nargs=2, type=int, default=[2000, 2028])
     ap.add_argument("--out", required=True)
     a = ap.parse_args()
     t0 = time.time()
     res = dict(part=a.part, years=a.years, engine=EN.__file__)
-    res["result"] = {"instants": part_instants, "reversal": part_reversal, "eclipses": part_eclipses}[a.part](*a.years)
+    res["result"] = {"instants": part_instants, "reversal": part_reversal, "eclipses": part_eclipses,
+                     "bespoke": part_bespoke}[a.part](*a.years)
     res["seconds"] = round(time.time() - t0, 1)
     Path(a.out).write_text(json.dumps(res, indent=1, default=str))
     print(json.dumps({k: v for k, v in res.items() if k != "result"}))
