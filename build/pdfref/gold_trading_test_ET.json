@@ -1,5 +1,5 @@
 {
- "made": "2026-12-13T02:58+00:00",
+ "made": "2026-12-15T03:41+00:00",
  "engine": {
   "name": "Aurum (zero-was-here/tradingbot)",
   "licence": "MIT",
@@ -9,8 +9,8 @@
  "prices": {
   "source": "COMEX gold futures GC=F, Yahoo daily",
   "first_session": "2013-11-20",
-  "last_session": "2026-12-11",
-  "last_close": 3753.39990234375
+  "last_session": "2026-12-14",
+  "last_close": 3689.60009765625
  },
  "rules": {
   "start_equity": 100000.0,
@@ -24,108 +24,108 @@
  "strategies": {
   "label": {
    "name": "Calendar gold label (every strength)",
-   "final": 90296,
+   "final": 118135,
    "sharpe_by_period": {
-    "2013-2019": 0.0,
-    "2020-2026": -0.48
+    "2013-2019": 0.08,
+    "2020-2026": 0.37
    },
-   "gain_pct": -9.7,
-   "per_year_pct": -0.78,
-   "worst_drop_pct": -22.3,
-   "sharpe": -0.14,
-   "costs_usd": 7916,
-   "fills": 687,
+   "gain_pct": 18.1,
+   "per_year_pct": 1.28,
+   "worst_drop_pct": -15.9,
+   "sharpe": 0.22,
+   "costs_usd": 10852,
+   "fills": 552,
    "years": 13.1,
    "by_year": {
-    "2013": 0.1,
-    "2014": -2.8,
-    "2015": -1.0,
-    "2016": 12.0,
-    "2017": -7.8,
-    "2018": -1.3,
-    "2019": 0.6,
-    "2020": -6.1,
-    "2021": 1.1,
-    "2022": 0.5,
-    "2023": -0.5,
-    "2024": -0.4,
-    "2025": -7.4,
-    "2026": 4.5
+    "2013": 0.0,
+    "2014": -0.1,
+    "2015": 2.7,
+    "2016": -0.3,
+    "2017": 5.4,
+    "2018": -8.7,
+    "2019": 3.5,
+    "2020": -1.3,
+    "2021": -1.0,
+    "2022": -3.6,
+    "2023": 1.7,
+    "2024": 12.3,
+    "2025": 2.0,
+    "2026": 5.7
    },
    "stats": {
-    "sharpe": -0.1364,
-    "psr": 0.3117,
-    "dsr": 0.0369,
-    "min_trl_years": null,
-    "ci_lower": -0.7144,
-    "ci_upper": 0.3591
+    "sharpe": 0.2216,
+    "psr": 0.7871,
+    "dsr": 0.3093,
+    "min_trl_years": 55.5822,
+    "ci_lower": -0.3114,
+    "ci_upper": 0.7463
    },
    "chance": {
-    "median_final": 89112,
-    "p5": 79100,
-    "p95": 113059,
-    "share_beaten": 55.7,
-    "median_sharpe": -0.18
+    "median_final": 109236,
+    "p5": 86606,
+    "p95": 164720,
+    "share_beaten": 64.0,
+    "median_sharpe": 0.15
    },
    "beats_chance": false,
    "verdict": "no better than luck",
    "calls": {
-    "long": 1189,
-    "short": 1023,
-    "flat": 1073
+    "long": 1965,
+    "short": 276,
+    "flat": 1045
    }
   },
   "label_mh": {
    "name": "Calendar gold label, Moderate and High only",
-   "final": 143187,
+   "final": 137650,
    "sharpe_by_period": {
-    "2013-2019": 0.93,
-    "2020-2026": 0.36
+    "2013-2019": 0.48,
+    "2020-2026": 0.49
    },
-   "gain_pct": 43.2,
-   "per_year_pct": 2.79,
-   "worst_drop_pct": -8.9,
-   "sharpe": 0.61,
-   "costs_usd": 10847,
-   "fills": 365,
+   "gain_pct": 37.7,
+   "per_year_pct": 2.48,
+   "worst_drop_pct": -9.5,
+   "sharpe": 0.49,
+   "costs_usd": 10554,
+   "fills": 429,
    "years": 13.1,
    "by_year": {
-    "2013": 1.2,
-    "2014": 3.6,
-    "2015": 0.8,
-    "2016": 12.8,
-    "2017": -0.2,
-    "2018": 4.7,
-    "2019": 2.7,
-    "2020": -1.1,
-    "2021": 4.1,
-    "2022": 9.4,
-    "2023": -0.6,
-    "2024": 0.3,
-    "2025": -5.8,
-    "2026": 5.7
+    "2013": -0.1,
+    "2014": 0.0,
+    "2015": -1.2,
+    "2016": 0.3,
+    "2017": 5.8,
+    "2018": 3.1,
+    "2019": 6.7,
+    "2020": -1.3,
+    "2021": 0.8,
+    "2022": -2.5,
+    "2023": 0.8,
+    "2024": 8.8,
+    "2025": 0.2,
+    "2026": 12.0
    },
    "stats": {
-    "sharpe": 0.6122,
-    "psr": 0.9867,
-    "dsr": 0.8194,
-    "min_trl_years": 7.1663,
-    "ci_lower": 0.0852,
-    "ci_upper": 1.1789
+    "sharpe": 0.4892,
+    "psr": 0.9592,
+    "dsr": 0.6771,
+    "min_trl_years": 11.623,
+    "ci_lower": -0.0698,
+    "ci_upper": 1.0237
    },
    "chance": {
-    "median_final": 93488,
-    "p5": 83843,
-    "p95": 119246,
-    "share_beaten": 100.0,
-    "median_sharpe": -0.13
+    "median_final": 103162,
+    "p5": 85798,
+    "p95": 136379,
+    "share_beaten": 96.0,
+    "median_sharpe": 0.08
    },
    "beats_chance": true,
    "verdict": "promising: paper-trade it",
    "calls": {
-    "long": 419,
-    "short": 246,
-    "flat": 2620
+    "long": 803,
+    "short": 63,
+    "flat": 2420
    }
   },
   "v1": {
@@ -162,38 +162,38 @@
     "sharpe": 0.1055,
     "psr": 0.6481,
     "dsr": 0.1795,
-    "min_trl_years": 244.0143,
-    "ci_lower": -0.4382,
-    "ci_upper": 0.6326
+    "min_trl_years": 244.0886,
+    "ci_lower": -0.3982,
+    "ci_upper": 0.6617
    },
    "chance": {
-    "median_final": 118080,
-    "p5": 87873,
-    "p95": 190038,
-    "share_beaten": 34.7,
-    "median_sharpe": 0.24
+    "median_final": 117430,
+    "p5": 87052,
+    "p95": 186313,
+    "share_beaten": 33.0,
+    "median_sharpe": 0.23
    },
    "beats_chance": false,
    "verdict": "no better than luck",
    "calls": {
     "long": 2179,
     "short": 279,
-    "flat": 827
+    "flat": 828
    }
   },
   "karaka": {
    "name": "Your gold karaka rules (net)",
-   "final": 167234,
+   "final": 166683,
    "sharpe_by_period": {
     "2013-2019": 1.29,
-    "2020-2026": -0.37
+    "2020-2026": -0.38
    },
-   "gain_pct": 67.2,
-   "per_year_pct": 4.02,
+   "gain_pct": 66.7,
+   "per_year_pct": 3.99,
    "worst_drop_pct": -18.1,
-   "sharpe": 0.59,
-   "costs_usd": 7184,
-   "fills": 319,
+   "sharpe": 0.58,
+   "costs_usd": 7201,
+   "fills": 320,
    "years": 13.1,
    "by_year": {
     "2013": -2.4,
@@ -209,42 +209,42 @@
     "2023": -0.2,
     "2024": 0.4,
     "2025": 5.2,
-    "2026": -1.9
+    "2026": -2.2
    },
    "stats": {
-    "sharpe": 0.5854,
-    "psr": 0.983,
-    "dsr": 0.7926,
-    "min_trl_years": 7.846,
-    "ci_lower": 0.0127,
-    "ci_upper": 1.0665
+    "sharpe": 0.5818,
+    "psr": 0.9824,
+    "dsr": 0.7889,
+    "min_trl_years": 7.9448,
+    "ci_lower": -0.0004,
+    "ci_upper": 1.1637
    },
    "chance": {
-    "median_final": 94210,
-    "p5": 80168,
-    "p95": 146763,
-    "share_beaten": 97.0,
-    "median_sharpe": -0.05
+    "median_final": 93462,
+    "p5": 80654,
+    "p95": 155008,
+    "share_beaten": 97.3,
+    "median_sharpe": -0.06
    },
    "beats_chance": true,
    "verdict": "not stable: the gain came in one period only",
    "calls": {
-    "long": 1608,
+    "long": 1609,
     "short": 948,
     "flat": 729
    }
   },
   "hold": {
    "name": "Just hold gold (always long)",
-   "final": 171575,
+   "final": 171065,
    "sharpe_by_period": {
     "2013-2019": -0.0,
-    "2020-2026": 0.86
+    "2020-2026": 0.85
    },
-   "gain_pct": 71.6,
-   "per_year_pct": 4.22,
+   "gain_pct": 71.1,
+   "per_year_pct": 4.19,
    "worst_drop_pct": -15.6,
-   "sharpe": 0.54,
+   "sharpe": 0.53,
    "costs_usd": 1323,
    "fills": 132,
    "years": 13.1,
@@ -262,26 +262,26 @@
     "2023": 5.9,
     "2024": 18.9,
     "2025": 32.5,
-    "2026": -2.1
+    "2026": -2.4
    },
    "stats": {
-    "sharpe": 0.5371,
-    "psr": 0.9725,
-    "dsr": 0.7363,
-    "min_trl_years": 9.5803,
-    "ci_lower": -0.0175,
-    "ci_upper": 1.115
+    "sharpe": 0.5343,
+    "psr": 0.9719,
+    "dsr": 0.7331,
+    "min_trl_years": 9.6808,
+    "ci_lower": -0.022,
+    "ci_upper": 1.0712
    }
   },
   "trend": {
    "name": "Price trend only (Aurum's tsmom, no astrology)",
-   "final": 95437,
+   "final": 95756,
    "sharpe_by_period": {
     "2013-2019": -0.36,
-    "2020-2026": 0.18
+    "2020-2026": 0.19
    },
-   "gain_pct": -4.6,
-   "per_year_pct": -0.36,
+   "gain_pct": -4.2,
+   "per_year_pct": -0.33,
    "worst_drop_pct": -17.3,
    "sharpe": -0.06,
    "costs_usd": 3223,
@@ -301,113 +301,106 @@
     "2023": -0.9,
     "2024": 1.2,
     "2025": 7.6,
-    "2026": 4.0
+    "2026": 4.4
    },
    "stats": {
-    "sharpe": -0.0611,
-    "psr": 0.4123,
-    "dsr": 0.0633,
+    "sharpe": -0.0552,
+    "psr": 0.4207,
+    "dsr": 0.0661,
     "min_trl_years": null,
-    "ci_lower": -0.5529,
-    "ci_upper": 0.4462
+    "ci_lower": -0.5654,
+    "ci_upper": 0.4157
    }
   }
  },
  "sizing_now": {
-  "gold_vol_pct": 26.2,
-  "price": 3753.4,
-  "oz_full_call": 10.2,
+  "gold_vol_pct": 26.1,
+  "price": 3689.6,
+  "oz_full_call": 10.4,
   "note": "ounces for a full long or short on $100,000 at a 10% yearly volatility target"
  },
  "next_sessions": [
   {
-   "session": "2026-12-14",
-   "label": 1,
-   "strength": "Low",
-   "v1": 0,
-   "karaka": 1
-  },
-  {
    "session": "2026-12-15",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 0,
    "karaka": 1
   },
   {
    "session": "2026-12-16",
-   "label": 0,
-   "strength": "",
+   "label": 1,
+   "strength": "Low",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-17",
-   "label": 0,
-   "strength": "",
+   "label": 1,
+   "strength": "Low",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-18",
-   "label": 0,
-   "strength": "",
+   "label": 1,
+   "strength": "Low",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-21",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-22",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-23",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-24",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-28",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-29",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-30",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   },
   {
    "session": "2026-12-31",
    "label": 1,
-   "strength": "Low",
+   "strength": "Moderate",
    "v1": 1,
    "karaka": 1
   }

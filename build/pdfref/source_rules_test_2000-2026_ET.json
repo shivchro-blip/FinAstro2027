@@ -439,15 +439,15 @@
   "silver": {
    "new_to_full": {
     "n": 325,
-    "mean": 0.18,
+    "mean": 0.175,
     "up": 51.4,
-    "compounded": -15.3,
+    "compounded": -16.6,
     "block_means": [
      0.14,
      0.76,
      -0.46,
      -0.31,
-     0.6
+     0.58
     ]
    },
    "full_to_new": {
@@ -463,20 +463,20 @@
      0.9
     ]
    },
-   "t": -1.44
+   "t": -1.45
   },
   "gold": {
    "new_to_full": {
     "n": 325,
-    "mean": 0.236,
+    "mean": 0.232,
     "up": 53.5,
-    "compounded": 76.8,
+    "compounded": 74.5,
     "block_means": [
      0.02,
      0.57,
      0.09,
      0.01,
-     0.39
+     0.38
     ]
    },
    "full_to_new": {
@@ -492,7 +492,7 @@
      0.74
     ]
    },
-   "t": -1.65
+   "t": -1.66
   }
  },
  "bs_leo_store": {
@@ -868,9 +868,9 @@
    "up6": 18,
    "mean6": 7.24,
    "base_mean": 3.98,
-   "base_up": 66.3,
+   "base_up": 66.2,
    "hold_days": 121,
-   "p_up5": 0.901
+   "p_up5": 0.9
   }
  },
  "bs_lunation_gold": {
@@ -2324,7 +2324,7 @@
   "n": 38,
   "down": 20,
   "mean": 0.8,
-  "base_down": 44.0
+  "base_down": 44.1
  },
  "bs_saturn_ubhadra_gold": {
   "windows": [
@@ -2342,9 +2342,9 @@
    },
    {
     "start": "2026-10-08",
-    "end": "2026-12-14",
-    "days": 46,
-    "ret": -11.32
+    "end": "2026-12-16",
+    "days": 48,
+    "ret": -12.47
    }
   ],
   "n": 3,

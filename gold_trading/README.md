@@ -2,7 +2,7 @@
 
 **Question:** if you had traded our gold calls with real money since November 2013, paying real trading costs, what would have happened?
 
-**Answer (13 Dec 2026):** only one kind of call passed: **gold calls marked Moderate or High**. Trading just those turned $100,000 into about $143,000, with a worst fall of 9%. The strategy was in the market on only one day in five, and it beat all 300 look-alike versions in the luck test. It is promising, not proven, so **paper-trade it through 2027** before using real money. Everything else was no better than luck, or worked only before 2020. The full table is in the 2026 calendar, section **Gold trading test**.
+**Answer (13 Dec 2026):** only one kind of call passed: **gold calls marked Moderate or High**. Trading just those turned $100,000 into about $138,000, with a worst fall of 10%, and it beat 96% of 300 look-alike versions in the luck test (rerun 15 Dec 2026 after the full refresh added your karaka rule K-B1 to the labels; the first run on 13 Dec gave $143,000 and 100%). It is promising, not proven, so **paper-trade it through 2027** before using real money. Everything else was no better than luck, or worked only before 2020. The full table is in the 2026 calendar, section **Gold trading test**.
 
 ## What it does, step by step
 
@@ -25,6 +25,10 @@ python gold_trading/next_calls.py --account 100000
 ```
 
 It prints today's call (BUY, SELL or no trade), the position size in ounces and the next Moderate or High windows. All run commands are in `HELP.md` at the top of the repository.
+
+## Rerun it after a full refresh
+
+`tools/refresh_all.py` can change the gold labels (for example when a rule is added), and this test does not run inside it. Rerun the three commands below after each full refresh.
 
 ## Run it
 

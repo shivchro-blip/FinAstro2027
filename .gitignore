@@ -63,6 +63,8 @@ build/astronomy_1999*
 build/astronomy_2028*
 build/pdfref/backtest/calendar_verdicts/
 build/pdfref/backtest/*_label_history.json.gz
+# provenance sidecars of the two local caches above (written beside them, never committed)
+build/pdfref/backtest/*.json.gz.meta.json
 
 # --- generated HTML pages (user, 27 Nov 2026: keep only the two calendars) ---
 # Tools still write their pages during a refresh; only these HTML files are tracked:

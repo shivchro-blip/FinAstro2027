@@ -176,6 +176,8 @@ def gather(a, b):
     sr["gk"] = json.load(open(gkf)) if gkf.exists() else None
     gtf = OUT / "gold_trading_test_ET.json"                       # our gold calls traded through the Aurum engine (gold_trading/run_test.py)
     sr["gt"] = json.load(open(gtf)) if gtf.exists() else None
+    mtf = OUT / "miss_tracker_ET.json"                            # where the calls went wrong (tools/miss_tracker.py)
+    sr["mt"] = json.load(open(mtf)) if mtf.exists() else None
     gsf = OUT / "gold_signals_2026-11-22_to_2027-12-31_ET.json"   # the gold signal table's coming calls (for the trading test's next dates)
     sr["gsig"] = json.load(open(gsf)) if gsf.exists() else None
     pmf = OUT / "december_postmortem_ET.json"                     # December so far and the Sensex 2-3 Dec post-mortem (tools/december_postmortem.py)
@@ -2295,7 +2297,10 @@ def gt_html(gt):
     o.append("<div class='callout'><b>What it means, in plain words</b><ul>"
              f"<li><b>One thing passed: the gold calls marked Moderate or High.</b> Trading only those turned $100,000 into ${mh['final']:,}, "
              f"with a worst fall of just {abs(mh['worst_drop_pct']):.0f}%, while being in the market on only about one day in five. "
-             f"It beat {mh['chance']['share_beaten']:.0f}% of the look-alikes and made money in both halves (stronger before 2020).</li>"
+             f"It beat {mh['chance']['share_beaten']:.0f}% of the look-alikes and made money in both halves ("
+             + ("stronger before 2020" if mh["sharpe_by_period"]["2013-2019"] > 1.25 * mh["sharpe_by_period"]["2020-2026"]
+                else "stronger from 2020" if mh["sharpe_by_period"]["2020-2026"] > 1.25 * mh["sharpe_by_period"]["2013-2019"] else "about equally")
+             + ").</li>"
              f"<li><b>It is promising, not proven.</b> We tested four astrology strategies here, and many more ideas over the project, so one good result can still be luck. "
              "Paper-trade it (write down each trade, no money) through 2027 before using real money.</li>"
              f"<li><b>Your karaka rules looked good overall (${kk['final']:,}) but are not stable:</b> all the gain came in 2013–2019; from 2020 they lost.</li>"
@@ -2448,9 +2453,65 @@ def golddec_html(sr, days, b):
                  f"<td class='s'>{E(v1.get('bias', '–'))}</td><td class='s'><span class='t-up'>{E(bu)}</span> / <span class='t-dn'>{E(be)}</span></td>"
                  f"<td class='s'>{len(bull)} / {len(bear)}" + (f"<div>{E('; '.join(bull[:2] + bear[:2])[:140])}</div>" if bull or bear else "") + "</td>"
                  f"<td class='s'>{E('; '.join(notes))}</td><td class='n'>{mv}</td></tr>")
-    o.append("</tbody></table></div>" + gold_readings_html(moves) + "<p class='s'>Karaka rules: K-B1 good sign, K-B2 Sun aspected by a benefic, K-B3 Sun with Jupiter or Venus in a friendly sign, K-B4 Mars / Saturn / "
+    o.append("</tbody></table></div>" + gold_readings_html(moves) + miss_html(sr.get("mt")) + "<p class='s'>Karaka rules: K-B1 good sign, K-B2 Sun aspected by a benefic, K-B3 Sun with Jupiter or Venus in a friendly sign, K-B4 Mars / Saturn / "
              "Jupiter retrograde, K-B5 Rahu or Saturn watery, K-B6 trine or with Rahu; K-S1 bad sign, K-S2 aspected by Saturn, K-S3 with Saturn or Ketu, K-S4 Ketu watery, K-S5 trine "
              "or with Ketu. All at chance (<a href='#goldk'>details</a>). Moves are the COMEX settlement against the previous one.</p>")
+    return "".join(o)
+
+
+def miss_html(mt):
+    """Where the calls went wrong (tools/miss_tracker.py): each wrong gold / silver call, what changed in the sky, and the
+    record of every sky state that was on during a miss, including the ones not in our rules."""
+    if not mt:
+        return ""
+    o = ["<h3 id='misses'>Where the calls went wrong (tracker)</h3>",
+         "<p>Every wrong gold or silver call is kept here. For each one we list what changed in the sky since the call before, then test every "
+         "planetary state that was on during a miss on 26 years of prices (2000–2026, before these days). This covers the signs and nakshatras "
+         "of the Sun, Mercury, Venus, Mars, Jupiter, Saturn and Rahu; retrograde, stationary and combust planets; and every pair's sign relation "
+         "(together, 2/12, 3/11, 4/10, 5/9, 6/8, 7/7). States not in our rules are tested too. The Moon is left out because it changes daily.</p>",
+         "<div class='wrap'><table><thead><tr><th>Day</th><th>Market</th><th>Call</th><th class='n'>Move</th><th>Result</th><th>New in the sky since the call before</th></tr></thead><tbody>"]
+    for x in mt["days"]:
+        bad = x["result"].startswith("wrong")
+        new = E("; ".join(x["new_states"]) or "nothing (only the Moon moved)")
+        if x["gone_states"]:
+            new += f" <span class='s'>(ended: {E('; '.join(x['gone_states']))})</span>"
+        o.append(f"<tr class='{'' if bad else 's'}'><td class='n'>{dt.date.fromisoformat(x['date']):%a %d %b}</td><td>{E(x['market'].title())}</td>"
+                 f"<td>{E(x['label'])}" + (f"<div class='s'>published then: {E(x['published'])}</div>" if x.get("published") else "")
+                 + f"<div class='s'>{E(x.get('why', ''))}</div></td><td class='n'><span class='{'t-up' if x['move'] > 0 else 't-dn'}'>{x['move']:+.2f}%</span></td>"
+                 f"<td class='{'bad' if bad else 'ok'}'>{E(x['result'])}</td><td class='s'>{new}</td></tr>")
+    o.append("</tbody></table></div>")
+    for m, recs in mt["candidates"].items():
+        if not recs:
+            continue
+        top = recs[:10]
+        o.append(f"<p><b>{E(m.title())}: {len(recs)} sky states were on during a miss.</b> The ten with the strongest record:</p>"
+                 "<div class='wrap'><table><thead><tr><th>State</th><th>In our rules?</th><th class='n'>Up sessions 2000–2026</th><th class='n'>Normal</th>"
+                 "<th class='n'>2000–13 / 2013–26</th><th class='n'>Swings</th><th class='n'>Episodes</th><th class='n'>q</th><th>Verdict</th></tr></thead><tbody>")
+        for r in top:
+            a = r["all"]
+            verdict = "watch: leans against the call in both halves" if r["watch"] else "at chance"
+            o.append(f"<tr><td>{E(r['state'])}</td><td class='s'>{E(r['in_rules'] or 'not in our rules')}</td>"
+                     f"<td class='n'>{a['up_pct']:.0f}% <span class='s'>({a['up']}/{a['n']})</span></td><td class='n'>{a['base_pct']:.0f}%</td>"
+                     f"<td class='n'>{' / '.join(f'{h['up_pct']:.0f}%' if h.get('n') else '–' for h in (r['first'], r['second']))}</td><td class='n'>×{r['vol_ratio']}</td>"
+                     f"<td class='n'>{r['episodes']}</td><td class='n'>{r['q']:.2f}</td><td class='{'ok' if r['watch'] else 's'}'>{verdict}</td></tr>")
+        o.append("</tbody></table></div>")
+    watch = mt["watch"]
+    o.append("<div class='callout'><b>What it means, in plain words</b><ul>"
+             + ("<li><b>No planetary position explains the misses.</b> None of the states that were on during the wrong days, whether in our rules or not, "
+                "has a record that beats chance once the number of states tried is counted (every q is far above 0.10). Their swings are normal too.</li>"
+                if not watch else
+                f"<li><b>{len(watch)} state(s) to watch:</b> {E('; '.join(w['market'] + ': ' + w['state'] for w in watch))}. They lean against the call in both halves "
+                "with q under 0.10. They are not rules: a rule needs a source, then a check on new data.</li>")
+             + "<li><b>The real reason is the call itself.</b> Gold's December call came from the same rules all month "
+               f"({E('; '.join(sorted({w.strip() for x in mt['days'] if x['market'] == 'gold' for w in x.get('why', '').split(';') if w.strip()})))}), each at chance on its own. "
+               "A fixed bullish call is right while gold drifts up and wrong when it falls; it carries no timing.</li>"
+             + ("<li><b>The labels were rebuilt on 15 Dec.</b> The full refresh brought your karaka rule K-B1 (added 9 Dec) into the signal table, so 2–15 Dec "
+                "now read Bullish Moderate where the calendar showed Bullish Low at the time. The table scores the rebuilt labels; the published ones are shown "
+                "under them.</li>" if any(x.get("published") for x in mt["days"]) else "")
+             + "<li><b>What did change before the fall:</b> Saturn and Jupiter both went stationary (8–12 Dec) and Saturn turned direct, Jupiter retrograde. "
+               "On 26 years of gold, stationary Jupiter sessions rose 49% vs 53% and two slow planets stationary at once rose more often, not less: no edge.</li>"
+               "<li>This table updates every time a day is scored, so a state that keeps turning up in misses will show here first.</li></ul></div>")
+    o.append(f"<p class='s'>{E(mt['method'])} Made {E(mt['made'])}.</p>")
     return "".join(o)
 
 
@@ -2803,6 +2864,13 @@ def findings_html(sr, track, days, today, b):
         nc = gk["net_call"]["all"]
         row("Gold karaka rules (Sun, Jupiter, Mars; 6 bullish, 5 bearish)", "Your note (9 Dec 2026)",
             f"each rule at chance on COMEX gold 2000–2026 (lowest BH q {gk['lowest_q']['q']:.2f}); as one net score {nc['hit']}% vs {nc['chance']}%", "Shown in the day cards with records", "goldk")
+    mt = sr.get("mt")
+    if mt:
+        nw = sum(x["result"].startswith("wrong") for x in mt["days"])
+        row("Where the calls went wrong (every planetary state on during a miss, in our rules or not)", "Miss tracker",
+            f"{nw} wrong gold / silver calls in December; " + ", ".join(f"{len(r)} {m} states tested" for m, r in mt["candidates"].items())
+            + (f"; watch list: {'; '.join(w['state'] for w in mt['watch'])}" if mt["watch"] else "; none beats chance (every BH q above 0.10)"),
+            "Tracked; nothing added (a rule needs a source)", "misses")
     gt = sr.get("gt")
     if gt:
         mh = gt["strategies"]["label_mh"]

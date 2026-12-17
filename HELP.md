@@ -100,6 +100,7 @@ python -m pytest -q tests/
 | `python tools/gold_tracker.py` | Gold tracker (`build/pdfref/GOLD_TRACKER.md`) |
 | `python tools/gold_tracker.py --metal silver` | Silver tracker (`build/pdfref/SILVER_TRACKER.md`) |
 | `python tools/gold_signal_table.py 2026-11-22 2027-12-31` | Rebuild the gold call windows that `next_calls.py` reads |
+| `python tools/miss_tracker.py` | Where the calls went wrong: every miss and the planetary states behind it, tested since 2000 (calendar section *Where the calls went wrong*) |
 | `python -m nitya_yoga configs` | Nitya Yoga engine; see `nitya_yoga/documentation/README.md` |
 
 ## Where things are explained

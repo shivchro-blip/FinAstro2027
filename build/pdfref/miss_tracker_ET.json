@@ -1,0 +1,4789 @@
+{
+ "made": "2026-12-17 09:44 ET",
+ "window": [
+  "2000-11-20",
+  "2026-11-20"
+ ],
+ "split": "2013-11-20",
+ "method": "Sky states at noon ET of each session (signs and nakshatras of Sun, Mercury, Venus, Mars, Jupiter, Saturn, Rahu; retrograde, stationary, combust; sign relation of every pair). Each state on during a wrong call is backtested on the same market 2000-11-20 to 2026-11-20: up share vs the same Nov-Nov year's base, two-sided Poisson-binomial p, Benjamini-Hochberg q across all states tested for that market, both halves, volatility (absolute move against the same year's average, 1.0 = normal) and the number of separate episodes. Watch list: leans against the call, q < 0.10, same lean in both halves. Watch-list states are not rules: a rule needs a source.",
+ "days": [
+  {
+   "market": "gold",
+   "date": "2026-12-01",
+   "label": "Bullish Low",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "move": -1.04,
+   "result": "wrong",
+   "published": null,
+   "new_states": [],
+   "gone_states": []
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-02",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": 1.43,
+   "result": "right",
+   "published": null,
+   "new_states": [
+    "Mercury in Scorpio",
+    "Mercury–Jupiter 4/10",
+    "Mercury–Mars 4/10",
+    "Mercury–Rahu 4/10",
+    "Mercury–Saturn 5/9",
+    "Mercury–Venus 2/12",
+    "Sun–Mercury together"
+   ],
+   "gone_states": [
+    "Mercury in Libra",
+    "Mercury–Jupiter 3/11",
+    "Mercury–Mars 3/11",
+    "Mercury–Rahu 5/9",
+    "Mercury–Saturn 6/8",
+    "Mercury–Venus together",
+    "Sun–Mercury 2/12"
+   ]
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-03",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": 2.48,
+   "result": "right",
+   "published": null,
+   "new_states": [
+    "Sun in Jyeshtha"
+   ],
+   "gone_states": [
+    "Sun in Anuradha"
+   ]
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-04",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": 0.33,
+   "result": "right (under 0.5%)",
+   "published": null,
+   "new_states": [],
+   "gone_states": []
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-07",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": 0.04,
+   "result": "right (under 0.5%)",
+   "published": null,
+   "new_states": [
+    "Jupiter–Rahu 6/8",
+    "Mars–Rahu 6/8",
+    "Mercury combust",
+    "Mercury in Anuradha",
+    "Mercury–Rahu 3/11",
+    "Rahu in Capricorn",
+    "Saturn–Rahu 3/11",
+    "Sun–Rahu 3/11",
+    "Venus in Swati",
+    "Venus–Rahu 4/10"
+   ],
+   "gone_states": [
+    "Jupiter–Rahu 7/7",
+    "Mars–Rahu 7/7",
+    "Mercury in Vishakha",
+    "Mercury–Rahu 4/10",
+    "Rahu in Aquarius",
+    "Saturn–Rahu 2/12",
+    "Sun–Rahu 4/10",
+    "Venus in Chitra",
+    "Venus–Rahu 5/9"
+   ]
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-08",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": 0.32,
+   "result": "right (under 0.5%)",
+   "published": null,
+   "new_states": [
+    "Saturn stationary"
+   ],
+   "gone_states": []
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-09",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": 0.12,
+   "result": "right (under 0.5%)",
+   "published": null,
+   "new_states": [
+    "Jupiter stationary",
+    "Two slow planets (Mars, Jupiter, Saturn) stationary"
+   ],
+   "gone_states": []
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-10",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": -1.47,
+   "result": "wrong",
+   "published": "Bullish Low (U2, Mercury with the Sun)",
+   "new_states": [],
+   "gone_states": []
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-11",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": -0.06,
+   "result": "wrong (under 0.5%)",
+   "published": "Bullish Low (U2, Mercury with the Sun)",
+   "new_states": [],
+   "gone_states": [
+    "Saturn retrograde"
+   ]
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-14",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": -1.45,
+   "result": "wrong",
+   "published": "Bullish Low (U2, Mercury with the Sun)",
+   "new_states": [
+    "Jupiter retrograde",
+    "Mercury in Jyeshtha"
+   ],
+   "gone_states": [
+    "Mercury in Anuradha",
+    "Saturn stationary",
+    "Two slow planets (Mars, Jupiter, Saturn) stationary"
+   ]
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-15",
+   "label": "Bullish Moderate",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas); Mercury with the Sun",
+   "move": 1.31,
+   "result": "right",
+   "published": "Bullish Low (U2, Mercury with the Sun)",
+   "new_states": [],
+   "gone_states": []
+  },
+  {
+   "market": "gold",
+   "date": "2026-12-16",
+   "label": "Bullish Low",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "move": -2.66,
+   "result": "wrong",
+   "published": null,
+   "new_states": [
+    "Sun in Mula",
+    "Sun in Sagittarius",
+    "Sun–Jupiter 5/9",
+    "Sun–Mars 5/9",
+    "Sun–Mercury 2/12",
+    "Sun–Rahu 2/12",
+    "Sun–Saturn 4/10",
+    "Sun–Venus 3/11"
+   ],
+   "gone_states": [
+    "Sun in Jyeshtha",
+    "Sun in Scorpio",
+    "Sun–Jupiter 4/10",
+    "Sun–Mars 4/10",
+    "Sun–Mercury together",
+    "Sun–Rahu 3/11",
+    "Sun–Saturn 5/9",
+    "Sun–Venus 2/12"
+   ]
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-14",
+   "label": "Bullish High",
+   "why": "Retrograde Mercury or Jupiter; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "move": -3.61,
+   "result": "wrong",
+   "published": null,
+   "new_states": [],
+   "gone_states": []
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-15",
+   "label": "Bullish High",
+   "why": "Retrograde Mercury or Jupiter; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "move": 2.89,
+   "result": "right",
+   "published": null,
+   "new_states": [],
+   "gone_states": []
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-16",
+   "label": "Bullish High",
+   "why": "Retrograde Mercury or Jupiter; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "move": -3.63,
+   "result": "wrong",
+   "published": null,
+   "new_states": [
+    "Sun in Mula",
+    "Sun in Sagittarius",
+    "Sun–Jupiter 5/9",
+    "Sun–Mars 5/9",
+    "Sun–Mercury 2/12",
+    "Sun–Rahu 2/12",
+    "Sun–Saturn 4/10",
+    "Sun–Venus 3/11"
+   ],
+   "gone_states": [
+    "Sun in Jyeshtha",
+    "Sun in Scorpio",
+    "Sun–Jupiter 4/10",
+    "Sun–Mars 4/10",
+    "Sun–Mercury together",
+    "Sun–Rahu 3/11",
+    "Sun–Saturn 5/9",
+    "Sun–Venus 2/12"
+   ]
+  }
+ ],
+ "candidates": {
+  "gold": [
+   {
+    "state": "Sun in Sagittarius",
+    "all": {
+     "n": 489,
+     "up": 292,
+     "up_pct": 59.7,
+     "base_pct": 53.1,
+     "p": 0.0037
+    },
+    "first": {
+     "n": 241,
+     "up": 139,
+     "up_pct": 57.7,
+     "base_pct": 53.9,
+     "p": 0.2587
+    },
+    "second": {
+     "n": 248,
+     "up": 153,
+     "up_pct": 61.7,
+     "base_pct": 52.3,
+     "p": 0.0038
+    },
+    "vol_ratio": 0.97,
+    "episodes": 26,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 0.2405,
+    "watch": false
+   },
+   {
+    "state": "Sun in Mula",
+    "all": {
+     "n": 213,
+     "up": 132,
+     "up_pct": 62.0,
+     "base_pct": 53.1,
+     "p": 0.0116
+    },
+    "first": {
+     "n": 104,
+     "up": 65,
+     "up_pct": 62.5,
+     "base_pct": 53.8,
+     "p": 0.0932
+    },
+    "second": {
+     "n": 109,
+     "up": 67,
+     "up_pct": 61.5,
+     "base_pct": 52.5,
+     "p": 0.0728
+    },
+    "vol_ratio": 0.91,
+    "episodes": 26,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 0.377,
+    "watch": false
+   },
+   {
+    "state": "Mars in Leo",
+    "all": {
+     "n": 575,
+     "up": 278,
+     "up_pct": 48.3,
+     "base_pct": 52.4,
+     "p": 0.0538
+    },
+    "first": {
+     "n": 365,
+     "up": 177,
+     "up_pct": 48.5,
+     "base_pct": 52.4,
+     "p": 0.1447
+    },
+    "second": {
+     "n": 210,
+     "up": 101,
+     "up_pct": 48.1,
+     "base_pct": 52.4,
+     "p": 0.2306
+    },
+    "vol_ratio": 0.98,
+    "episodes": 14,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mars 5/9",
+    "all": {
+     "n": 675,
+     "up": 380,
+     "up_pct": 56.3,
+     "base_pct": 52.7,
+     "p": 0.0683
+    },
+    "first": {
+     "n": 304,
+     "up": 175,
+     "up_pct": 57.6,
+     "base_pct": 53.6,
+     "p": 0.1782
+    },
+    "second": {
+     "n": 371,
+     "up": 205,
+     "up_pct": 55.3,
+     "base_pct": 52.1,
+     "p": 0.2349
+    },
+    "vol_ratio": 1.02,
+    "episodes": 40,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury in Anuradha",
+    "all": {
+     "n": 259,
+     "up": 126,
+     "up_pct": 48.6,
+     "base_pct": 53.4,
+     "p": 0.1413
+    },
+    "first": {
+     "n": 126,
+     "up": 66,
+     "up_pct": 52.4,
+     "base_pct": 53.4,
+     "p": 0.8862
+    },
+    "second": {
+     "n": 133,
+     "up": 60,
+     "up_pct": 45.1,
+     "base_pct": 53.4,
+     "p": 0.0677
+    },
+    "vol_ratio": 1.01,
+    "episodes": 36,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Rahu 3/11",
+    "all": {
+     "n": 1052,
+     "up": 535,
+     "up_pct": 50.9,
+     "base_pct": 52.9,
+     "p": 0.1896
+    },
+    "first": {
+     "n": 507,
+     "up": 268,
+     "up_pct": 52.9,
+     "base_pct": 53.9,
+     "p": 0.6641
+    },
+    "second": {
+     "n": 545,
+     "up": 267,
+     "up_pct": 49.0,
+     "base_pct": 52.0,
+     "p": 0.1739
+    },
+    "vol_ratio": 1.01,
+    "episodes": 54,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Jupiter 4/10",
+    "all": {
+     "n": 1073,
+     "up": 551,
+     "up_pct": 51.4,
+     "base_pct": 53.3,
+     "p": 0.2118
+    },
+    "first": {
+     "n": 522,
+     "up": 277,
+     "up_pct": 53.1,
+     "base_pct": 53.7,
+     "p": 0.8192
+    },
+    "second": {
+     "n": 551,
+     "up": 274,
+     "up_pct": 49.7,
+     "base_pct": 52.9,
+     "p": 0.1395
+    },
+    "vol_ratio": 1.02,
+    "episodes": 55,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn–Rahu 3/11",
+    "all": {
+     "n": 1018,
+     "up": 503,
+     "up_pct": 49.4,
+     "base_pct": 51.3,
+     "p": 0.2287
+    },
+    "first": {
+     "n": 463,
+     "up": 244,
+     "up_pct": 52.7,
+     "base_pct": 55.3,
+     "p": 0.2834
+    },
+    "second": {
+     "n": 555,
+     "up": 259,
+     "up_pct": 46.7,
+     "base_pct": 48.0,
+     "p": 0.5426
+    },
+    "vol_ratio": 1.04,
+    "episodes": 7,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Saturn 5/9",
+    "all": {
+     "n": 1061,
+     "up": 579,
+     "up_pct": 54.6,
+     "base_pct": 52.7,
+     "p": 0.2316
+    },
+    "first": {
+     "n": 530,
+     "up": 291,
+     "up_pct": 54.9,
+     "base_pct": 52.7,
+     "p": 0.3337
+    },
+    "second": {
+     "n": 531,
+     "up": 288,
+     "up_pct": 54.2,
+     "base_pct": 52.7,
+     "p": 0.4955
+    },
+    "vol_ratio": 0.97,
+    "episodes": 65,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter stationary",
+    "all": {
+     "n": 248,
+     "up": 122,
+     "up_pct": 49.2,
+     "base_pct": 53.1,
+     "p": 0.2402
+    },
+    "first": {
+     "n": 125,
+     "up": 59,
+     "up_pct": 47.2,
+     "base_pct": 53.6,
+     "p": 0.1764
+    },
+    "second": {
+     "n": 123,
+     "up": 63,
+     "up_pct": 51.2,
+     "base_pct": 52.6,
+     "p": 0.8303
+    },
+    "vol_ratio": 0.99,
+    "episodes": 47,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Mars 3/11",
+    "all": {
+     "n": 1351,
+     "up": 741,
+     "up_pct": 54.8,
+     "base_pct": 53.4,
+     "p": 0.2837
+    },
+    "first": {
+     "n": 649,
+     "up": 359,
+     "up_pct": 55.3,
+     "base_pct": 54.3,
+     "p": 0.6409
+    },
+    "second": {
+     "n": 702,
+     "up": 382,
+     "up_pct": 54.4,
+     "base_pct": 52.5,
+     "p": 0.3173
+    },
+    "vol_ratio": 1.01,
+    "episodes": 95,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter–Rahu 7/7",
+    "all": {
+     "n": 460,
+     "up": 257,
+     "up_pct": 55.9,
+     "base_pct": 53.4,
+     "p": 0.3176
+    },
+    "first": {
+     "n": 274,
+     "up": 150,
+     "up_pct": 54.7,
+     "base_pct": 51.0,
+     "p": 0.2361
+    },
+    "second": {
+     "n": 186,
+     "up": 107,
+     "up_pct": 57.5,
+     "base_pct": 57.1,
+     "p": 0.9583
+    },
+    "vol_ratio": 0.92,
+    "episodes": 6,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Saturn 4/10",
+    "all": {
+     "n": 1078,
+     "up": 588,
+     "up_pct": 54.5,
+     "base_pct": 53.0,
+     "p": 0.3231
+    },
+    "first": {
+     "n": 534,
+     "up": 296,
+     "up_pct": 55.4,
+     "base_pct": 53.7,
+     "p": 0.4445
+    },
+    "second": {
+     "n": 544,
+     "up": 292,
+     "up_pct": 53.7,
+     "base_pct": 52.3,
+     "p": 0.5551
+    },
+    "vol_ratio": 1.02,
+    "episodes": 54,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Rahu in Capricorn",
+    "all": {
+     "n": 391,
+     "up": 203,
+     "up_pct": 51.9,
+     "base_pct": 54.4,
+     "p": 0.352
+    },
+    "first": {
+     "n": 391,
+     "up": 203,
+     "up_pct": 51.9,
+     "base_pct": 54.4,
+     "p": 0.352
+    },
+    "second": {
+     "n": 0
+    },
+    "vol_ratio": 1.06,
+    "episodes": 1,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter in Magha",
+    "all": {
+     "n": 102,
+     "up": 46,
+     "up_pct": 45.1,
+     "base_pct": 50.1,
+     "p": 0.3587
+    },
+    "first": {
+     "n": 43,
+     "up": 23,
+     "up_pct": 53.5,
+     "base_pct": 56.6,
+     "p": 0.7938
+    },
+    "second": {
+     "n": 59,
+     "up": 23,
+     "up_pct": 39.0,
+     "base_pct": 45.3,
+     "p": 0.3936
+    },
+    "vol_ratio": 0.98,
+    "episodes": 3,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury in Scorpio",
+    "all": {
+     "n": 583,
+     "up": 300,
+     "up_pct": 51.5,
+     "base_pct": 53.4,
+     "p": 0.3691
+    },
+    "first": {
+     "n": 290,
+     "up": 150,
+     "up_pct": 51.7,
+     "base_pct": 53.7,
+     "p": 0.5262
+    },
+    "second": {
+     "n": 293,
+     "up": 150,
+     "up_pct": 51.2,
+     "base_pct": 53.0,
+     "p": 0.5634
+    },
+    "vol_ratio": 1.01,
+    "episodes": 34,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun in Scorpio",
+    "all": {
+     "n": 511,
+     "up": 260,
+     "up_pct": 50.9,
+     "base_pct": 52.9,
+     "p": 0.3799
+    },
+    "first": {
+     "n": 251,
+     "up": 134,
+     "up_pct": 53.4,
+     "base_pct": 53.7,
+     "p": 0.9616
+    },
+    "second": {
+     "n": 260,
+     "up": 126,
+     "up_pct": 48.5,
+     "base_pct": 52.1,
+     "p": 0.2619
+    },
+    "vol_ratio": 1.01,
+    "episodes": 27,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Rahu 5/9",
+    "all": {
+     "n": 971,
+     "up": 500,
+     "up_pct": 51.5,
+     "base_pct": 52.9,
+     "p": 0.3818
+    },
+    "first": {
+     "n": 441,
+     "up": 224,
+     "up_pct": 50.8,
+     "base_pct": 53.5,
+     "p": 0.2677
+    },
+    "second": {
+     "n": 530,
+     "up": 276,
+     "up_pct": 52.1,
+     "base_pct": 52.5,
+     "p": 0.8967
+    },
+    "vol_ratio": 0.96,
+    "episodes": 56,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Rahu 4/10",
+    "all": {
+     "n": 1063,
+     "up": 548,
+     "up_pct": 51.6,
+     "base_pct": 52.9,
+     "p": 0.3849
+    },
+    "first": {
+     "n": 538,
+     "up": 291,
+     "up_pct": 54.1,
+     "base_pct": 53.7,
+     "p": 0.8784
+    },
+    "second": {
+     "n": 525,
+     "up": 257,
+     "up_pct": 49.0,
+     "base_pct": 52.2,
+     "p": 0.1513
+    },
+    "vol_ratio": 1.0,
+    "episodes": 55,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars–Jupiter together",
+    "all": {
+     "n": 482,
+     "up": 266,
+     "up_pct": 55.2,
+     "base_pct": 53.3,
+     "p": 0.4342
+    },
+    "first": {
+     "n": 264,
+     "up": 149,
+     "up_pct": 56.4,
+     "base_pct": 54.3,
+     "p": 0.5329
+    },
+    "second": {
+     "n": 218,
+     "up": 117,
+     "up_pct": 53.7,
+     "base_pct": 52.1,
+     "p": 0.6831
+    },
+    "vol_ratio": 1.02,
+    "episodes": 19,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter–Rahu 6/8",
+    "all": {
+     "n": 1141,
+     "up": 600,
+     "up_pct": 52.6,
+     "base_pct": 53.8,
+     "p": 0.4358
+    },
+    "first": {
+     "n": 745,
+     "up": 385,
+     "up_pct": 51.7,
+     "base_pct": 53.1,
+     "p": 0.463
+    },
+    "second": {
+     "n": 396,
+     "up": 215,
+     "up_pct": 54.3,
+     "base_pct": 55.1,
+     "p": 0.7907
+    },
+    "vol_ratio": 1.05,
+    "episodes": 10,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun in Jyeshtha",
+    "all": {
+     "n": 240,
+     "up": 121,
+     "up_pct": 50.4,
+     "base_pct": 53.0,
+     "p": 0.4522
+    },
+    "first": {
+     "n": 121,
+     "up": 61,
+     "up_pct": 50.4,
+     "base_pct": 53.7,
+     "p": 0.5292
+    },
+    "second": {
+     "n": 119,
+     "up": 60,
+     "up_pct": 50.4,
+     "base_pct": 52.4,
+     "p": 0.733
+    },
+    "vol_ratio": 1.0,
+    "episodes": 26,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Rahu 4/10",
+    "all": {
+     "n": 1126,
+     "up": 605,
+     "up_pct": 53.7,
+     "base_pct": 52.6,
+     "p": 0.4565
+    },
+    "first": {
+     "n": 541,
+     "up": 296,
+     "up_pct": 54.7,
+     "base_pct": 53.3,
+     "p": 0.5314
+    },
+    "second": {
+     "n": 585,
+     "up": 309,
+     "up_pct": 52.8,
+     "base_pct": 51.9,
+     "p": 0.6967
+    },
+    "vol_ratio": 0.96,
+    "episodes": 57,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars–Rahu 6/8",
+    "all": {
+     "n": 1008,
+     "up": 528,
+     "up_pct": 52.4,
+     "base_pct": 53.5,
+     "p": 0.5014
+    },
+    "first": {
+     "n": 579,
+     "up": 312,
+     "up_pct": 53.9,
+     "base_pct": 54.2,
+     "p": 0.8945
+    },
+    "second": {
+     "n": 429,
+     "up": 216,
+     "up_pct": 50.3,
+     "base_pct": 52.5,
+     "p": 0.4082
+    },
+    "vol_ratio": 1.0,
+    "episodes": 32,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Venus 2/12",
+    "all": {
+     "n": 3765,
+     "up": 1976,
+     "up_pct": 52.5,
+     "base_pct": 53.0,
+     "p": 0.5134
+    },
+    "first": {
+     "n": 1858,
+     "up": 994,
+     "up_pct": 53.5,
+     "base_pct": 53.7,
+     "p": 0.8708
+    },
+    "second": {
+     "n": 1907,
+     "up": 982,
+     "up_pct": 51.5,
+     "base_pct": 52.4,
+     "p": 0.4627
+    },
+    "vol_ratio": 0.98,
+    "episodes": 306,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Saturn 5/9",
+    "all": {
+     "n": 1028,
+     "up": 554,
+     "up_pct": 53.9,
+     "base_pct": 52.9,
+     "p": 0.5467
+    },
+    "first": {
+     "n": 506,
+     "up": 275,
+     "up_pct": 54.3,
+     "base_pct": 53.8,
+     "p": 0.8313
+    },
+    "second": {
+     "n": 522,
+     "up": 279,
+     "up_pct": 53.4,
+     "base_pct": 52.1,
+     "p": 0.5538
+    },
+    "vol_ratio": 0.94,
+    "episodes": 51,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "U4 Saturn with / aspecting the Sun (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter–Saturn 6/8",
+    "all": {
+     "n": 591,
+     "up": 315,
+     "up_pct": 53.3,
+     "base_pct": 54.6,
+     "p": 0.5509
+    },
+    "first": {
+     "n": 576,
+     "up": 309,
+     "up_pct": 53.6,
+     "base_pct": 54.8,
+     "p": 0.6149
+    },
+    "second": {
+     "n": 15,
+     "up": 6,
+     "up_pct": 40.0,
+     "base_pct": 48.0,
+     "p": 0.7094
+    },
+    "vol_ratio": 1.04,
+    "episodes": 8,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn in Uttara Bhadrapada",
+    "all": {
+     "n": 224,
+     "up": 118,
+     "up_pct": 52.7,
+     "base_pct": 54.8,
+     "p": 0.5581
+    },
+    "first": {
+     "n": 0
+    },
+    "second": {
+     "n": 224,
+     "up": 118,
+     "up_pct": 52.7,
+     "base_pct": 54.8,
+     "p": 0.5581
+    },
+    "vol_ratio": 1.07,
+    "episodes": 3,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "Brihat Samhita 10.17 (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Jupiter 3/11",
+    "all": {
+     "n": 1072,
+     "up": 563,
+     "up_pct": 52.5,
+     "base_pct": 53.4,
+     "p": 0.5659
+    },
+    "first": {
+     "n": 488,
+     "up": 266,
+     "up_pct": 54.5,
+     "base_pct": 54.0,
+     "p": 0.8638
+    },
+    "second": {
+     "n": 584,
+     "up": 297,
+     "up_pct": 50.9,
+     "base_pct": 52.9,
+     "p": 0.3286
+    },
+    "vol_ratio": 0.99,
+    "episodes": 71,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mercury 2/12",
+    "all": {
+     "n": 3145,
+     "up": 1654,
+     "up_pct": 52.6,
+     "base_pct": 53.1,
+     "p": 0.5741
+    },
+    "first": {
+     "n": 1556,
+     "up": 832,
+     "up_pct": 53.5,
+     "base_pct": 53.9,
+     "p": 0.7633
+    },
+    "second": {
+     "n": 1589,
+     "up": 822,
+     "up_pct": 51.7,
+     "base_pct": 52.3,
+     "p": 0.6402
+    },
+    "vol_ratio": 1.0,
+    "episodes": 336,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mercury together",
+    "all": {
+     "n": 3333,
+     "up": 1782,
+     "up_pct": 53.5,
+     "base_pct": 53.0,
+     "p": 0.5852
+    },
+    "first": {
+     "n": 1667,
+     "up": 901,
+     "up_pct": 54.0,
+     "base_pct": 53.7,
+     "p": 0.7712
+    },
+    "second": {
+     "n": 1666,
+     "up": 881,
+     "up_pct": 52.9,
+     "base_pct": 52.3,
+     "p": 0.6481
+    },
+    "vol_ratio": 1.0,
+    "episodes": 335,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "U2 Mercury with the Sun (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Rahu 3/11",
+    "all": {
+     "n": 581,
+     "up": 300,
+     "up_pct": 51.6,
+     "base_pct": 52.8,
+     "p": 0.5876
+    },
+    "first": {
+     "n": 287,
+     "up": 157,
+     "up_pct": 54.7,
+     "base_pct": 53.8,
+     "p": 0.7911
+    },
+    "second": {
+     "n": 294,
+     "up": 143,
+     "up_pct": 48.6,
+     "base_pct": 52.0,
+     "p": 0.2794
+    },
+    "vol_ratio": 1.02,
+    "episodes": 54,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Saturn 6/8",
+    "all": {
+     "n": 971,
+     "up": 508,
+     "up_pct": 52.3,
+     "base_pct": 53.2,
+     "p": 0.5935
+    },
+    "first": {
+     "n": 497,
+     "up": 264,
+     "up_pct": 53.1,
+     "base_pct": 54.0,
+     "p": 0.7328
+    },
+    "second": {
+     "n": 474,
+     "up": 244,
+     "up_pct": 51.5,
+     "base_pct": 52.4,
+     "p": 0.7127
+    },
+    "vol_ratio": 0.96,
+    "episodes": 63,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Venus 3/11",
+    "all": {
+     "n": 1184,
+     "up": 637,
+     "up_pct": 53.8,
+     "base_pct": 53.1,
+     "p": 0.6439
+    },
+    "first": {
+     "n": 604,
+     "up": 331,
+     "up_pct": 54.8,
+     "base_pct": 53.7,
+     "p": 0.6021
+    },
+    "second": {
+     "n": 580,
+     "up": 306,
+     "up_pct": 52.8,
+     "base_pct": 52.5,
+     "p": 0.9311
+    },
+    "vol_ratio": 0.99,
+    "episodes": 156,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Two slow planets (Mars, Jupiter, Saturn) stationary",
+    "all": {
+     "n": 20,
+     "up": 12,
+     "up_pct": 60.0,
+     "base_pct": 52.6,
+     "p": 0.659
+    },
+    "first": {
+     "n": 6,
+     "up": 3,
+     "up_pct": 50.0,
+     "base_pct": 50.6,
+     "p": 1.0
+    },
+    "second": {
+     "n": 14,
+     "up": 9,
+     "up_pct": 64.3,
+     "base_pct": 53.4,
+     "p": 0.5832
+    },
+    "vol_ratio": 0.99,
+    "episodes": 6,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "rights": [
+     "2026-12-09"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars–Saturn 6/8",
+    "all": {
+     "n": 886,
+     "up": 480,
+     "up_pct": 54.2,
+     "base_pct": 53.4,
+     "p": 0.6867
+    },
+    "first": {
+     "n": 431,
+     "up": 238,
+     "up_pct": 55.2,
+     "base_pct": 53.5,
+     "p": 0.4903
+    },
+    "second": {
+     "n": 455,
+     "up": 242,
+     "up_pct": 53.2,
+     "base_pct": 53.4,
+     "p": 0.9506
+    },
+    "vol_ratio": 0.95,
+    "episodes": 31,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Mars 3/11",
+    "all": {
+     "n": 1391,
+     "up": 726,
+     "up_pct": 52.2,
+     "base_pct": 52.8,
+     "p": 0.6955
+    },
+    "first": {
+     "n": 692,
+     "up": 381,
+     "up_pct": 55.1,
+     "base_pct": 53.3,
+     "p": 0.3766
+    },
+    "second": {
+     "n": 699,
+     "up": 345,
+     "up_pct": 49.4,
+     "base_pct": 52.2,
+     "p": 0.1415
+    },
+    "vol_ratio": 0.99,
+    "episodes": 125,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Jupiter 5/9",
+    "all": {
+     "n": 955,
+     "up": 512,
+     "up_pct": 53.6,
+     "base_pct": 52.9,
+     "p": 0.6991
+    },
+    "first": {
+     "n": 487,
+     "up": 255,
+     "up_pct": 52.4,
+     "base_pct": 53.5,
+     "p": 0.6507
+    },
+    "second": {
+     "n": 468,
+     "up": 257,
+     "up_pct": 54.9,
+     "base_pct": 52.4,
+     "p": 0.2891
+    },
+    "vol_ratio": 0.94,
+    "episodes": 50,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "U2 Jupiter with / aspecting the Sun (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Venus 2/12",
+    "all": {
+     "n": 3190,
+     "up": 1706,
+     "up_pct": 53.5,
+     "base_pct": 53.1,
+     "p": 0.7023
+    },
+    "first": {
+     "n": 1582,
+     "up": 868,
+     "up_pct": 54.9,
+     "base_pct": 53.9,
+     "p": 0.473
+    },
+    "second": {
+     "n": 1608,
+     "up": 838,
+     "up_pct": 52.1,
+     "base_pct": 52.3,
+     "p": 0.8825
+    },
+    "vol_ratio": 1.0,
+    "episodes": 303,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn in Pisces",
+    "all": {
+     "n": 414,
+     "up": 220,
+     "up_pct": 53.1,
+     "base_pct": 54.2,
+     "p": 0.7054
+    },
+    "first": {
+     "n": 0
+    },
+    "second": {
+     "n": 414,
+     "up": 220,
+     "up_pct": 53.1,
+     "base_pct": 54.2,
+     "p": 0.7054
+    },
+    "vol_ratio": 1.05,
+    "episodes": 1,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "K-B5 Rahu or Saturn in a watery sign (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars–Rahu 7/7",
+    "all": {
+     "n": 591,
+     "up": 313,
+     "up_pct": 53.0,
+     "base_pct": 52.1,
+     "p": 0.708
+    },
+    "first": {
+     "n": 291,
+     "up": 159,
+     "up_pct": 54.6,
+     "base_pct": 53.0,
+     "p": 0.6215
+    },
+    "second": {
+     "n": 300,
+     "up": 154,
+     "up_pct": 51.3,
+     "base_pct": 51.2,
+     "p": 1.0
+    },
+    "vol_ratio": 1.0,
+    "episodes": 17,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Mars 4/10",
+    "all": {
+     "n": 1213,
+     "up": 638,
+     "up_pct": 52.6,
+     "base_pct": 53.2,
+     "p": 0.7172
+    },
+    "first": {
+     "n": 586,
+     "up": 307,
+     "up_pct": 52.4,
+     "base_pct": 54.2,
+     "p": 0.3895
+    },
+    "second": {
+     "n": 627,
+     "up": 331,
+     "up_pct": 52.8,
+     "base_pct": 52.1,
+     "p": 0.7742
+    },
+    "vol_ratio": 0.98,
+    "episodes": 90,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn stationary",
+    "all": {
+     "n": 198,
+     "up": 108,
+     "up_pct": 54.5,
+     "base_pct": 53.0,
+     "p": 0.7192
+    },
+    "first": {
+     "n": 100,
+     "up": 55,
+     "up_pct": 55.0,
+     "base_pct": 53.9,
+     "p": 0.9037
+    },
+    "second": {
+     "n": 98,
+     "up": 53,
+     "up_pct": 54.1,
+     "base_pct": 52.1,
+     "p": 0.774
+    },
+    "vol_ratio": 0.85,
+    "episodes": 50,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "rights": [
+     "2026-12-08",
+     "2026-12-09"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Rahu in Aquarius",
+    "all": {
+     "n": 764,
+     "up": 413,
+     "up_pct": 54.1,
+     "base_pct": 53.4,
+     "p": 0.7244
+    },
+    "first": {
+     "n": 384,
+     "up": 211,
+     "up_pct": 54.9,
+     "base_pct": 52.9,
+     "p": 0.4615
+    },
+    "second": {
+     "n": 380,
+     "up": 202,
+     "up_pct": 53.2,
+     "base_pct": 53.8,
+     "p": 0.8485
+    },
+    "vol_ratio": 0.96,
+    "episodes": 2,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Jupiter 3/11",
+    "all": {
+     "n": 1278,
+     "up": 689,
+     "up_pct": 53.9,
+     "base_pct": 53.4,
+     "p": 0.7381
+    },
+    "first": {
+     "n": 652,
+     "up": 342,
+     "up_pct": 52.5,
+     "base_pct": 53.7,
+     "p": 0.5418
+    },
+    "second": {
+     "n": 626,
+     "up": 347,
+     "up_pct": 55.4,
+     "base_pct": 53.1,
+     "p": 0.2541
+    },
+    "vol_ratio": 1.03,
+    "episodes": 66,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun in Anuradha",
+    "all": {
+     "n": 211,
+     "up": 114,
+     "up_pct": 54.0,
+     "base_pct": 52.7,
+     "p": 0.7429
+    },
+    "first": {
+     "n": 102,
+     "up": 61,
+     "up_pct": 59.8,
+     "base_pct": 53.5,
+     "p": 0.2396
+    },
+    "second": {
+     "n": 109,
+     "up": 53,
+     "up_pct": 48.6,
+     "base_pct": 51.9,
+     "p": 0.5566
+    },
+    "vol_ratio": 1.04,
+    "episodes": 27,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Rahu 5/9",
+    "all": {
+     "n": 1981,
+     "up": 1036,
+     "up_pct": 52.3,
+     "base_pct": 52.7,
+     "p": 0.7671
+    },
+    "first": {
+     "n": 1015,
+     "up": 530,
+     "up_pct": 52.2,
+     "base_pct": 53.4,
+     "p": 0.465
+    },
+    "second": {
+     "n": 966,
+     "up": 506,
+     "up_pct": 52.4,
+     "base_pct": 51.9,
+     "p": 0.7701
+    },
+    "vol_ratio": 0.99,
+    "episodes": 81,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter retrograde",
+    "all": {
+     "n": 1928,
+     "up": 1030,
+     "up_pct": 53.4,
+     "base_pct": 53.1,
+     "p": 0.7681
+    },
+    "first": {
+     "n": 946,
+     "up": 497,
+     "up_pct": 52.5,
+     "base_pct": 54.0,
+     "p": 0.3804
+    },
+    "second": {
+     "n": 982,
+     "up": 533,
+     "up_pct": 54.3,
+     "base_pct": 52.2,
+     "p": 0.192
+    },
+    "vol_ratio": 0.99,
+    "episodes": 24,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "K-B4 (gold); Retrograde Mercury or Jupiter (silver)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn retrograde",
+    "all": {
+     "n": 2387,
+     "up": 1258,
+     "up_pct": 52.7,
+     "base_pct": 53.0,
+     "p": 0.793
+    },
+    "first": {
+     "n": 1139,
+     "up": 611,
+     "up_pct": 53.6,
+     "base_pct": 53.8,
+     "p": 0.9546
+    },
+    "second": {
+     "n": 1248,
+     "up": 647,
+     "up_pct": 51.8,
+     "base_pct": 52.3,
+     "p": 0.7794
+    },
+    "vol_ratio": 0.95,
+    "episodes": 26,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09"
+    ],
+    "in_rules": "K-B4 (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter in Leo",
+    "all": {
+     "n": 553,
+     "up": 278,
+     "up_pct": 50.3,
+     "base_pct": 50.9,
+     "p": 0.7992
+    },
+    "first": {
+     "n": 266,
+     "up": 142,
+     "up_pct": 53.4,
+     "base_pct": 55.0,
+     "p": 0.6419
+    },
+    "second": {
+     "n": 287,
+     "up": 136,
+     "up_pct": 47.4,
+     "base_pct": 47.1,
+     "p": 0.9721
+    },
+    "vol_ratio": 1.04,
+    "episodes": 3,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Rahu in Dhanishta",
+    "all": {
+     "n": 252,
+     "up": 130,
+     "up_pct": 51.6,
+     "base_pct": 50.6,
+     "p": 0.8126
+    },
+    "first": {
+     "n": 173,
+     "up": 92,
+     "up_pct": 53.2,
+     "base_pct": 50.6,
+     "p": 0.5456
+    },
+    "second": {
+     "n": 79,
+     "up": 38,
+     "up_pct": 48.1,
+     "base_pct": 50.8,
+     "p": 0.7176
+    },
+    "vol_ratio": 0.86,
+    "episodes": 2,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "KD p.111 Rahu in Dhanishta (gold, silver)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury combust",
+    "all": {
+     "n": 2647,
+     "up": 1397,
+     "up_pct": 52.8,
+     "base_pct": 53.0,
+     "p": 0.8296
+    },
+    "first": {
+     "n": 1319,
+     "up": 705,
+     "up_pct": 53.4,
+     "base_pct": 53.8,
+     "p": 0.8273
+    },
+    "second": {
+     "n": 1328,
+     "up": 692,
+     "up_pct": 52.1,
+     "base_pct": 52.2,
+     "p": 0.9531
+    },
+    "vol_ratio": 0.98,
+    "episodes": 164,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury in Vishakha",
+    "all": {
+     "n": 265,
+     "up": 137,
+     "up_pct": 51.7,
+     "base_pct": 52.5,
+     "p": 0.837
+    },
+    "first": {
+     "n": 135,
+     "up": 75,
+     "up_pct": 55.6,
+     "base_pct": 52.6,
+     "p": 0.5406
+    },
+    "second": {
+     "n": 130,
+     "up": 62,
+     "up_pct": 47.7,
+     "base_pct": 52.5,
+     "p": 0.3148
+    },
+    "vol_ratio": 1.0,
+    "episodes": 35,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus in Chitra",
+    "all": {
+     "n": 271,
+     "up": 142,
+     "up_pct": 52.4,
+     "base_pct": 53.1,
+     "p": 0.8733
+    },
+    "first": {
+     "n": 121,
+     "up": 71,
+     "up_pct": 58.7,
+     "base_pct": 54.4,
+     "p": 0.3939
+    },
+    "second": {
+     "n": 150,
+     "up": 71,
+     "up_pct": 47.3,
+     "base_pct": 52.0,
+     "p": 0.2883
+    },
+    "vol_ratio": 1.0,
+    "episodes": 30,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Rahu 2/12",
+    "all": {
+     "n": 1080,
+     "up": 578,
+     "up_pct": 53.5,
+     "base_pct": 53.2,
+     "p": 0.8753
+    },
+    "first": {
+     "n": 530,
+     "up": 287,
+     "up_pct": 54.2,
+     "base_pct": 54.2,
+     "p": 1.0
+    },
+    "second": {
+     "n": 550,
+     "up": 291,
+     "up_pct": 52.9,
+     "base_pct": 52.3,
+     "p": 0.8063
+    },
+    "vol_ratio": 1.07,
+    "episodes": 54,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Jupiter 4/10",
+    "all": {
+     "n": 1083,
+     "up": 572,
+     "up_pct": 52.8,
+     "base_pct": 53.1,
+     "p": 0.88
+    },
+    "first": {
+     "n": 564,
+     "up": 303,
+     "up_pct": 53.7,
+     "base_pct": 53.6,
+     "p": 0.9713
+    },
+    "second": {
+     "n": 519,
+     "up": 269,
+     "up_pct": 51.8,
+     "base_pct": 52.6,
+     "p": 0.7646
+    },
+    "vol_ratio": 1.01,
+    "episodes": 67,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars in Magha",
+    "all": {
+     "n": 238,
+     "up": 124,
+     "up_pct": 52.1,
+     "base_pct": 52.8,
+     "p": 0.8886
+    },
+    "first": {
+     "n": 144,
+     "up": 79,
+     "up_pct": 54.9,
+     "base_pct": 53.2,
+     "p": 0.7519
+    },
+    "second": {
+     "n": 94,
+     "up": 45,
+     "up_pct": 47.9,
+     "base_pct": 52.1,
+     "p": 0.4708
+    },
+    "vol_ratio": 1.0,
+    "episodes": 15,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mars 4/10",
+    "all": {
+     "n": 1098,
+     "up": 578,
+     "up_pct": 52.6,
+     "base_pct": 52.9,
+     "p": 0.898
+    },
+    "first": {
+     "n": 523,
+     "up": 285,
+     "up_pct": 54.5,
+     "base_pct": 53.6,
+     "p": 0.7105
+    },
+    "second": {
+     "n": 575,
+     "up": 293,
+     "up_pct": 51.0,
+     "base_pct": 52.2,
+     "p": 0.5663
+    },
+    "vol_ratio": 1.01,
+    "episodes": 79,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Venus together",
+    "all": {
+     "n": 1552,
+     "up": 819,
+     "up_pct": 52.8,
+     "base_pct": 52.9,
+     "p": 0.9116
+    },
+    "first": {
+     "n": 772,
+     "up": 397,
+     "up_pct": 51.4,
+     "base_pct": 53.7,
+     "p": 0.2223
+    },
+    "second": {
+     "n": 780,
+     "up": 422,
+     "up_pct": 54.1,
+     "base_pct": 52.2,
+     "p": 0.3081
+    },
+    "vol_ratio": 1.03,
+    "episodes": 176,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury in Libra",
+    "all": {
+     "n": 584,
+     "up": 309,
+     "up_pct": 52.9,
+     "base_pct": 52.7,
+     "p": 0.9392
+    },
+    "first": {
+     "n": 287,
+     "up": 147,
+     "up_pct": 51.2,
+     "base_pct": 52.6,
+     "p": 0.6794
+    },
+    "second": {
+     "n": 297,
+     "up": 162,
+     "up_pct": 54.5,
+     "base_pct": 52.7,
+     "p": 0.5669
+    },
+    "vol_ratio": 1.0,
+    "episodes": 35,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury in Jyeshtha",
+    "all": {
+     "n": 252,
+     "up": 134,
+     "up_pct": 53.2,
+     "base_pct": 53.6,
+     "p": 0.9487
+    },
+    "first": {
+     "n": 123,
+     "up": 57,
+     "up_pct": 46.3,
+     "base_pct": 54.3,
+     "p": 0.0933
+    },
+    "second": {
+     "n": 129,
+     "up": 77,
+     "up_pct": 59.7,
+     "base_pct": 52.9,
+     "p": 0.1447
+    },
+    "vol_ratio": 1.03,
+    "episodes": 35,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus in Swati",
+    "all": {
+     "n": 355,
+     "up": 190,
+     "up_pct": 53.5,
+     "base_pct": 53.8,
+     "p": 0.969
+    },
+    "first": {
+     "n": 190,
+     "up": 111,
+     "up_pct": 58.4,
+     "base_pct": 55.2,
+     "p": 0.4109
+    },
+    "second": {
+     "n": 165,
+     "up": 79,
+     "up_pct": 47.9,
+     "base_pct": 52.1,
+     "p": 0.3114
+    },
+    "vol_ratio": 0.96,
+    "episodes": 30,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus in Libra",
+    "all": {
+     "n": 668,
+     "up": 357,
+     "up_pct": 53.4,
+     "base_pct": 53.5,
+     "p": 0.9895
+    },
+    "first": {
+     "n": 351,
+     "up": 200,
+     "up_pct": 57.0,
+     "base_pct": 54.8,
+     "p": 0.4358
+    },
+    "second": {
+     "n": 317,
+     "up": 157,
+     "up_pct": 49.5,
+     "base_pct": 52.2,
+     "p": 0.3727
+    },
+    "vol_ratio": 1.0,
+    "episodes": 26,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn–Rahu 2/12",
+    "all": {
+     "n": 1552,
+     "up": 830,
+     "up_pct": 53.5,
+     "base_pct": 53.5,
+     "p": 1.0
+    },
+    "first": {
+     "n": 737,
+     "up": 389,
+     "up_pct": 52.8,
+     "base_pct": 52.3,
+     "p": 0.8079
+    },
+    "second": {
+     "n": 815,
+     "up": 441,
+     "up_pct": 54.1,
+     "base_pct": 54.6,
+     "p": 0.8192
+    },
+    "vol_ratio": 0.97,
+    "episodes": 8,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Saturn 6/8",
+    "all": {
+     "n": 1017,
+     "up": 541,
+     "up_pct": 53.2,
+     "base_pct": 53.2,
+     "p": 1.0
+    },
+    "first": {
+     "n": 491,
+     "up": 259,
+     "up_pct": 52.7,
+     "base_pct": 54.2,
+     "p": 0.5591
+    },
+    "second": {
+     "n": 526,
+     "up": 282,
+     "up_pct": 53.6,
+     "base_pct": 52.3,
+     "p": 0.5624
+    },
+    "vol_ratio": 0.95,
+    "episodes": 53,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-01",
+     "2026-12-10",
+     "2026-12-11",
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   }
+  ],
+  "silver": [
+   {
+    "state": "Sun in Sagittarius",
+    "all": {
+     "n": 491,
+     "up": 301,
+     "up_pct": 61.3,
+     "base_pct": 53.0,
+     "p": 0.0003
+    },
+    "first": {
+     "n": 242,
+     "up": 152,
+     "up_pct": 62.8,
+     "base_pct": 54.3,
+     "p": 0.0092
+    },
+    "second": {
+     "n": 249,
+     "up": 149,
+     "up_pct": 59.8,
+     "base_pct": 51.7,
+     "p": 0.0122
+    },
+    "vol_ratio": 1.03,
+    "episodes": 26,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 0.0138,
+    "watch": false
+   },
+   {
+    "state": "Sun in Mula",
+    "all": {
+     "n": 215,
+     "up": 138,
+     "up_pct": 64.2,
+     "base_pct": 53.0,
+     "p": 0.0012
+    },
+    "first": {
+     "n": 105,
+     "up": 68,
+     "up_pct": 64.8,
+     "base_pct": 54.3,
+     "p": 0.0383
+    },
+    "second": {
+     "n": 110,
+     "up": 70,
+     "up_pct": 63.6,
+     "base_pct": 51.8,
+     "p": 0.0166
+    },
+    "vol_ratio": 1.0,
+    "episodes": 26,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 0.0276,
+    "watch": false
+   },
+   {
+    "state": "Sun in Scorpio",
+    "all": {
+     "n": 516,
+     "up": 254,
+     "up_pct": 49.2,
+     "base_pct": 52.9,
+     "p": 0.1061
+    },
+    "first": {
+     "n": 254,
+     "up": 129,
+     "up_pct": 50.8,
+     "base_pct": 54.3,
+     "p": 0.2927
+    },
+    "second": {
+     "n": 262,
+     "up": 125,
+     "up_pct": 47.7,
+     "base_pct": 51.5,
+     "p": 0.2422
+    },
+    "vol_ratio": 1.05,
+    "episodes": 27,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Venus 2/12",
+    "all": {
+     "n": 3780,
+     "up": 1955,
+     "up_pct": 51.7,
+     "base_pct": 53.0,
+     "p": 0.1124
+    },
+    "first": {
+     "n": 1870,
+     "up": 1000,
+     "up_pct": 53.5,
+     "base_pct": 54.3,
+     "p": 0.4888
+    },
+    "second": {
+     "n": 1910,
+     "up": 955,
+     "up_pct": 50.0,
+     "base_pct": 51.8,
+     "p": 0.1278
+    },
+    "vol_ratio": 0.98,
+    "episodes": 306,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars in Leo",
+    "all": {
+     "n": 574,
+     "up": 282,
+     "up_pct": 49.1,
+     "base_pct": 52.0,
+     "p": 0.1749
+    },
+    "first": {
+     "n": 363,
+     "up": 177,
+     "up_pct": 48.8,
+     "base_pct": 52.0,
+     "p": 0.2313
+    },
+    "second": {
+     "n": 211,
+     "up": 105,
+     "up_pct": 49.8,
+     "base_pct": 52.0,
+     "p": 0.5493
+    },
+    "vol_ratio": 0.98,
+    "episodes": 14,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Saturn 5/9",
+    "all": {
+     "n": 1063,
+     "up": 583,
+     "up_pct": 54.8,
+     "base_pct": 52.7,
+     "p": 0.1767
+    },
+    "first": {
+     "n": 533,
+     "up": 304,
+     "up_pct": 57.0,
+     "base_pct": 53.6,
+     "p": 0.1185
+    },
+    "second": {
+     "n": 530,
+     "up": 279,
+     "up_pct": 52.6,
+     "base_pct": 51.9,
+     "p": 0.7589
+    },
+    "vol_ratio": 0.98,
+    "episodes": 65,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Jupiter 4/10",
+    "all": {
+     "n": 1080,
+     "up": 552,
+     "up_pct": 51.1,
+     "base_pct": 53.2,
+     "p": 0.1836
+    },
+    "first": {
+     "n": 525,
+     "up": 283,
+     "up_pct": 53.9,
+     "base_pct": 54.3,
+     "p": 0.8892
+    },
+    "second": {
+     "n": 555,
+     "up": 269,
+     "up_pct": 48.5,
+     "base_pct": 52.1,
+     "p": 0.0941
+    },
+    "vol_ratio": 1.05,
+    "episodes": 55,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Saturn 6/8",
+    "all": {
+     "n": 1017,
+     "up": 560,
+     "up_pct": 55.1,
+     "base_pct": 53.1,
+     "p": 0.2273
+    },
+    "first": {
+     "n": 492,
+     "up": 278,
+     "up_pct": 56.5,
+     "base_pct": 54.7,
+     "p": 0.4494
+    },
+    "second": {
+     "n": 525,
+     "up": 282,
+     "up_pct": 53.7,
+     "base_pct": 51.7,
+     "p": 0.3661
+    },
+    "vol_ratio": 0.97,
+    "episodes": 53,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Jupiter 4/10",
+    "all": {
+     "n": 1089,
+     "up": 559,
+     "up_pct": 51.3,
+     "base_pct": 52.8,
+     "p": 0.3531
+    },
+    "first": {
+     "n": 569,
+     "up": 297,
+     "up_pct": 52.2,
+     "base_pct": 54.0,
+     "p": 0.398
+    },
+    "second": {
+     "n": 520,
+     "up": 262,
+     "up_pct": 50.4,
+     "base_pct": 51.4,
+     "p": 0.6769
+    },
+    "vol_ratio": 1.03,
+    "episodes": 67,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn–Rahu 3/11",
+    "all": {
+     "n": 1023,
+     "up": 524,
+     "up_pct": 51.2,
+     "base_pct": 52.6,
+     "p": 0.3755
+    },
+    "first": {
+     "n": 466,
+     "up": 253,
+     "up_pct": 54.3,
+     "base_pct": 56.3,
+     "p": 0.4079
+    },
+    "second": {
+     "n": 557,
+     "up": 271,
+     "up_pct": 48.7,
+     "base_pct": 49.6,
+     "p": 0.6862
+    },
+    "vol_ratio": 1.02,
+    "episodes": 7,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury in Jyeshtha",
+    "all": {
+     "n": 252,
+     "up": 141,
+     "up_pct": 56.0,
+     "base_pct": 53.1,
+     "p": 0.3928
+    },
+    "first": {
+     "n": 124,
+     "up": 62,
+     "up_pct": 50.0,
+     "base_pct": 54.7,
+     "p": 0.3381
+    },
+    "second": {
+     "n": 128,
+     "up": 79,
+     "up_pct": 61.7,
+     "base_pct": 51.5,
+     "p": 0.0262
+    },
+    "vol_ratio": 1.09,
+    "episodes": 35,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Rahu in Capricorn",
+    "all": {
+     "n": 392,
+     "up": 208,
+     "up_pct": 53.1,
+     "base_pct": 55.2,
+     "p": 0.4337
+    },
+    "first": {
+     "n": 392,
+     "up": 208,
+     "up_pct": 53.1,
+     "base_pct": 55.2,
+     "p": 0.4337
+    },
+    "second": {
+     "n": 0
+    },
+    "vol_ratio": 1.08,
+    "episodes": 1,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mars 4/10",
+    "all": {
+     "n": 1106,
+     "up": 596,
+     "up_pct": 53.9,
+     "base_pct": 52.7,
+     "p": 0.4629
+    },
+    "first": {
+     "n": 529,
+     "up": 295,
+     "up_pct": 55.8,
+     "base_pct": 53.9,
+     "p": 0.4236
+    },
+    "second": {
+     "n": 577,
+     "up": 301,
+     "up_pct": 52.2,
+     "base_pct": 51.6,
+     "p": 0.8342
+    },
+    "vol_ratio": 1.0,
+    "episodes": 79,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Venus 3/11",
+    "all": {
+     "n": 1188,
+     "up": 643,
+     "up_pct": 54.1,
+     "base_pct": 53.1,
+     "p": 0.4831
+    },
+    "first": {
+     "n": 609,
+     "up": 343,
+     "up_pct": 56.3,
+     "base_pct": 54.2,
+     "p": 0.3216
+    },
+    "second": {
+     "n": 579,
+     "up": 300,
+     "up_pct": 51.8,
+     "base_pct": 51.8,
+     "p": 1.0
+    },
+    "vol_ratio": 0.95,
+    "episodes": 156,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars–Saturn 6/8",
+    "all": {
+     "n": 893,
+     "up": 462,
+     "up_pct": 51.7,
+     "base_pct": 52.9,
+     "p": 0.5241
+    },
+    "first": {
+     "n": 439,
+     "up": 236,
+     "up_pct": 53.8,
+     "base_pct": 53.0,
+     "p": 0.7717
+    },
+    "second": {
+     "n": 454,
+     "up": 226,
+     "up_pct": 49.8,
+     "base_pct": 52.8,
+     "p": 0.2201
+    },
+    "vol_ratio": 0.97,
+    "episodes": 31,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter stationary",
+    "all": {
+     "n": 250,
+     "up": 138,
+     "up_pct": 55.2,
+     "base_pct": 53.1,
+     "p": 0.5364
+    },
+    "first": {
+     "n": 127,
+     "up": 73,
+     "up_pct": 57.5,
+     "base_pct": 54.2,
+     "p": 0.5138
+    },
+    "second": {
+     "n": 123,
+     "up": 65,
+     "up_pct": 52.8,
+     "base_pct": 51.9,
+     "p": 0.8977
+    },
+    "vol_ratio": 1.0,
+    "episodes": 47,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Rahu 3/11",
+    "all": {
+     "n": 581,
+     "up": 315,
+     "up_pct": 54.2,
+     "base_pct": 52.9,
+     "p": 0.5383
+    },
+    "first": {
+     "n": 288,
+     "up": 158,
+     "up_pct": 54.9,
+     "base_pct": 54.2,
+     "p": 0.8652
+    },
+    "second": {
+     "n": 293,
+     "up": 157,
+     "up_pct": 53.6,
+     "base_pct": 51.6,
+     "p": 0.5232
+    },
+    "vol_ratio": 1.04,
+    "episodes": 54,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter in Magha",
+    "all": {
+     "n": 100,
+     "up": 47,
+     "up_pct": 47.0,
+     "base_pct": 50.5,
+     "p": 0.5441
+    },
+    "first": {
+     "n": 41,
+     "up": 20,
+     "up_pct": 48.8,
+     "base_pct": 53.4,
+     "p": 0.6587
+    },
+    "second": {
+     "n": 59,
+     "up": 27,
+     "up_pct": 45.8,
+     "base_pct": 48.5,
+     "p": 0.772
+    },
+    "vol_ratio": 1.0,
+    "episodes": 3,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mars 5/9",
+    "all": {
+     "n": 678,
+     "up": 361,
+     "up_pct": 53.2,
+     "base_pct": 52.2,
+     "p": 0.6107
+    },
+    "first": {
+     "n": 305,
+     "up": 166,
+     "up_pct": 54.4,
+     "base_pct": 53.0,
+     "p": 0.6566
+    },
+    "second": {
+     "n": 373,
+     "up": 195,
+     "up_pct": 52.3,
+     "base_pct": 51.5,
+     "p": 0.8162
+    },
+    "vol_ratio": 1.03,
+    "episodes": 40,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Mars 4/10",
+    "all": {
+     "n": 1226,
+     "up": 659,
+     "up_pct": 53.8,
+     "base_pct": 53.0,
+     "p": 0.6195
+    },
+    "first": {
+     "n": 596,
+     "up": 344,
+     "up_pct": 57.7,
+     "base_pct": 54.6,
+     "p": 0.1414
+    },
+    "second": {
+     "n": 630,
+     "up": 315,
+     "up_pct": 50.0,
+     "base_pct": 51.5,
+     "p": 0.4892
+    },
+    "vol_ratio": 0.98,
+    "episodes": 90,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury–Venus 2/12",
+    "all": {
+     "n": 3205,
+     "up": 1709,
+     "up_pct": 53.3,
+     "base_pct": 52.9,
+     "p": 0.6658
+    },
+    "first": {
+     "n": 1592,
+     "up": 861,
+     "up_pct": 54.1,
+     "base_pct": 54.4,
+     "p": 0.8459
+    },
+    "second": {
+     "n": 1613,
+     "up": 848,
+     "up_pct": 52.6,
+     "base_pct": 51.5,
+     "p": 0.4097
+    },
+    "vol_ratio": 1.0,
+    "episodes": 303,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter retrograde",
+    "all": {
+     "n": 1937,
+     "up": 1039,
+     "up_pct": 53.6,
+     "base_pct": 53.1,
+     "p": 0.681
+    },
+    "first": {
+     "n": 958,
+     "up": 520,
+     "up_pct": 54.3,
+     "base_pct": 54.8,
+     "p": 0.7914
+    },
+    "second": {
+     "n": 979,
+     "up": 519,
+     "up_pct": 53.0,
+     "base_pct": 51.6,
+     "p": 0.385
+    },
+    "vol_ratio": 1.05,
+    "episodes": 24,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "K-B4 (gold); Retrograde Mercury or Jupiter (silver)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mercury 2/12",
+    "all": {
+     "n": 3159,
+     "up": 1663,
+     "up_pct": 52.6,
+     "base_pct": 53.0,
+     "p": 0.6816
+    },
+    "first": {
+     "n": 1566,
+     "up": 836,
+     "up_pct": 53.4,
+     "base_pct": 54.4,
+     "p": 0.4411
+    },
+    "second": {
+     "n": 1593,
+     "up": 827,
+     "up_pct": 51.9,
+     "base_pct": 51.7,
+     "p": 0.8741
+    },
+    "vol_ratio": 1.0,
+    "episodes": 336,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Mercury together",
+    "all": {
+     "n": 3345,
+     "up": 1783,
+     "up_pct": 53.3,
+     "base_pct": 52.9,
+     "p": 0.6902
+    },
+    "first": {
+     "n": 1676,
+     "up": 924,
+     "up_pct": 55.1,
+     "base_pct": 54.2,
+     "p": 0.4567
+    },
+    "second": {
+     "n": 1669,
+     "up": 859,
+     "up_pct": 51.5,
+     "base_pct": 51.7,
+     "p": 0.877
+    },
+    "vol_ratio": 1.0,
+    "episodes": 335,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "U2 Mercury with the Sun (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury combust",
+    "all": {
+     "n": 2655,
+     "up": 1395,
+     "up_pct": 52.5,
+     "base_pct": 52.9,
+     "p": 0.6961
+    },
+    "first": {
+     "n": 1326,
+     "up": 711,
+     "up_pct": 53.6,
+     "base_pct": 54.2,
+     "p": 0.6788
+    },
+    "second": {
+     "n": 1329,
+     "up": 684,
+     "up_pct": 51.5,
+     "base_pct": 51.7,
+     "p": 0.911
+    },
+    "vol_ratio": 1.0,
+    "episodes": 164,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun in Jyeshtha",
+    "all": {
+     "n": 242,
+     "up": 125,
+     "up_pct": 51.7,
+     "base_pct": 53.0,
+     "p": 0.7213
+    },
+    "first": {
+     "n": 122,
+     "up": 64,
+     "up_pct": 52.5,
+     "base_pct": 54.3,
+     "p": 0.7558
+    },
+    "second": {
+     "n": 120,
+     "up": 61,
+     "up_pct": 50.8,
+     "base_pct": 51.7,
+     "p": 0.919
+    },
+    "vol_ratio": 1.09,
+    "episodes": 26,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Jupiter 5/9",
+    "all": {
+     "n": 967,
+     "up": 517,
+     "up_pct": 53.5,
+     "base_pct": 52.9,
+     "p": 0.764
+    },
+    "first": {
+     "n": 498,
+     "up": 271,
+     "up_pct": 54.4,
+     "base_pct": 54.2,
+     "p": 0.9411
+    },
+    "second": {
+     "n": 469,
+     "up": 246,
+     "up_pct": 52.5,
+     "base_pct": 51.6,
+     "p": 0.7582
+    },
+    "vol_ratio": 0.99,
+    "episodes": 50,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "U2 Jupiter with / aspecting the Sun (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars in Magha",
+    "all": {
+     "n": 240,
+     "up": 129,
+     "up_pct": 53.8,
+     "base_pct": 52.7,
+     "p": 0.7974
+    },
+    "first": {
+     "n": 144,
+     "up": 79,
+     "up_pct": 54.9,
+     "base_pct": 53.4,
+     "p": 0.7804
+    },
+    "second": {
+     "n": 96,
+     "up": 50,
+     "up_pct": 52.1,
+     "base_pct": 51.8,
+     "p": 1.0
+    },
+    "vol_ratio": 1.0,
+    "episodes": 15,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": true,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars–Jupiter together",
+    "all": {
+     "n": 482,
+     "up": 261,
+     "up_pct": 54.1,
+     "base_pct": 53.5,
+     "p": 0.8034
+    },
+    "first": {
+     "n": 263,
+     "up": 151,
+     "up_pct": 57.4,
+     "base_pct": 55.5,
+     "p": 0.5749
+    },
+    "second": {
+     "n": 219,
+     "up": 110,
+     "up_pct": 50.2,
+     "base_pct": 51.0,
+     "p": 0.8608
+    },
+    "vol_ratio": 0.98,
+    "episodes": 19,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus in Swati",
+    "all": {
+     "n": 356,
+     "up": 187,
+     "up_pct": 52.5,
+     "base_pct": 53.2,
+     "p": 0.8497
+    },
+    "first": {
+     "n": 191,
+     "up": 112,
+     "up_pct": 58.6,
+     "base_pct": 54.9,
+     "p": 0.3392
+    },
+    "second": {
+     "n": 165,
+     "up": 75,
+     "up_pct": 45.5,
+     "base_pct": 51.1,
+     "p": 0.168
+    },
+    "vol_ratio": 0.95,
+    "episodes": 30,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Saturn 5/9",
+    "all": {
+     "n": 1034,
+     "up": 542,
+     "up_pct": 52.4,
+     "base_pct": 52.7,
+     "p": 0.8551
+    },
+    "first": {
+     "n": 509,
+     "up": 270,
+     "up_pct": 53.0,
+     "base_pct": 54.1,
+     "p": 0.6625
+    },
+    "second": {
+     "n": 525,
+     "up": 272,
+     "up_pct": 51.8,
+     "base_pct": 51.4,
+     "p": 0.8977
+    },
+    "vol_ratio": 1.01,
+    "episodes": 51,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "U4 Saturn with / aspecting the Sun (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn in Pisces",
+    "all": {
+     "n": 416,
+     "up": 229,
+     "up_pct": 55.0,
+     "base_pct": 54.5,
+     "p": 0.8563
+    },
+    "first": {
+     "n": 0
+    },
+    "second": {
+     "n": 416,
+     "up": 229,
+     "up_pct": 55.0,
+     "base_pct": 54.5,
+     "p": 0.8563
+    },
+    "vol_ratio": 1.02,
+    "episodes": 1,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "K-B5 Rahu or Saturn in a watery sign (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Saturn in Uttara Bhadrapada",
+    "all": {
+     "n": 225,
+     "up": 122,
+     "up_pct": 54.2,
+     "base_pct": 55.0,
+     "p": 0.8624
+    },
+    "first": {
+     "n": 0
+    },
+    "second": {
+     "n": 225,
+     "up": 122,
+     "up_pct": 54.2,
+     "base_pct": 55.0,
+     "p": 0.8624
+    },
+    "vol_ratio": 1.02,
+    "episodes": 3,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "Brihat Samhita 10.17 (gold)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Rahu in Dhanishta",
+    "all": {
+     "n": 252,
+     "up": 133,
+     "up_pct": 52.8,
+     "base_pct": 52.1,
+     "p": 0.8823
+    },
+    "first": {
+     "n": 173,
+     "up": 95,
+     "up_pct": 54.9,
+     "base_pct": 52.4,
+     "p": 0.5547
+    },
+    "second": {
+     "n": 79,
+     "up": 38,
+     "up_pct": 48.1,
+     "base_pct": 51.5,
+     "p": 0.6165
+    },
+    "vol_ratio": 0.77,
+    "episodes": 2,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "KD p.111 Rahu in Dhanishta (gold, silver)",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Rahu 4/10",
+    "all": {
+     "n": 1129,
+     "up": 596,
+     "up_pct": 52.8,
+     "base_pct": 52.5,
+     "p": 0.8868
+    },
+    "first": {
+     "n": 543,
+     "up": 305,
+     "up_pct": 56.2,
+     "base_pct": 54.0,
+     "p": 0.3316
+    },
+    "second": {
+     "n": 586,
+     "up": 291,
+     "up_pct": 49.7,
+     "base_pct": 51.2,
+     "p": 0.4895
+    },
+    "vol_ratio": 0.97,
+    "episodes": 57,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mercury in Scorpio",
+    "all": {
+     "n": 586,
+     "up": 310,
+     "up_pct": 52.9,
+     "base_pct": 53.3,
+     "p": 0.8947
+    },
+    "first": {
+     "n": 293,
+     "up": 151,
+     "up_pct": 51.5,
+     "base_pct": 54.3,
+     "p": 0.3629
+    },
+    "second": {
+     "n": 293,
+     "up": 159,
+     "up_pct": 54.3,
+     "base_pct": 52.2,
+     "p": 0.5091
+    },
+    "vol_ratio": 1.09,
+    "episodes": 34,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Saturn 4/10",
+    "all": {
+     "n": 1074,
+     "up": 570,
+     "up_pct": 53.1,
+     "base_pct": 52.8,
+     "p": 0.9045
+    },
+    "first": {
+     "n": 534,
+     "up": 298,
+     "up_pct": 55.8,
+     "base_pct": 54.0,
+     "p": 0.4363
+    },
+    "second": {
+     "n": 540,
+     "up": 272,
+     "up_pct": 50.4,
+     "base_pct": 51.7,
+     "p": 0.5765
+    },
+    "vol_ratio": 0.97,
+    "episodes": 54,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Mars 3/11",
+    "all": {
+     "n": 1356,
+     "up": 723,
+     "up_pct": 53.3,
+     "base_pct": 53.5,
+     "p": 0.9114
+    },
+    "first": {
+     "n": 653,
+     "up": 358,
+     "up_pct": 54.8,
+     "base_pct": 55.4,
+     "p": 0.8092
+    },
+    "second": {
+     "n": 703,
+     "up": 365,
+     "up_pct": 51.9,
+     "base_pct": 51.8,
+     "p": 0.9687
+    },
+    "vol_ratio": 0.98,
+    "episodes": 95,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter in Leo",
+    "all": {
+     "n": 556,
+     "up": 299,
+     "up_pct": 53.8,
+     "base_pct": 54.1,
+     "p": 0.9252
+    },
+    "first": {
+     "n": 268,
+     "up": 149,
+     "up_pct": 55.6,
+     "base_pct": 57.3,
+     "p": 0.6175
+    },
+    "second": {
+     "n": 288,
+     "up": 150,
+     "up_pct": 52.1,
+     "base_pct": 51.1,
+     "p": 0.773
+    },
+    "vol_ratio": 1.03,
+    "episodes": 3,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter–Rahu 6/8",
+    "all": {
+     "n": 1146,
+     "up": 627,
+     "up_pct": 54.7,
+     "base_pct": 54.9,
+     "p": 0.9301
+    },
+    "first": {
+     "n": 749,
+     "up": 416,
+     "up_pct": 55.5,
+     "base_pct": 55.3,
+     "p": 0.9032
+    },
+    "second": {
+     "n": 397,
+     "up": 211,
+     "up_pct": 53.1,
+     "base_pct": 54.2,
+     "p": 0.7157
+    },
+    "vol_ratio": 1.02,
+    "episodes": 10,
+    "lean": "down",
+    "against_call": true,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus–Jupiter 3/11",
+    "all": {
+     "n": 1280,
+     "up": 686,
+     "up_pct": 53.6,
+     "base_pct": 53.4,
+     "p": 0.9332
+    },
+    "first": {
+     "n": 654,
+     "up": 349,
+     "up_pct": 53.4,
+     "base_pct": 54.3,
+     "p": 0.649
+    },
+    "second": {
+     "n": 626,
+     "up": 337,
+     "up_pct": 53.8,
+     "base_pct": 52.5,
+     "p": 0.5331
+    },
+    "vol_ratio": 0.96,
+    "episodes": 66,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Venus in Libra",
+    "all": {
+     "n": 667,
+     "up": 355,
+     "up_pct": 53.2,
+     "base_pct": 53.1,
+     "p": 0.9835
+    },
+    "first": {
+     "n": 350,
+     "up": 201,
+     "up_pct": 57.4,
+     "base_pct": 54.7,
+     "p": 0.3361
+    },
+    "second": {
+     "n": 317,
+     "up": 154,
+     "up_pct": 48.6,
+     "base_pct": 51.3,
+     "p": 0.3579
+    },
+    "vol_ratio": 0.98,
+    "episodes": 26,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Jupiter–Saturn 6/8",
+    "all": {
+     "n": 592,
+     "up": 319,
+     "up_pct": 53.9,
+     "base_pct": 53.8,
+     "p": 0.9912
+    },
+    "first": {
+     "n": 577,
+     "up": 313,
+     "up_pct": 54.2,
+     "base_pct": 53.9,
+     "p": 0.9038
+    },
+    "second": {
+     "n": 15,
+     "up": 6,
+     "up_pct": 40.0,
+     "base_pct": 48.7,
+     "p": 0.666
+    },
+    "vol_ratio": 1.0,
+    "episodes": 8,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Mars–Rahu 6/8",
+    "all": {
+     "n": 1007,
+     "up": 536,
+     "up_pct": 53.2,
+     "base_pct": 53.2,
+     "p": 1.0
+    },
+    "first": {
+     "n": 579,
+     "up": 306,
+     "up_pct": 52.8,
+     "base_pct": 54.2,
+     "p": 0.5261
+    },
+    "second": {
+     "n": 428,
+     "up": 230,
+     "up_pct": 53.7,
+     "base_pct": 51.8,
+     "p": 0.453
+    },
+    "vol_ratio": 0.94,
+    "episodes": 32,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14",
+     "2026-12-16"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Rahu 2/12",
+    "all": {
+     "n": 1085,
+     "up": 576,
+     "up_pct": 53.1,
+     "base_pct": 53.1,
+     "p": 1.0
+    },
+    "first": {
+     "n": 535,
+     "up": 290,
+     "up_pct": 54.2,
+     "base_pct": 54.6,
+     "p": 0.9009
+    },
+    "second": {
+     "n": 550,
+     "up": 286,
+     "up_pct": 52.0,
+     "base_pct": 51.7,
+     "p": 0.9221
+    },
+    "vol_ratio": 1.02,
+    "episodes": 54,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-16"
+    ],
+    "rights": [],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   },
+   {
+    "state": "Sun–Rahu 3/11",
+    "all": {
+     "n": 1056,
+     "up": 559,
+     "up_pct": 52.9,
+     "base_pct": 52.9,
+     "p": 1.0
+    },
+    "first": {
+     "n": 509,
+     "up": 276,
+     "up_pct": 54.2,
+     "base_pct": 54.4,
+     "p": 0.9582
+    },
+    "second": {
+     "n": 547,
+     "up": 283,
+     "up_pct": 51.7,
+     "base_pct": 51.5,
+     "p": 0.9372
+    },
+    "vol_ratio": 1.06,
+    "episodes": 54,
+    "lean": "up",
+    "against_call": false,
+    "both_halves": false,
+    "misses": [
+     "2026-12-14"
+    ],
+    "rights": [
+     "2026-12-15"
+    ],
+    "in_rules": "",
+    "q": 1.0,
+    "watch": false
+   }
+  ]
+ },
+ "watch": [],
+ "gold_tested": 65,
+ "silver_tested": 46
+}
