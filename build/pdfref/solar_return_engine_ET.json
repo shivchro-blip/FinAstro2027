@@ -855,8 +855,8 @@
   "B": [
    {
     "given": "2027-01-20 16:03",
-    "ours": "2027-01-20 16:02",
-    "diff": -0.0
+    "ours": "2027-01-20 16:03",
+    "diff": 0.0
    },
    {
     "given": "2027-02-19 06:15",
@@ -865,8 +865,8 @@
    },
    {
     "given": "2027-03-21 06:21",
-    "ours": "2027-03-21 06:21",
-    "diff": 0.0
+    "ours": "2027-03-21 06:20",
+    "diff": -0.0
    },
    {
     "given": "2027-04-20 17:29",
@@ -960,7 +960,7 @@
   "months": 322
  },
  "last_year": {
-  "last_close": "2026-12-14",
+  "last_close": "2026-12-16",
   "models": {
    "A": {
     "rows": [
@@ -1052,7 +1052,7 @@
       "start": "19 Nov 2026",
       "call": "Bearish",
       "net": -4,
-      "ret": -4.63,
+      "ret": -4.77,
       "partial": true
      }
     ],
@@ -1151,7 +1151,7 @@
       "start": "22 Nov 2026",
       "call": "Bearish",
       "net": -2,
-      "ret": 1.07,
+      "ret": 0.92,
       "partial": true
      }
     ],
@@ -1250,7 +1250,7 @@
       "start": "16 Nov 2026",
       "call": "Bearish",
       "net": -5,
-      "ret": -7.63,
+      "ret": -7.77,
       "partial": true
      }
     ],
@@ -1349,7 +1349,7 @@
       "start": "20 Nov 2026",
       "call": "Bearish",
       "net": -4,
-      "ret": -2.67,
+      "ret": -2.81,
       "partial": true
      }
     ],
@@ -1433,7 +1433,7 @@
     },
     {
      "start": "20 Sep 2026 01:47",
-     "asc": "Cancer 28\u00b038'",
+     "asc": "Cancer 28\u00b039'",
      "reading": "Pressure",
      "ret": 0.53,
      "partial": false
@@ -1449,7 +1449,7 @@
      "start": "19 Nov 2026 10:10",
      "asc": "Capricorn 10\u00b001'",
      "reading": "Weak, moderated",
-     "ret": -4.63,
+     "ret": -4.77,
      "partial": true
     }
    ],
@@ -1465,17 +1465,17 @@
      26
     ],
     "Bearish": [
-     94,
-     186,
+     95,
+     188,
      90,
      185
     ]
    },
    "base": [
-    137,
-    267,
+    138,
+    269,
     135,
-    263
+    265
    ]
   }
  },
@@ -1890,7 +1890,7 @@
    "end": "19 Jul 2026",
    "asc": "Leo 5\u00b032'",
    "lord": "Sun",
-   "lord_pos": "Gemini 27\u00b018', house 11",
+   "lord_pos": "Gemini 27\u00b017', house 11",
    "h8": [
     "Rahu"
    ],
@@ -2070,7 +2070,7 @@
   {
    "start": "20 Sep 2026 01:47",
    "end": "20 Oct 2026",
-   "asc": "Cancer 28\u00b038'",
+   "asc": "Cancer 28\u00b039'",
    "lord": "Moon",
    "lord_pos": "Capricorn 12\u00b018', house 7",
    "h8": [
@@ -2219,13 +2219,13 @@
    ],
    "reading": "Weak, moderated",
    "lean": -1,
-   "ret": -4.63,
-   "first": 1.1,
-   "second": -5.67,
-   "worst": -5.64,
+   "ret": -4.77,
+   "first": 1.06,
+   "second": -5.77,
+   "worst": -5.87,
    "best": 1.12,
    "big": 4,
-   "sessions": 17,
+   "sessions": 19,
    "right": true,
    "partial": true,
    "alt": {
@@ -2695,7 +2695,7 @@
     "mars": "Leo 14.1\u00b0"
    },
    {
-    "start": "Wed 20 Jan 2027 16:02",
+    "start": "Wed 20 Jan 2027 16:03",
     "end": "19 Feb 2027",
     "asc": "Gemini 26.1\u00b0",
     "flags": [
@@ -2741,7 +2741,7 @@
     "mars": "Leo 6.6\u00b0 R"
    },
    {
-    "start": "Sun 21 Mar 2027 06:21",
+    "start": "Sun 21 Mar 2027 06:20",
     "end": "20 Apr 2027",
     "asc": "Aquarius 18.5\u00b0",
     "flags": [],
@@ -3024,7 +3024,7 @@
       {
        "name": "Jupiter trine Sun",
        "side": "bull",
-       "orb": 1.68,
+       "orb": 1.67,
        "w": 3,
        "applying": true
       }
@@ -3040,7 +3040,7 @@
    {
     "start": "Sat 16 Jan 2027 11:57",
     "end": "15 Feb 2027",
-    "asc": "Taurus 12.5\u00b0",
+    "asc": "Taurus 12.6\u00b0",
     "flags": [],
     "flags_p": [],
     "score": {

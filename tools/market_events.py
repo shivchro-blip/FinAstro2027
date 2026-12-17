@@ -11,6 +11,8 @@ from __future__ import annotations
 
 import datetime as dt
 import gzip
+import io
+import os
 import importlib.util
 import json
 import pathlib
@@ -25,6 +27,7 @@ sys.path.insert(0, str(ROOT))
 from finastro.sky import Sky  # noqa: E402
 from finastro.pdfref.detect import Ctx  # noqa: E402
 from finastro.pdfref.engine import Grid, utc  # noqa: E402
+from finastro.cache_identity import write_manifest  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 CACHE = ROOT / "build" / "pdfref" / "backtest" / "market_events_2000-2026.json.gz"
@@ -61,9 +64,15 @@ def main():
                             day=e["day"].isoformat() if e["day"] else None))
         print(f"chunk {c0}: {len(ev)} events, {time.time() - t:.0f}s", flush=True)
     CACHE.parent.mkdir(parents=True, exist_ok=True)
-    with gzip.open(CACHE, "wt", encoding="utf-8") as f:
-        json.dump(out, f)
-    print(f"{len(out)} events -> {CACHE}")
+    # Atomic, deterministic gzip write; old caches never qualify without provenance.
+    temp = CACHE.with_suffix(".json.gz.tmp")
+    with temp.open("wb") as raw:
+        with gzip.GzipFile(fileobj=raw, mode="wb", filename="", mtime=0) as packed:
+            with io.TextIOWrapper(packed, encoding="utf-8") as stream:
+                json.dump(out, stream)
+    os.replace(temp, CACHE)
+    write_manifest(CACHE, ROOT)
+    print(f"{len(out)} events -> {CACHE} (scientific manifest verified)")
 
 
 if __name__ == "__main__":

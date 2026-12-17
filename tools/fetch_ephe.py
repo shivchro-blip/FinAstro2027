@@ -23,11 +23,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DEST = ROOT / "ephe"
 BASE = "https://raw.githubusercontent.com/aloistr/swisseph/cae9ecd4b201544d85e411aced17660932514d43/ephe/"
 
-FILES = {
-    "sepl_18.se1": "ca1393ceab3a44fbc895887cf789c68819ae6a1cbc9b22225872dbe4ccd99a66",
-    "semo_18.se1": "1ca07bd67c24374d77226180c20a4f9996cba013697894810518e7eb582ca4f7",
-    "seas_18.se1": "a2cd8fc33807c78ca9a700c91c2e042258b12fc4796519e00781440b5ad8b2e2",
-}
+# Shared with the production calculation wrapper.
+sys.path.insert(0, str(ROOT))
+from finastro.ephe_manifest import EPHE_FILES as FILES  # noqa: E402
+
 
 
 def _sha(path: pathlib.Path) -> str:

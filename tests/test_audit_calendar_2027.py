@@ -115,7 +115,11 @@ def calendar_pins(master):
         return 2211, 11, "a329c1c2df9204486ad904358c202b13"
     assert sum(map(bool, rows)) == 86
     assert len(set().union(*rows)) == 11
-    return 2295, 12, "ddf58940cc3c6527cca94bae90f761b1"
+    # Phase 3B replaced one duplicate U4 description (2,295 events, table e5bd201c...).
+    # Phase 3B.2 corrected boundaries (user approval, 17 Dec 2026): three new D9
+    # fragments on independent roots and 1,337 shifted rows, reconciled one-to-one in
+    # docs/phase3b2_calendar_reconciliation_master.json.
+    return 2298, 12, "799e8b673a9fe36d14669a20a6b6399c"
 
 
 def test_ics_uids_are_unique_and_every_event_is_there(ics_events, master, calendar_pins):
@@ -171,6 +175,13 @@ def test_main_table_marks_windows_clipped_by_the_scan(page, master):
 def test_main_table_rows_are_pinned(page, calendar_pins):
     body = re.search(r'<tbody id="t">(.*?)</tbody>', page, re.S).group(1)
     assert hashlib.md5(body.encode()).hexdigest() == calendar_pins[2]
+    if calendar_pins[0] != 2211:
+        single = "Rahu aspects (7th from Rahu) (Sun with Ketu)"
+        old = "Rahu aspects (7th from Rahu); Rahu aspects via 7th (Sun with Ketu)"
+        assert body.count(single) == 1 and old not in body
+    if calendar_pins[0] == 2295:
+        # Reconstruct the Phase 3A table to reject unrelated changes.
+        assert hashlib.md5(body.replace(single, old).encode()).hexdigest() == "c8d24b045504bac7c4d9ae585348bf7d"
 
 
 def test_filter_controls_are_labelled(page):

@@ -1,0 +1,391 @@
+{
+ "method": "sitecustomize hook wrapping swisseph.calc_ut in each tool process; silent_fallback = returned flags lack FLG_SWIEPH while FLG_MOSEPH was not requested",
+ "baseline_78a23a3": {
+  "build_bs41_model.py": {
+   "calls": 321496,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "nyse_charts.py": {
+   "calls": 39763,
+   "silent_fallback": 37353,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2375712.1222222224,
+    "body": 0,
+    "requested": 65538,
+    "returned": 65604
+   }
+  },
+  "author_forecasts.py": {
+   "calls": 275030,
+   "silent_fallback": 250193,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2461346.2083333335,
+    "body": 4,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "global_predictions.py": {
+   "calls": 277147,
+   "silent_fallback": 252312,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2461364.5,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "solar_return_engine.py": {
+   "calls": 125308,
+   "silent_fallback": 116991,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2375712.129166667,
+    "body": 0,
+    "requested": 2,
+    "returned": 4
+   }
+  },
+  "dasha_transits.py": {
+   "calls": 190,
+   "silent_fallback": 157,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2369916.4243055554,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "combined_probability.py": {
+   "calls": 379010,
+   "silent_fallback": 13530,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2369916.4243055554,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "dasha_combinations.py": {
+   "calls": 1730466,
+   "silent_fallback": 1520364,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2369916.4243055554,
+    "body": 0,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "kartari_test.py": {
+   "calls": 616,
+   "silent_fallback": 616,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2451890.7583333333,
+    "body": 2,
+    "requested": 2,
+    "returned": 4
+   }
+  },
+  "kartari_jan2027.py": {
+   "calls": 2488,
+   "silent_fallback": 2488,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2451890.7583333333,
+    "body": 2,
+    "requested": 65538,
+    "returned": 65604
+   }
+  },
+  "doc_dec2026_check.py": {
+   "calls": 3585879,
+   "silent_fallback": 3585879,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2451849.5,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "jupiter_saturn_gold.py": {
+   "calls": 163948,
+   "silent_fallback": 163948,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2441196.0,
+    "body": 5,
+    "requested": 2,
+    "returned": 4
+   }
+  },
+  "yoga_claim.py": {
+   "calls": 202402,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "western_timing_rules.py": {
+   "calls": 2413042,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  }
+ },
+ "candidate_85167ba_plus_fix": {
+  "build_bs41_model.py": {
+   "calls": 321498,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "nyse_charts.py": {
+   "calls": 39763,
+   "silent_fallback": 37353,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2375712.1222222224,
+    "body": 0,
+    "requested": 65538,
+    "returned": 65604
+   }
+  },
+  "author_forecasts.py": {
+   "calls": 275030,
+   "silent_fallback": 250193,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2461346.2083333335,
+    "body": 4,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "global_predictions.py": {
+   "calls": 277147,
+   "silent_fallback": 252312,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2461364.5,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "solar_return_engine.py": {
+   "calls": 125313,
+   "silent_fallback": 91308,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2375712.129166667,
+    "body": 0,
+    "requested": 2,
+    "returned": 4
+   }
+  },
+  "dasha_transits.py": {
+   "calls": 190,
+   "silent_fallback": 157,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2369916.4243055554,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "combined_probability.py": {
+   "calls": 379012,
+   "silent_fallback": 13530,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2369916.4243055554,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "dasha_combinations.py": {
+   "calls": 1730466,
+   "silent_fallback": 1520364,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2369916.4243055554,
+    "body": 0,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "kartari_test.py": {
+   "calls": 616,
+   "silent_fallback": 616,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2451890.7583333333,
+    "body": 2,
+    "requested": 2,
+    "returned": 4
+   }
+  },
+  "kartari_jan2027.py": {
+   "calls": 2488,
+   "silent_fallback": 2488,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2451890.7583333333,
+    "body": 2,
+    "requested": 65538,
+    "returned": 65604
+   }
+  },
+  "doc_dec2026_check.py": {
+   "calls": 3585879,
+   "silent_fallback": 3585879,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2451849.5,
+    "body": 1,
+    "requested": 65794,
+    "returned": 65860
+   }
+  },
+  "jupiter_saturn_gold.py": {
+   "calls": 163948,
+   "silent_fallback": 163948,
+   "explicit_moshier": 0,
+   "first": {
+    "jd": 2441196.0,
+    "body": 5,
+    "requested": 2,
+    "returned": 4
+   }
+  },
+  "yoga_claim.py": {
+   "calls": 202404,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "western_timing_rules.py": {
+   "calls": 2413044,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "new_sources_test.py": {
+   "calls": 1940864,
+   "silent_fallback": 0,
+   "explicit_moshier": 14,
+   "first": null
+  }
+ },
+ "after_fix_calc_ut_auto": {
+  "nyse_charts.py": {
+   "calls": 39767,
+   "silent_fallback": 0,
+   "explicit_moshier": 63,
+   "first": null
+  },
+  "author_forecasts.py": {
+   "calls": 275034,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "global_predictions.py": {
+   "calls": 277151,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "solar_return_engine.py": {
+   "calls": 125313,
+   "silent_fallback": 0,
+   "explicit_moshier": 191,
+   "first": null
+  },
+  "dasha_transits.py": {
+   "calls": 194,
+   "silent_fallback": 0,
+   "explicit_moshier": 85,
+   "first": null
+  },
+  "combined_probability.py": {
+   "calls": 379012,
+   "silent_fallback": 0,
+   "explicit_moshier": 13530,
+   "first": null
+  },
+  "dasha_combinations.py": {
+   "calls": 1730470,
+   "silent_fallback": 0,
+   "explicit_moshier": 49734,
+   "first": null
+  },
+  "kartari_test.py": {
+   "calls": 620,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "kartari_jan2027.py": {
+   "calls": 2492,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "doc_dec2026_check.py": {
+   "calls": 3585884,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "jupiter_saturn_gold.py": {
+   "calls": 164058,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "yoga_claim.py": {
+   "calls": 202404,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  },
+  "western_timing_rules.py": {
+   "calls": 2413044,
+   "silent_fallback": 0,
+   "explicit_moshier": 0,
+   "first": null
+  }
+ },
+ "after_fix_output_changes": {
+  "identical_after_stripping_stamps": [
+   "author_forecasts",
+   "combined_probability_60d",
+   "dasha_combinations",
+   "dasha_transits",
+   "doc_dec2026_check",
+   "global_predictions",
+   "kartari_jan2027",
+   "kartari_test",
+   "yoga_claim",
+   "western_timing_rules",
+   "market_label_history (content)"
+  ],
+  "changed": {
+   "jupiter_saturn_gold": "21 future event times move by 4-22 s",
+   "nyse_usa_charts": "12 displayed arc-minutes tick over (e.g. return Sun 27 17' -> 27 18', ascendant 28 38' -> 28 39')",
+   "solar_return_engine": "ascendant 28 38' -> 28 39'; two 2027 monthly return times move by 1 minute (16:02 -> 16:03 on 2027-01-20, 06:21 -> 06:20 on 2027-03-21)"
+  }
+ }
+}

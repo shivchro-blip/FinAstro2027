@@ -28,6 +28,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -64,9 +68,9 @@ def jd(t):
 
 def pos(t, body):
     if body == "Ketu":
-        r = swe.calc_ut(jd(t), swe.MEAN_NODE, FL)[0]
+        r = calc_ut_auto(jd(t), swe.MEAN_NODE, FL)[0]
         return (r[0] + 180) % 360, r[3]
-    r = swe.calc_ut(jd(t), BODY[body], FL)[0]
+    r = calc_ut_auto(jd(t), BODY[body], FL)[0]
     return r[0] % 360, r[3]
 
 

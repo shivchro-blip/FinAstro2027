@@ -39,6 +39,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -73,10 +77,10 @@ def natal(time_lmt="10:10"):
     h, m = map(int, time_lmt.split(":"))
     ut = dt.datetime(1792, 5, 17, h, m, tzinfo=UTC) + dt.timedelta(hours=LON_W / 15)
     j = jd(ut)
-    trop = swe.calc_ut(j, swe.SUN, swe.FLG_SWIEPH)[0][0] % 360
-    sid = swe.calc_ut(j, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0] % 360
+    trop = calc_ut_auto(j, swe.SUN, swe.FLG_SWIEPH)[0][0] % 360
+    sid = calc_ut_auto(j, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0] % 360
     asc = swe.houses(j, LAT, -LON_W, b"P")[1][0]
-    moon = swe.calc_ut(j, swe.MOON, swe.FLG_SWIEPH)[0][0] % 360
+    moon = calc_ut_auto(j, swe.MOON, swe.FLG_SWIEPH)[0][0] % 360
     return dict(time=time_lmt, ut=ut, trop=trop, sid=sid, asc_trop=asc, moon_trop=moon)
 
 
@@ -86,7 +90,7 @@ def sun_at(target, sid, a, b):
     out, x, end = [], jd(a), jd(b)
     while x < end:
         for _ in range(60):
-            d = ((swe.calc_ut(x, swe.SUN, fl)[0][0] % 30) - target + 15) % 30 - 15
+            d = ((calc_ut_auto(x, swe.SUN, fl)[0][0] % 30) - target + 15) % 30 - 15
             if abs(d) < 1e-8:
                 break
             x -= d / 0.9856
@@ -100,7 +104,7 @@ def annual(target_lon, sid, a, b):
     out, x, end = [], jd(a - dt.timedelta(days=400)), jd(b + dt.timedelta(days=400))
     while x < end:
         for _ in range(60):
-            d = ((swe.calc_ut(x, swe.SUN, fl)[0][0] - target_lon + 180) % 360) - 180
+            d = ((calc_ut_auto(x, swe.SUN, fl)[0][0] - target_lon + 180) % 360) - 180
             if abs(d) < 1e-8:
                 break
             x -= d / 0.9856
@@ -132,9 +136,9 @@ def chart(t, sid, true_node=False):
     fl = swe.FLG_SWIEPH | swe.FLG_SPEED | (swe.FLG_SIDEREAL if sid else 0)
     p = {}
     for b, k in BODIES.items():
-        r = swe.calc_ut(j, k, fl)[0]
+        r = calc_ut_auto(j, k, fl)[0]
         p[b] = (r[0] % 360, r[3])
-    r = swe.calc_ut(j, swe.TRUE_NODE if true_node else swe.MEAN_NODE, fl)[0]
+    r = calc_ut_auto(j, swe.TRUE_NODE if true_node else swe.MEAN_NODE, fl)[0]
     p["Rahu"] = (r[0] % 360, r[3])
     p["Ketu"] = ((r[0] + 180) % 360, r[3])
     ayan = swe.get_ayanamsa_ut(j) if sid else 0.0

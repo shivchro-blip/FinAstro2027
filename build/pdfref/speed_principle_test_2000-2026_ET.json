@@ -18,7 +18,7 @@
     "abs5": 1.852,
     "ratio1": 1.172,
     "ratio5": 0.987,
-    "t1": 1.35,
+    "t1": 1.34,
     "t5": -0.12,
     "sudden3": 23.1,
     "sudden3_base": 15.1
@@ -124,7 +124,7 @@
    },
    "_base": {
     "abs1": 0.799,
-    "abs5": 1.875,
+    "abs5": 1.876,
     "sudden3": 15.1
    }
   },
@@ -246,7 +246,7 @@
     "ratio1": 1.109,
     "ratio5": 1.053,
     "t1": 1.61,
-    "t5": 0.87,
+    "t5": 0.88,
     "sudden3": 18.1,
     "sudden3_base": 15.4
    },
@@ -292,28 +292,28 @@
     "hit": 60.3,
     "rules": 12,
     "base": 51.0,
-    "avg_dir_move": 2.28,
+    "avg_dir_move": 2.29,
     "median_days": 85.0
    }
   },
   "silver": {
    "fast planets only": {
-    "decided": 1673,
-    "worked": 838,
-    "hit": 50.1,
+    "decided": 1679,
+    "worked": 840,
+    "hit": 50.0,
     "rules": 32,
-    "base": 51.2,
+    "base": 51.1,
     "avg_dir_move": 0.11,
     "median_days": 5
    },
    "Mars with slow planets": {
-    "decided": 217,
-    "worked": 107,
-    "hit": 49.3,
+    "decided": 218,
+    "worked": 108,
+    "hit": 49.5,
     "rules": 9,
     "base": 51.2,
     "avg_dir_move": 0.25,
-    "median_days": 12
+    "median_days": 12.0
    },
    "mixed / with Mars": {
     "decided": 57,

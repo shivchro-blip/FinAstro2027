@@ -1,0 +1,8191 @@
+{
+ "calendar_rules_backtest": {
+  "changed_by_market": {},
+  "changes": [],
+  "markets": {
+   "gold": {},
+   "sensex": {},
+   "silver": {},
+   "spx": {}
+  },
+  "p05_crossings": [],
+  "rule_market_pairs": [
+   127,
+   127
+  ],
+  "verdict_or_status_changes": []
+ },
+ "gold_backtest": {
+  "events": [
+   7801,
+   7808
+  ],
+  "rule_changes": [
+   {
+    "flat": [
+     108,
+     109
+    ],
+    "n": [
+     1118,
+     1120
+    ],
+    "rule": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta"
+   },
+   {
+    "avg_dir_ret": [
+     -2.14,
+     -2.13
+    ],
+    "p_value": [
+     0.115,
+     0.116
+    ],
+    "p_value_fail": [
+     0.954,
+     0.953
+    ],
+    "rule": "ta_s34b08_jupiter_sag_cap_aries_benefic"
+   },
+   {
+    "flat": [
+     89,
+     90
+    ],
+    "n": [
+     488,
+     489
+    ],
+    "rule": "user_k_b2_sun_aspected_by_benefic"
+   },
+   {
+    "failed": [
+     417,
+     419
+    ],
+    "flat": [
+     195,
+     196
+    ],
+    "n": [
+     1529,
+     1533
+    ],
+    "p_value": [
+     0.228,
+     0.249
+    ],
+    "p_value_fail": [
+     0.792,
+     0.772
+    ],
+    "rule": "user_sun_state_net",
+    "years_wrong": [
+     6,
+     7
+    ]
+   }
+  ],
+  "totals": [
+   {
+    "FAILED": 2300,
+    "FLAT": 795,
+    "NOT SCORED": 614,
+    "WORKED": 2563
+   },
+   {
+    "FAILED": 2300,
+    "FLAT": 797,
+    "NOT SCORED": 615,
+    "WORKED": 2563
+   }
+  ],
+  "verdict_changes": []
+ },
+ "gold_signal_table": {
+  "recent_label_changes": []
+ },
+ "market_backtest": {
+  "changed_by_market": {
+   "sensex": 361,
+   "spx": 355
+  },
+  "changes": [
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_087_mars_in_dhanishta"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_087_mars_in_dhanishta"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_089_mercury_venus_alone"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_089_mercury_venus_alone"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_091_rahu_kaal_thursday_rahu_ketu_nakshatra"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_091_rahu_kaal_thursday_rahu_ketu_nakshatra"
+   },
+   {
+    "failed": [
+     325,
+     326
+    ],
+    "market": "sensex",
+    "n": [
+     676,
+     677
+    ],
+    "p_value": [
+     0.624,
+     0.6416
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_129_two_planets_bearish_sign"
+   },
+   {
+    "failed": [
+     341,
+     342
+    ],
+    "market": "spx",
+    "n": [
+     676,
+     677
+    ],
+    "p_value": [
+     0.7609,
+     0.7748
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_129_two_planets_bearish_sign"
+   },
+   {
+    "avg_dir_ret": [
+     0.42,
+     0.41
+    ],
+    "failed": [
+     154,
+     155
+    ],
+    "market": "sensex",
+    "n": [
+     459,
+     460
+    ],
+    "p_value": [
+     0.4622,
+     0.4817
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_129_two_planets_bullish_sign"
+   },
+   {
+    "avg_dir_ret": [
+     0.18,
+     0.17
+    ],
+    "failed": [
+     154,
+     155
+    ],
+    "market": "spx",
+    "n": [
+     459,
+     460
+    ],
+    "p_value": [
+     0.8676,
+     0.8799
+    ],
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "kd_129_two_planets_bullish_sign"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_130_sun_mercury_revati"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_130_sun_mercury_revati"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_134_mars_or_rahu_in_virgo"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_134_mars_or_rahu_in_virgo"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_136_mars_in_pbh"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_138_mercury_alone"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_138_mercury_alone"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_141_venus_alone_shravana"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_141_venus_alone_shravana"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_141_venus_or_jupiter_alone_ubh"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_141_venus_or_jupiter_alone_ubh"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "kd_147_kshay_krishna_dashami_to_amavasya"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "kd_147_kshay_krishna_dashami_to_amavasya"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_258_venus_herschel_within_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_258_venus_herschel_within_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_herschel_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_herschel_pluto"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_jupiter_herschel"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_jupiter_herschel"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_jupiter_ketu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_jupiter_ketu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_jupiter_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_jupiter_neptune"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_jupiter_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_jupiter_pluto"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_jupiter_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_jupiter_saturn"
+   },
+   {
+    "flat": [
+     53,
+     54
+    ],
+    "market": "sensex",
+    "n": [
+     273,
+     274
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_jupiter_venus"
+   },
+   {
+    "flat": [
+     60,
+     61
+    ],
+    "market": "spx",
+    "n": [
+     273,
+     274
+    ],
+    "p_value": [
+     0.4889,
+     0.4901
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_jupiter_venus"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_herschel"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_d9_mars_herschel"
+   },
+   {
+    "avg_dir_ret": [
+     0.24,
+     0.25
+    ],
+    "market": "sensex",
+    "n": [
+     172,
+     173
+    ],
+    "p_value": [
+     0.8123,
+     0.7994
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_jupiter",
+    "worked": [
+     77,
+     78
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.01,
+     -0.0
+    ],
+    "market": "spx",
+    "n": [
+     172,
+     173
+    ],
+    "p_value": [
+     0.5173,
+     0.4915
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mars_jupiter",
+    "worked": [
+     78,
+     79
+    ]
+   },
+   {
+    "market": "sensex",
+    "n": [
+     431,
+     432
+    ],
+    "p_value": [
+     0.4141,
+     0.39
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_mercury",
+    "worked": [
+     201,
+     202
+    ]
+   },
+   {
+    "failed": [
+     119,
+     120
+    ],
+    "hit_rate": [
+     64,
+     63
+    ],
+    "market": "spx",
+    "n": [
+     431,
+     432
+    ],
+    "p_value": [
+     0.0594,
+     0.0675
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mars_mercury"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mars_neptune"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mars_pluto"
+   },
+   {
+    "avg_dir_ret": [
+     -0.26,
+     -0.25
+    ],
+    "market": "sensex",
+    "n": [
+     155,
+     156
+    ],
+    "p_value": [
+     0.3106,
+     0.2781
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_rahu",
+    "worked": [
+     58,
+     59
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.05,
+     -0.06
+    ],
+    "failed": [
+     68,
+     69
+    ],
+    "hit_rate": [
+     43,
+     42
+    ],
+    "market": "spx",
+    "n": [
+     155,
+     156
+    ],
+    "p_value": [
+     0.46,
+     0.4867
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mars_rahu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mars_saturn"
+   },
+   {
+    "avg_dir_ret": [
+     0.36,
+     0.35
+    ],
+    "failed": [
+     124,
+     126
+    ],
+    "market": "sensex",
+    "n": [
+     374,
+     376
+    ],
+    "p_value": [
+     0.1928,
+     0.2271
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mars_venus"
+   },
+   {
+    "market": "spx",
+    "n": [
+     374,
+     376
+    ],
+    "p_value": [
+     0.1245,
+     0.1053
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mars_venus",
+    "worked": [
+     178,
+     180
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.48,
+     0.47
+    ],
+    "failed": [
+     89,
+     90
+    ],
+    "market": "sensex",
+    "n": [
+     294,
+     296
+    ],
+    "p_value": [
+     0.0661,
+     0.0675
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mercury_herschel",
+    "worked": [
+     150,
+     151
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.26,
+     0.28
+    ],
+    "market": "spx",
+    "n": [
+     294,
+     296
+    ],
+    "p_value": [
+     0.2919,
+     0.2529
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mercury_herschel",
+    "worked": [
+     138,
+     140
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mercury_jupiter"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mercury_jupiter"
+   },
+   {
+    "avg_dir_ret": [
+     0.36,
+     0.37
+    ],
+    "market": "sensex",
+    "n": [
+     279,
+     280
+    ],
+    "p_value": [
+     0.5924,
+     0.5708
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mercury_ketu",
+    "worked": [
+     134,
+     135
+    ]
+   },
+   {
+    "flat": [
+     70,
+     71
+    ],
+    "market": "spx",
+    "n": [
+     279,
+     280
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mercury_ketu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mercury_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mercury_neptune"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mercury_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mercury_pluto"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mercury_rahu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mercury_rahu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_mercury_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_mercury_saturn"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_herschel"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_herschel"
+   },
+   {
+    "avg_dir_ret": [
+     -0.33,
+     -0.34
+    ],
+    "failed": [
+     1558,
+     1563
+    ],
+    "market": "sensex",
+    "n": [
+     3169,
+     3175
+    ],
+    "p_value": [
+     0.7037,
+     0.7234
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_jupiter",
+    "worked": [
+     1120,
+     1121
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.19,
+     -0.2
+    ],
+    "failed": [
+     1456,
+     1460
+    ],
+    "flat": [
+     725,
+     726
+    ],
+    "market": "spx",
+    "n": [
+     3169,
+     3175
+    ],
+    "p_value": [
+     0.6974,
+     0.7165
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_jupiter",
+    "worked": [
+     988,
+     989
+    ]
+   },
+   {
+    "market": "sensex",
+    "n": [
+     3138,
+     3139
+    ],
+    "p_value": [
+     0.6541,
+     0.6457
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_ketu",
+    "worked": [
+     1099,
+     1100
+    ]
+   },
+   {
+    "flat": [
+     681,
+     682
+    ],
+    "market": "spx",
+    "n": [
+     3138,
+     3139
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_ketu"
+   },
+   {
+    "failed": [
+     1152,
+     1155
+    ],
+    "flat": [
+     496,
+     502
+    ],
+    "market": "sensex",
+    "n": [
+     3245,
+     3260
+    ],
+    "p_value": [
+     0.3811,
+     0.3688
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_mars",
+    "worked": [
+     1597,
+     1603
+    ]
+   },
+   {
+    "failed": [
+     1026,
+     1034
+    ],
+    "flat": [
+     732,
+     734
+    ],
+    "market": "spx",
+    "n": [
+     3245,
+     3260
+    ],
+    "p_value": [
+     0.4469,
+     0.4897
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_mars",
+    "worked": [
+     1487,
+     1492
+    ]
+   },
+   {
+    "failed": [
+     1195,
+     1210
+    ],
+    "flat": [
+     515,
+     524
+    ],
+    "market": "sensex",
+    "n": [
+     3364,
+     3406
+    ],
+    "p_value": [
+     0.3724,
+     0.3744
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_mercury",
+    "worked": [
+     1654,
+     1672
+    ]
+   },
+   {
+    "failed": [
+     1063,
+     1074
+    ],
+    "flat": [
+     778,
+     791
+    ],
+    "market": "spx",
+    "n": [
+     3364,
+     3406
+    ],
+    "p_value": [
+     0.5925,
+     0.5683
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_mercury",
+    "worked": [
+     1523,
+     1541
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_neptune"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_pluto"
+   },
+   {
+    "failed": [
+     1124,
+     1125
+    ],
+    "market": "sensex",
+    "n": [
+     3136,
+     3138
+    ],
+    "p_value": [
+     0.5624,
+     0.5663
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_rahu",
+    "worked": [
+     1526,
+     1527
+    ]
+   },
+   {
+    "failed": [
+     990,
+     992
+    ],
+    "market": "spx",
+    "n": [
+     3136,
+     3138
+    ],
+    "p_value": [
+     0.4484,
+     0.4675
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_rahu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_saturn"
+   },
+   {
+    "avg_dir_ret": [
+     -0.28,
+     -0.27
+    ],
+    "failed": [
+     1619,
+     1636
+    ],
+    "flat": [
+     539,
+     544
+    ],
+    "market": "sensex",
+    "n": [
+     3330,
+     3369
+    ],
+    "p_value": [
+     0.6659,
+     0.6368
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_moon_venus",
+    "worked": [
+     1172,
+     1189
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.16,
+     -0.15
+    ],
+    "failed": [
+     1525,
+     1541
+    ],
+    "flat": [
+     742,
+     753
+    ],
+    "market": "spx",
+    "n": [
+     3331,
+     3370
+    ],
+    "p_value": [
+     0.3881,
+     0.375
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_moon_venus",
+    "worked": [
+     1064,
+     1076
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_rahu_herschel"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_rahu_herschel"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_rahu_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_d9_rahu_neptune"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_rahu_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_rahu_pluto"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_saturn_herschel"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_saturn_herschel"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_saturn_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_saturn_neptune"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_saturn_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_d9_saturn_pluto"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_herschel"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_herschel"
+   },
+   {
+    "avg_dir_ret": [
+     0.09,
+     0.07
+    ],
+    "failed": [
+     95,
+     96
+    ],
+    "market": "sensex",
+    "n": [
+     266,
+     267
+    ],
+    "p_value": [
+     0.6925,
+     0.7153
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_jupiter"
+   },
+   {
+    "avg_dir_ret": [
+     -0.09,
+     -0.12
+    ],
+    "failed": [
+     94,
+     96
+    ],
+    "hit_rate": [
+     52,
+     51
+    ],
+    "market": "spx",
+    "n": [
+     266,
+     267
+    ],
+    "p_value": [
+     0.9742,
+     0.9845
+    ],
+    "q_value": [
+     0.988,
+     0.996
+    ],
+    "rule": "ta_d9_sun_jupiter",
+    "worked": [
+     101,
+     100
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.3,
+     -0.33
+    ],
+    "failed": [
+     116,
+     118
+    ],
+    "market": "sensex",
+    "n": [
+     246,
+     247
+    ],
+    "p_value": [
+     0.7064,
+     0.7781
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_ketu",
+    "worked": [
+     82,
+     81
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.13,
+     -0.12
+    ],
+    "hit_rate": [
+     41,
+     42
+    ],
+    "market": "spx",
+    "n": [
+     246,
+     247
+    ],
+    "p_value": [
+     0.6126,
+     0.5868
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_ketu",
+    "worked": [
+     71,
+     72
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.49,
+     0.47
+    ],
+    "failed": [
+     119,
+     121
+    ],
+    "hit_rate": [
+     60,
+     59
+    ],
+    "market": "sensex",
+    "n": [
+     362,
+     364
+    ],
+    "p_value": [
+     0.2891,
+     0.3259
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_mars"
+   },
+   {
+    "avg_dir_ret": [
+     0.39,
+     0.38
+    ],
+    "failed": [
+     98,
+     100
+    ],
+    "hit_rate": [
+     64,
+     63
+    ],
+    "market": "spx",
+    "n": [
+     362,
+     364
+    ],
+    "p_value": [
+     0.076,
+     0.0956
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_mars"
+   },
+   {
+    "failed": [
+     125,
+     126
+    ],
+    "market": "sensex",
+    "n": [
+     346,
+     349
+    ],
+    "p_value": [
+     0.6068,
+     0.5958
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_mercury",
+    "worked": [
+     167,
+     169
+    ]
+   },
+   {
+    "flat": [
+     62,
+     64
+    ],
+    "market": "spx",
+    "n": [
+     346,
+     349
+    ],
+    "p_value": [
+     0.147,
+     0.1361
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_mercury",
+    "worked": [
+     175,
+     176
+    ]
+   },
+   {
+    "failed": [
+     1166,
+     1181
+    ],
+    "flat": [
+     531,
+     541
+    ],
+    "market": "sensex",
+    "n": [
+     3326,
+     3365
+    ],
+    "p_value": [
+     0.2628,
+     0.3009
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_moon",
+    "worked": [
+     1629,
+     1643
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.17,
+     0.16
+    ],
+    "failed": [
+     1034,
+     1046
+    ],
+    "flat": [
+     764,
+     778
+    ],
+    "market": "spx",
+    "n": [
+     3326,
+     3365
+    ],
+    "p_value": [
+     0.2722,
+     0.301
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_moon",
+    "worked": [
+     1528,
+     1541
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_neptune"
+   },
+   {
+    "failed": [
+     82,
+     81
+    ],
+    "flat": [
+     56,
+     57
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.702,
+     0.6738
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_pluto"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_pluto"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_rahu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_rahu"
+   },
+   {
+    "avg_dir_ret": [
+     -0.05,
+     -0.06
+    ],
+    "failed": [
+     102,
+     103
+    ],
+    "hit_rate": [
+     50,
+     49
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.0361,
+     0.0487
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_saturn",
+    "worked": [
+     100,
+     99
+    ]
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_sun_saturn"
+   },
+   {
+    "avg_dir_ret": [
+     0.23,
+     0.24
+    ],
+    "flat": [
+     110,
+     111
+    ],
+    "market": "sensex",
+    "n": [
+     651,
+     655
+    ],
+    "p_value": [
+     0.795,
+     0.7679
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_sun_venus",
+    "worked": [
+     303,
+     306
+    ]
+   },
+   {
+    "failed": [
+     226,
+     227
+    ],
+    "flat": [
+     140,
+     141
+    ],
+    "market": "spx",
+    "n": [
+     651,
+     655
+    ],
+    "p_value": [
+     0.9323,
+     0.93
+    ],
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_d9_sun_venus",
+    "worked": [
+     285,
+     287
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_venus_ketu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_venus_ketu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_venus_neptune"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_d9_venus_neptune"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_venus_pluto"
+   },
+   {
+    "market": "spx",
+    "p_value": [
+     0.0724,
+     0.0729
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_venus_pluto"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_venus_rahu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_venus_rahu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_d9_venus_saturn"
+   },
+   {
+    "market": "spx",
+    "p_value": [
+     0.0244,
+     0.0246
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_d9_venus_saturn"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s12_vargottama_jupiter"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s12_vargottama_jupiter"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s12_vargottama_mars"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s12_vargottama_mars"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s12_vargottama_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s12_vargottama_saturn"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_cancer_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_cancer_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_capricorn_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_capricorn_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_capricorn_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_capricorn_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_gemini_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_gemini_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_gemini_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_gemini_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_leo_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_leo_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_libra_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_libra_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_pisces_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_pisces_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_sagittarius_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s13_sagittarius_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_scorpio_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_scorpio_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_taurus_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_taurus_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_taurus_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_taurus_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s13_virgo_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s13_virgo_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_herschel_with_bullish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_herschel_with_bullish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_jupiter_with_bearish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_jupiter_with_bearish"
+   },
+   {
+    "avg_dir_ret": [
+     0.44,
+     0.43
+    ],
+    "failed": [
+     50,
+     51
+    ],
+    "hit_rate": [
+     58,
+     57
+    ],
+    "market": "sensex",
+    "n": [
+     137,
+     138
+    ],
+    "p_value": [
+     0.6322,
+     0.6635
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_jupiter_with_bullish"
+   },
+   {
+    "avg_dir_ret": [
+     0.25,
+     0.24
+    ],
+    "failed": [
+     55,
+     56
+    ],
+    "market": "spx",
+    "n": [
+     137,
+     138
+    ],
+    "p_value": [
+     0.9633,
+     0.9705
+    ],
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s14_jupiter_with_bullish"
+   },
+   {
+    "avg_dir_ret": [
+     -1.16,
+     -1.19
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.8803,
+     0.8808
+    ],
+    "rule": "ta_s14_mars_with_bearish"
+   },
+   {
+    "avg_dir_ret": [
+     0.67,
+     0.65
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.8123,
+     0.8133
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_mars_with_bullish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s14_mars_with_bullish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_mercury_with_bearish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_mercury_with_bearish"
+   },
+   {
+    "market": "sensex",
+    "p_value": [
+     0.6434,
+     0.6424
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_mercury_with_bullish"
+   },
+   {
+    "market": "spx",
+    "p_value": [
+     0.3565,
+     0.3563
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_mercury_with_bullish"
+   },
+   {
+    "failed": [
+     622,
+     623
+    ],
+    "market": "sensex",
+    "n": [
+     1272,
+     1274
+    ],
+    "p_value": [
+     0.472,
+     0.4646
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_moon_with_bearish",
+    "worked": [
+     459,
+     460
+    ]
+   },
+   {
+    "flat": [
+     270,
+     272
+    ],
+    "market": "spx",
+    "n": [
+     1272,
+     1274
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_moon_with_bearish"
+   },
+   {
+    "avg_dir_ret": [
+     0.33,
+     0.34
+    ],
+    "flat": [
+     271,
+     272
+    ],
+    "market": "sensex",
+    "n": [
+     1770,
+     1773
+    ],
+    "p_value": [
+     0.7723,
+     0.7607
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_moon_with_bullish",
+    "worked": [
+     855,
+     857
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.16,
+     0.17
+    ],
+    "failed": [
+     566,
+     567
+    ],
+    "market": "spx",
+    "n": [
+     1770,
+     1773
+    ],
+    "p_value": [
+     0.607,
+     0.6048
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_moon_with_bullish",
+    "worked": [
+     807,
+     809
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_neptune_with_bearish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_neptune_with_bearish"
+   },
+   {
+    "market": "sensex",
+    "p_value": [
+     0.4197,
+     0.4217
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_neptune_with_bullish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_neptune_with_bullish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_pluto_with_bearish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_pluto_with_bearish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_pluto_with_bullish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_pluto_with_bullish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_saturn_with_bearish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s14_saturn_with_bearish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_saturn_with_bullish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_saturn_with_bullish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_sun_with_bearish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s14_sun_with_bearish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_sun_with_bullish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_sun_with_bullish"
+   },
+   {
+    "failed": [
+     141,
+     142
+    ],
+    "market": "sensex",
+    "n": [
+     260,
+     261
+    ],
+    "p_value": [
+     0.8806,
+     0.8916
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_venus_with_bearish"
+   },
+   {
+    "failed": [
+     133,
+     134
+    ],
+    "hit_rate": [
+     37,
+     36
+    ],
+    "market": "spx",
+    "n": [
+     260,
+     261
+    ],
+    "p_value": [
+     0.8138,
+     0.8311
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_venus_with_bearish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s14_venus_with_bullish"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s14_venus_with_bullish"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s17_mercury_rise_east"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s17_mercury_rise_east"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s17_mercury_rise_west"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s17_mercury_rise_west"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s18_venus_combust_east"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s18_venus_combust_east"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s18_venus_combust_west"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s18_venus_combust_west"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s18_venus_rise_east"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s18_venus_rise_east"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_herschel_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_mars_herschel_6"
+   },
+   {
+    "base_rate": [
+     36,
+     37
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.9326,
+     0.9328
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_jupiter_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s19_mars_jupiter_4"
+   },
+   {
+    "market": "sensex",
+    "p_value": [
+     0.0678,
+     0.0675
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_jupiter_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_mars_jupiter_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_jupiter_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_mars_jupiter_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_neptune_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_neptune_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_mars_neptune_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_rahu_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_mars_rahu_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_saturn_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_mars_saturn_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_mars_saturn_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_mars_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s19_sun_herschel_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s19_sun_herschel_4"
+   },
+   {
+    "avg_dir_ret": [
+     2.79,
+     2.8
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.0773,
+     0.0771
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s21_mars_saturn_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s21_mars_saturn_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_mercury_herschel_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_mercury_herschel_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_mercury_rahu_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s22_mercury_rahu_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_mercury_rahu_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_mercury_rahu_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_mercury_saturn_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_mercury_saturn_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_mercury_saturn_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_mercury_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_venus_herschel_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_venus_herschel_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_venus_herschel_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_venus_herschel_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_venus_rahu_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_venus_rahu_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_venus_saturn_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_venus_saturn_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s22_venus_saturn_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s22_venus_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_04_pradosh"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_04_pradosh"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_05_ekadashi_friday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_05_ekadashi_friday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_102_sun_eclipse_nakshatras"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_103_moon_eclipse_tuesday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_103_moon_eclipse_tuesday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_104_moon_eclipse_vaishakh_shravan_ashvin"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_104_moon_eclipse_vaishakh_shravan_ashvin"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_108_mars_3_days_after_direct"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_110_venus_rising_nakshatras"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_110_venus_rising_nakshatras"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_13_jupiter_fast"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_13_jupiter_fast"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_13_mercury_fast"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_13_mercury_fast"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_14_mars_fast"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_14_mars_fast"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_14_saturn_fast"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_14_saturn_fast"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_15_moon_darshan_fri_sat"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_15_moon_darshan_fri_sat"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_16_purnima_lt_5_ghadi"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_16_purnima_lt_5_ghadi"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_17_krishna_trayodashi_kshay"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_17_krishna_trayodashi_kshay"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_18_ashwini_tuesday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_18_ashwini_tuesday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_19_ashtami_saturday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_19_ashtami_saturday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_20_shukla_navami_saturday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_20_shukla_navami_saturday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_21_moon_rise_ardra_pph"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.985,
+     0.988
+    ],
+    "rule": "ta_s24_21_moon_rise_ardra_pph"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_23_venus_ahead_of_jupiter"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_23_venus_ahead_of_jupiter"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_25_mars_pisces_d9"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_25_mars_pisces_d9"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_26_venus_in_pisces"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_26_venus_in_pisces"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_27_ekadashi_vyatipata_vaidhriti"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_27_ekadashi_vyatipata_vaidhriti"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_28_amavasya_sag_pisces"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_28_amavasya_sag_pisces"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_30_saturn_mercury_retro"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_30_saturn_mercury_retro"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_35_jupiter_mercury_retro"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_35_jupiter_mercury_retro"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_40_mars_crosses_jupiter"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_40_mars_crosses_jupiter"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_42_moon_ketu_same_sign"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_42_moon_ketu_same_sign"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_43_moon_rahu_same_nakshatra"
+   },
+   {
+    "avg_dir_ret": [
+     0.0,
+     0.01
+    ],
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_43_moon_rahu_same_nakshatra"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_44_mars_in_rohini"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_44_mars_in_rohini"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_45_venus_mars_same_nakshatra"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_45_venus_mars_same_nakshatra"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_47_venus_behind_jupiter"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_47_venus_behind_jupiter"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_50_mars_in_chitra"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_50_mars_in_chitra"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_51_retro_mercury_conj_sun_mars_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_51_retro_mercury_conj_sun_mars_saturn"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_52_sun_in_uttara"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_52_sun_in_uttara"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_53_sun_in_chitra"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_53_sun_in_chitra"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_54_moon_mars_together"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_54_moon_mars_together"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_55_sun_in_ashwini"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_55_sun_in_ashwini"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_56_moon_darshan_tue_sat_sun"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_56_moon_darshan_tue_sat_sun"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_57_moon_eclipse_monday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_57_moon_eclipse_monday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_58_amavasya_tuesday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_58_amavasya_tuesday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_59_shukla_pratipada_sat_sun"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_59_shukla_pratipada_sat_sun"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_60_vyatipata_sun_tue_sat"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.991
+    ],
+    "rule": "ta_s24_60_vyatipata_sun_tue_sat"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_62_mrigashira_monday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_62_mrigashira_monday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_69_atichari_mars_capricorn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_69_atichari_mars_capricorn"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_70_atichari_mars_pbh"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_70_atichari_mars_pbh"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_72_sun_rahu_same_nakshatra"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_72_sun_rahu_same_nakshatra"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_75_venus_in_mula"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_75_venus_in_mula"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_76_mercury_in_mula"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_76_mercury_in_mula"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_81_moon_darshan_wednesday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_81_moon_darshan_wednesday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_82_shukla_shashti_friday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_82_shukla_shashti_friday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_84_ashtami_mon_thu_fri"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_84_ashtami_mon_thu_fri"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_85_shukla_trayodashi_kshay"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_85_shukla_trayodashi_kshay"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_86_anuradha_sunday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_86_anuradha_sunday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_87_vaidhriti_sunday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.991
+    ],
+    "rule": "ta_s24_87_vaidhriti_sunday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_88_tuesday_shatabhisha"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s24_88_tuesday_shatabhisha"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_89_thursday_mrigashira"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_89_thursday_mrigashira"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_90_uttara_ashadha_monday"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_90_uttara_ashadha_monday"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_94_kshay_shukla_dashami_to_purnima"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_94_kshay_shukla_dashami_to_purnima"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s24_99_shukla_trayodashi_sat_tue"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s24_99_shukla_trayodashi_sat_tue"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_herschel_neptune_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_jupiter_herschel_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_jupiter_herschel_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_jupiter_neptune_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_jupiter_neptune_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_jupiter_saturn_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_jupiter_saturn_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_jupiter_saturn_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_jupiter_saturn_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_jupiter_saturn_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_jupiter_saturn_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_jupiter_venus_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_jupiter_venus_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_jupiter_venus_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_jupiter_venus_4"
+   },
+   {
+    "avg_dir_ret": [
+     -9.46,
+     -9.14
+    ],
+    "base_rate": [
+     35,
+     36
+    ],
+    "failed": [
+     14,
+     15
+    ],
+    "market": "sensex",
+    "n": [
+     17,
+     18
+    ],
+    "p_value": [
+     0.9912,
+     0.9941
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_herschel_1"
+   },
+   {
+    "avg_dir_ret": [
+     -5.01,
+     -4.8
+    ],
+    "failed": [
+     14,
+     15
+    ],
+    "hit_rate": [
+     7,
+     6
+    ],
+    "market": "spx",
+    "n": [
+     17,
+     18
+    ],
+    "p_value": [
+     0.9941,
+     0.9958
+    ],
+    "rule": "ta_s25_mars_herschel_1"
+   },
+   {
+    "avg_dir_ret": [
+     1.52,
+     1.48
+    ],
+    "flat": [
+     3,
+     4
+    ],
+    "market": "sensex",
+    "n": [
+     34,
+     35
+    ],
+    "p_value": [
+     0.4515,
+     0.4574
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_herschel_2"
+   },
+   {
+    "avg_dir_ret": [
+     0.79,
+     0.76
+    ],
+    "hit_rate": [
+     63,
+     65
+    ],
+    "market": "spx",
+    "n": [
+     34,
+     35
+    ],
+    "p_value": [
+     0.7307,
+     0.6902
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_herschel_2",
+    "worked": [
+     19,
+     20
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.69,
+     0.7
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.6988,
+     0.6983
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_herschel_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_herschel_3"
+   },
+   {
+    "avg_dir_ret": [
+     0.07,
+     0.08
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.157,
+     0.1565
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_herschel_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_herschel_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_herschel_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_herschel_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_herschel_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_herschel_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_herschel_7"
+   },
+   {
+    "market": "sensex",
+    "p_value": [
+     0.0678,
+     0.0675
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_jupiter_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_jupiter_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_jupiter_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_jupiter_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_jupiter_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_jupiter_7"
+   },
+   {
+    "market": "sensex",
+    "p_value": [
+     0.783,
+     0.7835
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_mercury_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_mercury_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_mercury_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_mercury_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_mercury_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_mercury_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_mercury_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_mercury_5"
+   },
+   {
+    "avg_dir_ret": [
+     0.52,
+     0.49
+    ],
+    "flat": [
+     2,
+     3
+    ],
+    "market": "sensex",
+    "n": [
+     28,
+     29
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_mercury_6"
+   },
+   {
+    "avg_dir_ret": [
+     0.13,
+     0.1
+    ],
+    "base_rate": [
+     61,
+     60
+    ],
+    "failed": [
+     12,
+     13
+    ],
+    "hit_rate": [
+     54,
+     52
+    ],
+    "market": "spx",
+    "n": [
+     28,
+     29
+    ],
+    "p_value": [
+     0.8245,
+     0.8626
+    ],
+    "q_value": [
+     0.984,
+     0.99
+    ],
+    "rule": "ta_s25_mars_mercury_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_mercury_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_mars_mercury_7"
+   },
+   {
+    "avg_dir_ret": [
+     -0.43,
+     -0.41
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.2267,
+     0.2257
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_rahu_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_rahu_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_rahu_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_rahu_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_rahu_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_rahu_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_rahu_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_rahu_7"
+   },
+   {
+    "avg_dir_ret": [
+     2.79,
+     2.8
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.0773,
+     0.0771
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_saturn_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_saturn_1"
+   },
+   {
+    "market": "sensex",
+    "p_value": [
+     0.0218,
+     0.0217
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_saturn_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_saturn_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_saturn_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_saturn_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_saturn_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_saturn_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_mars_saturn_7"
+   },
+   {
+    "avg_dir_ret": [
+     0.65,
+     0.64
+    ],
+    "hit_rate": [
+     62,
+     63
+    ],
+    "market": "sensex",
+    "n": [
+     69,
+     70
+    ],
+    "p_value": [
+     0.2913,
+     0.2498
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_venus_1",
+    "worked": [
+     40,
+     41
+    ]
+   },
+   {
+    "failed": [
+     24,
+     25
+    ],
+    "hit_rate": [
+     60,
+     59
+    ],
+    "market": "spx",
+    "n": [
+     69,
+     70
+    ],
+    "p_value": [
+     0.6758,
+     0.7246
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_venus_1"
+   },
+   {
+    "avg_dir_ret": [
+     0.61,
+     0.6
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.7277,
+     0.7279
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_venus_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_mars_venus_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mars_venus_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mars_venus_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_herschel_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_herschel_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_herschel_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_herschel_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_herschel_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_mercury_herschel_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_jupiter_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_mercury_jupiter_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_jupiter_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_jupiter_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_jupiter_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_jupiter_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_jupiter_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_jupiter_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_jupiter_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_jupiter_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_jupiter_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_jupiter_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_neptune_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_neptune_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_neptune_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_neptune_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_rahu_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_rahu_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_rahu_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_rahu_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_rahu_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_rahu_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_rahu_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_mercury_rahu_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_rahu_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_rahu_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_saturn_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_saturn_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_saturn_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_saturn_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_saturn_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_saturn_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_saturn_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_saturn_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_saturn_7"
+   },
+   {
+    "market": "sensex",
+    "n": [
+     329,
+     330
+    ],
+    "p_value": [
+     0.4511,
+     0.4269
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_venus_2",
+    "worked": [
+     169,
+     170
+    ]
+   },
+   {
+    "market": "spx",
+    "n": [
+     329,
+     330
+    ],
+    "p_value": [
+     0.5186,
+     0.4923
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_venus_2",
+    "worked": [
+     165,
+     166
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_venus_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_venus_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_mercury_venus_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_mercury_venus_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_herschel_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_herschel_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_herschel_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_herschel_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_herschel_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_herschel_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_herschel_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_herschel_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_herschel_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_moon_herschel_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_jupiter_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_jupiter_1"
+   },
+   {
+    "market": "sensex",
+    "n": [
+     703,
+     704
+    ],
+    "p_value": [
+     0.567,
+     0.5527
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_jupiter_3",
+    "worked": [
+     329,
+     330
+    ]
+   },
+   {
+    "market": "spx",
+    "n": [
+     703,
+     704
+    ],
+    "p_value": [
+     0.5292,
+     0.5151
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_jupiter_3",
+    "worked": [
+     315,
+     316
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_jupiter_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_jupiter_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_jupiter_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_jupiter_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_jupiter_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_jupiter_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_jupiter_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_jupiter_7"
+   },
+   {
+    "market": "sensex",
+    "n": [
+     361,
+     362
+    ],
+    "p_value": [
+     0.485,
+     0.472
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mars_1",
+    "worked": [
+     180,
+     181
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.31,
+     0.3
+    ],
+    "failed": [
+     111,
+     112
+    ],
+    "market": "spx",
+    "n": [
+     361,
+     362
+    ],
+    "p_value": [
+     0.3436,
+     0.3784
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mars_1"
+   },
+   {
+    "failed": [
+     346,
+     347
+    ],
+    "market": "sensex",
+    "n": [
+     718,
+     721
+    ],
+    "p_value": [
+     0.5158,
+     0.4896
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mars_4",
+    "worked": [
+     254,
+     256
+    ]
+   },
+   {
+    "flat": [
+     165,
+     167
+    ],
+    "market": "spx",
+    "n": [
+     718,
+     721
+    ],
+    "p_value": [
+     0.1571,
+     0.1455
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mars_4",
+    "worked": [
+     238,
+     239
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.4,
+     -0.39
+    ],
+    "market": "sensex",
+    "n": [
+     721,
+     723
+    ],
+    "p_value": [
+     0.898,
+     0.877
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mars_5",
+    "worked": [
+     240,
+     242
+    ]
+   },
+   {
+    "flat": [
+     159,
+     160
+    ],
+    "market": "spx",
+    "n": [
+     721,
+     723
+    ],
+    "p_value": [
+     0.295,
+     0.2769
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mars_5",
+    "worked": [
+     238,
+     239
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.17,
+     -0.18
+    ],
+    "failed": [
+     359,
+     360
+    ],
+    "market": "sensex",
+    "n": [
+     719,
+     720
+    ],
+    "p_value": [
+     0.6845,
+     0.6951
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mars_6"
+   },
+   {
+    "failed": [
+     328,
+     329
+    ],
+    "market": "spx",
+    "n": [
+     719,
+     720
+    ],
+    "p_value": [
+     0.5005,
+     0.51
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mars_6"
+   },
+   {
+    "hit_rate": [
+     54,
+     55
+    ],
+    "market": "sensex",
+    "n": [
+     362,
+     363
+    ],
+    "p_value": [
+     0.8868,
+     0.8782
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mars_7",
+    "worked": [
+     166,
+     167
+    ]
+   },
+   {
+    "market": "spx",
+    "n": [
+     362,
+     363
+    ],
+    "p_value": [
+     0.3042,
+     0.2918
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mars_7",
+    "worked": [
+     166,
+     167
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.46,
+     -0.45
+    ],
+    "failed": [
+     374,
+     375
+    ],
+    "market": "sensex",
+    "n": [
+     756,
+     759
+    ],
+    "p_value": [
+     0.8303,
+     0.8142
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mercury_2",
+    "worked": [
+     251,
+     253
+    ]
+   },
+   {
+    "flat": [
+     170,
+     172
+    ],
+    "market": "spx",
+    "n": [
+     756,
+     759
+    ],
+    "p_value": [
+     0.2529,
+     0.2394
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mercury_2",
+    "worked": [
+     247,
+     248
+    ]
+   },
+   {
+    "flat": [
+     125,
+     126
+    ],
+    "market": "sensex",
+    "n": [
+     755,
+     757
+    ],
+    "p_value": [
+     0.387,
+     0.3742
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mercury_3",
+    "worked": [
+     270,
+     271
+    ]
+   },
+   {
+    "failed": [
+     339,
+     338
+    ],
+    "flat": [
+     177,
+     179
+    ],
+    "hit_rate": [
+     41,
+     42
+    ],
+    "market": "spx",
+    "n": [
+     755,
+     757
+    ],
+    "p_value": [
+     0.4329,
+     0.4
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mercury_3",
+    "worked": [
+     239,
+     240
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.23,
+     0.24
+    ],
+    "failed": [
+     274,
+     276
+    ],
+    "market": "sensex",
+    "n": [
+     753,
+     757
+    ],
+    "p_value": [
+     0.6415,
+     0.6487
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mercury_4",
+    "worked": [
+     362,
+     364
+    ]
+   },
+   {
+    "failed": [
+     235,
+     237
+    ],
+    "market": "spx",
+    "n": [
+     753,
+     757
+    ],
+    "p_value": [
+     0.3278,
+     0.3413
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mercury_4",
+    "worked": [
+     350,
+     352
+    ]
+   },
+   {
+    "failed": [
+     278,
+     281
+    ],
+    "flat": [
+     119,
+     120
+    ],
+    "market": "sensex",
+    "n": [
+     757,
+     764
+    ],
+    "p_value": [
+     0.706,
+     0.7194
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mercury_5",
+    "worked": [
+     360,
+     363
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.11,
+     0.09
+    ],
+    "failed": [
+     236,
+     240
+    ],
+    "flat": [
+     172,
+     174
+    ],
+    "hit_rate": [
+     60,
+     59
+    ],
+    "market": "spx",
+    "n": [
+     757,
+     764
+    ],
+    "p_value": [
+     0.3641,
+     0.4308
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mercury_5",
+    "status": [
+     "Consistent",
+     "At chance"
+    ],
+    "worked": [
+     349,
+     350
+    ]
+   },
+   {
+    "failed": [
+     259,
+     261
+    ],
+    "flat": [
+     118,
+     119
+    ],
+    "market": "sensex",
+    "n": [
+     756,
+     760
+    ],
+    "p_value": [
+     0.2278,
+     0.241
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mercury_6",
+    "worked": [
+     379,
+     380
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.22,
+     0.21
+    ],
+    "failed": [
+     236,
+     239
+    ],
+    "flat": [
+     176,
+     177
+    ],
+    "market": "spx",
+    "n": [
+     756,
+     760
+    ],
+    "p_value": [
+     0.496,
+     0.5534
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mercury_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_mercury_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mercury_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_neptune_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_neptune_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_neptune_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_neptune_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_neptune_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_neptune_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_neptune_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_neptune_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_neptune_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_neptune_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_rahu_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_rahu_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_rahu_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_rahu_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_rahu_5"
+   },
+   {
+    "market": "sensex",
+    "n": [
+     697,
+     698
+    ],
+    "p_value": [
+     0.0342,
+     0.0323
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_rahu_6",
+    "worked": [
+     359,
+     360
+    ]
+   },
+   {
+    "flat": [
+     151,
+     152
+    ],
+    "market": "spx",
+    "n": [
+     697,
+     698
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_rahu_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_rahu_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_rahu_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_saturn_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_saturn_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_saturn_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_saturn_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_saturn_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_moon_saturn_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_saturn_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_saturn_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_saturn_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_saturn_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_saturn_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_saturn_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_saturn_7"
+   },
+   {
+    "avg_dir_ret": [
+     -0.16,
+     -0.22
+    ],
+    "failed": [
+     176,
+     180
+    ],
+    "flat": [
+     62,
+     61
+    ],
+    "market": "sensex",
+    "n": [
+     384,
+     387
+    ],
+    "p_value": [
+     0.1149,
+     0.1454
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_venus_1"
+   },
+   {
+    "avg_dir_ret": [
+     -0.15,
+     -0.17
+    ],
+    "failed": [
+     175,
+     177
+    ],
+    "flat": [
+     93,
+     94
+    ],
+    "market": "spx",
+    "n": [
+     384,
+     387
+    ],
+    "p_value": [
+     0.6213,
+     0.6591
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_venus_1"
+   },
+   {
+    "avg_dir_ret": [
+     -0.35,
+     -0.4
+    ],
+    "failed": [
+     364,
+     369
+    ],
+    "flat": [
+     137,
+     136
+    ],
+    "market": "sensex",
+    "n": [
+     754,
+     758
+    ],
+    "p_value": [
+     0.7287,
+     0.7757
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_venus_2"
+   },
+   {
+    "avg_dir_ret": [
+     -0.13,
+     -0.15
+    ],
+    "failed": [
+     342,
+     345
+    ],
+    "flat": [
+     164,
+     165
+    ],
+    "market": "spx",
+    "n": [
+     754,
+     758
+    ],
+    "p_value": [
+     0.28,
+     0.3216
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_venus_2"
+   },
+   {
+    "avg_dir_ret": [
+     -0.43,
+     -0.44
+    ],
+    "failed": [
+     367,
+     368
+    ],
+    "market": "sensex",
+    "n": [
+     739,
+     740
+    ],
+    "p_value": [
+     0.9068,
+     0.9145
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_venus_3"
+   },
+   {
+    "failed": [
+     328,
+     329
+    ],
+    "market": "spx",
+    "n": [
+     739,
+     740
+    ],
+    "p_value": [
+     0.1769,
+     0.1908
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_venus_3"
+   },
+   {
+    "market": "sensex",
+    "n": [
+     742,
+     743
+    ],
+    "p_value": [
+     0.9322,
+     0.925
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_venus_4",
+    "worked": [
+     245,
+     246
+    ]
+   },
+   {
+    "failed": [
+     344,
+     345
+    ],
+    "market": "spx",
+    "n": [
+     742,
+     743
+    ],
+    "p_value": [
+     0.8314,
+     0.84
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_venus_4"
+   },
+   {
+    "failed": [
+     380,
+     381
+    ],
+    "flat": [
+     94,
+     95
+    ],
+    "market": "sensex",
+    "n": [
+     744,
+     747
+    ],
+    "p_value": [
+     0.6413,
+     0.6362
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_venus_5",
+    "worked": [
+     270,
+     271
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.11,
+     -0.12
+    ],
+    "failed": [
+     344,
+     347
+    ],
+    "market": "spx",
+    "n": [
+     744,
+     747
+    ],
+    "p_value": [
+     0.5128,
+     0.5525
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_venus_5"
+   },
+   {
+    "avg_dir_ret": [
+     -0.19,
+     -0.2
+    ],
+    "failed": [
+     355,
+     357
+    ],
+    "flat": [
+     104,
+     105
+    ],
+    "market": "sensex",
+    "n": [
+     741,
+     746
+    ],
+    "p_value": [
+     0.1869,
+     0.1795
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_venus_6",
+    "worked": [
+     282,
+     284
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.19,
+     -0.2
+    ],
+    "failed": [
+     351,
+     354
+    ],
+    "flat": [
+     155,
+     156
+    ],
+    "market": "spx",
+    "n": [
+     741,
+     746
+    ],
+    "p_value": [
+     0.7063,
+     0.7215
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_venus_6",
+    "worked": [
+     235,
+     236
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.1,
+     -0.09
+    ],
+    "market": "sensex",
+    "n": [
+     370,
+     373
+    ],
+    "p_value": [
+     0.2373,
+     0.1779
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_moon_venus_7",
+    "worked": [
+     138,
+     141
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.18,
+     -0.19
+    ],
+    "failed": [
+     163,
+     164
+    ],
+    "flat": [
+     95,
+     96
+    ],
+    "market": "spx",
+    "n": [
+     370,
+     373
+    ],
+    "p_value": [
+     0.5589,
+     0.5474
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_venus_7",
+    "worked": [
+     112,
+     113
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_herschel_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_herschel_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_herschel_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_herschel_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_herschel_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_herschel_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_herschel_6"
+   },
+   {
+    "market": "spx",
+    "p_value": [
+     0.3362,
+     0.3369
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_herschel_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_herschel_7"
+   },
+   {
+    "market": "spx",
+    "p_value": [
+     0.4053,
+     0.4044
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_herschel_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_jupiter_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_jupiter_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_jupiter_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_jupiter_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_jupiter_7"
+   },
+   {
+    "market": "spx",
+    "p_value": [
+     0.8853,
+     0.8849
+    ],
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_sun_jupiter_7"
+   },
+   {
+    "avg_dir_ret": [
+     -0.09,
+     -0.1
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.2658,
+     0.2638
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_mars_1"
+   },
+   {
+    "base_rate": [
+     39,
+     38
+    ],
+    "market": "spx",
+    "p_value": [
+     0.8686,
+     0.8682
+    ],
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_sun_mars_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_mars_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_mars_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_mars_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_mars_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_mars_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_mars_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_moon_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_moon_2"
+   },
+   {
+    "market": "sensex",
+    "n": [
+     746,
+     747
+    ],
+    "p_value": [
+     0.4473,
+     0.4293
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_moon_3",
+    "worked": [
+     260,
+     261
+    ]
+   },
+   {
+    "flat": [
+     175,
+     176
+    ],
+    "market": "spx",
+    "n": [
+     746,
+     747
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_moon_3"
+   },
+   {
+    "avg_dir_ret": [
+     0.25,
+     0.24
+    ],
+    "failed": [
+     270,
+     271
+    ],
+    "market": "sensex",
+    "n": [
+     743,
+     744
+    ],
+    "p_value": [
+     0.5079,
+     0.5258
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_moon_4"
+   },
+   {
+    "flat": [
+     162,
+     163
+    ],
+    "market": "spx",
+    "n": [
+     743,
+     744
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_moon_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_moon_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_moon_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_moon_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_moon_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_moon_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_moon_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_neptune_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_neptune_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_neptune_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_neptune_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_rahu_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_rahu_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_rahu_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_rahu_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_rahu_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_rahu_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_rahu_7"
+   },
+   {
+    "avg_dir_ret": [
+     -1.96,
+     -1.95
+    ],
+    "market": "spx",
+    "p_value": [
+     0.7733,
+     0.7737
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_rahu_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_saturn_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_saturn_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_saturn_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_saturn_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_saturn_5"
+   },
+   {
+    "market": "spx",
+    "p_value": [
+     0.6103,
+     0.6109
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_saturn_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_saturn_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_sun_venus_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_sun_venus_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_herschel_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_herschel_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_herschel_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_herschel_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_herschel_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_herschel_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_herschel_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_herschel_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_neptune_2"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_neptune_2"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_neptune_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_venus_neptune_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_neptune_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_venus_neptune_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_neptune_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_venus_neptune_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_neptune_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_neptune_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_rahu_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_rahu_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_rahu_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_rahu_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_rahu_4"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_rahu_4"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_rahu_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_rahu_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_rahu_6"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_rahu_6"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_rahu_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_rahu_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_saturn_1"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_saturn_1"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_saturn_3"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_saturn_3"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_saturn_5"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_venus_saturn_5"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s25_venus_saturn_7"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s25_venus_saturn_7"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s28_bhadra"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s28_bhadra"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s31_mercury_paap_kartari"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s31_mercury_paap_kartari"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_jupiter_mars_mutual"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_jupiter_mars_mutual"
+   },
+   {
+    "failed": [
+     173,
+     174
+    ],
+    "hit_rate": [
+     43,
+     42
+    ],
+    "market": "sensex",
+    "n": [
+     354,
+     355
+    ],
+    "p_value": [
+     0.4935,
+     0.5147
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_jupiter_moon"
+   },
+   {
+    "avg_dir_ret": [
+     -0.2,
+     -0.21
+    ],
+    "market": "spx",
+    "n": [
+     354,
+     355
+    ],
+    "p_value": [
+     0.5652,
+     0.5336
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_jupiter_moon",
+    "worked": [
+     108,
+     109
+    ]
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_mars_mercury"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_mars_mercury"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_mars_rahu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_mars_rahu"
+   },
+   {
+    "avg_dir_ret": [
+     -0.34,
+     -0.35
+    ],
+    "failed": [
+     192,
+     194
+    ],
+    "market": "sensex",
+    "n": [
+     386,
+     388
+    ],
+    "p_value": [
+     0.6784,
+     0.7059
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_mercury_moon"
+   },
+   {
+    "avg_dir_ret": [
+     -0.07,
+     -0.09
+    ],
+    "failed": [
+     169,
+     171
+    ],
+    "hit_rate": [
+     43,
+     42
+    ],
+    "market": "spx",
+    "n": [
+     386,
+     388
+    ],
+    "p_value": [
+     0.2678,
+     0.294
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_mercury_moon"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_saturn_mars"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_saturn_mars"
+   },
+   {
+    "avg_dir_ret": [
+     0.54,
+     0.55
+    ],
+    "flat": [
+     58,
+     59
+    ],
+    "market": "sensex",
+    "n": [
+     350,
+     351
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_saturn_moon"
+   },
+   {
+    "flat": [
+     83,
+     84
+    ],
+    "market": "spx",
+    "n": [
+     351,
+     352
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_saturn_moon"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_sun_ketu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_sun_ketu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_venus_jupiter"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_venus_jupiter"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_venus_ketu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_venus_ketu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_venus_mercury"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.985,
+     0.988
+    ],
+    "rule": "ta_s32e_venus_mercury"
+   },
+   {
+    "avg_dir_ret": [
+     -0.19,
+     -0.2
+    ],
+    "failed": [
+     183,
+     185
+    ],
+    "market": "sensex",
+    "n": [
+     372,
+     375
+    ],
+    "p_value": [
+     0.6477,
+     0.6632
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_venus_moon",
+    "worked": [
+     129,
+     130
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.08,
+     -0.11
+    ],
+    "failed": [
+     177,
+     180
+    ],
+    "market": "spx",
+    "n": [
+     372,
+     375
+    ],
+    "p_value": [
+     0.5643,
+     0.631
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_venus_moon"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s32e_venus_rahu"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s32e_venus_rahu"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s35a19_retro_mercury_combust"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s35a19_retro_mercury_combust"
+   },
+   {
+    "avg_dir_ret": [
+     3.05,
+     3.06
+    ],
+    "market": "sensex",
+    "p_value": [
+     0.0622,
+     0.0619
+    ],
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s3_mars_12th_to_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s3_mars_12th_to_saturn"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s3_moon_12th_to_saturn"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s3_moon_12th_to_saturn"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s6_day_lord_equals_nakshatra_lord"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s6_day_lord_equals_nakshatra_lord"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s9_mercury_middle_sun_ahead"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s9_mercury_middle_sun_ahead"
+   },
+   {
+    "market": "sensex",
+    "q_value": [
+     0.992,
+     0.994
+    ],
+    "rule": "ta_s9_mercury_middle_venus_ahead"
+   },
+   {
+    "market": "spx",
+    "q_value": [
+     0.988,
+     0.99
+    ],
+    "rule": "ta_s9_mercury_middle_venus_ahead"
+   }
+  ],
+  "markets": {
+   "sensex": {
+    "beat_base": [
+     159,
+     158
+    ],
+    "pooled": [
+     {
+      "base": 50.9,
+      "decided": 86291,
+      "hit": 50.9,
+      "worked": 43926
+     },
+     {
+      "base": 50.9,
+      "decided": 86488,
+      "hit": 50.9,
+      "worked": 44023
+     }
+    ],
+    "walk_forward": {
+     "decided": [
+      979,
+      869
+     ],
+     "held": [
+      8,
+      7
+     ],
+     "hit": [
+      58,
+      57
+     ],
+     "n_rules": [
+      15,
+      14
+     ],
+     "p": [
+      0.3183,
+      0.4088
+     ],
+     "worked": [
+      566,
+      498
+     ]
+    }
+   },
+   "spx": {
+    "beat_base": [
+     156,
+     155
+    ],
+    "pooled": [
+     {
+      "base": 51.1,
+      "decided": 80205,
+      "hit": 51.2,
+      "worked": 41062
+     },
+     {
+      "base": 51.1,
+      "decided": 80375,
+      "hit": 51.2,
+      "worked": 41135
+     }
+    ],
+    "status": [
+     {
+      "At chance": 281,
+      "Consistent": 19,
+      "Did not hold up": 32,
+      "Inconclusive": 29,
+      "Strongest": 27,
+      "Supported": 20,
+      "Too few to judge": 56
+     },
+     {
+      "At chance": 282,
+      "Consistent": 18,
+      "Did not hold up": 32,
+      "Inconclusive": 29,
+      "Strongest": 27,
+      "Supported": 20,
+      "Too few to judge": 56
+     }
+    ]
+   }
+  },
+  "p05_crossings": [],
+  "rule_market_pairs": [
+   928,
+   928
+  ],
+  "verdict_or_status_changes": [
+   {
+    "avg_dir_ret": [
+     0.11,
+     0.09
+    ],
+    "failed": [
+     236,
+     240
+    ],
+    "flat": [
+     172,
+     174
+    ],
+    "hit_rate": [
+     60,
+     59
+    ],
+    "market": "spx",
+    "n": [
+     757,
+     764
+    ],
+    "p_value": [
+     0.3641,
+     0.4308
+    ],
+    "q_value": [
+     0.984,
+     0.988
+    ],
+    "rule": "ta_s25_moon_mercury_5",
+    "status": [
+     "Consistent",
+     "At chance"
+    ],
+    "worked": [
+     349,
+     350
+    ]
+   }
+  ]
+ },
+ "scope": "read-only comparison of unchanged scoring code outputs; no refit",
+ "silver_backtest": {
+  "events": [
+   2684,
+   2691
+  ],
+  "rule_changes": [
+   {
+    "hit_rate": [
+     51,
+     52
+    ],
+    "n": [
+     150,
+     151
+    ],
+    "p_value": [
+     0.77,
+     0.74
+    ],
+    "p_value_fail": [
+     0.284,
+     0.316
+    ],
+    "rule": "ta_s35a03_venus_mars_or_sun_mars",
+    "worked": [
+     74,
+     75
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.59,
+     -0.79
+    ],
+    "base_rate": [
+     55,
+     54
+    ],
+    "failed": [
+     14,
+     15
+    ],
+    "hit_rate": [
+     46,
+     44
+    ],
+    "n": [
+     28,
+     29
+    ],
+    "p_value": [
+     0.856,
+     0.884
+    ],
+    "p_value_fail": [
+     0.251,
+     0.209
+    ],
+    "rule": "ta_s35a07_venus_virgo_malefic",
+    "verdict": [
+     "Mixed",
+     "Failed"
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     0.74,
+     0.73
+    ],
+    "failed": [
+     74,
+     75
+    ],
+    "n": [
+     189,
+     190
+    ],
+    "p_value": [
+     0.212,
+     0.232
+    ],
+    "p_value_fail": [
+     0.83,
+     0.812
+    ],
+    "rule": "ta_s35a17_sun_or_moon_mercury_alone"
+   },
+   {
+    "failed": [
+     174,
+     176
+    ],
+    "n": [
+     373,
+     376
+    ],
+    "p_value": [
+     0.581,
+     0.606
+    ],
+    "p_value_fail": [
+     0.463,
+     0.438
+    ],
+    "rule": "ta_s35b07_moon_venus_mutual_vedha",
+    "worked": [
+     148,
+     149
+    ]
+   },
+   {
+    "avg_dir_ret": [
+     -0.4,
+     -0.39
+    ],
+    "n": [
+     176,
+     177
+    ],
+    "p_value": [
+     0.275,
+     0.255
+    ],
+    "p_value_fail": [
+     0.775,
+     0.793
+    ],
+    "rule": "ta_s35b13_sun_vir_lib_pis_benefic",
+    "worked": [
+     79,
+     80
+    ]
+   }
+  ],
+  "totals": [
+   {
+    "FAILED": 1053,
+    "FLAT": 220,
+    "NO DATA": 1,
+    "NOT SCORED": 335,
+    "WORKED": 1075
+   },
+   {
+    "FAILED": 1057,
+    "FLAT": 220,
+    "NO DATA": 1,
+    "NOT SCORED": 335,
+    "WORKED": 1078
+   }
+  ],
+  "verdict_changes": [
+   {
+    "avg_dir_ret": [
+     -0.59,
+     -0.79
+    ],
+    "base_rate": [
+     55,
+     54
+    ],
+    "failed": [
+     14,
+     15
+    ],
+    "hit_rate": [
+     46,
+     44
+    ],
+    "n": [
+     28,
+     29
+    ],
+    "p_value": [
+     0.856,
+     0.884
+    ],
+    "p_value_fail": [
+     0.251,
+     0.209
+    ],
+    "rule": "ta_s35a07_venus_virgo_malefic",
+    "verdict": [
+     "Mixed",
+     "Failed"
+    ]
+   }
+  ]
+ },
+ "silver_signal_table": {
+  "recent_label_changes": []
+ }
+}

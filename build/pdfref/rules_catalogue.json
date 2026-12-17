@@ -1500,7 +1500,7 @@
    "tier": "moon",
    "existing": [],
    "effect": "",
-   "hits_2027": 28
+   "hits_2027": 29
   },
   {
    "id": "ta_s25_moon_venus_2",
@@ -1520,7 +1520,7 @@
    "tier": "moon",
    "existing": [],
    "effect": "",
-   "hits_2027": 29
+   "hits_2027": 30
   },
   {
    "id": "ta_s25_moon_venus_4",
@@ -9078,8 +9078,10 @@
     "gold"
    ],
    "rule": "Sun in one of the four nakshatras with no benefic (Mercury, Jupiter, Venus) with or aspecting it.",
-   "calc": "Sidereal (Lahiri) nakshatra of the body, 27 x 13deg20'; window = the residency, boundaries bisected to 30 s. Benefic contact = same sign or whole-sign drishti.",
-   "quals": [],
+   "calc": "Sidereal (Lahiri) nakshatra of the body, 27 x 13deg20'; window = the residency, boundaries bisected to 30 s. Production reading: benefic contact includes same sign or whole-sign drishti. A10 lists Ketu by conjunction only.",
+   "quals": [
+    "Times show astronomical activity. Gold scores use the preceding close and the last in-window close for spans of at least 72 hours with at least two trading steps. Otherwise the fifth observed session close determines the outcome, even after expiry. Future scores remain pending."
+   ],
    "tier": "major",
    "existing": [],
    "effect": "",
@@ -9975,7 +9977,7 @@
    "tier": "moon",
    "existing": [],
    "effect": "",
-   "hits_2027": 135
+   "hits_2027": 136
   },
   {
    "id": "ta_d9_sun_mars",
@@ -10047,7 +10049,7 @@
    "tier": "major",
    "existing": [],
    "effect": "",
-   "hits_2027": 19
+   "hits_2027": 20
   },
   {
    "id": "ta_d9_sun_saturn",
@@ -10179,7 +10181,7 @@
    "tier": "moon",
    "existing": [],
    "effect": "",
-   "hits_2027": 120
+   "hits_2027": 123
   },
   {
    "id": "ta_d9_moon_mercury",
@@ -10201,7 +10203,7 @@
     "sub_moon_mercury_in_the_same_navamsh"
    ],
    "effect": "",
-   "hits_2027": 124
+   "hits_2027": 127
   },
   {
    "id": "ta_d9_moon_jupiter",
@@ -10237,7 +10239,7 @@
    "tier": "moon",
    "existing": [],
    "effect": "",
-   "hits_2027": 136
+   "hits_2027": 139
   },
   {
    "id": "ta_d9_moon_saturn",
@@ -10381,7 +10383,7 @@
    "tier": "major",
    "existing": [],
    "effect": "",
-   "hits_2027": 4
+   "hits_2027": 5
   },
   {
    "id": "ta_d9_mars_venus",
@@ -10507,7 +10509,7 @@
    "tier": "major",
    "existing": [],
    "effect": "",
-   "hits_2027": 9
+   "hits_2027": 10
   },
   {
    "id": "ta_d9_mercury_venus",
@@ -14355,7 +14357,7 @@
    "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
    "quals": [
     "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
-    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
     "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
    ],
    "tier": "major",
@@ -14441,7 +14443,7 @@
    "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
    "quals": [
     "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
-    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
     "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
     "Agrees with TA S34 A4 (Rahu and Mars together: gold rally)."
    ],
@@ -14482,11 +14484,11 @@
    "markets": [
     "gold"
    ],
-   "rule": "Saturn (3rd/7th/10th) aspecting the Sun, Mars or Jupiter from another sign; Ketu casts no aspect under the project convention.",
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
    "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
    "quals": [
     "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
-    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
     "Agrees with U4 for Saturn on the Sun."
    ],
    "tier": "major",
@@ -14508,7 +14510,7 @@
    "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
    "quals": [
     "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
-    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
     "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored."
    ],
    "tier": "major",
@@ -14551,7 +14553,7 @@
    "calc": "Sidereal (Lahiri) whole sign of the body; window bounded by its ingresses. Window changes whenever the set of planets meeting it changes.",
    "quals": [
     "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
-    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu none - project convention); conjunction = same sign; trine = 5th or 9th sign.",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
     "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored."
    ],
    "tier": "major",

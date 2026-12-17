@@ -1,0 +1,108 @@
+{
+ "end_shift_hist": {
+  "0": 1131,
+  "<=1s": 26,
+  "<=30s": 1138
+ },
+ "events": [
+  2295,
+  2298
+ ],
+ "ingress_checks": [
+  {
+   "end": "2027-11-04T15:47:20+00:00",
+   "end_root": "Mars pada",
+   "end_root_offset_s": 0.249,
+   "rule_id": "ta_d9_mars_jupiter@general",
+   "set": "only_cand",
+   "start": "2027-11-04T15:18:39+00:00",
+   "start_root": "Jupiter nakshatra",
+   "start_root_offset_s": 0.347
+  },
+  {
+   "end": "2027-03-24T21:51:51+00:00",
+   "end_root": "Jupiter pada",
+   "end_root_offset_s": 0.674,
+   "rule_id": "ta_d9_mercury_jupiter@general",
+   "set": "only_cand",
+   "start": "2027-03-24T21:16:59+00:00",
+   "start_root": "Mercury pada",
+   "start_root_offset_s": 0.34
+  },
+  {
+   "end": "2027-07-30T23:27:17+00:00",
+   "end_root": "Sun pada",
+   "end_root_offset_s": 0.378,
+   "rule_id": "ta_d9_sun_venus@general",
+   "set": "only_cand",
+   "start": "2027-07-30T23:14:32+00:00",
+   "start_root": "Venus pada",
+   "start_root_offset_s": 0.066
+  }
+ ],
+ "ingress_summary": {
+  "both_ends_within_1s_of_root": 3,
+  "checked": 3
+ },
+ "input_sha256": {
+  "base_content": "42f18b2e962fd818c1a1317651af70afdadd661033b0626b52c60318c78f577a",
+  "base_file": "cab85e05fd525d0ceb0917d60c84110d5aa7631d2366f9189fd87242e80d54b6",
+  "cand_content": "868a10854fa9a797dd4fc2448bb3f683cc867367b04d024e760f114b5d8c3296",
+  "cand_file": "364c91c3aa09ec35cbac807c1fc77065df6b407fdd5284f19371d4fac55138ca"
+ },
+ "large_moves": [],
+ "large_moves_n": 0,
+ "only_base": [],
+ "only_base_by_rule": {},
+ "only_base_by_tone": {},
+ "only_base_duration": {},
+ "only_base_n": 0,
+ "only_cand": [
+  {
+   "duration_s": 1721.0,
+   "end": "2027-11-04T15:47:20+00:00",
+   "rule_id": "ta_d9_mars_jupiter@general",
+   "start": "2027-11-04T15:18:39+00:00",
+   "tone": "Bullish"
+  },
+  {
+   "duration_s": 2092.0,
+   "end": "2027-03-24T21:51:51+00:00",
+   "rule_id": "ta_d9_mercury_jupiter@general",
+   "start": "2027-03-24T21:16:59+00:00",
+   "tone": "Bullish"
+  },
+  {
+   "duration_s": 765.0,
+   "end": "2027-07-30T23:27:17+00:00",
+   "rule_id": "ta_d9_sun_venus@general",
+   "start": "2027-07-30T23:14:32+00:00",
+   "tone": "Bullish"
+  }
+ ],
+ "only_cand_by_rule": {
+  "ta_d9_mars_jupiter@general": 1,
+  "ta_d9_mercury_jupiter@general": 1,
+  "ta_d9_sun_venus@general": 1
+ },
+ "only_cand_by_tone": {
+  "Bullish": 3
+ },
+ "only_cand_duration": {
+  "<=1h": 3
+ },
+ "only_cand_n": 3,
+ "paired": 2295,
+ "pairs": {
+  "exact": 958,
+  "shift": 1337
+ },
+ "split_gap_hist": {},
+ "splits": [],
+ "start_shift_hist": {
+  "0": 1125,
+  "<=1s": 16,
+  "<=30s": 1154
+ },
+ "tone_changes_in_pairs": {}
+}

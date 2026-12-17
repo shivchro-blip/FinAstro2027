@@ -3,8 +3,8 @@
   "2026-11-20": {
    "spx": {
     "market": "S&P 500",
-    "net": 6,
-    "bull": 8,
+    "net": 5,
+    "bull": 7,
     "bear": 2,
     "rules": [
      [
@@ -29,19 +29,13 @@
       "Moon-Mars 7th (opposition)",
       "Bullish",
       "Consistent",
-      "166/273 (61% vs 59%)"
+      "167/274 (61% vs 59%)"
      ],
      [
       "Moon-Mercury 4/10 (Kendra)",
       "Bullish",
       "Consistent",
-      "350/585 (60% vs 59%)"
-     ],
-     [
-      "Moon-Mercury 5/9 (Trine)",
-      "Bullish",
-      "Consistent",
-      "349/585 (60% vs 59%)"
+      "352/589 (60% vs 59%)"
      ],
      [
       "Moon-Neptune 3/11 (Trikadash)",
@@ -59,7 +53,7 @@
       "Sun-Moon conjunction in Navamsh (D9)",
       "Bullish",
       "Consistent",
-      "1528/2562 (60% vs 59%)"
+      "1541/2587 (60% vs 59%)"
      ],
      [
       "Venus-Rahu 6/8 (Shadashtak)",
@@ -104,7 +98,7 @@
       "Mercury-Venus 2/12 (Dwidwadash)",
       "Bullish",
       "Consistent",
-      "169/284 (60% vs 59%)"
+      "170/285 (60% vs 59%)"
      ],
      [
       "Moon-Herschel 5/9 (Trine)",
@@ -116,7 +110,7 @@
       "Moon-Mercury 6/8 (Shadashtak)",
       "Bullish",
       "Consistent",
-      "379/638 (59% vs 58%)"
+      "380/641 (59% vs 58%)"
      ],
      [
       "Moon-Saturn 3/11 (Trikadash)",
@@ -137,8 +131,8 @@
   "2026-11-23": {
    "spx": {
     "market": "S&P 500",
-    "net": 6,
-    "bull": 7,
+    "net": 5,
+    "bull": 6,
     "bear": 1,
     "rules": [
      [
@@ -163,13 +157,7 @@
       "Moon-Mars 7th (opposition)",
       "Bullish",
       "Consistent",
-      "166/273 (61% vs 59%)"
-     ],
-     [
-      "Moon-Mercury 5/9 (Trine)",
-      "Bullish",
-      "Consistent",
-      "349/585 (60% vs 59%)"
+      "167/274 (61% vs 59%)"
      ],
      [
       "Sun-Moon 4/10 (Kendra)",
@@ -187,7 +175,7 @@
       "Sun-Moon conjunction in Navamsh (D9)",
       "Bullish",
       "Consistent",
-      "1528/2562 (60% vs 59%)"
+      "1541/2587 (60% vs 59%)"
      ]
     ],
     "move": 4.73
@@ -226,7 +214,7 @@
       "Mercury-Herschel conjunction in Navamsh (D9)",
       "Bullish",
       "Strongest",
-      "150/239 (63% vs 58%)"
+      "151/241 (63% vs 58%)"
      ],
      [
       "Moon-Herschel 2/12 (Dwidwadash)",
@@ -238,7 +226,7 @@
       "Moon-Mercury 6/8 (Shadashtak)",
       "Bullish",
       "Consistent",
-      "379/638 (59% vs 58%)"
+      "380/641 (59% vs 58%)"
      ]
     ],
     "move": -1.77
@@ -251,58 +239,58 @@
    "n_rules_h1": 36,
    "results": {
     "same day, bullish net": {
-     "n": 2345,
-     "right": 54.2,
-     "base": 54.1,
-     "p": 0.9365
+     "n": 2566,
+     "right": 54.1,
+     "base": 54.0,
+     "p": 0.9327
     },
     "same day, bearish net": {
-     "n": 548,
-     "right": 47.1,
-     "base": 46.2,
-     "p": 0.6628
+     "n": 375,
+     "right": 44.5,
+     "base": 46.1,
+     "p": 0.5546
     },
     "next 5 sessions, bullish net": {
-     "n": 2345,
-     "right": 60.8,
-     "base": 59.9,
-     "p": 0.3752
+     "n": 2566,
+     "right": 61.1,
+     "base": 59.8,
+     "p": 0.1761
     },
     "next 5 sessions, bearish net": {
-     "n": 548,
-     "right": 44.5,
+     "n": 375,
+     "right": 43.2,
      "base": 40.0,
-     "p": 0.0319
+     "p": 0.2004
     }
    }
   },
   "sensex": {
    "market": "BSE Sensex",
-   "n_rules_h1": 45,
+   "n_rules_h1": 44,
    "results": {
     "same day, bullish net": {
-     "n": 3098,
+     "n": 3121,
      "right": 53.2,
      "base": 53.3,
-     "p": 0.9742
+     "p": 0.9684
     },
     "same day, bearish net": {
-     "n": 47,
-     "right": 38.3,
-     "base": 46.6,
-     "p": 0.2528
+     "n": 25,
+     "right": 40.0,
+     "base": 46.9,
+     "p": 0.4894
     },
     "next 5 sessions, bullish net": {
-     "n": 3098,
-     "right": 56.9,
+     "n": 3121,
+     "right": 56.8,
      "base": 56.8,
-     "p": 0.9131
+     "p": 0.9999
     },
     "next 5 sessions, bearish net": {
-     "n": 47,
-     "right": 36.2,
-     "base": 43.4,
-     "p": 0.3169
+     "n": 25,
+     "right": 52.0,
+     "base": 44.0,
+     "p": 0.422
     }
    }
   }

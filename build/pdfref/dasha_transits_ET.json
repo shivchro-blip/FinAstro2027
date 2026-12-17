@@ -1,5 +1,5 @@
 {
- "day": "2026-12-14",
+ "day": "2026-12-16",
  "charts": {
   "USA": {
    "label": "USA \u2013 4 Jul 1776, 17:10 LMT, Philadelphia (Sibly)",
@@ -14,7 +14,7 @@
      "transit": {
       "lord": "Rahu",
       "sign": "Capricorn",
-      "deg": 29.52,
+      "deg": 29.42,
       "nak": "Dhanishta",
       "house_asc": 3,
       "house_moon": 12,
@@ -29,7 +29,7 @@
      "transit": {
       "lord": "Mercury",
       "sign": "Scorpio",
-      "deg": 18.54,
+      "deg": 21.63,
       "nak": "Jyeshtha",
       "house_asc": 1,
       "house_moon": 10,
@@ -47,7 +47,7 @@
      "transit": {
       "lord": "Saturn",
       "sign": "Pisces",
-      "deg": 13.71,
+      "deg": 13.72,
       "nak": "Uttara Bhadrapada",
       "house_asc": 5,
       "house_moon": 2,
@@ -63,31 +63,30 @@
      "end": "17 Dec 2026 04:06",
      "transit": {
       "lord": "Sun",
-      "sign": "Scorpio",
-      "deg": 28.48,
-      "nak": "Jyeshtha",
-      "house_asc": 1,
-      "house_moon": 10,
+      "sign": "Sagittarius",
+      "deg": 0.51,
+      "nak": "Mula",
+      "house_asc": 2,
+      "house_moon": 11,
       "notes": [
-       "aspected by Mars"
+       "aspected by Saturn"
       ]
      }
     },
     {
      "level": "Prana",
-     "lord": "Mercury",
-     "start": "14 Dec 2026 11:13",
-     "end": "15 Dec 2026 12:17",
+     "lord": "Venus",
+     "start": "15 Dec 2026 22:37",
+     "end": "17 Dec 2026 04:06",
      "transit": {
-      "lord": "Mercury",
-      "sign": "Scorpio",
-      "deg": 18.54,
-      "nak": "Jyeshtha",
-      "house_asc": 1,
-      "house_moon": 10,
+      "lord": "Venus",
+      "sign": "Libra",
+      "deg": 15.03,
+      "nak": "Swati",
+      "house_asc": 12,
+      "house_moon": 9,
       "notes": [
-       "combust",
-       "aspected by Mars"
+       "own sign"
       ]
      }
     }
@@ -165,7 +164,7 @@
      "transit": {
       "lord": "Saturn",
       "sign": "Pisces",
-      "deg": 16.2,
+      "deg": 16.05,
       "nak": "Uttara Bhadrapada",
       "house_asc": 5,
       "house_moon": 2,
@@ -212,12 +211,6 @@
     }
    ],
    "sookshma": [
-    {
-     "lord": "Rahu/Mercury/Saturn/Saturn",
-     "start": "2026-09-23 10:01",
-     "end": "2026-10-16 18:24",
-     "spx": -0.27
-    },
     {
      "lord": "Rahu/Mercury/Saturn/Mercury",
      "start": "2026-10-16 18:24",
@@ -348,6 +341,12 @@
      "lord": "Rahu/Ketu/Venus/Rahu",
      "start": "2027-04-04 03:55",
      "end": "2027-04-13 18:01",
+     "spx": null
+    },
+    {
+     "lord": "Rahu/Ketu/Venus/Jupiter",
+     "start": "2027-04-13 18:01",
+     "end": "2027-04-22 06:34",
      "spx": null
     }
    ],
@@ -699,7 +698,7 @@
      "transit": {
       "lord": "Mercury",
       "sign": "Scorpio",
-      "deg": 18.54,
+      "deg": 21.63,
       "nak": "Jyeshtha",
       "house_asc": 5,
       "house_moon": 9,
@@ -717,7 +716,7 @@
      "transit": {
       "lord": "Rahu",
       "sign": "Capricorn",
-      "deg": 29.52,
+      "deg": 29.42,
       "nak": "Dhanishta",
       "house_asc": 7,
       "house_moon": 11,
@@ -732,7 +731,7 @@
      "transit": {
       "lord": "Jupiter",
       "sign": "Leo",
-      "deg": 2.78,
+      "deg": 2.77,
       "nak": "Magha",
       "house_asc": 2,
       "house_moon": 6,
@@ -750,7 +749,7 @@
      "transit": {
       "lord": "Venus",
       "sign": "Libra",
-      "deg": 13.37,
+      "deg": 15.03,
       "nak": "Swati",
       "house_asc": 4,
       "house_moon": 8,
@@ -761,18 +760,18 @@
     },
     {
      "level": "Prana",
-     "lord": "Moon",
-     "start": "14 Dec 2026 04:35",
-     "end": "15 Dec 2026 21:59",
+     "lord": "Mars",
+     "start": "15 Dec 2026 21:59",
+     "end": "17 Dec 2026 02:57",
      "transit": {
-      "lord": "Moon",
-      "sign": "Capricorn",
-      "deg": 29.95,
-      "nak": "Dhanishta",
-      "house_asc": 7,
-      "house_moon": 11,
+      "lord": "Mars",
+      "sign": "Leo",
+      "deg": 12.71,
+      "nak": "Magha",
+      "house_asc": 2,
+      "house_moon": 6,
       "notes": [
-       "with Rahu"
+       "with Jupiter"
       ]
      }
     }
@@ -850,7 +849,7 @@
      "transit": {
       "lord": "Jupiter",
       "sign": "Cancer",
-      "deg": 27.82,
+      "deg": 28.13,
       "nak": "Ashlesha",
       "house_asc": 1,
       "house_moon": 5,

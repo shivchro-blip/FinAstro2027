@@ -175,7 +175,9 @@ def test_december_postmortem():
     sx = [t for t in pm["table"] if t["market"] == "sensex" and t["date"] in ("2026-12-02", "2026-12-03")]
     assert len(sx) == 2 and all(t["label"] == "Bullish Moderate" and t["move"] < 0 for t in sx)
     ep = pm["rule"]["markets"]["sensex"]["episodes"]["all"]
-    assert ep["n"] == 585 and ep["right"] == 359          # reproduces the rule's published record
+    # Published record 585/359; the Phase 3B.2 boundary correction adds one episode, right
+    # (586/360; docs/Phase3B2_Financial_Impact.md; pin updated with user approval, 17 Dec 2026).
+    assert ep["n"] == 586 and ep["right"] == 360
     h = PAGE.read_text(encoding="utf-8")
     assert "id='decsofar'" in h and "href='#decsofar'" in h
 

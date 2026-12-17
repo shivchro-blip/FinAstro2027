@@ -1,6 +1,6 @@
 # Silver findings tracker
 
-Generated 14 Dec 2026 22:44 EST by `tools/gold_tracker.py --metal silver` (`--refresh` re-runs both backtests). HTML version: `SILVER_TRACKER.html`.
+Generated 16 Dec 2026 20:58 EST by `tools/gold_tracker.py --metal silver` (`--refresh` re-runs both backtests). HTML version: `SILVER_TRACKER.html`.
 
 ## Recent findings
 
@@ -8,7 +8,7 @@ Generated 14 Dec 2026 22:44 EST by `tools/gold_tracker.py --metal silver` (`--re
 |---|---|---|---|
 | Rule set as a whole | 5 yr: 198 worked / 221 failed (47%); 1 yr: 44 / 46 | No better than chance in total; use individual rules, not the count of rules. | Confirmed (5 yr) |
 | Stacking rules (bullish minus bearish count) | 5 yr: next-5-day move +0.21% on bullish-majority days vs +0.47% on bearish-majority days; corr -0.060 | The net count pointed the WRONG way (bearish-majority days did better). | Did not hold up |
-| Rule set over 26 years (2000-2026) | 26 yr: 1075 worked / 1053 failed (51%) | No rule beat chance at p < 0.05 over 26 years. Significantly WRONG: Mars rising (after combustion) (2/10) | Confirmed (26 yr) |
+| Rule set over 26 years (2000-2026) | 26 yr: 1078 worked / 1057 failed (50%) | No rule beat chance at p < 0.05 over 26 years. Significantly WRONG: Mars rising (after combustion) (2/10) | Confirmed (26 yr) |
 | Silver follows gold | 5 yr: when gold moved against a silver rule it failed 155/180; when gold moved its way it worked 145/174 | Silver rule outcomes were decided mostly by gold's direction; the silver rules add little that is specific to silver. | Confirmed (5 yr) |
 | 'Alone' qualifier: Venus alone in Leo or Libra vs Venus in Leo or Libra | 26 yr: with 'alone' 16/38 (42%); without 22/54 (41%) | The qualifier makes no clear difference. | At chance |
 | 'Alone' qualifier: Mercury alone in Aries or Virgo vs Mercury in Aries or Virgo | 26 yr: with 'alone' 11/33 (33%); without 27/56 (48%) | The qualifier makes no clear difference. | Did not hold up |
@@ -18,6 +18,7 @@ Generated 14 Dec 2026 22:44 EST by `tools/gold_tracker.py --metal silver` (`--re
 | Mercury does Vedha of Venus | 1 yr: 1/1 worked; 26 yr: 8/18 (44% vs base 55%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
 | Mercury alone in Aries or Virgo | 1 yr: 1/1 worked; 26 yr: 11/33 (33% vs base 45%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
 | Mars rising (after combustion) | 1 yr: 1/1 worked; 26 yr: 2/10 (20% vs base 55%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
+| Venus in Virgo with malefic | 26 yr: 12/27 (44% vs base 54%), avg -0.79%, right in 7/17 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Saturn direct from retrograde | 26 yr: 8/23 (35% vs base 46%), avg -1.49%, right in 8/23 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Jupiter turns direct from retrograde | 26 yr: 9/21 (43% vs base 54%), avg -1.01%, right in 9/21 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Venus combust in West | 26 yr: 5/13 (38% vs base 55%), avg -1.32%, right in 5/13 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
@@ -33,11 +34,11 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 | From (ET) | To (ET) | Days | Rule | Effect | Detail |
 |---|---|---|---|---|---|
 | Sat 12 Dec 2026 19:56 EST | Tue 09 Feb 2027 12:36 EST | 58.7 | Retrograde Mercury or Jupiter | Bullish | ('Jupiter',) |
-| Sun 07 Feb 2027 00:07 EST | Tue 09 Feb 2027 10:47 EST | 2.4 | Only Moon and Mercury alone in a sign | Bullish | Aquarius |
+| Sun 07 Feb 2027 00:06 EST | Tue 09 Feb 2027 10:47 EST | 2.4 | Only Moon and Mercury alone in a sign | Bullish | Aquarius |
 | Tue 09 Feb 2027 12:36 EST | Wed 03 Mar 2027 07:32 EST | 21.8 | Retrograde Mercury or Jupiter | Bullish | ('Mercury', 'Jupiter') |
 | Wed 03 Mar 2027 07:32 EST | Mon 12 Apr 2027 22:11 EDT | 40.6 | Retrograde Mercury or Jupiter | Bullish | ('Jupiter',) |
 | Thu 06 May 2027 21:26 EDT | Sat 08 May 2027 23:26 EDT | 2.1 | Only Moon and Mercury alone in a sign | Bullish | Taurus |
-| Sat 05 Jun 2027 08:21 EDT | Mon 07 Jun 2027 08:50 EDT | 2.0 | Only Moon and Mercury alone in a sign | Bullish | Gemini |
+| Sat 05 Jun 2027 08:20 EDT | Mon 07 Jun 2027 08:50 EDT | 2.0 | Only Moon and Mercury alone in a sign | Bullish | Gemini |
 | Thu 10 Jun 2027 14:15 EDT | Sun 04 Jul 2027 15:39 EDT | 24.1 | Retrograde Mercury or Jupiter | Bullish | ('Mercury',) |
 | Fri 30 Jul 2027 05:00 EDT | Fri 30 Jul 2027 09:01 EDT | 0.2 | Only Moon and Mercury alone in a sign | Bullish | Gemini |
 | Wed 01 Sep 2027 15:43 EDT | Fri 03 Sep 2027 17:46 EDT | 2.1 | Only Moon and Mercury alone in a sign | Bullish | Virgo |
@@ -53,11 +54,11 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 | Only Moon and Mercury alone in a sign ★ | Bullish | 2/3 (67% vs 48%) | 8/17 (47% vs 53%) | 49/80 (61% vs 53%) p = 0.08; Mixed | +0.80% | 0.08 | 15/26 | Strongest | 7 |
 | Mars Vargottam in Cancer | Bearish | 1/1 (100% vs 49%) | 3/4 (75% vs 42%) | 8/14 (57% vs 44%) p = 0.246; Worked | +0.36% | 0.246 | 8/14 | Supported | 0 |
 | Moon is Mantri of the year | Bearish | 0/1 (0% vs 52%) | 0/1 (0% vs 52%) | 4/6 (67% vs 50%) p = 0.348; Worked | +1.29% | 0.348 | 4/6 | Supported | 0 |
-| Moon-Venus mutual Vedha | Bearish | 7/13 (54% vs 52%) | 30/67 (45% vs 46%) | 148/322 (46% vs 46%) p = 0.581; Mixed | -0.33% | 0.581 | 10/26 | At chance | 17 |
-| Only Sun-Mercury or Moon-Mercury alone in a sign | Bullish | 1/5 (20% vs 48%) | 16/28 (57% vs 54%) | 98/172 (57% vs 54%) p = 0.212; Mixed | +0.74% | 0.212 | 14/26 | At chance | 10 |
+| Moon-Venus mutual Vedha | Bearish | 7/13 (54% vs 52%) | 30/67 (45% vs 46%) | 149/325 (46% vs 46%) p = 0.606; Mixed | -0.33% | 0.606 | 10/26 | At chance | 17 |
+| Only Sun-Mercury or Moon-Mercury alone in a sign | Bullish | 1/5 (20% vs 48%) | 16/28 (57% vs 54%) | 98/173 (57% vs 54%) p = 0.232; Mixed | +0.73% | 0.232 | 14/26 | At chance | 10 |
+| Sun in Virgo, Libra or Pisces with or aspected by benefics | Bearish | 4/4 (100% vs 53%) | 14/32 (44% vs 46%) | 80/165 (48% vs 46%) p = 0.255; Mixed | -0.39% | 0.255 | 9/26 | At chance | 7 |
 | Shukla Paksha of 16 days or Krishna Paksha of 14 days | Bullish | 2/6 (33% vs 44%) | 18/34 (53% vs 53%) | 90/165 (55% vs 53%) p = 0.397; Mixed | +0.37% | 0.397 | 13/26 | At chance | 8 |
-| Sun in Virgo, Libra or Pisces with or aspected by benefics | Bearish | 4/4 (100% vs 53%) | 14/32 (44% vs 46%) | 79/164 (48% vs 46%) p = 0.275; Mixed | -0.40% | 0.275 | 9/26 | At chance | 7 |
-| Venus-Mars or Sun-Mars together in any sign | Bullish | 6/9 (67% vs 47%) | 19/30 (63% vs 52%) | 74/144 (51% vs 54%) p = 0.77; Mixed | +0.20% | 0.77 | 11/21 | At chance | 6 |
+| Venus-Mars or Sun-Mars together in any sign | Bullish | 6/9 (67% vs 47%) | 19/30 (63% vs 52%) | 75/145 (52% vs 54%) p = 0.74; Mixed | +0.20% | 0.74 | 11/21 | At chance | 6 |
 | Retrograde Mercury goes combust | Bullish | 0/4 (0% vs 45%) | 8/16 (50% vs 55%) | 44/80 (55% vs 54%) p = 0.464; Mixed | -0.04% | 0.464 | 13/26 | At chance | 3 |
 | Moon darshan on Friday or Saturday | Bullish | 2/4 (50% vs 50%) | 7/16 (44% vs 53%) | 40/79 (51% vs 53%) p = 0.733; Mixed | -0.35% | 0.733 | 9/26 | At chance | 5 |
 | Mercury turns direct from retrograde | Bullish | 2/4 (50% vs 48%) | 6/15 (40% vs 54%) | 35/74 (47% vs 54%) p = 0.888; Mixed | -0.18% | 0.888 | 9/26 | At chance | 3 |
@@ -70,7 +71,6 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 | Amavasya on Monday | Bearish | – | 2/7 (29% vs 45%) | 14/37 (38% vs 45%) p = 0.865; Mixed | -0.48% | 0.865 | 9/24 | At chance | 2 |
 | Mercury & Jupiter both retrograde (even in different signs) | Bullish | 1/2 (50% vs 47%) | 4/6 (67% vs 58%) | 16/29 (55% vs 56%) p = 0.622; Mixed | +0.62% | 0.622 | 11/24 | At chance | 1 |
 | Sun & Moon together at Sankranti entering time | Bullish | 0/1 (0% vs 48%) | 2/3 (67% vs 51%) | 16/27 (59% vs 53%) p = 0.343; Mixed | +0.15% | 0.343 | 5/13 | At chance | 0 |
-| Venus in Virgo with malefic | Bullish | – | 4/5 (80% vs 57%) | 12/26 (46% vs 55%) p = 0.856; Mixed | -0.59% | 0.856 | 7/17 | At chance | 1 |
 | Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) | Bullish | 1/2 (50% vs 32%) | 4/6 (67% vs 61%) | 17/26 (65% vs 56%) p = 0.232; Mixed | +9.87% | 0.232 | 17/26 | At chance | 2 |
 | Jupiter does Vedha of Venus | Bullish | 1/1 (100% vs 49%) | 2/2 (100% vs 51%) | 10/18 (56% vs 52%) p = 0.487; Mixed | -0.46% | 0.487 | 9/15 | At chance | 1 |
 | Mercury & Venus both in Pisces | Bearish | – | 1/2 (50% vs 28%) | 9/17 (53% vs 45%) p = 0.324; Mixed | +0.76% | 0.324 | 9/17 | At chance | 1 |
@@ -84,6 +84,7 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 | Chaitra Shukla Pratipada on Wednesday | Bullish | – | 1/1 (100% vs 53%) | 3/5 (60% vs 54%) p = 0.572; Mixed | +0.10% | 0.572 | 3/5 | Inconclusive | 1 |
 | Mercury-Venus mutual Vedha | Bearish | – | – | 3/5 (60% vs 47%) p = 0.435; Mixed | -0.39% | 0.435 | 3/5 | Inconclusive | 0 |
 | Mercury alone in Aries or Virgo | Bearish | 1/1 (100% vs 51%) | 1/7 (14% vs 47%) | 11/33 (33% vs 45%) p = 0.937; Failed | -0.68% | 0.937 | 7/22 | Did not hold up | 2 |
+| Venus in Virgo with malefic | Bullish | – | 4/5 (80% vs 57%) | 12/27 (44% vs 54%) p = 0.884; Failed | -0.79% | 0.884 | 7/17 | Did not hold up | 1 |
 | Saturn direct from retrograde | Bearish | 0/1 (0% vs 52%) | 1/4 (25% vs 49%) | 8/23 (35% vs 46%) p = 0.898; Failed | -1.49% | 0.898 | 8/23 | Did not hold up | 2 |
 | Jupiter turns direct from retrograde | Bullish | 0/1 (0% vs 48%) | 1/3 (33% vs 52%) | 9/21 (43% vs 54%) p = 0.9; Failed | -1.01% | 0.9 | 9/21 | Did not hold up | 1 |
 | Mercury does Vedha of Venus | Bullish | 1/1 (100% vs 48%) | 1/2 (50% vs 50%) | 8/18 (44% vs 55%) p = 0.865; Failed | -0.18% | 0.865 | 6/15 | Did not hold up | 1 |
@@ -111,8 +112,6 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 
 | Date | PR | Topic | Result |
 |---|---|---|---|
-| 2026-12-15 | #96 | Full refresh after PR #94; gold labels rebuilt with K-B1; gold trading test rerun | Moderate/High gold labels $137,650, worst fall -9.5%, Sharpe 0.49 (2013-19 0.48, 2020-26 0.49), better than 96.0% of 300 look-alikes: still promising (13 Dec: $143,187, 100%). Every strength $118,135, 64.0%: no better than luck. The December post-mortem and miss tracker now score the rebuilt labels; the published ones are shown beside them. |
-| 2026-12-15 | #96 | Where the calls went wrong: gold and silver misses of 10-14 Dec 2026 against every sky state, in our rules or not | 42 gold and 38 silver states tested; none beats chance (lowest BH q 0.99 gold, 1.00 silver); volatility normal. Strongest gold: Mars in Leo 278/575 up (48.3% vs 52.4%, p 0.0538, q 0.9925, halves 48.5/48.1), also on during the right days. Stations before the fall (Saturn 8-11 Dec, Jupiter 9-12 Dec): Jupiter stationary 122/248 up (49.2% vs 53.1%, p 0.2402, q 0.9925, halves 47.2/51.2); Saturn stationary 108/198 up (54.5% vs 53.0%, p 0.7192, q 0.9925, halves 55.0/54.1). Verdict: no planetary position explains the misses; the static bullish label does (published Bullish Low from U2 Mercury with the Sun; Bullish Moderate from K-B1 + U2 after the 15 Dec rebuild; both rules at chance). Watch list empty. Tracker added to refresh_all and the calendar. |
 | 2026-12-14 | #95 | Gold and silver, Mon 14 Dec 2026 scored; reading for Tue 15 Dec | 14 Dec: gold 3,686.5 (-1.53%), silver 42.03 (about -2.9%). Reading: no lean (not scored); calendar gold Bullish Low wrong, silver Bullish High wrong. Path: high 3,770 Sun 19:00 ET, slide overnight, main fall 09:00-12:00 ET into the Moon-Rahu conjunction (11:10) and Moon into Aquarius (12:06), low 3,676, then flat; both factors at chance since 2000. Yahoo revised 11 Dec: gold 3,753.4 -> 3,743.7 (the 13:20 settlement; 11 Dec now -0.06%, flat, direction against the 'up' reading); silver 43.88 -> 43.29, which matches no 11 Dec trade in Yahoo's intraday data (43.6-43.9): likely a data error, left as downloaded. 15 Dec: no lean; every factor at chance (Moon-Mars opposition 54% vs 53%; Moon opposite Mars and Jupiter 20/46, 43% vs 54%, p 0.23; Shatabhisha 51%; Tuesdays 52%; after a 1.5% fall 55% vs 53%); last Scorpio-Sun session 9/26 up (35% vs 53%, p 0.09), unsourced and one of ten tried. Calendar gold Bullish Low (no trade), silver Bullish High; 16 Dec gold no signal. |
 | 2026-12-13 | #95 | Gold trading test: our gold calls traded through the Aurum engine (zero-was-here/tradingbot) | Calendar gold label, Moderate and High only: $100k -> $143,187 (+2.79%/yr, worst fall -8.9%, Sharpe 0.61; 2013-19 0.93, 2020-26 0.36; better than 100.0% of look-alikes: promising: paper-trade it). Your gold karaka rules (net): $100k -> $167,234 (+4.02%/yr, worst fall -18.1%, Sharpe 0.59; 2013-19 1.29, 2020-26 -0.37; better than 97.0% of look-alikes: not stable: the gain came in one period only). Calendar gold label (every strength): $100k -> $90,296 (-0.78%/yr, worst fall -22.3%, Sharpe -0.14; 2013-19 0.0, 2020-26 -0.48; better than 55.7% of look-alikes: no better than luck). Gold model v1 (Brihat Samhita + Shadbala): $100k -> $106,379 (+0.47%/yr, worst fall -17.8%, Sharpe 0.11; 2013-19 0.41, 2020-26 -0.36; better than 34.7% of look-alikes: no better than luck). Just hold gold (always long): $100k -> $171,575 (+4.22%/yr, worst fall -15.6%, Sharpe 0.54; 2013-19 -0.0, 2020-26 0.86). Price trend only (Aurum's tsmom, no astrology): $100k -> $95,437 (-0.36%/yr, worst fall -17.3%, Sharpe -0.06; 2013-19 -0.36, 2020-26 0.18). Verdict: the gold Moderate/High labels are promising, not proven (paper-trade through 2027); karaka unstable (gain before 2020 only); everyday labels and v1 no better than luck. |
 | 2026-12-13 | #95 | Edge check with quant-trading-math removed (user) | Removed. The edge check's finding is kept in this log only (the entry of 12 Dec 2026): no call list passed the deflated Sharpe; clean lists 2 of 38 at p < 0.05 (1.9 expected), 0 after BH. |

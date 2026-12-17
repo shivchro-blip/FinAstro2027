@@ -7,12 +7,12 @@
    "base_rate": 7.5,
    "split": {
     "split": "2013-11-20",
-    "n_leads": 87,
+    "n_leads": 86,
     "n_held": 39,
-    "pooled_obs": 1275,
-    "pooled_exp": 1234.1,
+    "pooled_obs": 1268,
+    "pooled_exp": 1225.7,
     "pooled_lift": 1.03,
-    "pooled_p": 0.12506738304561305
+    "pooled_p": 0.11624981279907196
    },
    "fdr": [
     {
@@ -171,8 +171,8 @@
    "rules": {
     "n_scored": 358,
     "pooled": {
-     "worked": 41062,
-     "decided": 80205,
+     "worked": 41135,
+     "decided": 80375,
      "hit": 51.2,
      "base": 51.1
     },
@@ -203,10 +203,10 @@
     "split": "2013-11-20",
     "n_leads": 95,
     "n_held": 52,
-    "pooled_obs": 1231,
-    "pooled_exp": 1124.7,
+    "pooled_obs": 1232,
+    "pooled_exp": 1125.6,
     "pooled_lift": 1.09,
-    "pooled_p": 0.000803131026361845
+    "pooled_p": 0.0007984117597630963
    },
    "fdr": [
     {
@@ -383,8 +383,8 @@
    "rules": {
     "n_scored": 360,
     "pooled": {
-     "worked": 43926,
-     "decided": 86291,
+     "worked": 44023,
+     "decided": 86488,
      "hit": 50.9,
      "base": 50.9
     },
@@ -392,13 +392,13 @@
     "expected_p05": 18.0,
     "q10": 0,
     "walk_forward": {
-     "n_rules": 15,
-     "held": 8,
-     "worked": 566,
-     "decided": 979,
-     "hit": 58,
+     "n_rules": 14,
+     "held": 7,
+     "worked": 498,
+     "decided": 869,
+     "hit": 57,
      "base": 57,
-     "p": 0.3183
+     "p": 0.4088
     }
    },
    "xc": {
@@ -418,13 +418,13 @@
    "title": "Sun-Saturn conjunction in Navamsh (D9)",
    "tone": "Bearish",
    "spx": "95/187 (51% vs 43%, p 0.0139)",
-   "sensex": "100/202 (50% vs 43%, p 0.0361)"
+   "sensex": "99/202 (49% vs 43%, p 0.0487)"
   },
   {
    "title": "Mars-Jupiter 5/9 (Trine) (Strong Bearish Permutation & Combination)",
    "tone": "Bearish",
    "spx": "13/29 (45% vs 31%, p 0.0891)",
-   "sensex": "13/25 (52% vs 36%, p 0.0678)"
+   "sensex": "13/25 (52% vs 36%, p 0.0675)"
   },
   {
    "title": "Venus in Pisces",
@@ -436,7 +436,7 @@
    "title": "Mars-Jupiter 5/9 (Trine)",
    "tone": "Bearish",
    "spx": "13/29 (45% vs 31%, p 0.0891)",
-   "sensex": "13/25 (52% vs 36%, p 0.0678)"
+   "sensex": "13/25 (52% vs 36%, p 0.0675)"
   },
   {
    "title": "Mars-Saturn 4/10 (Kendra)",
@@ -460,7 +460,7 @@
    "title": "Moon-Rahu 6/8 (Shadashtak)",
    "tone": "Bullish",
    "spx": "335/546 (61% vs 59%, p 0.1396)",
-   "sensex": "359/585 (61% vs 58%, p 0.0342)"
+   "sensex": "360/586 (61% vs 58%, p 0.0323)"
   },
   {
    "title": "Moon-Saturn 4/10 (Kendra)",

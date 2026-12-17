@@ -49,6 +49,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -140,7 +144,7 @@ def direct_sunrise_yoga(mk, d):
     j = swe.rise_trans(j0, swe.SUN, swe.CALC_RISE | swe.BIT_DISC_CENTER | swe.BIT_NO_REFRACTION, (loc["lon"], loc["lat"], 0), 0, 0, swe.FLG_SWIEPH)[1][0]
     set_frame()
     f = swe.FLG_SWIEPH | swe.FLG_SIDEREAL
-    return int(((swe.calc_ut(j, swe.MOON, f)[0][0] + swe.calc_ut(j, swe.SUN, f)[0][0]) % 360) // ARC)
+    return int(((calc_ut_auto(j, swe.MOON, f)[0][0] + calc_ut_auto(j, swe.SUN, f)[0][0]) % 360) // ARC)
 
 
 # ------------------------------------------------------------------ prices and sessions

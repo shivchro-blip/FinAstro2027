@@ -1,5 +1,5 @@
 {
- "made": "2026-12-15 03:19 UTC",
+ "made": "2026-12-17 03:28 UTC",
  "start": "2026-11-01",
  "last": "2026-11-27",
  "hist_end": "2026-10-31",
@@ -3125,7 +3125,7 @@
     "tone": "Bearish",
     "strength": "Moderate",
     "market": "spx",
-    "record": "S&P 17/34 (50% vs 38%, p 0.1023); Sensex 18/31 (58% vs 39%, p 0.0218)",
+    "record": "S&P 17/34 (50% vs 38%, p 0.1023); Sensex 18/31 (58% vs 39%, p 0.0217)",
     "day": {
      "n": 592,
      "right": 283,
@@ -3178,7 +3178,7 @@
     "tone": "Bearish",
     "strength": "Moderate",
     "market": "sensex",
-    "record": "S&P 17/34 (50% vs 38%, p 0.1023); Sensex 18/31 (58% vs 39%, p 0.0218)",
+    "record": "S&P 17/34 (50% vs 38%, p 0.1023); Sensex 18/31 (58% vs 39%, p 0.0217)",
     "day": {
      "n": 673,
      "right": 329,
@@ -3443,27 +3443,27 @@
     "tone": "Bullish",
     "strength": "Moderate",
     "market": "spx",
-    "record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
+    "record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 360/586 (61% vs 58%, p 0.0323)",
     "day": {
-     "n": 822,
-     "right": 451,
+     "n": 823,
+     "right": 452,
      "wrong": 371,
      "hit": 54.9,
      "exp": 54.6,
-     "edge": 0.3,
-     "p": 0.8618,
-     "up_calls": 822,
+     "edge": 0.4,
+     "p": 0.8345,
+     "up_calls": 823,
      "down_calls": 0
     },
     "first_half": {
-     "n": 425,
-     "right": 227,
+     "n": 426,
+     "right": 228,
      "wrong": 198,
-     "hit": 53.4,
+     "hit": 53.5,
      "exp": 51.9,
-     "edge": 1.5,
-     "p": 0.5592,
-     "up_calls": 425,
+     "edge": 1.6,
+     "p": 0.5274,
+     "up_calls": 426,
      "down_calls": 0
     },
     "second_half": {
@@ -3478,17 +3478,17 @@
      "down_calls": 0
     },
     "five": {
-     "n": 1239,
-     "right": 747,
+     "n": 1241,
+     "right": 749,
      "wrong": 492,
-     "hit": 60.3,
+     "hit": 60.4,
      "exp": 59.3,
      "edge": 1.0,
-     "p": 0.7491,
-     "up_calls": 1239,
+     "p": 0.733,
+     "up_calls": 1241,
      "down_calls": 0
     },
-    "q": 0.9125
+    "q": 0.8836
    },
    {
     "id": "ta_s25_moon_rahu_6",
@@ -3496,27 +3496,27 @@
     "tone": "Bullish",
     "strength": "Moderate",
     "market": "sensex",
-    "record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 359/585 (61% vs 58%, p 0.0342)",
+    "record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 360/586 (61% vs 58%, p 0.0323)",
     "day": {
-     "n": 926,
-     "right": 511,
+     "n": 927,
+     "right": 512,
      "wrong": 415,
      "hit": 55.2,
      "exp": 54.6,
      "edge": 0.6,
-     "p": 0.7307,
-     "up_calls": 926,
+     "p": 0.7121,
+     "up_calls": 927,
      "down_calls": 0
     },
     "first_half": {
-     "n": 502,
-     "right": 273,
+     "n": 503,
+     "right": 274,
      "wrong": 229,
-     "hit": 54.4,
-     "exp": 53.9,
-     "edge": 0.4,
-     "p": 0.8567,
-     "up_calls": 502,
+     "hit": 54.5,
+     "exp": 54.0,
+     "edge": 0.5,
+     "p": 0.8217,
+     "up_calls": 503,
      "down_calls": 0
     },
     "second_half": {
@@ -3531,17 +3531,17 @@
      "down_calls": 0
     },
     "five": {
-     "n": 1292,
-     "right": 786,
+     "n": 1295,
+     "right": 789,
      "wrong": 506,
-     "hit": 60.8,
-     "exp": 57.5,
-     "edge": 3.3,
-     "p": 0.2752,
-     "up_calls": 1292,
+     "hit": 60.9,
+     "exp": 57.6,
+     "edge": 3.4,
+     "p": 0.2649,
+     "up_calls": 1295,
      "down_calls": 0
     },
-    "q": 0.822
+    "q": 0.8011
    },
    {
     "id": "ta_s25_venus_herschel_7",
@@ -4101,26 +4101,26 @@
       "down_calls": 341
      },
      "Moderate|d1": {
-      "n": 933,
+      "n": 932,
       "right": 504,
-      "wrong": 429,
-      "hit": 54.0,
+      "wrong": 428,
+      "hit": 54.1,
       "exp": 50.0,
-      "edge": 4.0,
-      "p": 0.0125,
+      "edge": 4.1,
+      "p": 0.0114,
       "up_calls": 437,
-      "down_calls": 496
+      "down_calls": 495
      },
      "Moderate|d5": {
-      "n": 1449,
+      "n": 1447,
       "right": 786,
-      "wrong": 663,
-      "hit": 54.2,
+      "wrong": 661,
+      "hit": 54.3,
       "exp": 50.0,
-      "edge": 4.2,
-      "p": 0.137,
+      "edge": 4.3,
+      "p": 0.1315,
       "up_calls": 685,
-      "down_calls": 764
+      "down_calls": 762
      },
      "High|d1": {
       "n": 866,
@@ -4145,48 +4145,48 @@
       "down_calls": 714
      },
      "Moderate or High|d1": {
-      "n": 1799,
+      "n": 1798,
       "right": 969,
-      "wrong": 830,
+      "wrong": 829,
       "hit": 53.9,
       "exp": 49.7,
       "edge": 4.2,
       "p": 0.0003,
       "up_calls": 790,
-      "down_calls": 1009
+      "down_calls": 1008
      },
      "Moderate or High|d5": {
-      "n": 2720,
+      "n": 2718,
       "right": 1520,
-      "wrong": 1200,
+      "wrong": 1198,
       "hit": 55.9,
       "exp": 49.7,
-      "edge": 6.1,
-      "p": 0.003,
+      "edge": 6.2,
+      "p": 0.0029,
       "up_calls": 1242,
-      "down_calls": 1478
+      "down_calls": 1476
      },
      "Any strength|d1": {
-      "n": 2316,
+      "n": 2315,
       "right": 1240,
-      "wrong": 1076,
-      "hit": 53.5,
+      "wrong": 1075,
+      "hit": 53.6,
       "exp": 49.8,
       "edge": 3.7,
       "p": 0.0003,
       "up_calls": 1074,
-      "down_calls": 1242
+      "down_calls": 1241
      },
      "Any strength|d5": {
-      "n": 3483,
+      "n": 3481,
       "right": 1934,
-      "wrong": 1549,
-      "hit": 55.5,
+      "wrong": 1547,
+      "hit": 55.6,
       "exp": 50.2,
       "edge": 5.4,
-      "p": 0.0034,
+      "p": 0.0032,
       "up_calls": 1664,
-      "down_calls": 1819
+      "down_calls": 1817
      },
      "Low, 2013-2026|d1": {
       "n": 251,
@@ -4259,14 +4259,14 @@
        "down_calls": 150
       },
       "Moderate|d5": {
-       "n": 716,
-       "right": 412,
+       "n": 717,
+       "right": 413,
        "wrong": 304,
-       "hit": 57.5,
+       "hit": 57.6,
        "exp": 55.3,
        "edge": 2.3,
-       "p": 0.5695,
-       "up_calls": 496,
+       "p": 0.5599,
+       "up_calls": 497,
        "down_calls": 220
       },
       "High|d1": {
@@ -4303,14 +4303,14 @@
        "down_calls": 162
       },
       "Moderate or High|d5": {
-       "n": 1120,
-       "right": 689,
+       "n": 1121,
+       "right": 690,
        "wrong": 431,
-       "hit": 61.5,
+       "hit": 61.6,
        "exp": 57.8,
-       "edge": 3.7,
-       "p": 0.2423,
-       "up_calls": 885,
+       "edge": 3.8,
+       "p": 0.2379,
+       "up_calls": 886,
        "down_calls": 235
       },
       "Any strength|d1": {
@@ -4325,14 +4325,14 @@
        "down_calls": 356
       },
       "Any strength|d5": {
-       "n": 1706,
-       "right": 982,
+       "n": 1707,
+       "right": 983,
        "wrong": 724,
        "hit": 57.6,
        "exp": 55.6,
        "edge": 2.0,
-       "p": 0.4464,
-       "up_calls": 1213,
+       "p": 0.4409,
+       "up_calls": 1214,
        "down_calls": 493
       }
      }
@@ -4364,26 +4364,26 @@
       "down_calls": 325
      },
      "Moderate|d1": {
-      "n": 1105,
+      "n": 1104,
       "right": 583,
-      "wrong": 522,
+      "wrong": 521,
       "hit": 52.8,
       "exp": 50.2,
       "edge": 2.6,
-      "p": 0.0828,
+      "p": 0.0787,
       "up_calls": 544,
-      "down_calls": 561
+      "down_calls": 560
      },
      "Moderate|d5": {
-      "n": 1560,
+      "n": 1558,
       "right": 868,
-      "wrong": 692,
-      "hit": 55.6,
+      "wrong": 690,
+      "hit": 55.7,
       "exp": 50.4,
       "edge": 5.3,
-      "p": 0.0547,
+      "p": 0.0527,
       "up_calls": 776,
-      "down_calls": 784
+      "down_calls": 782
      },
      "High|d1": {
       "n": 940,
@@ -4408,48 +4408,48 @@
       "down_calls": 740
      },
      "Moderate or High|d1": {
-      "n": 2045,
+      "n": 2044,
       "right": 1112,
-      "wrong": 933,
+      "wrong": 932,
       "hit": 54.4,
       "exp": 50.0,
       "edge": 4.4,
       "p": 0.0001,
       "up_calls": 966,
-      "down_calls": 1079
+      "down_calls": 1078
      },
      "Moderate or High|d5": {
-      "n": 2890,
+      "n": 2888,
       "right": 1653,
-      "wrong": 1237,
+      "wrong": 1235,
       "hit": 57.2,
-      "exp": 49.9,
-      "edge": 7.2,
+      "exp": 50.0,
+      "edge": 7.3,
       "p": 0.0003,
       "up_calls": 1366,
-      "down_calls": 1524
+      "down_calls": 1522
      },
      "Any strength|d1": {
-      "n": 2551,
+      "n": 2550,
       "right": 1388,
-      "wrong": 1163,
+      "wrong": 1162,
       "hit": 54.4,
       "exp": 50.2,
       "edge": 4.2,
       "p": 0.0,
       "up_calls": 1259,
-      "down_calls": 1292
+      "down_calls": 1291
      },
      "Any strength|d5": {
-      "n": 3670,
+      "n": 3668,
       "right": 2067,
-      "wrong": 1603,
-      "hit": 56.3,
+      "wrong": 1601,
+      "hit": 56.4,
       "exp": 50.3,
       "edge": 6.0,
       "p": 0.0008,
       "up_calls": 1821,
-      "down_calls": 1849
+      "down_calls": 1847
      },
      "Low, 2013-2026|d1": {
       "n": 230,
@@ -5153,11 +5153,11 @@
      },
      "sensex": {
       "h1": {
-       "worked": 189,
+       "worked": 190,
        "failed": 110,
        "hit": 63,
-       "base": 57,
-       "p": 0.0255
+       "base": 58,
+       "p": 0.0235
       },
       "h2": {
        "worked": 169,
@@ -6232,9 +6232,9 @@
     "n_leads": 24,
     "n_held": 15,
     "pooled_obs": 547,
-    "pooled_exp": 531.2,
+    "pooled_exp": 531.3,
     "pooled_lift": 1.03,
-    "pooled_p": 0.25339685962751884
+    "pooled_p": 0.2548074147533757
    },
    "silver": {
     "split": "2013-11-20",
@@ -6308,7 +6308,7 @@
    "where_note": "the 2027 calendar shows no watch windows",
    "supported": true,
    "title": "Gold and silver big-move watch windows are marked 'no proven lift'",
-   "evidence": "gold: 15 of 24 leads held in the second half; there 547 big days vs 531.2 expected (lift 1.03, p 0.25); silver: 3 of 17 leads held in the second half; there 330 big days vs 363.7 expected (lift 0.91, p 0.96)",
+   "evidence": "gold: 15 of 24 leads held in the second half; there 547 big days vs 531.3 expected (lift 1.03, p 0.25); silver: 3 of 17 leads held in the second half; there 330 big days vs 363.7 expected (lift 0.91, p 0.96)",
    "november": "Gold 3 big of 4 watch days; Silver 0 big of 0 watch days"
   },
   {

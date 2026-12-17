@@ -29,6 +29,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -55,7 +59,7 @@ def jd(t):
 
 
 def lon(t, body):
-    return swe.calc_ut(jd(t), body, FL)[0]
+    return calc_ut_auto(jd(t), body, FL)[0]
 
 
 def elong(t):
@@ -137,7 +141,7 @@ def scan(a, b, step=dt.timedelta(hours=1)):
     rows = []
     while t < b:
         j = jd(t)
-        p = {k: swe.calc_ut(j, v, FL)[0] for k, v in (("Moon", swe.MOON), ("Sun", swe.SUN), ("Mercury", swe.MERCURY), ("Mars", swe.MARS), ("Jupiter", swe.JUPITER))}
+        p = {k: calc_ut_auto(j, v, FL)[0] for k, v in (("Moon", swe.MOON), ("Sun", swe.SUN), ("Mercury", swe.MERCURY), ("Mars", swe.MARS), ("Jupiter", swe.JUPITER))}
         rows.append((t, p))
         t += step
     return rows
@@ -234,7 +238,7 @@ def station(body, a, b):
     """Station by the TROPICAL (geocentric) speed, as the astronomy layer and the document time it; the sidereal speed
     includes the drift of the ayanamsa and moves a slow planet's station by about an hour."""
     def spd(t):
-        return swe.calc_ut(jd(t), body, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3]
+        return calc_ut_auto(jd(t), body, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3]
     t, prev = a, spd(a) < 0
     while t < b:
         n = t + dt.timedelta(minutes=10)

@@ -170,44 +170,120 @@ class Grid:
     start: dt.datetime
     end: dt.datetime
     times: list = field(default_factory=list)
+    _competing_edges: list | None = field(default=None, repr=False)
 
     def __post_init__(self):
         t = self.start
+        if self.end < self.start:
+            raise ValueError("grid end must not precede start")
         while t <= self.end:
             self.times.append(t)
             t += STEP
+        if self.times[-1] < self.end:
+            self.times.append(self.end)
+
+    def competing_edges(self):
+        """Reuse independently refined primitive transitions across predicates.
+
+        This partitions hours where two or more observable astronomical states
+        change. Equal endpoint states can still conceal reversible crossings;
+        the separately registered root detector audits those cases.
+        """
+        if self._competing_edges is None:
+            result = []
+            for left, right in zip(self.times, self.times[1:]):
+                before = _primitive_state(snapshot(left))
+                after = _primitive_state(snapshot(right))
+                changed = [k for k in before.keys() & after.keys()
+                           if before[k] != after[k]]
+                if len(changed) < 2:
+                    result.append(())
+                    continue
+                edges = set()
+                for k in changed:
+                    edge = _refine(lambda x, key=k: _primitive_state(x).get(key),
+                                   left, right, before[k], dt.timedelta(seconds=1))
+                    if left < edge < right:
+                        edges.add(edge)
+                result.append(tuple(sorted(edges)))
+            self._competing_edges = result
+        return self._competing_edges
 
     def snaps(self):
         return [snapshot(t) for t in self.times]
 
 
-def _refine(fn, lo: dt.datetime, hi: dt.datetime, v_lo) -> dt.datetime:
-    while hi - lo > RESOLUTION:
+def _refine(fn, lo: dt.datetime, hi: dt.datetime, v_lo, resolution=RESOLUTION) -> dt.datetime:
+    if resolution <= dt.timedelta(0) or hi < lo:
+        raise ValueError("invalid refinement bracket or resolution")
+    while hi - lo > resolution:
         mid = lo + (hi - lo) / 2
-        mid = mid.replace(microsecond=0)
+        if resolution >= dt.timedelta(seconds=1):
+            mid = mid.replace(microsecond=0)
+        # A fractional grid endpoint can leave 1 < width < 2 seconds.
+        # Flooring the midpoint must still advance the lower bound.
+        if mid <= lo and resolution >= dt.timedelta(seconds=1):
+            mid += dt.timedelta(seconds=1)
+        if not lo < mid < hi:
+            mid = lo + (hi - lo) / 2
+        if not lo < mid < hi:
+            raise ValueError("resolution below datetime precision")
         if fn(snapshot(mid)) == v_lo:
             lo = mid
         else:
             hi = mid
-    return hi.replace(microsecond=0)
+    return hi
+
+
+def _primitive_state(s):
+    """Observed discontinuous primitives that support all catalogue factories.
+
+    Return a stable mapping even for synthetic snapshots with fewer bodies.
+    Roots for non-discrete angular and speed conditions are separate checks.
+    """
+    result = {}
+    for body in BODIES:
+        if body not in s:
+            continue
+        p = s[body]
+        for attr in ("sign_i", "nak_i", "nav_i", "retro", "fast", "slow"):
+            if hasattr(p, attr):
+                result[(body, attr)] = getattr(p, attr)
+    for attr in ("tithi", "paksha", "yoga"):
+        try:
+            result[("panchang", attr)] = getattr(s, attr)
+        except (AttributeError, KeyError):
+            pass
+    return result
 
 
 def _samples(times, fn):
-    """Split only hours with competing primitive transitions (e.g. phase and sign)."""
+    """Partition on registered keys and shared competing primitive transitions."""
+    grid = times if isinstance(times, Grid) else None
+    if grid is not None:
+        times = grid.times
+        competing = grid.competing_edges()
+    else:
+        competing = [() for _ in range(max(0, len(times) - 1))]
     keys = getattr(fn, "boundaries", ())
-    if not keys:
-        yield from times[1:]
-        return
     left = times[0]
     prev = snapshot(left)
-    for right in times[1:]:
+    prev_values = [key(prev) for key in keys]
+    for index, right in enumerate(times[1:]):
         cur = snapshot(right)
-        changed = [key for key in keys if key(prev) != key(cur)]
-        if len(changed) > 1:
-            edges = {_refine(key, left, right, key(prev)) for key in changed}
+        cur_values = [key(cur) for key in keys]
+        changed = [(key, before) for key, before, after in zip(keys, prev_values, cur_values)
+                   if before != after]
+        if len(changed) > 1 or competing[index]:
+            edges = set(competing[index])
+            if len(changed) > 1:
+                # Preserve distinct sub-resolution contact sets for opt-in rules.
+                precision = getattr(fn, "boundary_resolution", RESOLUTION)
+                edges.update(_refine(key, left, right, before, precision)
+                             for key, before in changed)
             yield from sorted(t for t in edges if left < t < right)
         yield right
-        left, prev = right, cur
+        left, prev, prev_values = right, cur, cur_values
 
 
 def value_windows(grid: Grid, fn) -> list[Window]:
@@ -215,10 +291,10 @@ def value_windows(grid: Grid, fn) -> list[Window]:
     out: list[Window] = []
     prev_t, prev_v = grid.times[0], fn(snapshot(grid.times[0]))
     cur_start, cur_open = prev_t, True
-    for t in _samples(grid.times, fn):
+    for t in _samples(grid, fn):
         v = fn(snapshot(t))
         if v != prev_v:
-            edge = _refine(fn, prev_t, t, prev_v)
+            edge = _refine(fn, prev_t, t, prev_v, getattr(fn, "boundary_resolution", RESOLUTION))
             out.append(Window(cur_start, edge, prev_v, open_start=cur_open))
             cur_start, cur_open = edge, False
         prev_t, prev_v = t, v
