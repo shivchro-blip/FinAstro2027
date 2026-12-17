@@ -77,7 +77,8 @@ def from_jd(x):
 
 
 def pos(x, b, sid=True):
-    r = E.calc_ut_checked(x, BODY[b] if b in BODY else b, FL | (swe.FLG_SIDEREAL if sid else 0))[0]
+    calc = E.calc_ut_checked if x >= E.PINNED_FILE_START_JD else E.calc_ut_before_pinned_files
+    r = calc(x, BODY[b] if b in BODY else b, FL | (swe.FLG_SIDEREAL if sid else 0))[0]
     return r[0] % 360, r[1], r[3]
 
 

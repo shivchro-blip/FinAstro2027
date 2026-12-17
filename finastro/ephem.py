@@ -142,6 +142,30 @@ def calc_ut_checked(jd: float, body: int, flags: int):
     return vals, returned
 
 
+# The pinned sepl_18/semo_18 files start at 1800-01-01 00:07:52 UT (JD 2378496.5055,
+# measured). Dates before PINNED_FILE_START_JD are outside the pinned files.
+PINNED_FILE_START_JD = 2378497.0
+MOSHIER_EXPLICIT_CALLS = 0
+
+
+def calc_ut_before_pinned_files(jd: float, body: int, flags: int):
+    """Explicit, audited Moshier calculation for dates before the pinned Swiss files.
+
+    Used only for the 18th-century reference charts (NYSE 1792, USA 1776). It
+    refuses any date the pinned files cover, so it can never mask a missing or
+    damaged file, and it verifies that Moshier was actually used.
+    """
+    global MOSHIER_EXPLICIT_CALLS
+    init()
+    if jd >= PINNED_FILE_START_JD:
+        raise RuntimeError(f"JD={jd} is covered by the pinned Swiss files; use calc_ut_checked")
+    vals, returned = swe.calc_ut(jd, body, (flags & ~swe.FLG_SWIEPH) | swe.FLG_MOSEPH)
+    if not returned & swe.FLG_MOSEPH:
+        raise RuntimeError(f"Explicit Moshier request not honoured at JD={jd}, body={body}: actual={returned}")
+    MOSHIER_EXPLICIT_CALLS += 1
+    return vals, returned
+
+
 def node_body() -> int:
     return swe.MEAN_NODE if CONF["node"] == "mean" else swe.TRUE_NODE
 

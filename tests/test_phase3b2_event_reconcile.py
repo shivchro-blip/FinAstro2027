@@ -29,4 +29,13 @@ def test_split_window_pairs_nearest_part():
     C = [ev("r", "2020-01-01T00:00:00+00:00", "2020-01-02T00:00:00+00:00"),
          ev("r", "2020-01-02T00:37:00+00:00", "2020-01-03T00:00:00+00:00")]
     r = er.reconcile(B, C)
-    assert r["paired"] == 1 and r["only_cand_n"] == 1 and r["only_base_n"] == 0
+    assert r["pairs"] == {"split": 1} and r["only_cand_n"] == 0 and r["only_base_n"] == 0
+
+
+def test_window_split_by_short_gap_is_one_component():
+    B = [ev("r", "2009-06-28T10:49:13+00:00", "2009-07-03T02:23:54+00:00")]
+    C = [ev("r", "2009-06-28T10:48:49+00:00", "2009-06-30T17:03:32+00:00"),
+         ev("r", "2009-06-30T17:09:26+00:00", "2009-07-03T02:23:34+00:00")]
+    r = er.reconcile(B, C)
+    assert r["pairs"] == {"split": 1} and r["only_cand_n"] == 0 and r["only_base_n"] == 0
+    assert r["large_moves_n"] == 0 and r["splits"][0]["gaps_s"] == [354.0]

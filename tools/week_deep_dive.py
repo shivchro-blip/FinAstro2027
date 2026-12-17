@@ -57,7 +57,8 @@ def lon(x, b, sid=True):
     if b in T.BODY:
         return T.pos(x, b, sid)[0]
     if b in EXTRA:
-        r = E.calc_ut_checked(x, EXTRA[b], swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0][0]
+        calc = E.calc_ut_checked if x >= E.PINNED_FILE_START_JD else E.calc_ut_before_pinned_files
+        r = calc(x, EXTRA[b], swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0][0]
         return r % 360
     n = E.calc_ut_checked(x, swe.MEAN_NODE, swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0][0] % 360
     return n if b == "Rahu" else (n + 180) % 360

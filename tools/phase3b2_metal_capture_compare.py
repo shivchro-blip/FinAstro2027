@@ -186,7 +186,7 @@ def compare(b, c):
 BODIES = ("Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Rahu")
 
 
-def ingress_roots(ephe, t0, t1, step=30, tol=0.001):
+def ingress_roots(ephe, t0, t1, step=30, tol=0.001, pada=False):
     import swisseph as swe
     ephe = pathlib.Path(ephe)
     for f, h in PINNED.items():
@@ -205,7 +205,7 @@ def ingress_roots(ephe, t0, t1, step=30, tol=0.001):
         if not (fl & swe.FLG_SWIEPH and fl & swe.FLG_SIDEREAL):
             raise RuntimeError(f"unexpected returned flags {fl}")
         lon = x[0] % 360
-        return int(lon // 30), int(lon // (360 / 27))
+        return (int(lon // 30), int(lon // (360 / 27))) + ((int(lon // (360 / 108)),) if pada else ())
 
     out = []
     for b in BODIES:
@@ -222,7 +222,7 @@ def ingress_roots(ephe, t0, t1, step=30, tol=0.001):
                     else:
                         hi = m
                 out.append({"root": hi.isoformat(timespec="milliseconds"), "body": b,
-                            "kind": "sign" if v[0] != s[0] else "nakshatra",
+                            "kind": "sign" if v[0] != s[0] else "nakshatra" if v[1] != s[1] else "pada",
                             "from": list(s), "to": list(v)})
             t, s = u, v
     return sorted(out, key=lambda r: r["root"])

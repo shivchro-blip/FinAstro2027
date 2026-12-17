@@ -39,3 +39,20 @@ The 2027 moon layer was regenerated in disposable baseline and candidate checkou
 - Ends: 5 of 11 are within 1 s. Six are late by 3.7, 7.1, 19.7, 15.8, 8.2 and 27.6 s, the same as at baseline. A navamsa-only change is a single-primitive transition, so it is bisected to `RESOLUTION = 30 s`. Only steps with competing transitions, or rules with `boundary_resolution`, are refined to 1 s.
 
 This 30-s policy predates Phase 3B.2 and is unchanged. Lowering it to 1 s would move many single-transition boundaries by up to 30 s, and could move some across a 17:00 ET session cutoff, as the 2021-01-27 Venus case shows. That needs a separately authorized, versioned replay. Recommendation: decide the policy explicitly. Evidence: [phase3b2_d9_ends.json](phase3b2_d9_ends.json).
+
+## Workstream B — full historical event reconciliation (2026-12-17)
+`tools/phase3b2_event_reconcile.py` replaces the overlap-graph components of the 16 Dec structural comparison with a deterministic one-to-one assignment per rule (exact (start, end) first, then nearest |Δstart|+|Δend| among overlapping or ≤ 60 s candidates within 3 days), followed by a split pass (one baseline window covered end to end, within 60 s, by ≥ 2 candidate windows of the same rule). Inputs: the full refresh exports of baseline 78a23a3 (161,252 rows, content SHA 47d75444…) and candidate 85167ba (161,502 rows, content SHA cfe6e459…), both built locally from the same pinned Swiss files. The baseline export's content equals the committed main copy built 23 Nov (self-test: 161,252 exact pairs). Ledger: `docs/phase3b2_event_reconciliation.json`.
+
+| Class | Baseline rows | Candidate rows |
+|---|---|---|
+| Exact (same start and end) | 35,145 | 35,145 |
+| One-to-one boundary shift, both ends ≤ 60 s (all ends ≤ 30 s except 3 starts at 30–60 s) | 125,892 | 125,892 |
+| One-to-one, start later by 76–3,399 s (premature baseline start) | 180 | 180 |
+| Split: one baseline window → two candidate windows, gap ≤ 1 h | 35 | 70 |
+| New candidate fragment ≤ 1 h, no baseline counterpart | 0 | 215 |
+| Unmatched baseline | 0 | 0 |
+| **Total** | **161,252** | **161,502** |
+
+No paired row changes tone. Independent check (direct swisseph, pinned hashes and returned flags verified, Sun–Rahu only; Uranus, Neptune and Pluto not modelled): 211 of the 215 new fragments have both ends within 1 s of a single-body sign, nakshatra or pada (navamsa) root and the other 4 have one end on such a root (the other end involves Herschel or a Moon aspect); 179 of the 180 late-start pairs have the candidate start within 1 s of a root with exactly one or two roots between the baseline and candidate starts, as expected for an exit and re-entry hidden inside a 30-minute grid step; the remaining one (`ta_d9_moon_pluto`, 2004-11-02) depends on Pluto. 169 of the 215 fragments and 177 of the 180 late starts are D9 (navamsa) rules.
+
+This resolves the 8,299 "unexplained" many-to-many components of the 16 Dec comparison: they were artefacts of grouping by interval overlap (adjacent windows of dense Moon and D9 rules chained into one component), not unexplained events. Every one of the 250 extra candidate rows is accounted for (35 split halves + 215 fragments), and none of the 161,252 baseline rows is lost.

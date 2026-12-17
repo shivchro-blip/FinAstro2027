@@ -126,3 +126,24 @@ def test_sampling_fast_path_preserves_windows():
     assert vals == [True, False, True]
     assert w[1].start.astimezone(t0.tzinfo).strftime("%H:%M:%S") == "21:01:05"
     assert w[1].end.astimezone(t0.tzinfo).strftime("%H:%M:%S") == "21:38:05"
+
+
+def test_pre_1800_reference_charts_use_explicit_audited_moshier():
+    """NYSE 1792 is before the pinned files: implicit fallback fails, the explicit route is audited."""
+    import pytest
+    import swisseph as swe
+    from finastro import ephem as E
+    jd = 2375712.129166667  # NYSE natal chart, 17 May 1792
+    fl = swe.FLG_SWIEPH | swe.FLG_SPEED | swe.FLG_SIDEREAL
+    with pytest.raises(RuntimeError, match="fallback"):
+        E.calc_ut_checked(jd, swe.SUN, fl)
+    before = E.MOSHIER_EXPLICIT_CALLS
+    vals, returned = E.calc_ut_before_pinned_files(jd, swe.SUN, fl)
+    assert returned & swe.FLG_MOSEPH and not returned & swe.FLG_SWIEPH
+    assert E.MOSHIER_EXPLICIT_CALLS == before + 1
+    ref, _ = swe.calc_ut(jd, swe.SUN, swe.FLG_MOSEPH | swe.FLG_SPEED | swe.FLG_SIDEREAL)
+    assert vals[0] == ref[0]
+    with pytest.raises(RuntimeError, match="covered by the pinned"):
+        E.calc_ut_before_pinned_files(E.PINNED_FILE_START_JD, swe.SUN, fl)
+    # the first date the explicit interface refuses is served by the Swiss files
+    assert E.calc_ut_checked(E.PINNED_FILE_START_JD, swe.SUN, fl)[1] & swe.FLG_SWIEPH

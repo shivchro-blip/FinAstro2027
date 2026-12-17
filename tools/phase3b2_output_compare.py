@@ -16,7 +16,7 @@ import json
 import pathlib
 import re
 
-VOLATILE_KEYS = re.compile(r"(generated|generated_at|generated_utc|frozen_at|built|built_at|timestamp|created|created_at|run_at|as_of_utc|^now)$", re.I)
+VOLATILE_KEYS = re.compile(r"(generated|generated_at|generated_utc|frozen_at|built|built_at|timestamp|created|created_at|run_at|as_of_utc|^made|^now)$", re.I)
 VOLATILE_TEXT = [
     re.compile(r"^DTSTAMP:.*$", re.M),
     re.compile(r"(Generated|generated|Built|built|Updated|updated)( on| at)?:? \d{4}-\d\d-\d\d[ T]\d\d:\d\d(:\d\d)?( ?(UTC|ET|EST|EDT|Z))?"),
