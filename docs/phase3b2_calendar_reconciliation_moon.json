@@ -1,0 +1,418 @@
+{
+ "end_shift_hist": {
+  "0": 1787,
+  "<=1s": 72,
+  "<=30s": 2706
+ },
+ "events": [
+  4566,
+  4578
+ ],
+ "ingress_checks": [
+  {
+   "end": "2027-08-13T15:33:43+00:00",
+   "end_root": "Moon pada",
+   "end_root_offset_s": 0.017,
+   "rule_id": "ta_d9_moon_mars@general",
+   "set": "only_cand",
+   "start": "2027-08-13T15:03:36+00:00",
+   "start_root": "Mars nakshatra",
+   "start_root_offset_s": 0.705
+  },
+  {
+   "end": "2027-10-17T06:34:29+00:00",
+   "end_root": "Moon pada",
+   "end_root_offset_s": 0.124,
+   "rule_id": "ta_d9_moon_mars@general",
+   "set": "only_cand",
+   "start": "2027-10-17T06:03:28+00:00",
+   "start_root": "Mars pada",
+   "start_root_offset_s": 0.774
+  },
+  {
+   "end": "2027-11-18T03:26:47+00:00",
+   "end_root": "Moon pada",
+   "end_root_offset_s": 0.535,
+   "rule_id": "ta_d9_moon_mars@general",
+   "set": "only_cand",
+   "start": "2027-11-18T03:15:54+00:00",
+   "start_root": "Mars sign",
+   "start_root_offset_s": 0.93
+  },
+  {
+   "end": "2027-01-11T19:14:23+00:00",
+   "end_root": "Mercury pada",
+   "end_root_offset_s": 0.498,
+   "rule_id": "ta_d9_moon_mercury@general",
+   "set": "only_cand",
+   "start": "2027-01-11T19:01:16+00:00",
+   "start_root": "Moon pada",
+   "start_root_offset_s": 0.337
+  },
+  {
+   "end": "2027-04-18T17:56:39+00:00",
+   "end_root": "Moon pada",
+   "end_root_offset_s": 0.676,
+   "rule_id": "ta_d9_moon_mercury@general",
+   "set": "only_cand",
+   "start": "2027-04-18T17:28:27+00:00",
+   "start_root": "Mercury pada",
+   "start_root_offset_s": 0.283
+  },
+  {
+   "end": "2027-05-16T18:04:40+00:00",
+   "end_root": "Mercury pada",
+   "end_root_offset_s": 0.012,
+   "rule_id": "ta_d9_moon_mercury@general",
+   "set": "only_cand",
+   "start": "2027-05-16T18:00:11+00:00",
+   "start_root": "Moon pada",
+   "start_root_offset_s": 0.005
+  },
+  {
+   "end": "2027-02-10T04:32:10+00:00",
+   "end_root": "Moon pada",
+   "end_root_offset_s": 0.714,
+   "rule_id": "ta_d9_moon_venus@general",
+   "set": "only_cand",
+   "start": "2027-02-10T04:07:33+00:00",
+   "start_root": "Venus nakshatra",
+   "start_root_offset_s": 0.219
+  },
+  {
+   "end": "2027-02-13T00:58:28+00:00",
+   "end_root": "Venus pada",
+   "end_root_offset_s": 0.939,
+   "rule_id": "ta_d9_moon_venus@general",
+   "set": "only_cand",
+   "start": "2027-02-13T00:26:22+00:00",
+   "start_root": "Moon nakshatra",
+   "start_root_offset_s": 0.593
+  },
+  {
+   "end": "2027-05-04T15:50:03+00:00",
+   "end_root": "Moon pada",
+   "end_root_offset_s": 0.623,
+   "rule_id": "ta_d9_moon_venus@general",
+   "set": "only_cand",
+   "start": "2027-05-04T15:36:36+00:00",
+   "start_root": "Venus pada",
+   "start_root_offset_s": 0.333
+  },
+  {
+   "end": "2027-05-15T06:49:45+00:00",
+   "end_root": "Sun sign",
+   "end_root_offset_s": 0.458,
+   "rule_id": "ta_d9_sun_moon@general",
+   "set": "only_cand",
+   "start": "2027-05-15T06:30:26+00:00",
+   "start_root": "Moon nakshatra",
+   "start_root_offset_s": 0.553
+  },
+  {
+   "end": "2027-10-03T12:54:27+00:00",
+   "end_root": "Venus sign",
+   "end_root_offset_s": 0.778,
+   "rule_id": "ta_s25_moon_venus_3@general",
+   "set": "only_cand",
+   "start": "2027-10-03T12:26:51+00:00",
+   "start_root": "Moon sign",
+   "start_root_offset_s": 0.653
+  }
+ ],
+ "ingress_summary": {
+  "both_ends_within_1s_of_root": 11,
+  "checked": 11
+ },
+ "input_sha256": {
+  "base_content": "f112e77ddd4904cb88384ab4931b7bc2afcd7d633ccf4077e49537d80b936b0c",
+  "base_file": "b2268443f5c634ace3f882082508142c4f5813f9c6fc4f0575958b038a9e229c",
+  "cand_content": "aeb257334c0c4e35a47ad1e21140f03d8a9d799b43e8a39089fcc42dfeb9ef79",
+  "cand_file": "acb4e66c4326d6cf256ae00170234df9af90f46097cdc968d5ad022e7330e55f"
+ },
+ "large_moves": [
+  {
+   "base": [
+    "2027-01-15T18:21:33+00:00",
+    "2027-01-16T00:22:30+00:00"
+   ],
+   "cand": [
+    "2027-01-15T18:35:44+00:00",
+    "2027-01-16T00:22:30+00:00"
+   ],
+   "end_shift_s": 0.0,
+   "rule_id": "ta_d9_moon_mercury@general",
+   "start_shift_s": 851.0
+  },
+  {
+   "base": [
+    "2027-04-15T04:04:13+00:00",
+    "2027-04-15T09:45:00+00:00"
+   ],
+   "cand": [
+    "2027-04-15T04:24:12+00:00",
+    "2027-04-15T09:44:36+00:00"
+   ],
+   "end_shift_s": -24.0,
+   "rule_id": "ta_d9_moon_mercury@general",
+   "start_shift_s": 1199.0
+  },
+  {
+   "base": [
+    "2027-03-04T20:06:05+00:00",
+    "2027-03-05T02:49:13+00:00"
+   ],
+   "cand": [
+    "2027-03-04T20:09:16+00:00",
+    "2027-03-05T02:49:13+00:00"
+   ],
+   "end_shift_s": 0.0,
+   "rule_id": "ta_d9_moon_venus@general",
+   "start_shift_s": 191.0
+  },
+  {
+   "base": [
+    "2027-03-24T07:54:22+00:00",
+    "2027-03-24T13:56:15+00:00"
+   ],
+   "cand": [
+    "2027-03-24T07:58:26+00:00",
+    "2027-03-24T13:55:47+00:00"
+   ],
+   "end_shift_s": -28.0,
+   "rule_id": "ta_d9_moon_venus@general",
+   "start_shift_s": 244.0
+  },
+  {
+   "base": [
+    "2027-05-23T20:21:33+00:00",
+    "2027-05-24T03:10:46+00:00"
+   ],
+   "cand": [
+    "2027-05-23T20:28:25+00:00",
+    "2027-05-24T03:10:46+00:00"
+   ],
+   "end_shift_s": 0.0,
+   "rule_id": "ta_d9_moon_venus@general",
+   "start_shift_s": 412.0
+  },
+  {
+   "base": [
+    "2027-07-09T06:13:07+00:00",
+    "2027-07-09T11:58:35+00:00"
+   ],
+   "cand": [
+    "2027-07-09T06:28:02+00:00",
+    "2027-07-09T11:58:35+00:00"
+   ],
+   "end_shift_s": 0.0,
+   "rule_id": "ta_d9_moon_venus@general",
+   "start_shift_s": 895.0
+  },
+  {
+   "base": [
+    "2027-03-08T09:20:09+00:00",
+    "2027-03-08T15:50:37+00:00"
+   ],
+   "cand": [
+    "2027-03-08T09:28:43+00:00",
+    "2027-03-08T15:50:37+00:00"
+   ],
+   "end_shift_s": 0.0,
+   "rule_id": "ta_d9_sun_moon@general",
+   "start_shift_s": 514.0
+  },
+  {
+   "base": [
+    "2027-07-20T12:01:52+00:00",
+    "2027-07-20T18:48:45+00:00"
+   ],
+   "cand": [
+    "2027-07-20T12:11:30+00:00",
+    "2027-07-20T18:48:45+00:00"
+   ],
+   "end_shift_s": 0.0,
+   "rule_id": "ta_d9_sun_moon@general",
+   "start_shift_s": 578.0
+  },
+  {
+   "base": [
+    "2027-05-22T04:48:16+00:00",
+    "2027-05-22T11:20:37+00:00"
+   ],
+   "cand": [
+    "2027-05-22T04:59:47+00:00",
+    "2027-05-22T11:20:33+00:00"
+   ],
+   "end_shift_s": -4.0,
+   "rule_id": "ta_d9_sun_moon@general",
+   "start_shift_s": 691.0
+  },
+  {
+   "base": [
+    "2027-09-24T04:27:39+00:00",
+    "2027-09-24T10:28:35+00:00"
+   ],
+   "cand": [
+    "2027-09-24T04:47:50+00:00",
+    "2027-09-24T10:28:32+00:00"
+   ],
+   "end_shift_s": -3.0,
+   "rule_id": "ta_d9_sun_moon@general",
+   "start_shift_s": 1211.0
+  },
+  {
+   "base": [
+    "2027-03-11T17:20:37+00:00",
+    "2027-03-11T23:54:22+00:00"
+   ],
+   "cand": [
+    "2027-03-11T17:54:23+00:00",
+    "2027-03-11T23:54:18+00:00"
+   ],
+   "end_shift_s": -4.0,
+   "rule_id": "ta_d9_sun_moon@general",
+   "start_shift_s": 2026.0
+  }
+ ],
+ "large_moves_n": 11,
+ "only_base": [],
+ "only_base_by_rule": {},
+ "only_base_by_tone": {},
+ "only_base_duration": {},
+ "only_base_n": 0,
+ "only_cand": [
+  {
+   "duration_s": 1807.0,
+   "end": "2027-08-13T15:33:43+00:00",
+   "rule_id": "ta_d9_moon_mars@general",
+   "start": "2027-08-13T15:03:36+00:00",
+   "tone": "Bullish"
+  },
+  {
+   "duration_s": 1861.0,
+   "end": "2027-10-17T06:34:29+00:00",
+   "rule_id": "ta_d9_moon_mars@general",
+   "start": "2027-10-17T06:03:28+00:00",
+   "tone": "Bullish"
+  },
+  {
+   "duration_s": 653.0,
+   "end": "2027-11-18T03:26:47+00:00",
+   "rule_id": "ta_d9_moon_mars@general",
+   "start": "2027-11-18T03:15:54+00:00",
+   "tone": "Bullish"
+  },
+  {
+   "duration_s": 787.0,
+   "end": "2027-01-11T19:14:23+00:00",
+   "rule_id": "ta_d9_moon_mercury@general",
+   "start": "2027-01-11T19:01:16+00:00",
+   "tone": "Temporary"
+  },
+  {
+   "duration_s": 1692.0,
+   "end": "2027-04-18T17:56:39+00:00",
+   "rule_id": "ta_d9_moon_mercury@general",
+   "start": "2027-04-18T17:28:27+00:00",
+   "tone": "Temporary"
+  },
+  {
+   "duration_s": 269.0,
+   "end": "2027-05-16T18:04:40+00:00",
+   "rule_id": "ta_d9_moon_mercury@general",
+   "start": "2027-05-16T18:00:11+00:00",
+   "tone": "Temporary"
+  },
+  {
+   "duration_s": 1477.0,
+   "end": "2027-02-10T04:32:10+00:00",
+   "rule_id": "ta_d9_moon_venus@general",
+   "start": "2027-02-10T04:07:33+00:00",
+   "tone": "Bearish"
+  },
+  {
+   "duration_s": 1926.0,
+   "end": "2027-02-13T00:58:28+00:00",
+   "rule_id": "ta_d9_moon_venus@general",
+   "start": "2027-02-13T00:26:22+00:00",
+   "tone": "Bearish"
+  },
+  {
+   "duration_s": 807.0,
+   "end": "2027-05-04T15:50:03+00:00",
+   "rule_id": "ta_d9_moon_venus@general",
+   "start": "2027-05-04T15:36:36+00:00",
+   "tone": "Bearish"
+  },
+  {
+   "duration_s": 1159.0,
+   "end": "2027-05-15T06:49:45+00:00",
+   "rule_id": "ta_d9_sun_moon@general",
+   "start": "2027-05-15T06:30:26+00:00",
+   "tone": "Bullish"
+  },
+  {
+   "duration_s": 1656.0,
+   "end": "2027-10-03T12:54:27+00:00",
+   "rule_id": "ta_s25_moon_venus_3@general",
+   "start": "2027-10-03T12:26:51+00:00",
+   "tone": "Bearish"
+  }
+ ],
+ "only_cand_by_rule": {
+  "ta_d9_moon_mars@general": 3,
+  "ta_d9_moon_mercury@general": 3,
+  "ta_d9_moon_venus@general": 3,
+  "ta_d9_sun_moon@general": 1,
+  "ta_s25_moon_venus_3@general": 1
+ },
+ "only_cand_by_tone": {
+  "Bearish": 4,
+  "Bullish": 4,
+  "Temporary": 3
+ },
+ "only_cand_duration": {
+  "<=1h": 11
+ },
+ "only_cand_n": 11,
+ "paired": 4565,
+ "pairs": {
+  "exact": 850,
+  "shift": 3715,
+  "split": 1
+ },
+ "split_gap_hist": {
+  "<=1h": 1
+ },
+ "splits": [
+  {
+   "base": [
+    "2027-10-01T07:56:43+00:00",
+    "2027-10-05T20:45:28+00:00"
+   ],
+   "cand": [
+    [
+     "2027-10-01T07:56:42+00:00",
+     "2027-10-03T12:26:51+00:00"
+    ],
+    [
+     "2027-10-03T12:54:27+00:00",
+     "2027-10-05T20:45:26+00:00"
+    ]
+   ],
+   "gaps_s": [
+    1656.0
+   ],
+   "rule_id": "ta_s25_moon_venus_2@general",
+   "tone": "Mild"
+  }
+ ],
+ "start_shift_hist": {
+  "0": 1666,
+  "<=1s": 73,
+  "<=30s": 2815,
+  ">30s": 11
+ },
+ "tone_changes_in_pairs": {}
+}

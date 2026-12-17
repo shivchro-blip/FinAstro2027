@@ -20,40 +20,40 @@
       "73/154 (47% vs 40%)"
      ],
      [
+      "Moon-Herschel 3/11 (Trikadash)",
+      "Bullish",
+      "Consistent",
+      "316/531 (60% vs 59%)"
+     ],
+     [
       "Moon-Mars 7th (opposition)",
       "Bullish",
       "Consistent",
-      "166/273 (61% vs 59%)"
+      "167/274 (61% vs 59%)"
      ],
      [
       "Moon-Mercury 4/10 (Kendra)",
       "Bullish",
       "Consistent",
-      "351/587 (60% vs 59%)"
-     ],
-     [
-      "Moon-Mercury 5/9 (Trine)",
-      "Bullish",
-      "Consistent",
-      "348/584 (60% vs 59%)"
+      "352/589 (60% vs 59%)"
      ],
      [
       "Moon-Neptune 3/11 (Trikadash)",
       "Bullish",
       "Strongest",
-      "331/533 (62% vs 59%)"
+      "331/532 (62% vs 59%)"
      ],
      [
       "Sun-Moon 4/10 (Kendra)",
       "Bullish",
       "Consistent",
-      "350/582 (60% vs 59%)"
+      "349/581 (60% vs 59%)"
      ],
      [
       "Sun-Moon conjunction in Navamsh (D9)",
       "Bullish",
       "Consistent",
-      "1528/2564 (60% vs 59%)"
+      "1541/2587 (60% vs 59%)"
      ],
      [
       "Venus-Rahu 6/8 (Shadashtak)",
@@ -98,31 +98,31 @@
       "Mercury-Venus 2/12 (Dwidwadash)",
       "Bullish",
       "Consistent",
-      "169/284 (60% vs 59%)"
+      "170/285 (60% vs 59%)"
      ],
      [
       "Moon-Herschel 5/9 (Trine)",
       "Bullish",
       "Strongest",
-      "348/570 (61% vs 58%)"
+      "347/569 (61% vs 58%)"
      ],
      [
       "Moon-Mercury 6/8 (Shadashtak)",
       "Bullish",
       "Consistent",
-      "379/638 (59% vs 58%)"
+      "380/641 (59% vs 58%)"
      ],
      [
       "Moon-Saturn 3/11 (Trikadash)",
       "Bullish",
       "Consistent",
-      "345/583 (59% vs 58%)"
+      "344/582 (59% vs 58%)"
      ],
      [
       "Saturn-Moon Vedha",
       "Bullish",
       "Consistent",
-      "179/293 (61% vs 58%)"
+      "178/292 (61% vs 58%)"
      ]
     ],
     "move": 1.08
@@ -148,34 +148,34 @@
       "138/217 (64% vs 59%)"
      ],
      [
+      "Moon-Herschel 3/11 (Trikadash)",
+      "Bullish",
+      "Consistent",
+      "316/531 (60% vs 59%)"
+     ],
+     [
       "Moon-Mars 7th (opposition)",
       "Bullish",
       "Consistent",
-      "166/273 (61% vs 59%)"
-     ],
-     [
-      "Moon-Mercury 5/9 (Trine)",
-      "Bullish",
-      "Consistent",
-      "348/584 (60% vs 59%)"
+      "167/274 (61% vs 59%)"
      ],
      [
       "Sun-Moon 4/10 (Kendra)",
       "Bullish",
       "Consistent",
-      "350/582 (60% vs 59%)"
+      "349/581 (60% vs 59%)"
      ],
      [
       "Sun-Moon 6/8 (Shadashtak)",
       "Bullish",
       "Consistent",
-      "335/563 (60% vs 59%)"
+      "336/564 (60% vs 59%)"
      ],
      [
       "Sun-Moon conjunction in Navamsh (D9)",
       "Bullish",
       "Consistent",
-      "1528/2564 (60% vs 59%)"
+      "1541/2587 (60% vs 59%)"
      ]
     ],
     "move": 4.73
@@ -214,7 +214,7 @@
       "Mercury-Herschel conjunction in Navamsh (D9)",
       "Bullish",
       "Strongest",
-      "150/239 (63% vs 58%)"
+      "151/241 (63% vs 58%)"
      ],
      [
       "Moon-Herschel 2/12 (Dwidwadash)",
@@ -226,7 +226,7 @@
       "Moon-Mercury 6/8 (Shadashtak)",
       "Bullish",
       "Consistent",
-      "379/638 (59% vs 58%)"
+      "380/641 (59% vs 58%)"
      ]
     ],
     "move": -1.77
@@ -236,61 +236,61 @@
  "test": {
   "spx": {
    "market": "S&P 500",
-   "n_rules_h1": 34,
+   "n_rules_h1": 36,
    "results": {
     "same day, bullish net": {
-     "n": 2232,
-     "right": 54.6,
-     "base": 54.2,
-     "p": 0.6934
+     "n": 2566,
+     "right": 54.1,
+     "base": 54.0,
+     "p": 0.9327
     },
     "same day, bearish net": {
-     "n": 582,
-     "right": 46.4,
-     "base": 46.2,
-     "p": 0.916
+     "n": 375,
+     "right": 44.5,
+     "base": 46.1,
+     "p": 0.5546
     },
     "next 5 sessions, bullish net": {
-     "n": 2232,
-     "right": 61.2,
-     "base": 60.0,
-     "p": 0.2705
+     "n": 2566,
+     "right": 61.1,
+     "base": 59.8,
+     "p": 0.1761
     },
     "next 5 sessions, bearish net": {
-     "n": 582,
-     "right": 45.0,
-     "base": 40.4,
-     "p": 0.0233
+     "n": 375,
+     "right": 43.2,
+     "base": 40.0,
+     "p": 0.2004
     }
    }
   },
   "sensex": {
    "market": "BSE Sensex",
-   "n_rules_h1": 46,
+   "n_rules_h1": 44,
    "results": {
     "same day, bullish net": {
-     "n": 3046,
-     "right": 53.3,
-     "base": 53.2,
-     "p": 0.9568
+     "n": 3121,
+     "right": 53.2,
+     "base": 53.3,
+     "p": 0.9684
     },
     "same day, bearish net": {
-     "n": 79,
-     "right": 43.0,
-     "base": 46.5,
-     "p": 0.537
+     "n": 25,
+     "right": 40.0,
+     "base": 46.9,
+     "p": 0.4894
     },
     "next 5 sessions, bullish net": {
-     "n": 3046,
+     "n": 3121,
      "right": 56.8,
      "base": 56.8,
-     "p": 0.955
+     "p": 0.9999
     },
     "next 5 sessions, bearish net": {
-     "n": 79,
-     "right": 43.0,
-     "base": 43.3,
-     "p": 0.963
+     "n": 25,
+     "right": 52.0,
+     "base": 44.0,
+     "p": 0.422
     }
    }
   }

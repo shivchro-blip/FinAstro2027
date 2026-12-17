@@ -22,6 +22,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -40,14 +44,14 @@ GIVEN = {"trine": dict(enter="2027-02-14", exact=["2027-04-03 08:59", "2027-07-1
 def sep(t):
     u = t.astimezone(UTC)
     j = swe.julday(u.year, u.month, u.day, u.hour + u.minute / 60 + u.second / 3600)
-    a = swe.calc_ut(j, swe.JUPITER, swe.FLG_SWIEPH)[0][0]
-    b = swe.calc_ut(j, swe.SATURN, swe.FLG_SWIEPH)[0][0]
+    a = calc_ut_auto(j, swe.JUPITER, swe.FLG_SWIEPH)[0][0]
+    b = calc_ut_auto(j, swe.SATURN, swe.FLG_SWIEPH)[0][0]
     return abs((a - b + 180) % 360 - 180)
 
 
 def jup_retro(t):
     u = t.astimezone(UTC)
-    return swe.calc_ut(swe.julday(u.year, u.month, u.day, 12), swe.JUPITER, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3] < 0
+    return calc_ut_auto(swe.julday(u.year, u.month, u.day, 12), swe.JUPITER, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3] < 0
 
 
 def refine(f, a, b):
@@ -196,7 +200,7 @@ def main():
     while t <= dt.datetime(2030, 12, 31, 12, tzinfo=UTC):
         j = swe.julday(t.year, t.month, t.day, 12)
         for b, k in (("Jupiter", swe.JUPITER), ("Saturn", swe.SATURN)):
-            r = swe.calc_ut(j, k, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3] < 0
+            r = calc_ut_auto(j, k, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3] < 0
             if b in prev and prev[b] != r:
                 stations.append((t.date(), f"{b} turns {'retrograde' if r else 'direct'}"))
             prev[b] = r

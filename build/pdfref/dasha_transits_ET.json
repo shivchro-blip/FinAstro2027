@@ -1,5 +1,5 @@
 {
- "day": "2026-11-24",
+ "day": "2026-12-16",
  "charts": {
   "USA": {
    "label": "USA \u2013 4 Jul 1776, 17:10 LMT, Philadelphia (Sibly)",
@@ -13,14 +13,12 @@
      "end": "19 Aug 2034 06:18",
      "transit": {
       "lord": "Rahu",
-      "sign": "Aquarius",
-      "deg": 0.58,
+      "sign": "Capricorn",
+      "deg": 29.42,
       "nak": "Dhanishta",
-      "house_asc": 4,
-      "house_moon": 1,
-      "notes": [
-       "aspected by Mars"
-      ]
+      "house_asc": 3,
+      "house_moon": 12,
+      "notes": []
      }
     },
     {
@@ -30,12 +28,15 @@
      "end": "17 Feb 2027 20:18",
      "transit": {
       "lord": "Mercury",
-      "sign": "Libra",
-      "deg": 19.2,
-      "nak": "Swati",
-      "house_asc": 12,
-      "house_moon": 9,
-      "notes": []
+      "sign": "Scorpio",
+      "deg": 21.63,
+      "nak": "Jyeshtha",
+      "house_asc": 1,
+      "house_moon": 10,
+      "notes": [
+       "combust",
+       "aspected by Mars"
+      ]
      }
     },
     {
@@ -46,47 +47,46 @@
      "transit": {
       "lord": "Saturn",
       "sign": "Pisces",
-      "deg": 13.93,
+      "deg": 13.72,
       "nak": "Uttara Bhadrapada",
       "house_asc": 5,
       "house_moon": 2,
       "notes": [
-       "retrograde",
        "aspected by Mars"
       ]
      }
     },
     {
      "level": "Sookshma",
-     "lord": "Venus",
-     "start": "15 Nov 2026 05:16",
-     "end": "09 Dec 2026 19:08",
+     "lord": "Sun",
+     "start": "09 Dec 2026 19:08",
+     "end": "17 Dec 2026 04:06",
      "transit": {
-      "lord": "Venus",
-      "sign": "Libra",
-      "deg": 0.77,
-      "nak": "Chitra",
-      "house_asc": 12,
-      "house_moon": 9,
+      "lord": "Sun",
+      "sign": "Sagittarius",
+      "deg": 0.51,
+      "nak": "Mula",
+      "house_asc": 2,
+      "house_moon": 11,
       "notes": [
-       "own sign"
+       "aspected by Saturn"
       ]
      }
     },
     {
      "level": "Prana",
-     "lord": "Rahu",
-     "start": "24 Nov 2026 00:38",
-     "end": "27 Nov 2026 17:07",
+     "lord": "Venus",
+     "start": "15 Dec 2026 22:37",
+     "end": "17 Dec 2026 04:06",
      "transit": {
-      "lord": "Rahu",
-      "sign": "Aquarius",
-      "deg": 0.58,
-      "nak": "Dhanishta",
-      "house_asc": 4,
-      "house_moon": 1,
+      "lord": "Venus",
+      "sign": "Libra",
+      "deg": 15.03,
+      "nak": "Swati",
+      "house_asc": 12,
+      "house_moon": 9,
       "notes": [
-       "aspected by Mars"
+       "own sign"
       ]
      }
     }
@@ -164,8 +164,8 @@
      "transit": {
       "lord": "Saturn",
       "sign": "Pisces",
-      "deg": 17.76,
-      "nak": "Revati",
+      "deg": 16.05,
+      "nak": "Uttara Bhadrapada",
       "house_asc": 5,
       "house_moon": 2,
       "notes": [
@@ -211,12 +211,6 @@
     }
    ],
    "sookshma": [
-    {
-     "lord": "Rahu/Mercury/Saturn/Saturn",
-     "start": "2026-09-23 10:01",
-     "end": "2026-10-16 18:24",
-     "spx": -0.27
-    },
     {
      "lord": "Rahu/Mercury/Saturn/Mercury",
      "start": "2026-10-16 18:24",
@@ -329,6 +323,30 @@
      "lord": "Rahu/Ketu/Venus/Sun",
      "start": "2027-03-22 21:53",
      "end": "2027-03-26 02:35",
+     "spx": null
+    },
+    {
+     "lord": "Rahu/Ketu/Venus/Moon",
+     "start": "2027-03-26 02:35",
+     "end": "2027-03-31 10:26",
+     "spx": null
+    },
+    {
+     "lord": "Rahu/Ketu/Venus/Mars",
+     "start": "2027-03-31 10:26",
+     "end": "2027-04-04 03:55",
+     "spx": null
+    },
+    {
+     "lord": "Rahu/Ketu/Venus/Rahu",
+     "start": "2027-04-04 03:55",
+     "end": "2027-04-13 18:01",
+     "spx": null
+    },
+    {
+     "lord": "Rahu/Ketu/Venus/Jupiter",
+     "start": "2027-04-13 18:01",
+     "end": "2027-04-22 06:34",
      "spx": null
     }
    ],
@@ -679,12 +697,15 @@
      "end": "24 Nov 2033 08:38",
      "transit": {
       "lord": "Mercury",
-      "sign": "Libra",
-      "deg": 19.2,
-      "nak": "Swati",
-      "house_asc": 4,
-      "house_moon": 8,
-      "notes": []
+      "sign": "Scorpio",
+      "deg": 21.63,
+      "nak": "Jyeshtha",
+      "house_asc": 5,
+      "house_moon": 9,
+      "notes": [
+       "combust",
+       "aspected by Mars"
+      ]
      }
     },
     {
@@ -694,14 +715,12 @@
      "end": "09 Dec 2028 07:53",
      "transit": {
       "lord": "Rahu",
-      "sign": "Aquarius",
-      "deg": 0.58,
+      "sign": "Capricorn",
+      "deg": 29.42,
       "nak": "Dhanishta",
-      "house_asc": 8,
-      "house_moon": 12,
-      "notes": [
-       "aspected by Mars"
-      ]
+      "house_asc": 7,
+      "house_moon": 11,
+      "notes": []
      }
     },
     {
@@ -712,48 +731,47 @@
      "transit": {
       "lord": "Jupiter",
       "sign": "Leo",
-      "deg": 2.25,
+      "deg": 2.77,
       "nak": "Magha",
       "house_asc": 2,
       "house_moon": 6,
       "notes": [
-       "with Mars",
-       "with Ketu",
-       "aspected by Rahu"
+       "retrograde",
+       "with Mars"
       ]
      }
     },
     {
      "level": "Sookshma",
-     "lord": "Mercury",
-     "start": "14 Nov 2026 20:52",
-     "end": "02 Dec 2026 11:06",
+     "lord": "Venus",
+     "start": "09 Dec 2026 16:57",
+     "end": "30 Dec 2026 09:42",
      "transit": {
-      "lord": "Mercury",
+      "lord": "Venus",
       "sign": "Libra",
-      "deg": 19.2,
+      "deg": 15.03,
       "nak": "Swati",
       "house_asc": 4,
       "house_moon": 8,
-      "notes": []
+      "notes": [
+       "own sign"
+      ]
      }
     },
     {
      "level": "Prana",
      "lord": "Mars",
-     "start": "23 Nov 2026 15:59",
-     "end": "24 Nov 2026 16:37",
+     "start": "15 Dec 2026 21:59",
+     "end": "17 Dec 2026 02:57",
      "transit": {
       "lord": "Mars",
       "sign": "Leo",
-      "deg": 5.25,
+      "deg": 12.71,
       "nak": "Magha",
       "house_asc": 2,
       "house_moon": 6,
       "notes": [
-       "with Ketu",
-       "with Jupiter",
-       "aspected by Rahu"
+       "with Jupiter"
       ]
      }
     }
@@ -824,23 +842,6 @@
    ],
    "pratyantar": [
     {
-     "lord": "Mercury/Rahu/Rahu",
-     "start": "2026-05-22",
-     "end": "2026-10-09",
-     "spx": 4.29,
-     "transit": {
-      "lord": "Rahu",
-      "sign": "Aquarius",
-      "deg": 3.76,
-      "nak": "Dhanishta",
-      "house_asc": 8,
-      "house_moon": 12,
-      "notes": [
-       "aspected by Mars"
-      ]
-     }
-    },
-    {
      "lord": "Mercury/Rahu/Jupiter",
      "start": "2026-10-09",
      "end": "2027-02-10",
@@ -848,7 +849,7 @@
      "transit": {
       "lord": "Jupiter",
       "sign": "Cancer",
-      "deg": 26.89,
+      "deg": 28.13,
       "nak": "Ashlesha",
       "house_asc": 1,
       "house_moon": 5,
@@ -877,18 +878,6 @@
     }
    ],
    "sookshma": [
-    {
-     "lord": "Mercury/Rahu/Rahu/Moon",
-     "start": "2026-09-19 21:34",
-     "end": "2026-10-01 12:59",
-     "spx": 0.01
-    },
-    {
-     "lord": "Mercury/Rahu/Rahu/Mars",
-     "start": "2026-10-01 12:59",
-     "end": "2026-10-09 16:34",
-     "spx": 1.49
-    },
     {
      "lord": "Mercury/Rahu/Jupiter/Jupiter",
      "start": "2026-10-09 16:34",
@@ -953,6 +942,18 @@
      "lord": "Mercury/Rahu/Saturn/Mercury",
      "start": "2027-03-06 04:24",
      "end": "2027-03-27 02:48",
+     "spx": null
+    },
+    {
+     "lord": "Mercury/Rahu/Saturn/Ketu",
+     "start": "2027-03-27 02:48",
+     "end": "2027-04-04 17:15",
+     "spx": null
+    },
+    {
+     "lord": "Mercury/Rahu/Saturn/Venus",
+     "start": "2027-04-04 17:15",
+     "end": "2027-04-29 07:08",
      "spx": null
     }
    ],

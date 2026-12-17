@@ -1,0 +1,449 @@
+{
+ "executed": "2026-12-17 UTC, local container (4 vCPU), not CI",
+ "final_revision": "f053e894474534748507e2a5aeb11a5e8fc47e09",
+ "refresh": {
+  "steps": 80,
+  "ok": 79,
+  "wall_secs": 8494.72,
+  "failed_step": "pytest (3 pinned values, see Report H1)",
+  "pytest": "326 passed, 3 failed",
+  "post_steps": {
+   "publish_reports": "rc 0",
+   "check_phase2c_integration": "rc 0, ICS events 2298"
+  },
+  "tracked_files_changed": 174,
+  "changed_roots": {
+   "build_pdfref": 171,
+   "reports": 3
+  },
+  "untracked_new": [
+   "build/pdfref/backtest/market_events_2000-2026.json.gz.meta.json",
+   "build/pdfref/backtest/market_label_history.json.gz.meta.json"
+  ]
+ },
+ "candidate_vs_final": {
+  "summary": {
+   "identical": 57,
+   "volatile_only": 103,
+   "content": 19,
+   "missing": 0
+  },
+  "calls_summary": {
+   "build/pdfref/april_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/august_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/december_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/february_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/january_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/july_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/june_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/march_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/may_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/november_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/october_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   },
+   "build/pdfref/september_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 0
+   }
+  },
+  "content": [
+   "build/pdfref/GOLD_TRACKER.md",
+   "build/pdfref/SILVER_TRACKER.md",
+   "build/pdfref/author_forecasts_ET.json",
+   "build/pdfref/backtest/market_events_2000-2026.json.gz.meta.json",
+   "build/pdfref/backtest/market_label_history.json.gz.meta.json",
+   "build/pdfref/calendar_2026-11-24_to_2026-12-31_ET.html",
+   "build/pdfref/calendar_2026-11-24_to_2026-12-31_ET.json",
+   "build/pdfref/calendar_2027_NY_master.html",
+   "build/pdfref/daybyday_2026-11-01_to_2026-11-23_ET.json",
+   "build/pdfref/doc_dec2026_compare_ET.json",
+   "build/pdfref/global_predictions_ET.json",
+   "build/pdfref/jupiter_saturn_gold_ET.json",
+   "build/pdfref/model_check_60d_ET.json",
+   "build/pdfref/nyse_usa_charts_ET.json",
+   "build/pdfref/solar_return_engine_ET.json",
+   "build/pdfref/solar_return_generated_ET.json",
+   "finastro/ephem.py",
+   "reports/calendar_2026-11-24_to_2026-12-31_ET.html",
+   "reports/calendar_2027_NY_master.html"
+  ],
+  "volatile_only": [
+   "build/pdfref/april_2027_calls_ET.json",
+   "build/pdfref/april_2027_outlook_ET.json",
+   "build/pdfref/august_2027_calls_ET.json",
+   "build/pdfref/august_2027_outlook_ET.json",
+   "build/pdfref/bigday_clean_test_ET.json",
+   "build/pdfref/calendar_2027_NY_master.ics",
+   "build/pdfref/calendar_2027_NY_moon_layer.ics",
+   "build/pdfref/december_2027_calls_ET.json",
+   "build/pdfref/december_2027_outlook_ET.json",
+   "build/pdfref/december_postmortem_ET.json",
+   "build/pdfref/deep_dive_2026-11-01_to_2026-11-07_ET.json",
+   "build/pdfref/deep_dive_2026-11-08_to_2026-11-14_ET.json",
+   "build/pdfref/deep_dive_2026-11-15_to_2026-11-21_ET.json",
+   "build/pdfref/deep_dive_2026-11-22_to_2026-11-28_ET.json",
+   "build/pdfref/deep_dive_2026-11-29_to_2026-11-30_ET.json",
+   "build/pdfref/deep_dive_2026-12-01_to_2026-12-07_ET.json",
+   "build/pdfref/deep_dive_2026-12-08_to_2026-12-14_ET.json",
+   "build/pdfref/deep_dive_2026-12-15_to_2026-12-21_ET.json",
+   "build/pdfref/deep_dive_2026-12-22_to_2026-12-28_ET.json",
+   "build/pdfref/deep_dive_2026-12-29_to_2026-12-31_ET.json",
+   "build/pdfref/deep_dive_2027-01-01_to_2027-01-07_ET.json",
+   "build/pdfref/deep_dive_2027-01-08_to_2027-01-14_ET.json",
+   "build/pdfref/deep_dive_2027-01-15_to_2027-01-21_ET.json",
+   "build/pdfref/deep_dive_2027-01-22_to_2027-01-28_ET.json",
+   "build/pdfref/deep_dive_2027-01-29_to_2027-01-31_ET.json",
+   "build/pdfref/deep_dive_2027-02-01_to_2027-02-07_ET.json",
+   "build/pdfref/deep_dive_2027-02-08_to_2027-02-14_ET.json",
+   "build/pdfref/deep_dive_2027-02-15_to_2027-02-21_ET.json",
+   "build/pdfref/deep_dive_2027-02-22_to_2027-02-28_ET.json",
+   "build/pdfref/deep_dive_2027-03-01_to_2027-03-07_ET.json",
+   "build/pdfref/deep_dive_2027-03-08_to_2027-03-14_ET.json",
+   "build/pdfref/deep_dive_2027-03-15_to_2027-03-21_ET.json",
+   "build/pdfref/deep_dive_2027-03-22_to_2027-03-28_ET.json",
+   "build/pdfref/deep_dive_2027-03-29_to_2027-03-31_ET.json",
+   "build/pdfref/deep_dive_2027-04-01_to_2027-04-07_ET.json",
+   "build/pdfref/deep_dive_2027-04-08_to_2027-04-14_ET.json",
+   "build/pdfref/deep_dive_2027-04-15_to_2027-04-21_ET.json",
+   "build/pdfref/deep_dive_2027-04-22_to_2027-04-28_ET.json",
+   "build/pdfref/deep_dive_2027-04-29_to_2027-04-30_ET.json",
+   "build/pdfref/deep_dive_2027-05-01_to_2027-05-07_ET.json",
+   "build/pdfref/deep_dive_2027-05-08_to_2027-05-14_ET.json",
+   "build/pdfref/deep_dive_2027-05-15_to_2027-05-21_ET.json",
+   "build/pdfref/deep_dive_2027-05-22_to_2027-05-28_ET.json",
+   "build/pdfref/deep_dive_2027-05-29_to_2027-05-31_ET.json",
+   "build/pdfref/deep_dive_2027-06-01_to_2027-06-07_ET.json",
+   "build/pdfref/deep_dive_2027-06-08_to_2027-06-14_ET.json",
+   "build/pdfref/deep_dive_2027-06-15_to_2027-06-21_ET.json",
+   "build/pdfref/deep_dive_2027-06-22_to_2027-06-28_ET.json",
+   "build/pdfref/deep_dive_2027-06-29_to_2027-06-30_ET.json",
+   "build/pdfref/deep_dive_2027-07-01_to_2027-07-07_ET.json",
+   "build/pdfref/deep_dive_2027-07-08_to_2027-07-14_ET.json",
+   "build/pdfref/deep_dive_2027-07-15_to_2027-07-21_ET.json",
+   "build/pdfref/deep_dive_2027-07-22_to_2027-07-28_ET.json",
+   "build/pdfref/deep_dive_2027-07-29_to_2027-07-31_ET.json",
+   "build/pdfref/deep_dive_2027-08-01_to_2027-08-07_ET.json",
+   "build/pdfref/deep_dive_2027-08-08_to_2027-08-14_ET.json",
+   "build/pdfref/deep_dive_2027-08-15_to_2027-08-21_ET.json",
+   "build/pdfref/deep_dive_2027-08-22_to_2027-08-28_ET.json",
+   "build/pdfref/deep_dive_2027-08-29_to_2027-08-31_ET.json",
+   "build/pdfref/deep_dive_2027-09-01_to_2027-09-07_ET.json",
+   "build/pdfref/deep_dive_2027-09-08_to_2027-09-14_ET.json",
+   "build/pdfref/deep_dive_2027-09-15_to_2027-09-21_ET.json",
+   "build/pdfref/deep_dive_2027-09-22_to_2027-09-28_ET.json",
+   "build/pdfref/deep_dive_2027-09-29_to_2027-09-30_ET.json",
+   "build/pdfref/deep_dive_2027-10-01_to_2027-10-07_ET.json",
+   "build/pdfref/deep_dive_2027-10-08_to_2027-10-14_ET.json",
+   "build/pdfref/deep_dive_2027-10-15_to_2027-10-21_ET.json",
+   "build/pdfref/deep_dive_2027-10-22_to_2027-10-28_ET.json",
+   "build/pdfref/deep_dive_2027-10-29_to_2027-10-31_ET.json",
+   "build/pdfref/deep_dive_2027-11-01_to_2027-11-07_ET.json",
+   "build/pdfref/deep_dive_2027-11-08_to_2027-11-14_ET.json",
+   "build/pdfref/deep_dive_2027-11-15_to_2027-11-21_ET.json",
+   "build/pdfref/deep_dive_2027-11-22_to_2027-11-28_ET.json",
+   "build/pdfref/deep_dive_2027-11-29_to_2027-11-30_ET.json",
+   "build/pdfref/deep_dive_2027-12-01_to_2027-12-07_ET.json",
+   "build/pdfref/deep_dive_2027-12-08_to_2027-12-14_ET.json",
+   "build/pdfref/deep_dive_2027-12-15_to_2027-12-21_ET.json",
+   "build/pdfref/deep_dive_2027-12-22_to_2027-12-28_ET.json",
+   "build/pdfref/deep_dive_2027-12-29_to_2027-12-31_ET.json",
+   "build/pdfref/deep_dive_bigday_check_ET.json",
+   "build/pdfref/february_2027_calls_ET.json",
+   "build/pdfref/february_2027_outlook_ET.json",
+   "build/pdfref/january_2027_calls_ET.json",
+   "build/pdfref/january_2027_outlook_ET.json",
+   "build/pdfref/july_2027_calls_ET.json",
+   "build/pdfref/july_2027_outlook_ET.json",
+   "build/pdfref/june_2027_calls_ET.json",
+   "build/pdfref/june_2027_outlook_ET.json",
+   "build/pdfref/march_2027_calls_ET.json",
+   "build/pdfref/march_2027_outlook_ET.json",
+   "build/pdfref/may_2027_calls_ET.json",
+   "build/pdfref/may_2027_outlook_ET.json",
+   "build/pdfref/new_sources_leftover_ET.json",
+   "build/pdfref/new_sources_test_ET.json",
+   "build/pdfref/november_2027_calls_ET.json",
+   "build/pdfref/november_2027_outlook_ET.json",
+   "build/pdfref/november_review_2026-11_ET.json",
+   "build/pdfref/october_2027_calls_ET.json",
+   "build/pdfref/october_2027_outlook_ET.json",
+   "build/pdfref/september_2027_calls_ET.json",
+   "build/pdfref/september_2027_outlook_ET.json",
+   "build/pdfref/yoga_claim_ET.json",
+   "reports/calendar_2027_NY_master.ics"
+  ],
+  "missing": []
+ },
+ "baseline_vs_final": {
+  "summary": {
+   "identical": 22,
+   "volatile_only": 2,
+   "content": 153,
+   "missing": 2
+  },
+  "calls_summary": {
+   "build/pdfref/april_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 7
+   },
+   "build/pdfref/august_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 14
+   },
+   "build/pdfref/december_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 7
+   },
+   "build/pdfref/february_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 9
+   },
+   "build/pdfref/january_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 9
+   },
+   "build/pdfref/july_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 7
+   },
+   "build/pdfref/june_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 8
+   },
+   "build/pdfref/march_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 8
+   },
+   "build/pdfref/may_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 6
+   },
+   "build/pdfref/november_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 10
+   },
+   "build/pdfref/october_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 11
+   },
+   "build/pdfref/september_2027_calls_ET.json": {
+    "signal_changes": 0,
+    "days_with_any_change": 11
+   }
+  },
+  "content": [
+   "build/pdfref/COMPLETION_REPORT.md",
+   "build/pdfref/GOLD_TRACKER.md",
+   "build/pdfref/REFERENCE_PDF_RULES.md",
+   "build/pdfref/SILVER_TRACKER.md",
+   "build/pdfref/april_2027_calls_ET.json",
+   "build/pdfref/april_2027_outlook_ET.json",
+   "build/pdfref/august_2027_calls_ET.json",
+   "build/pdfref/august_2027_outlook_ET.json",
+   "build/pdfref/bigday_clean_test_ET.json",
+   "build/pdfref/calendar_2026-11-24_to_2026-12-31_ET.html",
+   "build/pdfref/calendar_2026-11-24_to_2026-12-31_ET.json",
+   "build/pdfref/calendar_2027_NY_master.csv",
+   "build/pdfref/calendar_2027_NY_master.html",
+   "build/pdfref/calendar_2027_NY_master.ics",
+   "build/pdfref/calendar_2027_NY_master.json",
+   "build/pdfref/calendar_2027_NY_moon_layer.csv",
+   "build/pdfref/calendar_2027_NY_moon_layer.ics",
+   "build/pdfref/calendar_2027_NY_moon_layer.json",
+   "build/pdfref/daybyday_2026-11-01_to_2026-11-23_ET.json",
+   "build/pdfref/december_2027_calls_ET.json",
+   "build/pdfref/december_2027_outlook_ET.json",
+   "build/pdfref/december_postmortem_ET.json",
+   "build/pdfref/deep_dive_2026-11-01_to_2026-11-07_ET.json",
+   "build/pdfref/deep_dive_2026-11-08_to_2026-11-14_ET.json",
+   "build/pdfref/deep_dive_2026-11-15_to_2026-11-21_ET.json",
+   "build/pdfref/deep_dive_2026-11-22_to_2026-11-28_ET.json",
+   "build/pdfref/deep_dive_2026-11-29_to_2026-11-30_ET.json",
+   "build/pdfref/deep_dive_2026-12-01_to_2026-12-07_ET.json",
+   "build/pdfref/deep_dive_2026-12-08_to_2026-12-14_ET.json",
+   "build/pdfref/deep_dive_2026-12-15_to_2026-12-21_ET.json",
+   "build/pdfref/deep_dive_2026-12-22_to_2026-12-28_ET.json",
+   "build/pdfref/deep_dive_2026-12-29_to_2026-12-31_ET.json",
+   "build/pdfref/deep_dive_2027-01-01_to_2027-01-07_ET.json",
+   "build/pdfref/deep_dive_2027-01-08_to_2027-01-14_ET.json",
+   "build/pdfref/deep_dive_2027-01-15_to_2027-01-21_ET.json",
+   "build/pdfref/deep_dive_2027-01-22_to_2027-01-28_ET.json",
+   "build/pdfref/deep_dive_2027-01-29_to_2027-01-31_ET.json",
+   "build/pdfref/deep_dive_2027-02-01_to_2027-02-07_ET.json",
+   "build/pdfref/deep_dive_2027-02-08_to_2027-02-14_ET.json",
+   "build/pdfref/deep_dive_2027-02-15_to_2027-02-21_ET.json",
+   "build/pdfref/deep_dive_2027-02-22_to_2027-02-28_ET.json",
+   "build/pdfref/deep_dive_2027-03-01_to_2027-03-07_ET.json",
+   "build/pdfref/deep_dive_2027-03-08_to_2027-03-14_ET.json",
+   "build/pdfref/deep_dive_2027-03-15_to_2027-03-21_ET.json",
+   "build/pdfref/deep_dive_2027-03-22_to_2027-03-28_ET.json",
+   "build/pdfref/deep_dive_2027-03-29_to_2027-03-31_ET.json",
+   "build/pdfref/deep_dive_2027-04-01_to_2027-04-07_ET.json",
+   "build/pdfref/deep_dive_2027-04-08_to_2027-04-14_ET.json",
+   "build/pdfref/deep_dive_2027-04-15_to_2027-04-21_ET.json",
+   "build/pdfref/deep_dive_2027-04-22_to_2027-04-28_ET.json",
+   "build/pdfref/deep_dive_2027-04-29_to_2027-04-30_ET.json",
+   "build/pdfref/deep_dive_2027-05-01_to_2027-05-07_ET.json",
+   "build/pdfref/deep_dive_2027-05-08_to_2027-05-14_ET.json",
+   "build/pdfref/deep_dive_2027-05-15_to_2027-05-21_ET.json",
+   "build/pdfref/deep_dive_2027-05-22_to_2027-05-28_ET.json",
+   "build/pdfref/deep_dive_2027-05-29_to_2027-05-31_ET.json",
+   "build/pdfref/deep_dive_2027-06-01_to_2027-06-07_ET.json",
+   "build/pdfref/deep_dive_2027-06-08_to_2027-06-14_ET.json",
+   "build/pdfref/deep_dive_2027-06-15_to_2027-06-21_ET.json",
+   "build/pdfref/deep_dive_2027-06-22_to_2027-06-28_ET.json",
+   "build/pdfref/deep_dive_2027-06-29_to_2027-06-30_ET.json",
+   "build/pdfref/deep_dive_2027-07-01_to_2027-07-07_ET.json",
+   "build/pdfref/deep_dive_2027-07-08_to_2027-07-14_ET.json",
+   "build/pdfref/deep_dive_2027-07-15_to_2027-07-21_ET.json",
+   "build/pdfref/deep_dive_2027-07-22_to_2027-07-28_ET.json",
+   "build/pdfref/deep_dive_2027-07-29_to_2027-07-31_ET.json",
+   "build/pdfref/deep_dive_2027-08-01_to_2027-08-07_ET.json",
+   "build/pdfref/deep_dive_2027-08-08_to_2027-08-14_ET.json",
+   "build/pdfref/deep_dive_2027-08-15_to_2027-08-21_ET.json",
+   "build/pdfref/deep_dive_2027-08-22_to_2027-08-28_ET.json",
+   "build/pdfref/deep_dive_2027-08-29_to_2027-08-31_ET.json",
+   "build/pdfref/deep_dive_2027-09-01_to_2027-09-07_ET.json",
+   "build/pdfref/deep_dive_2027-09-08_to_2027-09-14_ET.json",
+   "build/pdfref/deep_dive_2027-09-15_to_2027-09-21_ET.json",
+   "build/pdfref/deep_dive_2027-09-22_to_2027-09-28_ET.json",
+   "build/pdfref/deep_dive_2027-09-29_to_2027-09-30_ET.json",
+   "build/pdfref/deep_dive_2027-10-01_to_2027-10-07_ET.json",
+   "build/pdfref/deep_dive_2027-10-08_to_2027-10-14_ET.json",
+   "build/pdfref/deep_dive_2027-10-15_to_2027-10-21_ET.json",
+   "build/pdfref/deep_dive_2027-10-22_to_2027-10-28_ET.json",
+   "build/pdfref/deep_dive_2027-10-29_to_2027-10-31_ET.json",
+   "build/pdfref/deep_dive_2027-11-01_to_2027-11-07_ET.json",
+   "build/pdfref/deep_dive_2027-11-08_to_2027-11-14_ET.json",
+   "build/pdfref/deep_dive_2027-11-15_to_2027-11-21_ET.json",
+   "build/pdfref/deep_dive_2027-11-22_to_2027-11-28_ET.json",
+   "build/pdfref/deep_dive_2027-11-29_to_2027-11-30_ET.json",
+   "build/pdfref/deep_dive_2027-12-01_to_2027-12-07_ET.json",
+   "build/pdfref/deep_dive_2027-12-08_to_2027-12-14_ET.json",
+   "build/pdfref/deep_dive_2027-12-15_to_2027-12-21_ET.json",
+   "build/pdfref/deep_dive_2027-12-22_to_2027-12-28_ET.json",
+   "build/pdfref/deep_dive_2027-12-29_to_2027-12-31_ET.json",
+   "build/pdfref/doc_dec2026_compare_ET.json",
+   "build/pdfref/existing_crosscheck.json",
+   "build/pdfref/february_2027_calls_ET.json",
+   "build/pdfref/february_2027_outlook_ET.json",
+   "build/pdfref/gold_2026-11-20_to_2027-12-31_ET.json",
+   "build/pdfref/gold_backtest_2000-11-20_to_2026-11-20_ET.json",
+   "build/pdfref/gold_backtest_2021-11-20_to_2026-11-20_ET.json",
+   "build/pdfref/gold_backtest_2025-11-20_to_2026-11-20_ET.json",
+   "build/pdfref/gold_big_move_watch_2026-11-22_to_2027-12-31_ET.json",
+   "build/pdfref/gold_big_moves_2000-2026_ET.json",
+   "build/pdfref/gold_deep_2026-11-22_to_2026-12-31_ET.json",
+   "build/pdfref/gold_forward_2026-11-20_to_2027-12-31_ET.json",
+   "build/pdfref/january_2027_calls_ET.json",
+   "build/pdfref/january_2027_outlook_ET.json",
+   "build/pdfref/july_2027_calls_ET.json",
+   "build/pdfref/july_2027_outlook_ET.json",
+   "build/pdfref/june_2027_calls_ET.json",
+   "build/pdfref/june_2027_outlook_ET.json",
+   "build/pdfref/jupiter_saturn_gold_ET.json",
+   "build/pdfref/kartari_test_ET.json",
+   "build/pdfref/march_2027_calls_ET.json",
+   "build/pdfref/march_2027_outlook_ET.json",
+   "build/pdfref/market_backtest_2000-2026_ET.json",
+   "build/pdfref/market_signals_2026-11-23_to_2027-12-31_ET.json",
+   "build/pdfref/market_summary_2000-2026_ET.json",
+   "build/pdfref/may_2027_calls_ET.json",
+   "build/pdfref/may_2027_outlook_ET.json",
+   "build/pdfref/model_check_60d_ET.json",
+   "build/pdfref/new_sources_leftover_ET.json",
+   "build/pdfref/new_sources_test_ET.json",
+   "build/pdfref/november_2027_calls_ET.json",
+   "build/pdfref/november_2027_outlook_ET.json",
+   "build/pdfref/november_review_2026-11_ET.json",
+   "build/pdfref/nyse_usa_charts_ET.json",
+   "build/pdfref/october_2027_calls_ET.json",
+   "build/pdfref/october_2027_outlook_ET.json",
+   "build/pdfref/rule_tally_ET.json",
+   "build/pdfref/rules_catalogue.json",
+   "build/pdfref/sensex_big_move_watch_2026-11-22_to_2027-12-31_ET.json",
+   "build/pdfref/sensex_big_moves_2000-2026_ET.json",
+   "build/pdfref/september_2027_calls_ET.json",
+   "build/pdfref/september_2027_outlook_ET.json",
+   "build/pdfref/silver_2026-11-20_to_2027-12-31_ET.json",
+   "build/pdfref/silver_backtest_2000-11-20_to_2026-11-20_ET.json",
+   "build/pdfref/silver_backtest_2021-11-20_to_2026-11-20_ET.json",
+   "build/pdfref/silver_backtest_2025-11-20_to_2026-11-20_ET.json",
+   "build/pdfref/silver_big_moves_2000-2026_ET.json",
+   "build/pdfref/silver_forward_2026-11-20_to_2027-12-31_ET.json",
+   "build/pdfref/sky_changes_2026-11-01_to_2026-11-23_ET.json",
+   "build/pdfref/sky_changes_2026-11-24_to_2026-12-31_ET.json",
+   "build/pdfref/solar_return_engine_ET.json",
+   "build/pdfref/solar_return_generated_ET.json",
+   "build/pdfref/speed_principle_test_2000-2026_ET.json",
+   "build/pdfref/spx_big_move_watch_2026-11-22_to_2027-12-31_ET.json",
+   "build/pdfref/spx_big_moves_2000-2026_ET.json",
+   "build/pdfref/validation.json",
+   "finastro/ephem.py",
+   "reports/calendar_2026-11-24_to_2026-12-31_ET.html",
+   "reports/calendar_2027_NY_master.html",
+   "reports/calendar_2027_NY_master.ics",
+   "tools/new_sources_test.py",
+   "tools/week_deep_dive.py"
+  ],
+  "volatile_only": [
+   "build/pdfref/deep_dive_bigday_check_ET.json",
+   "build/pdfref/yoga_claim_ET.json"
+  ],
+  "missing": [
+   "build/pdfref/backtest/market_events_2000-2026.json.gz.meta.json",
+   "build/pdfref/backtest/market_label_history.json.gz.meta.json"
+  ]
+ },
+ "candidate_vs_final_classification": {
+  "byte-identical caches": "market_events_2000-2026.json.gz (161,502 events) and market_label_history.json.gz identical; ee446f5 (performance) and f053e89 (direct callers) are output-neutral for them",
+  "direct-caller fix (expected)": [
+   "jupiter_saturn_gold_ET.json and the 2026 calendar trine rows (minute ticks 08:59->08:58, 19:15->19:16)",
+   "nyse_usa_charts_ET.json (arc-minute ticks)",
+   "solar_return_engine_ET.json, solar_return_generated_ET.json",
+   "doc_dec2026_compare_ET.json: Jupiter enters Magha 2026-10-31 12:02 -> 12:03 IST (independent Swiss root 12:02:43 IST, Moshier 12:02:10; the tool reports the first whole minute after the root)"
+  ],
+  "live market quotes (non-astronomical input)": [
+   "model_check_60d_ET.json (recent rows; Yahoo quotes fetched about three hours apart on 16 Dec ET, the later fetch including the 16 Dec daily bar)",
+   "global_predictions_ET.json, author_forecasts_ET.json, daybyday Nov S&P tracker row (last price 15 Dec -> 16 Dec)"
+  ],
+  "stamps in Markdown/HTML not caught by the JSON volatile-key filter": [
+   "GOLD_TRACKER.md, SILVER_TRACKER.md (Generated ...)",
+   "calendar_2027_NY_master.html and calendar_2026 page/json (frozen-at and Built stamps)"
+  ],
+  "cache sidecars": "input_digest and source hashes of finastro/ephem.py, engine.py, combined_probability.py differ by revision, as designed",
+  "code": "finastro/ephem.py (calc_ut_auto)"
+ }
+}

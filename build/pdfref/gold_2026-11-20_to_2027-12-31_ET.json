@@ -3,8 +3,59 @@
  "time_zone": "America/New_York",
  "rows": [
   {
-   "start_ET": "Sat 01 Aug 2026 17:43 EDT",
-   "end_ET": "Sat 10 Apr 2027 08:22 EDT",
+   "start_ET": "Sun 31 May 2026 20:00 EDT (began earlier)",
+   "end_ET": "Wed 02 Jun 2027 19:58 EDT",
+   "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Rahu or Saturn in Cancer, Scorpio or Pisces.",
+   "detail": "Rahu 9.95 deg Aquarius (Shatabhisha p1); Saturn 18.02 deg Pisces (Revati p1) | value: Saturn in Pisces",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A12 (Rahu in Cancer without a benefic: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start: outside scan",
+    "end = astronomy-layer sign ingress of Saturn \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b5_rahu_or_saturn_watery"
+   ]
+  },
+  {
+   "start_ET": "Sun 26 Jul 2026 15:56 EDT",
+   "end_ET": "Thu 10 Dec 2026 18:31 EST",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices; stronger when more than one (Bullish)"
+   ],
+   "rule": "Any of Mars, Saturn or Jupiter retrograde; the window carries how many.",
+   "detail": "Mars 25.33 deg Taurus (Mrigashira p1); Saturn 20.52 deg Pisces (Revati p2) R; Jupiter 11.59 deg Cancer (Pushya p3) | value: 1 retrograde: Saturn",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A1 / S24 #6 (Mars retrograde: gold bullish)."
+   ],
+   "checks": [
+    "start = astronomy-layer station of Saturn \u2713",
+    "end = astronomy-layer station of Saturn \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b4_mars_saturn_jupiter_retrograde"
+   ]
+  },
+  {
+   "start_ET": "Sat 01 Aug 2026 17:42 EDT",
+   "end_ET": "Sat 10 Apr 2027 08:21 EDT",
    "title": "Rahu in Dhanishta (market and bullion risk)",
    "tone": "Bearish",
    "verdicts": [
@@ -31,7 +82,7 @@
    ]
   },
   {
-   "start_ET": "Sun 16 Aug 2026 22:29 EDT",
+   "start_ET": "Sun 16 Aug 2026 22:28 EDT",
    "end_ET": "Thu 14 Jan 2027 10:40 EST",
    "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
    "tone": "Bullish",
@@ -39,7 +90,7 @@
     "Profit on gold and silver (Bullish): 'If one stores up gold, gems, skins, armours, weapons, pearls and silver when the Sun is in Simha, and sell them in the 5th month, he will get profit and sustain loss otherwise'"
    ],
    "rule": "Buy when the Sun enters Simha; sell in the 5th solar month (Sun in Dhanus).",
-   "detail": "Sun 0.00 deg Leo (Magha p1) | buy: Sun enters Simha; 5th month begins utc: 2026-12-16 04:55:18+00:00; sell by: Sun enters Makara (5th month ends)",
+   "detail": "Sun 0.00 deg Leo (Magha p1) | buy: Sun enters Simha; 5th month begins utc: 2026-12-16 04:55:03+00:00; sell by: Sun enters Makara (5th month ends)",
    "refs": [
     "Brihat Samhita, tr. P.S. Sastri 1946, Ch.42 sl.6 (PDF p.332)"
    ],
@@ -57,7 +108,7 @@
    ]
   },
   {
-   "start_ET": "Fri 09 Oct 2026 11:22 EDT",
+   "start_ET": "Fri 09 Oct 2026 11:21 EDT",
    "end_ET": "Sun 07 Feb 2027 21:21 EST",
    "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
    "tone": "Bearish",
@@ -82,7 +133,87 @@
    ]
   },
   {
-   "start_ET": "Thu 19 Nov 2026 16:34 EST",
+   "start_ET": "Thu 12 Nov 2026 09:48 EST",
+   "end_ET": "Sat 05 Dec 2026 12:02 EST",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "detail": "Sun 26.00 deg Libra (Vishakha p2); Mars 0.00 deg Leo (Magha p1); Jupiter 1.34 deg Leo (Magha p1); Saturn 14.40 deg Pisces (Uttara Bhadrapada p4) R; Ketu 1.22 deg Leo (Magha p1) | value: Mars with Ketu in Leo; Jupiter with Ketu in Leo",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Ketu \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s3_karaka_with_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Thu 12 Nov 2026 09:48 EST",
+   "end_ET": "Sat 05 Dec 2026 12:02 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 26.00 deg Libra (Vishakha p2); Mars 0.00 deg Leo (Magha p1); Jupiter 1.34 deg Leo (Magha p1); Ketu 1.22 deg Leo (Magha p1) | value: Mars with Ketu in Leo; Jupiter with Ketu in Leo",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Ketu \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
+   "start_ET": "Mon 16 Nov 2026 09:13 EST",
+   "end_ET": "Tue 15 Dec 2026 23:55 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Scorpio (Vishakha p4); Mars 1.80 deg Leo (Magha p1); Jupiter 1.68 deg Leo (Magha p1) | value: Sun in Scorpio (friend); Mars in Leo (friend); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Thu 19 Nov 2026 16:33 EST",
    "end_ET": "Wed 02 Dec 2026 20:58 EST",
    "title": "Sun in a Saturn or Rahu nakshatra (user note)",
    "tone": "Bearish",
@@ -131,6 +262,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Mon 23 Nov 2026 20:54 EST",
+   "end_ET": "Tue 24 Nov 2026 09:53 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 7.55 deg Scorpio (Anuradha p2); Jupiter 2.21 deg Leo (Magha p1); Moon 0.00 deg Taurus (Krittika p2) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
    ]
   },
   {
@@ -183,7 +340,7 @@
   },
   {
    "start_ET": "Wed 02 Dec 2026 06:57 EST",
-   "end_ET": "Tue 08 Dec 2026 19:52 EST",
+   "end_ET": "Tue 08 Dec 2026 19:51 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -209,7 +366,7 @@
   },
   {
    "start_ET": "Wed 02 Dec 2026 20:58 EST",
-   "end_ET": "Fri 04 Dec 2026 12:47 EST",
+   "end_ET": "Fri 04 Dec 2026 12:46 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -259,7 +416,7 @@
    ]
   },
   {
-   "start_ET": "Fri 04 Dec 2026 12:47 EST",
+   "start_ET": "Fri 04 Dec 2026 12:46 EST",
    "end_ET": "Sat 05 Dec 2026 12:02 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
@@ -312,7 +469,60 @@
    ]
   },
   {
-   "start_ET": "Tue 08 Dec 2026 19:52 EST",
+   "start_ET": "Sat 05 Dec 2026 12:02 EST",
+   "end_ET": "Fri 23 Jun 2028 15:59 EDT",
+   "title": "Ketu in a watery sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Ketu in Cancer, Scorpio or Pisces.",
+   "detail": "Ketu 30.00 deg Cancer (Ashlesha p4) | value: Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Ketu in a watery sign means Rahu in an earthy one, so K-S4 and the Rahu half of K-B5 never overlap.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Ketu \u2713",
+    "end: after the astronomy layer's span (engine value)"
+   ],
+   "rule_ids": [
+    "user_k_s4_ketu_watery"
+   ]
+  },
+  {
+   "start_ET": "Sat 05 Dec 2026 12:02 EST",
+   "end_ET": "Tue 15 Dec 2026 23:55 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 19.33 deg Scorpio (Jyeshtha p1); Mars 9.38 deg Leo (Magha p3); Jupiter 2.70 deg Leo (Magha p1); Ketu 30.00 deg Cancer (Ashlesha p4) | value: Sun 5th from Ketu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Ketu \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
+   "start_ET": "Tue 08 Dec 2026 19:51 EST",
    "end_ET": "Wed 09 Dec 2026 10:30 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -382,6 +592,31 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Sat 12 Dec 2026 19:56 EST",
+   "end_ET": "Sun 10 Jan 2027 07:59 EST",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices; stronger when more than one (Bullish)"
+   ],
+   "rule": "Any of Mars, Saturn or Jupiter retrograde; the window carries how many.",
+   "detail": "Mars 11.70 deg Leo (Magha p4); Saturn 13.70 deg Pisces (Uttara Bhadrapada p4); Jupiter 2.79 deg Leo (Magha p1) R | value: 1 retrograde: Jupiter",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A1 / S24 #6 (Mars retrograde: gold bullish)."
+   ],
+   "checks": [
+    "start = astronomy-layer station of Jupiter \u2713",
+    "end = astronomy-layer station of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b4_mars_saturn_jupiter_retrograde"
    ]
   },
   {
@@ -492,6 +727,85 @@
    ]
   },
   {
+   "start_ET": "Tue 15 Dec 2026 23:55 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Sagittarius (Mula p1); Mars 12.58 deg Leo (Magha p4); Jupiter 2.77 deg Leo (Magha p1) R | value: Sun in Sagittarius (friend); Mars in Leo (friend); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Tue 15 Dec 2026 23:55 EST",
+   "end_ET": "Wed 23 Dec 2026 07:56 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 0.00 deg Sagittarius (Mula p1); Jupiter 2.77 deg Leo (Magha p1) R; Moon 18.13 deg Aquarius (Shatabhisha p4) | value: Jupiter aspects the Sun (5th from Jupiter)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Tue 15 Dec 2026 23:55 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40 EST",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 0.00 deg Sagittarius (Mula p1); Mars 12.58 deg Leo (Magha p4); Jupiter 2.77 deg Leo (Magha p1) R; Saturn 13.72 deg Pisces (Uttara Bhadrapada p4); Ketu 29.44 deg Cancer (Ashlesha p4) | value: Saturn aspects Sun (10th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
+   ]
+  },
+  {
    "start_ET": "Mon 21 Dec 2026 21:09 EST",
    "end_ET": "Tue 22 Dec 2026 03:24 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
@@ -598,6 +912,32 @@
    ]
   },
   {
+   "start_ET": "Wed 23 Dec 2026 07:56 EST",
+   "end_ET": "Wed 23 Dec 2026 20:28 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 7.46 deg Sagittarius (Mula p3); Jupiter 2.61 deg Leo (Magha p1) R; Moon 0.00 deg Gemini (Mrigashira p3) | value: Jupiter aspects the Sun (5th from Jupiter); waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
    "start_ET": "Wed 23 Dec 2026 20:28 EST",
    "end_ET": "Thu 07 Jan 2027 15:24 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -621,6 +961,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Wed 23 Dec 2026 20:28 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 8.00 deg Sagittarius (Mula p3); Jupiter 2.59 deg Leo (Magha p1) R; Moon 8.00 deg Gemini (Ardra p1) | value: Jupiter aspects the Sun (5th from Jupiter)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer lunation of Moon \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
    ]
   },
   {
@@ -786,7 +1152,7 @@
     "Can trigger gold price hike (Bullish)"
    ],
    "rule": "Venus, Mercury or Jupiter in the Sun's sign or casting drishti on it, or the Moon doing so during Shukla paksha.",
-   "detail": "Sun 23.67 deg Sagittarius (Purva Ashadha p4) | separation from Sun at start: Venus 46.8 deg, Mercury 4.1 deg, Jupiter 142.0 deg, Moon 6.3 deg; value: Mercury conjunct (same sign); Jupiter aspects (5th from Jupiter)",
+   "detail": "Sun 23.66 deg Sagittarius (Purva Ashadha p4) | separation from Sun at start: Venus 46.8 deg, Mercury 4.1 deg, Jupiter 142.0 deg, Moon 6.3 deg; value: Mercury conjunct (same sign); Jupiter aspects (5th from Jupiter)",
    "refs": [
     "User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md)"
    ],
@@ -904,6 +1270,31 @@
    ]
   },
   {
+   "start_ET": "Sun 10 Jan 2027 07:59 EST",
+   "end_ET": "Thu 01 Apr 2027 10:08 EDT",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices; stronger when more than one (Bullish)"
+   ],
+   "rule": "Any of Mars, Saturn or Jupiter retrograde; the window carries how many.",
+   "detail": "Mars 16.19 deg Leo (Purva Phalguni p1) R; Saturn 14.53 deg Pisces (Uttara Bhadrapada p4); Jupiter 1.49 deg Leo (Magha p1) R | value: 2 retrograde: Mars, Jupiter",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A1 / S24 #6 (Mars retrograde: gold bullish)."
+   ],
+   "checks": [
+    "start = astronomy-layer station of Mars \u2713",
+    "end = astronomy-layer station of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b4_mars_saturn_jupiter_retrograde"
+   ]
+  },
+  {
    "start_ET": "Thu 14 Jan 2027 10:40 EST",
    "end_ET": "Thu 21 Jan 2027 18:40 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -954,6 +1345,113 @@
    ],
    "rule_ids": [
     "user_u4_sun_with_or_aspected_by_saturn_rahu"
+   ]
+  },
+  {
+   "start_ET": "Thu 14 Jan 2027 10:40 EST",
+   "end_ET": "Sun 24 Jan 2027 15:01 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Capricorn (Uttara Ashadha p2); Mars 16.08 deg Leo (Purva Phalguni p1) R; Jupiter 1.11 deg Leo (Magha p1) R | value: Mars in Leo (friend); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Jupiter \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Thu 14 Jan 2027 10:40 EST",
+   "end_ET": "Fri 12 Feb 2027 23:39 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Rahu, or in Rahu's sign.",
+   "detail": "Sun 0.00 deg Capricorn (Uttara Ashadha p2); Mars 16.08 deg Leo (Purva Phalguni p1) R; Jupiter 1.11 deg Leo (Magha p1) R; Rahu 27.88 deg Capricorn (Dhanishta p2) | value: Sun with Rahu in Capricorn",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Agrees with TA S34 A4 (Rahu and Mars together: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b6_karaka_trine_or_with_rahu"
+   ]
+  },
+  {
+   "start_ET": "Thu 14 Jan 2027 10:40 EST",
+   "end_ET": "Fri 12 Feb 2027 23:39 EST",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 0.00 deg Capricorn (Uttara Ashadha p2); Mars 16.08 deg Leo (Purva Phalguni p1) R; Jupiter 1.11 deg Leo (Magha p1) R | value: Sun in Capricorn (enemy)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
+   ]
+  },
+  {
+   "start_ET": "Thu 14 Jan 2027 10:40 EST",
+   "end_ET": "Fri 12 Feb 2027 23:39 EST",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 0.00 deg Capricorn (Uttara Ashadha p2); Mars 16.08 deg Leo (Purva Phalguni p1) R; Jupiter 1.11 deg Leo (Magha p1) R; Saturn 14.77 deg Pisces (Uttara Bhadrapada p4); Ketu 27.88 deg Cancer (Ashlesha p4) | value: Ketu aspects Sun (7th from Ketu)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
    ]
   },
   {
@@ -1062,6 +1560,32 @@
    ]
   },
   {
+   "start_ET": "Thu 21 Jan 2027 18:40 EST",
+   "end_ET": "Fri 22 Jan 2027 07:17 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 7.46 deg Capricorn (Uttara Ashadha p4); Jupiter 0.33 deg Leo (Magha p1) R; Moon 0.00 deg Cancer (Punarvasu p4) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
    "start_ET": "Fri 22 Jan 2027 07:17 EST",
    "end_ET": "Sun 24 Jan 2027 15:01 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -1116,7 +1640,7 @@
   },
   {
    "start_ET": "Sun 24 Jan 2027 15:01 EST",
-   "end_ET": "Fri 29 Jan 2027 08:12 EST",
+   "end_ET": "Fri 29 Jan 2027 08:11 EST",
    "title": "Venus in Jyeshtha with or aspected by benefic",
    "tone": "Bearish",
    "verdicts": [
@@ -1138,7 +1662,7 @@
   },
   {
    "start_ET": "Sun 24 Jan 2027 15:01 EST",
-   "end_ET": "Fri 29 Jan 2027 08:12 EST",
+   "end_ET": "Fri 29 Jan 2027 08:11 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -1190,6 +1714,112 @@
    ]
   },
   {
+   "start_ET": "Sun 24 Jan 2027 15:01 EST",
+   "end_ET": "Tue 09 Mar 2027 13:43 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 10.36 deg Capricorn (Shravana p1); Mars 14.85 deg Leo (Purva Phalguni p1) R; Jupiter 30.00 deg Cancer (Ashlesha p4) R | value: Mars in Leo (friend); Jupiter in Cancer (exalted)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Sun 24 Jan 2027 15:01 EST",
+   "end_ET": "Fri 12 Feb 2027 23:39 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 10.36 deg Capricorn (Shravana p1); Jupiter 30.00 deg Cancer (Ashlesha p4) R; Moon 12.63 deg Leo (Magha p4) | value: Jupiter aspects the Sun (7th from Jupiter)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Sun 24 Jan 2027 15:01 EST",
+   "end_ET": "Tue 09 Mar 2027 13:43 EST",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "detail": "Sun 10.36 deg Capricorn (Shravana p1); Mars 14.85 deg Leo (Purva Phalguni p1) R; Jupiter 30.00 deg Cancer (Ashlesha p4) R; Saturn 15.46 deg Pisces (Uttara Bhadrapada p4); Ketu 27.34 deg Cancer (Ashlesha p4) | value: Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s3_karaka_with_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Sun 24 Jan 2027 15:01 EST",
+   "end_ET": "Tue 09 Mar 2027 13:43 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 10.36 deg Capricorn (Shravana p1); Mars 14.85 deg Leo (Purva Phalguni p1) R; Jupiter 30.00 deg Cancer (Ashlesha p4) R; Ketu 27.34 deg Cancer (Ashlesha p4) | value: Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
    "start_ET": "Wed 27 Jan 2027 17:04 EST",
    "end_ET": "Sat 06 Feb 2027 10:56 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -1216,8 +1846,8 @@
    ]
   },
   {
-   "start_ET": "Fri 29 Jan 2027 08:12 EST",
-   "end_ET": "Sun 31 Jan 2027 05:37 EST",
+   "start_ET": "Fri 29 Jan 2027 08:11 EST",
+   "end_ET": "Sun 31 Jan 2027 05:36 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -1243,7 +1873,7 @@
    ]
   },
   {
-   "start_ET": "Sun 31 Jan 2027 05:37 EST",
+   "start_ET": "Sun 31 Jan 2027 05:36 EST",
    "end_ET": "Sat 06 Feb 2027 09:38 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
@@ -1298,7 +1928,7 @@
   },
   {
    "start_ET": "Sat 06 Feb 2027 10:56 EST",
-   "end_ET": "Sun 07 Feb 2027 00:07 EST",
+   "end_ET": "Sun 07 Feb 2027 00:06 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -1370,7 +2000,7 @@
    ]
   },
   {
-   "start_ET": "Sun 07 Feb 2027 00:07 EST",
+   "start_ET": "Sun 07 Feb 2027 00:06 EST",
    "end_ET": "Fri 12 Feb 2027 23:39 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -1448,7 +2078,7 @@
   },
   {
    "start_ET": "Fri 12 Feb 2027 23:39 EST",
-   "end_ET": "Sat 20 Feb 2027 05:38 EST",
+   "end_ET": "Sat 20 Feb 2027 05:37 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -1470,6 +2100,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Fri 12 Feb 2027 23:39 EST",
+   "end_ET": "Tue 09 Mar 2027 13:43 EST",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 0.00 deg Aquarius (Dhanishta p3); Mars 9.07 deg Leo (Magha p3) R; Jupiter 27.51 deg Cancer (Ashlesha p4) R | value: Sun in Aquarius (enemy)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
    ]
   },
   {
@@ -1496,7 +2152,7 @@
   },
   {
    "start_ET": "Fri 19 Feb 2027 14:07 EST",
-   "end_ET": "Thu 04 Mar 2027 20:28 EST",
+   "end_ET": "Thu 04 Mar 2027 20:27 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -1523,7 +2179,7 @@
   },
   {
    "start_ET": "Fri 19 Feb 2027 14:07 EST",
-   "end_ET": "Thu 04 Mar 2027 20:28 EST",
+   "end_ET": "Thu 04 Mar 2027 20:27 EST",
    "title": "Sun in a Saturn or Rahu nakshatra (user note)",
    "tone": "Bearish",
    "verdicts": [
@@ -1549,7 +2205,7 @@
    ]
   },
   {
-   "start_ET": "Sat 20 Feb 2027 05:38 EST",
+   "start_ET": "Sat 20 Feb 2027 05:37 EST",
    "end_ET": "Sat 20 Feb 2027 18:23 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -1572,6 +2228,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Sat 20 Feb 2027 05:37 EST",
+   "end_ET": "Sat 20 Feb 2027 18:23 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 7.32 deg Aquarius (Shatabhisha p1); Jupiter 26.56 deg Cancer (Ashlesha p3) R; Moon 0.00 deg Leo (Magha p1) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
    ]
   },
   {
@@ -1601,7 +2283,7 @@
    ]
   },
   {
-   "start_ET": "Thu 04 Mar 2027 20:28 EST",
+   "start_ET": "Thu 04 Mar 2027 20:27 EST",
    "end_ET": "Tue 09 Mar 2027 13:43 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
@@ -1628,7 +2310,7 @@
    ]
   },
   {
-   "start_ET": "Thu 04 Mar 2027 20:28 EST",
+   "start_ET": "Thu 04 Mar 2027 20:27 EST",
    "end_ET": "Thu 18 Mar 2027 05:50 EDT",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
    "tone": "Bullish",
@@ -1728,6 +2410,112 @@
    ]
   },
   {
+   "start_ET": "Tue 09 Mar 2027 13:43 EST",
+   "end_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 24.73 deg Aquarius (Purva Bhadrapada p2); Mars 30.00 deg Cancer (Ashlesha p4) R; Jupiter 24.55 deg Cancer (Ashlesha p3) R | value: Jupiter in Cancer (exalted)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Tue 09 Mar 2027 13:43 EST",
+   "end_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 24.73 deg Aquarius (Purva Bhadrapada p2); Mars 30.00 deg Cancer (Ashlesha p4) R; Jupiter 24.55 deg Cancer (Ashlesha p3) R | value: Sun in Aquarius (enemy); Mars in Cancer (debilitated)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
+   ]
+  },
+  {
+   "start_ET": "Tue 09 Mar 2027 13:43 EST",
+   "end_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "detail": "Sun 24.73 deg Aquarius (Purva Bhadrapada p2); Mars 30.00 deg Cancer (Ashlesha p4) R; Jupiter 24.55 deg Cancer (Ashlesha p3) R; Saturn 19.85 deg Pisces (Revati p1); Ketu 25.02 deg Cancer (Ashlesha p3) | value: Mars with Ketu in Cancer; Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s3_karaka_with_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Tue 09 Mar 2027 13:43 EST",
+   "end_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 24.73 deg Aquarius (Purva Bhadrapada p2); Mars 30.00 deg Cancer (Ashlesha p4) R; Jupiter 24.55 deg Cancer (Ashlesha p3) R; Ketu 25.02 deg Cancer (Ashlesha p3) | value: Mars with Ketu in Cancer; Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
    "start_ET": "Thu 11 Mar 2027 18:37 EST",
    "end_ET": "Sun 14 Mar 2027 21:30 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -1807,6 +2595,138 @@
    ]
   },
   {
+   "start_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "end_ET": "Wed 14 Apr 2027 05:58 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Pisces (Purva Bhadrapada p4); Mars 28.64 deg Cancer (Ashlesha p4) R; Jupiter 24.06 deg Cancer (Ashlesha p3) R | value: Sun in Pisces (friend); Jupiter in Cancer (exalted)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "end_ET": "Sun 21 Mar 2027 18:15 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 0.00 deg Pisces (Purva Bhadrapada p4); Jupiter 24.06 deg Cancer (Ashlesha p3) R; Moon 21.91 deg Taurus (Rohini p4) | value: Jupiter aspects the Sun (9th from Jupiter)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "end_ET": "Mon 26 Apr 2027 02:17 EDT",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 0.00 deg Pisces (Purva Bhadrapada p4); Mars 28.64 deg Cancer (Ashlesha p4) R; Jupiter 24.06 deg Cancer (Ashlesha p3) R | value: Mars in Cancer (debilitated)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
+   ]
+  },
+  {
+   "start_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "end_ET": "Wed 14 Apr 2027 05:58 EDT",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "detail": "Sun 0.00 deg Pisces (Purva Bhadrapada p4); Mars 28.64 deg Cancer (Ashlesha p4) R; Jupiter 24.06 deg Cancer (Ashlesha p3) R; Saturn 20.48 deg Pisces (Revati p2); Ketu 24.74 deg Cancer (Ashlesha p3) | value: Sun with Saturn in Pisces; Mars with Ketu in Cancer; Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s3_karaka_with_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Sun 14 Mar 2027 21:30 EDT",
+   "end_ET": "Wed 14 Apr 2027 05:58 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 0.00 deg Pisces (Purva Bhadrapada p4); Mars 28.64 deg Cancer (Ashlesha p4) R; Jupiter 24.06 deg Cancer (Ashlesha p3) R; Ketu 24.74 deg Cancer (Ashlesha p3) | value: Sun 9th from Ketu (trine); Mars with Ketu in Cancer; Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
    "start_ET": "Thu 18 Mar 2027 05:50 EDT",
    "end_ET": "Mon 29 Mar 2027 15:33 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
@@ -1835,7 +2755,7 @@
   },
   {
    "start_ET": "Thu 18 Mar 2027 05:50 EDT",
-   "end_ET": "Wed 31 Mar 2027 16:44 EDT",
+   "end_ET": "Wed 31 Mar 2027 16:43 EDT",
    "title": "Sun in a Saturn or Rahu nakshatra (user note)",
    "tone": "Bearish",
    "verdicts": [
@@ -1861,7 +2781,7 @@
   },
   {
    "start_ET": "Sun 21 Mar 2027 18:15 EDT",
-   "end_ET": "Mon 22 Mar 2027 06:44 EDT",
+   "end_ET": "Mon 22 Mar 2027 06:43 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -1886,7 +2806,33 @@
    ]
   },
   {
-   "start_ET": "Mon 22 Mar 2027 06:44 EDT",
+   "start_ET": "Sun 21 Mar 2027 18:15 EDT",
+   "end_ET": "Mon 22 Mar 2027 06:43 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 6.83 deg Pisces (Uttara Bhadrapada p2); Jupiter 23.52 deg Cancer (Ashlesha p3) R; Moon 0.00 deg Virgo (Uttara Phalguni p2) | value: Jupiter aspects the Sun (9th from Jupiter); waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Mon 22 Mar 2027 06:43 EDT",
    "end_ET": "Mon 05 Apr 2027 06:46 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -1909,6 +2855,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Mon 22 Mar 2027 06:43 EDT",
+   "end_ET": "Wed 14 Apr 2027 05:58 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 7.34 deg Pisces (Uttara Bhadrapada p2); Jupiter 23.49 deg Cancer (Ashlesha p3) R; Moon 7.34 deg Virgo (Uttara Phalguni p4) | value: Jupiter aspects the Sun (9th from Jupiter)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer lunation of Moon \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
    ]
   },
   {
@@ -1939,7 +2911,7 @@
    ]
   },
   {
-   "start_ET": "Wed 31 Mar 2027 16:44 EDT",
+   "start_ET": "Wed 31 Mar 2027 16:43 EDT",
    "end_ET": "Wed 14 Apr 2027 05:58 EDT",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
    "tone": "Bullish",
@@ -1961,6 +2933,31 @@
    ],
    "rule_ids": [
     "user_u1_sun_in_venus_mercury_jupiter_nakshatra"
+   ]
+  },
+  {
+   "start_ET": "Thu 01 Apr 2027 10:08 EDT",
+   "end_ET": "Mon 12 Apr 2027 22:11 EDT",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices; stronger when more than one (Bullish)"
+   ],
+   "rule": "Any of Mars, Saturn or Jupiter retrograde; the window carries how many.",
+   "detail": "Mars 26.69 deg Cancer (Ashlesha p4); Saturn 22.65 deg Pisces (Revati p2); Jupiter 22.96 deg Cancer (Ashlesha p2) R | value: 1 retrograde: Jupiter",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A1 / S24 #6 (Mars retrograde: gold bullish)."
+   ],
+   "checks": [
+    "start = astronomy-layer station of Mars \u2713",
+    "end = astronomy-layer station of Jupiter \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b4_mars_saturn_jupiter_retrograde"
    ]
   },
   {
@@ -1991,7 +2988,7 @@
   },
   {
    "start_ET": "Mon 05 Apr 2027 10:08 EDT",
-   "end_ET": "Tue 06 Apr 2027 23:29 EDT",
+   "end_ET": "Tue 06 Apr 2027 23:28 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -2018,7 +3015,7 @@
   },
   {
    "start_ET": "Tue 06 Apr 2027 19:51 EDT",
-   "end_ET": "Wed 07 Apr 2027 08:56 EDT",
+   "end_ET": "Wed 07 Apr 2027 08:55 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -2065,8 +3062,8 @@
    ]
   },
   {
-   "start_ET": "Tue 06 Apr 2027 23:29 EDT",
-   "end_ET": "Wed 07 Apr 2027 08:16 EDT",
+   "start_ET": "Tue 06 Apr 2027 23:28 EDT",
+   "end_ET": "Wed 07 Apr 2027 08:15 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -2092,8 +3089,8 @@
    ]
   },
   {
-   "start_ET": "Wed 07 Apr 2027 08:16 EDT",
-   "end_ET": "Sat 10 Apr 2027 08:22 EDT",
+   "start_ET": "Wed 07 Apr 2027 08:15 EDT",
+   "end_ET": "Sat 10 Apr 2027 08:21 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -2119,7 +3116,7 @@
    ]
   },
   {
-   "start_ET": "Wed 07 Apr 2027 08:56 EDT",
+   "start_ET": "Wed 07 Apr 2027 08:55 EDT",
    "end_ET": "Wed 14 Apr 2027 05:58 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -2145,7 +3142,7 @@
    ]
   },
   {
-   "start_ET": "Sat 10 Apr 2027 08:22 EDT",
+   "start_ET": "Sat 10 Apr 2027 08:21 EDT",
    "end_ET": "Sat 17 Apr 2027 23:54 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
@@ -2169,6 +3166,86 @@
    ],
    "rule_ids": [
     "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta"
+   ]
+  },
+  {
+   "start_ET": "Wed 14 Apr 2027 05:58 EDT",
+   "end_ET": "Mon 26 Apr 2027 02:17 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Aries (Ashwini p1); Mars 27.64 deg Cancer (Ashlesha p4); Jupiter 22.76 deg Cancer (Ashlesha p2) | value: Sun in Aries (exalted); Jupiter in Cancer (exalted)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Wed 14 Apr 2027 05:58 EDT",
+   "end_ET": "Mon 26 Apr 2027 02:17 EDT",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "detail": "Sun 0.00 deg Aries (Ashwini p1); Mars 27.64 deg Cancer (Ashlesha p4); Jupiter 22.76 deg Cancer (Ashlesha p2); Saturn 24.27 deg Pisces (Revati p3); Ketu 23.13 deg Cancer (Ashlesha p2) | value: Mars with Ketu in Cancer; Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s3_karaka_with_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Wed 14 Apr 2027 05:58 EDT",
+   "end_ET": "Mon 26 Apr 2027 02:17 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 0.00 deg Aries (Ashwini p1); Mars 27.64 deg Cancer (Ashlesha p4); Jupiter 22.76 deg Cancer (Ashlesha p2); Ketu 23.13 deg Cancer (Ashlesha p2) | value: Mars with Ketu in Cancer; Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
    ]
   },
   {
@@ -2225,6 +3302,32 @@
    ]
   },
   {
+   "start_ET": "Tue 20 Apr 2027 07:01 EDT",
+   "end_ET": "Tue 20 Apr 2027 18:27 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 5.91 deg Aries (Ashwini p2); Jupiter 22.84 deg Cancer (Ashlesha p2); Moon 0.00 deg Libra (Chitra p3) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
    "start_ET": "Tue 20 Apr 2027 22:11 EDT",
    "end_ET": "Tue 08 Jun 2027 10:02 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
@@ -2278,6 +3381,86 @@
    ]
   },
   {
+   "start_ET": "Mon 26 Apr 2027 02:17 EDT",
+   "end_ET": "Sat 15 May 2027 02:49 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 11.57 deg Aries (Ashwini p4); Mars 0.00 deg Leo (Magha p1); Jupiter 23.02 deg Cancer (Ashlesha p2) | value: Sun in Aries (exalted); Mars in Leo (friend); Jupiter in Cancer (exalted)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Mon 26 Apr 2027 02:17 EDT",
+   "end_ET": "Fri 25 Jun 2027 19:49 EDT",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "detail": "Sun 11.57 deg Aries (Ashwini p4); Mars 0.00 deg Leo (Magha p1); Jupiter 23.02 deg Cancer (Ashlesha p2); Saturn 25.75 deg Pisces (Revati p3); Ketu 22.50 deg Cancer (Ashlesha p2) | value: Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Jupiter \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s3_karaka_with_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Mon 26 Apr 2027 02:17 EDT",
+   "end_ET": "Fri 25 Jun 2027 19:49 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 11.57 deg Aries (Ashwini p4); Mars 0.00 deg Leo (Magha p1); Jupiter 23.02 deg Cancer (Ashlesha p2); Ketu 22.50 deg Cancer (Ashlesha p2) | value: Jupiter with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Jupiter \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
    "start_ET": "Tue 27 Apr 2027 21:52 EDT",
    "end_ET": "Tue 11 May 2027 15:57 EDT",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
@@ -2304,7 +3487,7 @@
   },
   {
    "start_ET": "Thu 06 May 2027 03:06 EDT",
-   "end_ET": "Sun 09 May 2027 23:19 EDT",
+   "end_ET": "Sun 09 May 2027 23:18 EDT",
    "title": "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic",
    "tone": "Bullish",
    "verdicts": [
@@ -2315,7 +3498,9 @@
    "refs": [
     "TA p.155 [printed 125] Section 34 A #10"
    ],
-   "quals": [],
+   "quals": [
+    "Times show astronomical activity. Gold scores use the preceding close and the last in-window close for spans of at least 72 hours with at least two trading steps. Otherwise the fifth observed session close determines the outcome, even after expiry. Future scores remain pending."
+   ],
    "checks": [
     "start = astronomy-layer sign ingress of Mercury \u2713",
     "end = astronomy-layer sign ingress of Venus \u2713"
@@ -2325,7 +3510,7 @@
    ]
   },
   {
-   "start_ET": "Thu 06 May 2027 06:59 EDT",
+   "start_ET": "Thu 06 May 2027 06:58 EDT",
    "end_ET": "Thu 06 May 2027 21:26 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -2445,8 +3630,8 @@
    ]
   },
   {
-   "start_ET": "Sun 09 May 2027 23:19 EDT",
-   "end_ET": "Sat 15 May 2027 02:50 EDT",
+   "start_ET": "Sun 09 May 2027 23:18 EDT",
+   "end_ET": "Sat 15 May 2027 02:49 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -2471,7 +3656,33 @@
    ]
   },
   {
-   "start_ET": "Sat 15 May 2027 02:50 EDT",
+   "start_ET": "Sun 09 May 2027 23:18 EDT",
+   "end_ET": "Sat 15 May 2027 02:49 EDT",
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter or Venus in the Sun's sign, where that sign is the Sun's own, exaltation or a friend's sign.",
+   "detail": "Sun 25.03 deg Aries (Bharani p4); Jupiter 23.86 deg Cancer (Ashlesha p3); Venus 0.00 deg Aries (Ashwini p1) | value: Venus with the Sun in Aries (exalted for the Sun)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Overlaps U2's conjunction part, with the added friendly-sign condition."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Venus \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b3_sun_with_benefic_friendly_sign"
+   ]
+  },
+  {
+   "start_ET": "Sat 15 May 2027 02:49 EDT",
    "end_ET": "Wed 19 May 2027 21:33 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -2479,7 +3690,7 @@
     "Can trigger gold price hike (Bullish)"
    ],
    "rule": "Venus, Mercury or Jupiter in the Sun's sign or casting drishti on it, or the Moon doing so during Shukla paksha.",
-   "detail": "Sun 0.00 deg Taurus (Krittika p2) | separation from Sun at start: Venus 23.7 deg, Mercury 17.5 deg, Jupiter 84.3 deg, Moon 116.9 deg; value: Mercury conjunct (same sign)",
+   "detail": "Sun 0.00 deg Taurus (Krittika p2) | separation from Sun at start: Venus 23.7 deg, Mercury 17.5 deg, Jupiter 84.3 deg, Moon 116.8 deg; value: Mercury conjunct (same sign)",
    "refs": [
     "User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md)"
    ],
@@ -2497,7 +3708,7 @@
    ]
   },
   {
-   "start_ET": "Sat 15 May 2027 02:50 EDT",
+   "start_ET": "Sat 15 May 2027 02:49 EDT",
    "end_ET": "Wed 02 Jun 2027 19:58 EDT",
    "title": "Saturn or Rahu with / aspecting the Sun (user note)",
    "tone": "Bearish",
@@ -2524,6 +3735,113 @@
    ]
   },
   {
+   "start_ET": "Sat 15 May 2027 02:49 EDT",
+   "end_ET": "Fri 25 Jun 2027 19:49 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Taurus (Krittika p2); Mars 6.01 deg Leo (Magha p2); Jupiter 24.30 deg Cancer (Ashlesha p3) | value: Mars in Leo (friend); Jupiter in Cancer (exalted)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Jupiter \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Sat 15 May 2027 02:49 EDT",
+   "end_ET": "Tue 15 Jun 2027 09:25 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Rahu, or in Rahu's sign.",
+   "detail": "Sun 0.00 deg Taurus (Krittika p2); Mars 6.01 deg Leo (Magha p2); Jupiter 24.30 deg Cancer (Ashlesha p3); Rahu 21.49 deg Capricorn (Shravana p4) | value: Sun 5th from Rahu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Agrees with TA S34 A4 (Rahu and Mars together: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b6_karaka_trine_or_with_rahu"
+   ]
+  },
+  {
+   "start_ET": "Sat 15 May 2027 02:49 EDT",
+   "end_ET": "Tue 15 Jun 2027 09:25 EDT",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 0.00 deg Taurus (Krittika p2); Mars 6.01 deg Leo (Magha p2); Jupiter 24.30 deg Cancer (Ashlesha p3) | value: Sun in Taurus (enemy)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
+   ]
+  },
+  {
+   "start_ET": "Sat 15 May 2027 02:49 EDT",
+   "end_ET": "Wed 02 Jun 2027 19:58 EDT",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 0.00 deg Taurus (Krittika p2); Mars 6.01 deg Leo (Magha p2); Jupiter 24.30 deg Cancer (Ashlesha p3); Saturn 28.01 deg Pisces (Revati p4); Ketu 21.49 deg Cancer (Ashlesha p2) | value: Saturn aspects Sun (3th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Saturn \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
+   ]
+  },
+  {
    "start_ET": "Wed 19 May 2027 21:33 EDT",
    "end_ET": "Thu 20 May 2027 06:59 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -2532,7 +3850,7 @@
     "Can trigger gold price hike (Bullish)"
    ],
    "rule": "Venus, Mercury or Jupiter in the Sun's sign or casting drishti on it, or the Moon doing so during Shukla paksha.",
-   "detail": "Sun 4.61 deg Taurus (Krittika p3) | separation from Sun at start: Venus 22.5 deg, Mercury 20.6 deg, Jupiter 80.2 deg, Moon 175.4 deg; value: Mercury conjunct (same sign); waxing Moon aspects (7th)",
+   "detail": "Sun 4.60 deg Taurus (Krittika p3) | separation from Sun at start: Venus 22.5 deg, Mercury 20.6 deg, Jupiter 80.2 deg, Moon 175.4 deg; value: Mercury conjunct (same sign); waxing Moon aspects (7th)",
    "refs": [
     "User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md)"
    ],
@@ -2547,6 +3865,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Wed 19 May 2027 21:33 EDT",
+   "end_ET": "Thu 20 May 2027 06:59 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 4.60 deg Taurus (Krittika p3); Jupiter 24.77 deg Cancer (Ashlesha p3); Moon 0.00 deg Scorpio (Vishakha p4) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
    ]
   },
   {
@@ -2577,7 +3921,7 @@
   },
   {
    "start_ET": "Sun 23 May 2027 09:02 EDT",
-   "end_ET": "Tue 25 May 2027 12:15 EDT",
+   "end_ET": "Tue 25 May 2027 12:14 EDT",
    "title": "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic",
    "tone": "Bullish",
    "verdicts": [
@@ -2588,7 +3932,9 @@
    "refs": [
     "TA p.155 [printed 125] Section 34 A #10"
    ],
-   "quals": [],
+   "quals": [
+    "Times show astronomical activity. Gold scores use the preceding close and the last in-window close for spans of at least 72 hours with at least two trading steps. Otherwise the fifth observed session close determines the outcome, even after expiry. Future scores remain pending."
+   ],
    "checks": [
     "start = astronomy-layer sign ingress of Mercury \u2713",
     "end = astronomy-layer nakshatra ingress of Sun \u2713"
@@ -2648,7 +3994,7 @@
   },
   {
    "start_ET": "Fri 04 Jun 2027 15:40 EDT",
-   "end_ET": "Sat 05 Jun 2027 08:21 EDT",
+   "end_ET": "Sat 05 Jun 2027 08:20 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -2695,8 +4041,8 @@
    ]
   },
   {
-   "start_ET": "Sat 05 Jun 2027 08:21 EDT",
-   "end_ET": "Tue 15 Jun 2027 09:26 EDT",
+   "start_ET": "Sat 05 Jun 2027 08:20 EDT",
+   "end_ET": "Tue 15 Jun 2027 09:25 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -2794,7 +4140,7 @@
    ]
   },
   {
-   "start_ET": "Tue 15 Jun 2027 09:26 EDT",
+   "start_ET": "Tue 15 Jun 2027 09:25 EDT",
    "end_ET": "Fri 18 Jun 2027 14:10 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -2820,8 +4166,8 @@
    ]
   },
   {
-   "start_ET": "Tue 15 Jun 2027 09:26 EDT",
-   "end_ET": "Fri 16 Jul 2027 20:19 EDT",
+   "start_ET": "Tue 15 Jun 2027 09:25 EDT",
+   "end_ET": "Fri 16 Jul 2027 20:18 EDT",
    "title": "Saturn or Rahu with / aspecting the Sun (user note)",
    "tone": "Bearish",
    "verdicts": [
@@ -2844,6 +4190,33 @@
    ],
    "rule_ids": [
     "user_u4_sun_with_or_aspected_by_saturn_rahu"
+   ]
+  },
+  {
+   "start_ET": "Tue 15 Jun 2027 09:25 EDT",
+   "end_ET": "Fri 16 Jul 2027 20:18 EDT",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 0.00 deg Gemini (Mrigashira p3); Mars 19.83 deg Leo (Purva Phalguni p2); Jupiter 28.27 deg Cancer (Ashlesha p4); Saturn 1.15 deg Aries (Ashwini p1); Ketu 19.83 deg Cancer (Ashlesha p1) | value: Saturn aspects Sun (3th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
    ]
   },
   {
@@ -2870,6 +4243,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Fri 18 Jun 2027 14:10 EDT",
+   "end_ET": "Fri 18 Jun 2027 20:44 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 3.05 deg Gemini (Mrigashira p3); Jupiter 28.79 deg Cancer (Ashlesha p4); Moon 0.00 deg Sagittarius (Mula p1) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
    ]
   },
   {
@@ -2953,6 +4352,32 @@
    ]
   },
   {
+   "start_ET": "Fri 25 Jun 2027 19:49 EDT",
+   "end_ET": "Sun 04 Jul 2027 19:04 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 9.95 deg Gemini (Ardra p1); Mars 25.18 deg Leo (Purva Phalguni p4); Jupiter 0.00 deg Leo (Magha p1) | value: Mars in Leo (friend); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
    "start_ET": "Mon 28 Jun 2027 05:09 EDT",
    "end_ET": "Sat 03 Jul 2027 23:02 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -3007,7 +4432,7 @@
   },
   {
    "start_ET": "Sat 03 Jul 2027 15:53 EDT",
-   "end_ET": "Tue 03 Aug 2027 07:03 EDT",
+   "end_ET": "Tue 03 Aug 2027 07:02 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
    "verdicts": [
@@ -3082,7 +4507,7 @@
   },
   {
    "start_ET": "Sun 04 Jul 2027 18:32 EDT",
-   "end_ET": "Thu 15 Jul 2027 20:10 EDT",
+   "end_ET": "Thu 15 Jul 2027 20:09 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -3104,6 +4529,86 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Sun 04 Jul 2027 19:04 EDT",
+   "end_ET": "Fri 16 Jul 2027 20:18 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 18.51 deg Gemini (Ardra p4); Mars 0.00 deg Virgo (Uttara Phalguni p2); Jupiter 1.61 deg Leo (Magha p1) | value: Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Sun 04 Jul 2027 19:04 EDT",
+   "end_ET": "Tue 24 Aug 2027 00:21 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Rahu, or in Rahu's sign.",
+   "detail": "Sun 18.51 deg Gemini (Ardra p4); Mars 0.00 deg Virgo (Uttara Phalguni p2); Jupiter 1.61 deg Leo (Magha p1); Rahu 18.81 deg Capricorn (Shravana p3) | value: Mars 9th from Rahu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Agrees with TA S34 A4 (Rahu and Mars together: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b6_karaka_trine_or_with_rahu"
+   ]
+  },
+  {
+   "start_ET": "Sun 04 Jul 2027 19:04 EDT",
+   "end_ET": "Tue 24 Aug 2027 00:21 EDT",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 18.51 deg Gemini (Ardra p4); Mars 0.00 deg Virgo (Uttara Phalguni p2); Jupiter 1.61 deg Leo (Magha p1) | value: Mars in Virgo (enemy)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
    ]
   },
   {
@@ -3179,8 +4684,8 @@
    ]
   },
   {
-   "start_ET": "Thu 15 Jul 2027 20:10 EDT",
-   "end_ET": "Fri 16 Jul 2027 20:19 EDT",
+   "start_ET": "Thu 15 Jul 2027 20:09 EDT",
+   "end_ET": "Fri 16 Jul 2027 20:18 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -3205,7 +4710,33 @@
    ]
   },
   {
-   "start_ET": "Fri 16 Jul 2027 20:19 EDT",
+   "start_ET": "Thu 15 Jul 2027 20:09 EDT",
+   "end_ET": "Fri 16 Jul 2027 20:18 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 29.04 deg Gemini (Punarvasu p3); Jupiter 3.71 deg Leo (Magha p2); Moon 0.00 deg Sagittarius (Mula p1) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Fri 16 Jul 2027 20:18 EDT",
    "end_ET": "Tue 20 Jul 2027 08:11 EDT",
    "title": "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic",
    "tone": "Bullish",
@@ -3218,6 +4749,7 @@
     "TA p.155 [printed 125] Section 34 A #10"
    ],
    "quals": [
+    "Times show astronomical activity. Gold scores use the preceding close and the last in-window close for spans of at least 72 hours with at least two trading steps. Otherwise the fifth observed session close determines the outcome, even after expiry. Future scores remain pending.",
     "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
    ],
    "checks": [
@@ -3229,15 +4761,15 @@
    ]
   },
   {
-   "start_ET": "Fri 16 Jul 2027 20:19 EDT",
-   "end_ET": "Tue 17 Aug 2027 04:44 EDT",
+   "start_ET": "Fri 16 Jul 2027 20:18 EDT",
+   "end_ET": "Tue 17 Aug 2027 04:43 EDT",
    "title": "Saturn or Rahu with / aspecting the Sun (user note)",
    "tone": "Bearish",
    "verdicts": [
     "Can crash the gold price (Bearish)"
    ],
    "rule": "Saturn or Rahu in the Sun's sign or casting drishti on it (Rahu's 7th = Sun with Ketu).",
-   "detail": "Sun 0.00 deg Cancer (Punarvasu p4) | separation from Sun at start: Saturn 86.9 deg, Rahu 161.8 deg, Ketu 18.2 deg; value: Rahu aspects (7th from Rahu); Rahu aspects via 7th (Sun with Ketu)",
+   "detail": "Sun 0.00 deg Cancer (Punarvasu p4) | separation from Sun at start: Saturn 86.9 deg, Rahu 161.8 deg, Ketu 18.2 deg; value: Rahu aspects (7th from Rahu) (Sun with Ketu)",
    "refs": [
     "User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md)"
    ],
@@ -3256,8 +4788,88 @@
    ]
   },
   {
+   "start_ET": "Fri 16 Jul 2027 20:18 EDT",
+   "end_ET": "Tue 17 Aug 2027 04:43 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Cancer (Punarvasu p4); Mars 6.77 deg Virgo (Uttara Phalguni p4); Jupiter 3.91 deg Leo (Magha p2) | value: Sun in Cancer (friend); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Fri 16 Jul 2027 20:18 EDT",
+   "end_ET": "Tue 17 Aug 2027 04:43 EDT",
+   "title": "Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn or Ketu in the sign of the Sun, Mars or Jupiter.",
+   "detail": "Sun 0.00 deg Cancer (Punarvasu p4); Mars 6.77 deg Virgo (Uttara Phalguni p4); Jupiter 3.91 deg Leo (Magha p2); Saturn 3.15 deg Aries (Ashwini p1); Ketu 18.17 deg Cancer (Ashlesha p1) | value: Sun with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s3_karaka_with_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Fri 16 Jul 2027 20:18 EDT",
+   "end_ET": "Tue 17 Aug 2027 04:43 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 0.00 deg Cancer (Punarvasu p4); Mars 6.77 deg Virgo (Uttara Phalguni p4); Jupiter 3.91 deg Leo (Magha p2); Ketu 18.17 deg Cancer (Ashlesha p1) | value: Sun with Ketu in Cancer",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
    "start_ET": "Sun 18 Jul 2027 08:34 EDT",
-   "end_ET": "Sun 18 Jul 2027 11:45 EDT",
+   "end_ET": "Sun 18 Jul 2027 11:44 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -3282,8 +4894,34 @@
    ]
   },
   {
+   "start_ET": "Sun 18 Jul 2027 08:34 EDT",
+   "end_ET": "Sun 18 Jul 2027 11:44 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 1.44 deg Cancer (Punarvasu p4); Jupiter 4.21 deg Leo (Magha p2); Moon 0.00 deg Capricorn (Uttara Ashadha p2) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
    "start_ET": "Tue 20 Jul 2027 08:11 EDT",
-   "end_ET": "Thu 22 Jul 2027 16:17 EDT",
+   "end_ET": "Thu 22 Jul 2027 16:16 EDT",
    "title": "Sun on Bharani, Krittika, Punarvasu or Pushya, not aspected by benefic",
    "tone": "Bullish",
    "verdicts": [
@@ -3295,6 +4933,7 @@
     "TA p.155 [printed 125] Section 34 A #10"
    ],
    "quals": [
+    "Times show astronomical activity. Gold scores use the preceding close and the last in-window close for spans of at least 72 hours with at least two trading steps. Otherwise the fifth observed session close determines the outcome, even after expiry. Future scores remain pending.",
     "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
    ],
    "checks": [
@@ -3307,7 +4946,7 @@
   },
   {
    "start_ET": "Tue 20 Jul 2027 08:11 EDT",
-   "end_ET": "Tue 03 Aug 2027 07:03 EDT",
+   "end_ET": "Tue 03 Aug 2027 07:02 EDT",
    "title": "Sun in a Saturn or Rahu nakshatra (user note)",
    "tone": "Bearish",
    "verdicts": [
@@ -3332,7 +4971,7 @@
    ]
   },
   {
-   "start_ET": "Thu 22 Jul 2027 16:17 EDT",
+   "start_ET": "Thu 22 Jul 2027 16:16 EDT",
    "end_ET": "Fri 30 Jul 2027 09:01 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -3355,6 +4994,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Thu 22 Jul 2027 16:16 EDT",
+   "end_ET": "Mon 16 Aug 2027 00:04 EDT",
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter or Venus in the Sun's sign, where that sign is the Sun's own, exaltation or a friend's sign.",
+   "detail": "Sun 5.56 deg Cancer (Pushya p1); Jupiter 5.07 deg Leo (Magha p2); Venus 0.00 deg Cancer (Punarvasu p4) | value: Venus with the Sun in Cancer (friend for the Sun)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Overlaps U2's conjunction part, with the added friendly-sign condition."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Venus \u2713",
+    "end = astronomy-layer sign ingress of Venus \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b3_sun_with_benefic_friendly_sign"
    ]
   },
   {
@@ -3458,7 +5123,7 @@
    ]
   },
   {
-   "start_ET": "Tue 03 Aug 2027 07:03 EDT",
+   "start_ET": "Tue 03 Aug 2027 07:02 EDT",
    "end_ET": "Sat 14 Aug 2027 03:41 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
@@ -3485,8 +5150,8 @@
    ]
   },
   {
-   "start_ET": "Tue 03 Aug 2027 07:03 EDT",
-   "end_ET": "Tue 17 Aug 2027 04:44 EDT",
+   "start_ET": "Tue 03 Aug 2027 07:02 EDT",
+   "end_ET": "Tue 17 Aug 2027 04:43 EDT",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -3507,6 +5172,31 @@
    ],
    "rule_ids": [
     "user_u1_sun_in_venus_mercury_jupiter_nakshatra"
+   ]
+  },
+  {
+   "start_ET": "Mon 09 Aug 2027 14:06 EDT",
+   "end_ET": "Thu 23 Dec 2027 21:47 EST",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices; stronger when more than one (Bullish)"
+   ],
+   "rule": "Any of Mars, Saturn or Jupiter retrograde; the window carries how many.",
+   "detail": "Mars 20.93 deg Virgo (Hasta p4); Saturn 3.63 deg Aries (Ashwini p2) R; Jupiter 8.80 deg Leo (Magha p3) | value: 1 retrograde: Saturn",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A1 / S24 #6 (Mars retrograde: gold bullish)."
+   ],
+   "checks": [
+    "start = astronomy-layer station of Saturn \u2713",
+    "end = astronomy-layer station of Saturn \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b4_mars_saturn_jupiter_retrograde"
    ]
   },
   {
@@ -3537,7 +5227,7 @@
   },
   {
    "start_ET": "Sat 14 Aug 2027 03:41 EDT",
-   "end_ET": "Tue 17 Aug 2027 04:44 EDT",
+   "end_ET": "Tue 17 Aug 2027 04:43 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
    "verdicts": [
@@ -3564,7 +5254,7 @@
   },
   {
    "start_ET": "Sat 14 Aug 2027 14:37 EDT",
-   "end_ET": "Mon 16 Aug 2027 00:05 EDT",
+   "end_ET": "Mon 16 Aug 2027 00:04 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -3589,8 +5279,34 @@
    ]
   },
   {
-   "start_ET": "Mon 16 Aug 2027 00:05 EDT",
-   "end_ET": "Tue 17 Aug 2027 03:29 EDT",
+   "start_ET": "Sat 14 Aug 2027 14:37 EDT",
+   "end_ET": "Tue 17 Aug 2027 03:28 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 27.51 deg Cancer (Ashlesha p4); Jupiter 9.87 deg Leo (Magha p3); Moon 0.00 deg Capricorn (Uttara Ashadha p2) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Mon 16 Aug 2027 00:04 EDT",
+   "end_ET": "Tue 17 Aug 2027 03:28 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -3615,8 +5331,8 @@
    ]
   },
   {
-   "start_ET": "Tue 17 Aug 2027 04:44 EDT",
-   "end_ET": "Tue 31 Aug 2027 00:42 EDT",
+   "start_ET": "Tue 17 Aug 2027 04:43 EDT",
+   "end_ET": "Tue 31 Aug 2027 00:41 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
    "verdicts": [
@@ -3642,7 +5358,7 @@
    ]
   },
   {
-   "start_ET": "Tue 17 Aug 2027 04:44 EDT",
+   "start_ET": "Tue 17 Aug 2027 04:43 EDT",
    "end_ET": "Mon 30 Aug 2027 16:31 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -3668,7 +5384,59 @@
    ]
   },
   {
-   "start_ET": "Tue 17 Aug 2027 04:44 EDT",
+   "start_ET": "Tue 17 Aug 2027 04:43 EDT",
+   "end_ET": "Fri 17 Sep 2027 04:40 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Leo (Magha p1); Mars 25.67 deg Virgo (Chitra p1); Jupiter 10.42 deg Leo (Magha p4) | value: Sun in Leo (own); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Tue 17 Aug 2027 04:43 EDT",
+   "end_ET": "Thu 09 Sep 2027 05:10 EDT",
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter or Venus in the Sun's sign, where that sign is the Sun's own, exaltation or a friend's sign.",
+   "detail": "Sun 0.00 deg Leo (Magha p1); Jupiter 10.42 deg Leo (Magha p4); Venus 1.48 deg Leo (Magha p1) | value: Jupiter and Venus with the Sun in Leo (own for the Sun)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Overlaps U2's conjunction part, with the added friendly-sign condition."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Venus \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b3_sun_with_benefic_friendly_sign"
+   ]
+  },
+  {
+   "start_ET": "Tue 17 Aug 2027 04:43 EDT",
    "end_ET": "Fri 14 Jan 2028 16:54 EST",
    "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
    "tone": "Bullish",
@@ -3676,7 +5444,7 @@
     "Profit on gold and silver (Bullish): 'If one stores up gold, gems, skins, armours, weapons, pearls and silver when the Sun is in Simha, and sell them in the 5th month, he will get profit and sustain loss otherwise'"
    ],
    "rule": "Buy when the Sun enters Simha; sell in the 5th solar month (Sun in Dhanus).",
-   "detail": "Sun 0.00 deg Leo (Magha p1) | buy: Sun enters Simha; 5th month begins utc: 2027-12-16 11:09:22+00:00; sell by: Sun enters Makara (5th month ends)",
+   "detail": "Sun 0.00 deg Leo (Magha p1) | buy: Sun enters Simha; 5th month begins utc: 2027-12-16 11:08:59+00:00; sell by: Sun enters Makara (5th month ends)",
    "refs": [
     "Brihat Samhita, tr. P.S. Sastri 1946, Ch.42 sl.6 (PDF p.332)"
    ],
@@ -3691,6 +5459,33 @@
    ],
    "rule_ids": [
     "bs_42_06_sun_leo_store_gold_silver"
+   ]
+  },
+  {
+   "start_ET": "Tue 24 Aug 2027 00:21 EDT",
+   "end_ET": "Thu 07 Oct 2027 15:58 EDT",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 6.56 deg Leo (Magha p2); Mars 0.00 deg Libra (Chitra p3); Jupiter 11.90 deg Leo (Magha p4); Saturn 3.45 deg Aries (Ashwini p2) R; Ketu 16.14 deg Cancer (Pushya p4) | value: Saturn aspects Mars (7th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
    ]
   },
   {
@@ -3744,7 +5539,7 @@
    ]
   },
   {
-   "start_ET": "Tue 31 Aug 2027 00:42 EDT",
+   "start_ET": "Tue 31 Aug 2027 00:41 EDT",
    "end_ET": "Mon 13 Sep 2027 18:32 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
@@ -3771,7 +5566,7 @@
    ]
   },
   {
-   "start_ET": "Tue 31 Aug 2027 00:42 EDT",
+   "start_ET": "Tue 31 Aug 2027 00:41 EDT",
    "end_ET": "Mon 13 Sep 2027 18:32 EDT",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
    "tone": "Bullish",
@@ -3845,7 +5640,7 @@
   },
   {
    "start_ET": "Wed 01 Sep 2027 15:43 EDT",
-   "end_ET": "Thu 09 Sep 2027 05:11 EDT",
+   "end_ET": "Thu 09 Sep 2027 05:10 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -3870,7 +5665,7 @@
    ]
   },
   {
-   "start_ET": "Thu 09 Sep 2027 05:11 EDT",
+   "start_ET": "Thu 09 Sep 2027 05:10 EDT",
    "end_ET": "Mon 13 Sep 2027 10:04 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -3893,6 +5688,32 @@
    ],
    "rule_ids": [
     "user_u2_sun_with_or_aspected_by_benefics"
+   ]
+  },
+  {
+   "start_ET": "Thu 09 Sep 2027 05:10 EDT",
+   "end_ET": "Fri 17 Sep 2027 04:40 EDT",
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter or Venus in the Sun's sign, where that sign is the Sun's own, exaltation or a friend's sign.",
+   "detail": "Sun 22.24 deg Leo (Purva Phalguni p3); Jupiter 15.41 deg Leo (Purva Phalguni p1); Venus 0.00 deg Virgo (Uttara Phalguni p2) | value: Jupiter with the Sun in Leo (own for the Sun)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Overlaps U2's conjunction part, with the added friendly-sign condition."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Venus \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b3_sun_with_benefic_friendly_sign"
    ]
   },
   {
@@ -3945,6 +5766,32 @@
    ]
   },
   {
+   "start_ET": "Mon 13 Sep 2027 10:04 EDT",
+   "end_ET": "Wed 15 Sep 2027 19:03 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 26.32 deg Leo (Purva Phalguni p4); Jupiter 16.32 deg Leo (Purva Phalguni p1); Moon 0.00 deg Aquarius (Dhanishta p3) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
    "start_ET": "Mon 13 Sep 2027 18:32 EDT",
    "end_ET": "Mon 27 Sep 2027 10:05 EDT",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
@@ -3980,7 +5827,7 @@
     "Can trigger gold price hike (Bullish)"
    ],
    "rule": "Venus, Mercury or Jupiter in the Sun's sign or casting drishti on it, or the Moon doing so during Shukla paksha.",
-   "detail": "Sun 28.64 deg Leo (Uttara Phalguni p1) | separation from Sun at start: Venus 9.5 deg, Mercury 24.7 deg, Jupiter 11.8 deg, Moon 180.0 deg; value: Jupiter conjunct (same sign)",
+   "detail": "Sun 28.63 deg Leo (Uttara Phalguni p1) | separation from Sun at start: Venus 9.5 deg, Mercury 24.7 deg, Jupiter 11.8 deg, Moon 180.0 deg; value: Jupiter conjunct (same sign)",
    "refs": [
     "User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md)"
    ],
@@ -3999,7 +5846,7 @@
   },
   {
    "start_ET": "Fri 17 Sep 2027 04:40 EDT",
-   "end_ET": "Tue 21 Sep 2027 08:51 EDT",
+   "end_ET": "Tue 21 Sep 2027 08:50 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -4024,7 +5871,61 @@
    ]
   },
   {
-   "start_ET": "Tue 21 Sep 2027 08:51 EDT",
+   "start_ET": "Fri 17 Sep 2027 04:40 EDT",
+   "end_ET": "Thu 07 Oct 2027 15:58 EDT",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Virgo (Uttara Phalguni p2); Mars 15.90 deg Libra (Swati p3); Jupiter 17.13 deg Leo (Purva Phalguni p2) | value: Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Fri 17 Sep 2027 04:40 EDT",
+   "end_ET": "Sun 17 Oct 2027 16:38 EDT",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Rahu, or in Rahu's sign.",
+   "detail": "Sun 0.00 deg Virgo (Uttara Phalguni p2); Mars 15.90 deg Libra (Swati p3); Jupiter 17.13 deg Leo (Purva Phalguni p2); Rahu 14.86 deg Capricorn (Shravana p2) | value: Sun 9th from Rahu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Agrees with TA S34 A4 (Rahu and Mars together: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b6_karaka_trine_or_with_rahu"
+   ]
+  },
+  {
+   "start_ET": "Tue 21 Sep 2027 08:50 EDT",
    "end_ET": "Wed 29 Sep 2027 22:36 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -4175,6 +6076,59 @@
    ]
   },
   {
+   "start_ET": "Thu 07 Oct 2027 15:58 EDT",
+   "end_ET": "Tue 16 Nov 2027 15:28 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 20.08 deg Virgo (Hasta p4); Mars 0.00 deg Scorpio (Vishakha p4); Jupiter 21.42 deg Leo (Purva Phalguni p3) | value: Mars in Scorpio (own); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Thu 07 Oct 2027 15:58 EDT",
+   "end_ET": "Tue 16 Nov 2027 15:28 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 20.08 deg Virgo (Hasta p4); Mars 0.00 deg Scorpio (Vishakha p4); Jupiter 21.42 deg Leo (Purva Phalguni p3); Ketu 13.78 deg Cancer (Pushya p4) | value: Mars 5th from Ketu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
    "start_ET": "Wed 13 Oct 2027 05:01 EDT",
    "end_ET": "Fri 15 Oct 2027 09:47 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
@@ -4201,7 +6155,33 @@
    ]
   },
   {
-   "start_ET": "Sun 17 Oct 2027 16:39 EDT",
+   "start_ET": "Wed 13 Oct 2027 05:01 EDT",
+   "end_ET": "Fri 15 Oct 2027 09:47 EDT",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 25.56 deg Virgo (Chitra p1); Jupiter 22.53 deg Leo (Purva Phalguni p3); Moon 0.00 deg Pisces (Purva Bhadrapada p4) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Sun 17 Oct 2027 16:38 EDT",
    "end_ET": "Wed 20 Oct 2027 22:42 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -4227,7 +6207,7 @@
    ]
   },
   {
-   "start_ET": "Sun 17 Oct 2027 16:39 EDT",
+   "start_ET": "Sun 17 Oct 2027 16:38 EDT",
    "end_ET": "Tue 19 Oct 2027 21:42 EDT",
    "title": "Saturn or Rahu with / aspecting the Sun (user note)",
    "tone": "Bearish",
@@ -4254,7 +6234,60 @@
    ]
   },
   {
-   "start_ET": "Sun 17 Oct 2027 16:39 EDT",
+   "start_ET": "Sun 17 Oct 2027 16:38 EDT",
+   "end_ET": "Tue 16 Nov 2027 15:28 EST",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 0.00 deg Libra (Chitra p3); Mars 7.10 deg Scorpio (Anuradha p2); Jupiter 23.41 deg Leo (Purva Phalguni p4) | value: Sun in Libra (debilitated)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
+   ]
+  },
+  {
+   "start_ET": "Sun 17 Oct 2027 16:38 EDT",
+   "end_ET": "Tue 19 Oct 2027 21:42 EDT",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 0.00 deg Libra (Chitra p3); Mars 7.10 deg Scorpio (Anuradha p2); Jupiter 23.41 deg Leo (Purva Phalguni p4); Saturn 0.18 deg Aries (Ashwini p1) R; Ketu 13.25 deg Cancer (Pushya p3) | value: Saturn aspects Sun (7th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Saturn \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Sun 17 Oct 2027 16:38 EDT",
    "end_ET": "Tue 19 Oct 2027 21:42 EDT",
    "title": "Sun in Libra aspected by (or with) malefics",
    "tone": "Bullish",
@@ -4275,6 +6308,32 @@
    ],
    "rule_ids": [
     "doc26_gold_bull_02_sun_libra_aspected"
+   ]
+  },
+  {
+   "start_ET": "Tue 19 Oct 2027 21:42 EDT",
+   "end_ET": "Wed 23 Feb 2028 08:53 EST",
+   "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Rahu or Saturn in Cancer, Scorpio or Pisces.",
+   "detail": "Rahu 13.13 deg Capricorn (Shravana p1); Saturn 30.00 deg Pisces (Revati p4) R | value: Saturn in Pisces",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Agrees with TA S34 A12 (Rahu in Cancer without a benefic: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Saturn \u2713",
+    "end: after the astronomy layer's span (engine value)"
+   ],
+   "rule_ids": [
+    "user_k_b5_rahu_or_saturn_watery"
    ]
   },
   {
@@ -4379,7 +6438,7 @@
    ]
   },
   {
-   "start_ET": "Fri 29 Oct 2027 09:37 EDT",
+   "start_ET": "Fri 29 Oct 2027 09:36 EDT",
    "end_ET": "Sat 30 Oct 2027 18:01 EDT",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -4451,7 +6510,7 @@
   },
   {
    "start_ET": "Fri 05 Nov 2027 07:41 EDT",
-   "end_ET": "Thu 11 Nov 2027 21:26 EST",
+   "end_ET": "Thu 11 Nov 2027 21:25 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -4504,7 +6563,7 @@
   },
   {
    "start_ET": "Sat 06 Nov 2027 17:41 EDT",
-   "end_ET": "Fri 19 Nov 2027 22:50 EST",
+   "end_ET": "Fri 19 Nov 2027 22:49 EST",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -4528,8 +6587,8 @@
    ]
   },
   {
-   "start_ET": "Thu 11 Nov 2027 21:26 EST",
-   "end_ET": "Sat 13 Nov 2027 22:26 EST",
+   "start_ET": "Thu 11 Nov 2027 21:25 EST",
+   "end_ET": "Sat 13 Nov 2027 22:25 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -4554,8 +6613,34 @@
    ]
   },
   {
-   "start_ET": "Sat 13 Nov 2027 22:26 EST",
-   "end_ET": "Tue 16 Nov 2027 15:29 EST",
+   "start_ET": "Thu 11 Nov 2027 21:25 EST",
+   "end_ET": "Sat 13 Nov 2027 22:25 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 25.22 deg Libra (Vishakha p2); Jupiter 27.90 deg Leo (Uttara Phalguni p1); Moon 0.00 deg Aries (Ashwini p1) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
+   "start_ET": "Sat 13 Nov 2027 22:25 EST",
+   "end_ET": "Tue 16 Nov 2027 15:28 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -4580,7 +6665,7 @@
    ]
   },
   {
-   "start_ET": "Sat 13 Nov 2027 22:26 EST",
+   "start_ET": "Sat 13 Nov 2027 22:25 EST",
    "end_ET": "",
    "title": "New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14)",
    "tone": "Bullish",
@@ -4605,7 +6690,7 @@
    ]
   },
   {
-   "start_ET": "Tue 16 Nov 2027 15:29 EST",
+   "start_ET": "Tue 16 Nov 2027 15:28 EST",
    "end_ET": "Sat 20 Nov 2027 15:38 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -4631,8 +6716,167 @@
    ]
   },
   {
+   "start_ET": "Tue 16 Nov 2027 15:28 EST",
+   "end_ET": "Wed 17 Nov 2027 22:15 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Scorpio (Vishakha p4); Mars 29.04 deg Scorpio (Jyeshtha p4); Jupiter 28.63 deg Leo (Uttara Phalguni p1) | value: Sun in Scorpio (friend); Mars in Scorpio (own); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Tue 16 Nov 2027 15:28 EST",
+   "end_ET": "Sat 20 Nov 2027 15:38 EST",
+   "title": "Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter or Venus in the Sun's sign, where that sign is the Sun's own, exaltation or a friend's sign.",
+   "detail": "Sun 0.00 deg Scorpio (Vishakha p4); Jupiter 28.63 deg Leo (Uttara Phalguni p1); Venus 25.03 deg Scorpio (Jyeshtha p3) | value: Venus with the Sun in Scorpio (friend for the Sun)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Overlaps U2's conjunction part, with the added friendly-sign condition."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Venus \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b3_sun_with_benefic_friendly_sign"
+   ]
+  },
+  {
+   "start_ET": "Tue 16 Nov 2027 15:28 EST",
+   "end_ET": "Wed 17 Nov 2027 22:15 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 0.00 deg Scorpio (Vishakha p4); Mars 29.04 deg Scorpio (Jyeshtha p4); Jupiter 28.63 deg Leo (Uttara Phalguni p1); Ketu 11.66 deg Cancer (Pushya p3) | value: Sun 5th from Ketu (trine); Mars 5th from Ketu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
+   "start_ET": "Wed 17 Nov 2027 22:15 EST",
+   "end_ET": "Fri 26 Nov 2027 08:14 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 1.29 deg Scorpio (Vishakha p4); Mars 0.00 deg Sagittarius (Mula p1); Jupiter 28.83 deg Leo (Uttara Phalguni p1) | value: Sun in Scorpio (friend); Mars in Sagittarius (friend); Jupiter in Leo (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Jupiter \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Wed 17 Nov 2027 22:15 EST",
+   "end_ET": "Fri 26 Nov 2027 08:14 EST",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 1.29 deg Scorpio (Vishakha p4); Mars 0.00 deg Sagittarius (Mula p1); Jupiter 28.83 deg Leo (Uttara Phalguni p1); Saturn 27.90 deg Pisces (Revati p4) R; Ketu 11.59 deg Cancer (Pushya p3) | value: Saturn aspects Mars (10th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Jupiter \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
+   ]
+  },
+  {
+   "start_ET": "Wed 17 Nov 2027 22:15 EST",
+   "end_ET": "Thu 16 Dec 2027 06:08 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Ketu, or in Ketu's sign.",
+   "detail": "Sun 1.29 deg Scorpio (Vishakha p4); Mars 0.00 deg Sagittarius (Mula p1); Jupiter 28.83 deg Leo (Uttara Phalguni p1); Ketu 11.59 deg Cancer (Pushya p3) | value: Sun 5th from Ketu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s5_karaka_trine_or_with_ketu"
+   ]
+  },
+  {
    "start_ET": "Fri 19 Nov 2027 05:54 EST",
-   "end_ET": "Fri 19 Nov 2027 22:50 EST",
+   "end_ET": "Fri 19 Nov 2027 22:49 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -4658,7 +6902,7 @@
    ]
   },
   {
-   "start_ET": "Fri 19 Nov 2027 22:50 EST",
+   "start_ET": "Fri 19 Nov 2027 22:49 EST",
    "end_ET": "Sat 20 Nov 2027 15:38 EST",
    "title": "Sun on Anuradha with or aspected by benefic",
    "tone": "Bearish",
@@ -4680,7 +6924,7 @@
    ]
   },
   {
-   "start_ET": "Fri 19 Nov 2027 22:50 EST",
+   "start_ET": "Fri 19 Nov 2027 22:49 EST",
    "end_ET": "Sat 27 Nov 2027 16:38 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
@@ -4707,8 +6951,8 @@
    ]
   },
   {
-   "start_ET": "Fri 19 Nov 2027 22:50 EST",
-   "end_ET": "Fri 03 Dec 2027 03:04 EST",
+   "start_ET": "Fri 19 Nov 2027 22:49 EST",
+   "end_ET": "Fri 03 Dec 2027 03:03 EST",
    "title": "Sun in a Saturn or Rahu nakshatra (user note)",
    "tone": "Bearish",
    "verdicts": [
@@ -4734,7 +6978,7 @@
   },
   {
    "start_ET": "Thu 25 Nov 2027 13:59 EST",
-   "end_ET": "Fri 03 Dec 2027 03:04 EST",
+   "end_ET": "Fri 03 Dec 2027 03:03 EST",
    "title": "Sun on Anuradha with or aspected by benefic",
    "tone": "Bearish",
    "verdicts": [
@@ -4763,7 +7007,7 @@
     "Can trigger gold price hike (Bullish)"
    ],
    "rule": "Venus, Mercury or Jupiter in the Sun's sign or casting drishti on it, or the Moon doing so during Shukla paksha.",
-   "detail": "Sun 9.02 deg Scorpio (Anuradha p2) | separation from Sun at start: Venus 27.1 deg, Mercury 9.0 deg, Jupiter 69.1 deg, Moon 28.8 deg; value: Mercury conjunct (same sign)",
+   "detail": "Sun 9.02 deg Scorpio (Anuradha p2) | separation from Sun at start: Venus 27.1 deg, Mercury 9.0 deg, Jupiter 69.1 deg, Moon 28.9 deg; value: Mercury conjunct (same sign)",
    "refs": [
     "User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md)"
    ],
@@ -4781,8 +7025,115 @@
    ]
   },
   {
+   "start_ET": "Fri 26 Nov 2027 08:14 EST",
+   "end_ET": "Thu 16 Dec 2027 06:08 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 9.79 deg Scorpio (Anuradha p2); Mars 6.34 deg Sagittarius (Mula p2); Jupiter 0.00 deg Virgo (Uttara Phalguni p2) | value: Sun in Scorpio (friend); Mars in Sagittarius (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Fri 26 Nov 2027 08:14 EST",
+   "end_ET": "Mon 27 Dec 2027 02:35 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Rahu, or in Rahu's sign.",
+   "detail": "Sun 9.79 deg Scorpio (Anuradha p2); Mars 6.34 deg Sagittarius (Mula p2); Jupiter 0.00 deg Virgo (Uttara Phalguni p2); Rahu 11.14 deg Capricorn (Shravana p1) | value: Jupiter 9th from Rahu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Agrees with TA S34 A4 (Rahu and Mars together: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b6_karaka_trine_or_with_rahu"
+   ]
+  },
+  {
+   "start_ET": "Fri 26 Nov 2027 08:14 EST",
+   "end_ET": "Fri 14 Jan 2028 16:54 EST",
+   "title": "Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in its debilitation sign or an enemy's sign.",
+   "detail": "Sun 9.79 deg Scorpio (Anuradha p2); Mars 6.34 deg Sagittarius (Mula p2); Jupiter 0.00 deg Virgo (Uttara Phalguni p2) | value: Jupiter in Virgo (enemy)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s1_karaka_bad_sign"
+   ]
+  },
+  {
+   "start_ET": "Fri 26 Nov 2027 08:14 EST",
+   "end_ET": "Thu 16 Dec 2027 06:08 EST",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 9.79 deg Scorpio (Anuradha p2); Mars 6.34 deg Sagittarius (Mula p2); Jupiter 0.00 deg Virgo (Uttara Phalguni p2); Saturn 27.45 deg Pisces (Revati p4) R; Ketu 11.14 deg Cancer (Pushya p3) | value: Saturn aspects Mars (10th from Saturn); Saturn aspects Jupiter (7th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Jupiter \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
+   ]
+  },
+  {
    "start_ET": "Sat 27 Nov 2027 16:38 EST",
-   "end_ET": "Fri 03 Dec 2027 03:04 EST",
+   "end_ET": "Fri 03 Dec 2027 03:03 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
    "verdicts": [
@@ -4906,7 +7257,7 @@
    ]
   },
   {
-   "start_ET": "Fri 03 Dec 2027 03:04 EST",
+   "start_ET": "Fri 03 Dec 2027 03:03 EST",
    "end_ET": "Mon 06 Dec 2027 03:58 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bullish",
@@ -4933,8 +7284,8 @@
    ]
   },
   {
-   "start_ET": "Fri 03 Dec 2027 03:04 EST",
-   "end_ET": "Thu 16 Dec 2027 06:09 EST",
+   "start_ET": "Fri 03 Dec 2027 03:03 EST",
+   "end_ET": "Thu 16 Dec 2027 06:08 EST",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -4959,7 +7310,7 @@
   },
   {
    "start_ET": "Mon 06 Dec 2027 03:58 EST",
-   "end_ET": "Tue 14 Dec 2027 15:37 EST",
+   "end_ET": "Tue 14 Dec 2027 15:36 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -5011,8 +7362,34 @@
    ]
   },
   {
+   "start_ET": "Sat 11 Dec 2027 12:57 EST",
+   "end_ET": "Mon 13 Dec 2027 11:08 EST",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Jupiter (5th/7th/9th) or the waxing Moon (7th) aspecting the Sun from another sign; Venus can never aspect the Sun.",
+   "detail": "Sun 25.21 deg Scorpio (Jyeshtha p3); Jupiter 1.72 deg Virgo (Uttara Phalguni p2); Moon 0.00 deg Taurus (Krittika p2) | value: waxing Moon aspects the Sun (7th)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Overlaps the earlier note U2 (benefics with / aspecting the Sun), which also counts conjunctions and Mercury."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Moon \u2713",
+    "end = astronomy-layer lunation of Moon \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b2_sun_aspected_by_benefic"
+   ]
+  },
+  {
    "start_ET": "Mon 13 Dec 2027 11:08 EST",
-   "end_ET": "Tue 14 Dec 2027 15:37 EST",
+   "end_ET": "Tue 14 Dec 2027 15:36 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -5037,8 +7414,8 @@
    ]
   },
   {
-   "start_ET": "Tue 14 Dec 2027 15:37 EST",
-   "end_ET": "Thu 16 Dec 2027 06:09 EST",
+   "start_ET": "Tue 14 Dec 2027 15:36 EST",
+   "end_ET": "Thu 16 Dec 2027 06:08 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -5064,7 +7441,7 @@
    ]
   },
   {
-   "start_ET": "Thu 16 Dec 2027 06:09 EST",
+   "start_ET": "Thu 16 Dec 2027 06:08 EST",
    "end_ET": "Fri 17 Dec 2027 22:00 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
@@ -5091,7 +7468,7 @@
    ]
   },
   {
-   "start_ET": "Thu 16 Dec 2027 06:09 EST",
+   "start_ET": "Thu 16 Dec 2027 06:08 EST",
    "end_ET": "Mon 27 Dec 2027 15:12 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -5117,7 +7494,7 @@
    ]
   },
   {
-   "start_ET": "Thu 16 Dec 2027 06:09 EST",
+   "start_ET": "Thu 16 Dec 2027 06:08 EST",
    "end_ET": "Fri 14 Jan 2028 16:54 EST",
    "title": "Saturn or Rahu with / aspecting the Sun (user note)",
    "tone": "Bearish",
@@ -5141,6 +7518,59 @@
    ],
    "rule_ids": [
     "user_u4_sun_with_or_aspected_by_saturn_rahu"
+   ]
+  },
+  {
+   "start_ET": "Thu 16 Dec 2027 06:08 EST",
+   "end_ET": "Mon 27 Dec 2027 02:35 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 0.00 deg Sagittarius (Mula p1); Mars 21.57 deg Sagittarius (Purva Ashadha p3); Jupiter 2.13 deg Virgo (Uttara Phalguni p2) | value: Sun in Sagittarius (friend); Mars in Sagittarius (friend)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Thu 16 Dec 2027 06:08 EST",
+   "end_ET": "Mon 27 Dec 2027 02:35 EST",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 0.00 deg Sagittarius (Mula p1); Mars 21.57 deg Sagittarius (Purva Ashadha p3); Jupiter 2.13 deg Virgo (Uttara Phalguni p2); Saturn 26.82 deg Pisces (Revati p4) R; Ketu 10.09 deg Cancer (Pushya p3) | value: Saturn aspects Sun (10th from Saturn); Saturn aspects Mars (10th from Saturn); Saturn aspects Jupiter (7th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Sun \u2713",
+    "end = astronomy-layer sign ingress of Mars \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
    ]
   },
   {
@@ -5197,7 +7627,7 @@
   },
   {
    "start_ET": "Thu 23 Dec 2027 01:27 EST",
-   "end_ET": "Wed 29 Dec 2027 08:21 EST",
+   "end_ET": "Wed 29 Dec 2027 08:20 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Mixed",
    "verdicts": [
@@ -5248,8 +7678,89 @@
    ]
   },
   {
+   "start_ET": "Mon 27 Dec 2027 02:35 EST",
+   "end_ET": "Fri 14 Jan 2028 16:54 EST",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter (the karakas of gold) in its own sign, exaltation sign or a friend's sign.",
+   "detail": "Sun 11.05 deg Sagittarius (Mula p4); Mars 0.00 deg Capricorn (Uttara Ashadha p2); Jupiter 2.85 deg Virgo (Uttara Phalguni p2) | value: Sun in Sagittarius (friend); Mars in Capricorn (exalted)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Friendly / inimical = the sign's lord is a natural friend / enemy (BPHS Ch.3): Sun - friends Moon, Mars, Jupiter, enemies Venus, Saturn; Mars - friends Sun, Moon, Jupiter, enemy Mercury; Jupiter - friends Sun, Moon, Mars, enemies Mercury, Venus. Own and exaltation come first; debilitation overrides friendship; neutral signs count for neither.",
+    "Conflict: TA p.154 S34 A3 and the 2026 document's gold-bullish #2 make the Sun in Libra (its debilitation) with malefics BULLISH for gold; TA p.156 S34 B6 makes Jupiter in Aries (a friend's sign) bearish and S34 B8 Jupiter in Sagittarius (its own sign) alone or with a benefic bearish."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b1_karaka_good_sign"
+   ]
+  },
+  {
+   "start_ET": "Mon 27 Dec 2027 02:35 EST",
+   "end_ET": "Fri 14 Jan 2028 16:54 EST",
+   "title": "Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas)",
+   "tone": "Bullish",
+   "verdicts": [
+    "Favourable for rising gold prices (Bullish)"
+   ],
+   "rule": "Sun, Mars or Jupiter in the 5th or 9th sign from Rahu, or in Rahu's sign.",
+   "detail": "Sun 11.05 deg Sagittarius (Mula p4); Mars 0.00 deg Capricorn (Uttara Ashadha p2); Jupiter 2.85 deg Virgo (Uttara Phalguni p2); Rahu 9.51 deg Capricorn (Uttara Ashadha p4) | value: Mars with Rahu in Capricorn; Jupiter 9th from Rahu (trine)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Conflict: the earlier user note U4 (20 Nov 2026) says Saturn or Rahu with / aspecting the Sun can crash gold; this note makes the Sun with Rahu bullish and puts Ketu, not Rahu, among the bearish contacts. Both notes are kept and scored.",
+    "Agrees with TA S34 A4 (Rahu and Mars together: gold rally).",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_b6_karaka_trine_or_with_rahu"
+   ]
+  },
+  {
+   "start_ET": "Mon 27 Dec 2027 02:35 EST",
+   "end_ET": "Fri 14 Jan 2028 16:54 EST",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "verdicts": [
+    "Favourable for falling or suppressed gold prices (Bearish)"
+   ],
+   "rule": "Saturn (3rd/7th/10th) or Ketu (7th) aspecting the Sun, Mars or Jupiter from another sign under the historical K-S2 calculation.",
+   "detail": "Sun 11.05 deg Sagittarius (Mula p4); Mars 0.00 deg Capricorn (Uttara Ashadha p2); Jupiter 2.85 deg Virgo (Uttara Phalguni p2); Saturn 26.78 deg Pisces (Revati p4); Ketu 9.51 deg Cancer (Pushya p2) | value: Saturn aspects Sun (10th from Saturn); Ketu aspects Mars (7th from Ketu); Saturn aspects Jupiter (7th from Saturn)",
+   "refs": [
+    "User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md)"
+   ],
+   "quals": [
+    "Karakas of gold: Sun, Jupiter, Mars (user note, 9 Dec 2026).",
+    "Aspect = whole-sign graha drishti (Mars 4/7/8, Jupiter 5/7/9, Saturn 3/7/10, Rahu 7, Ketu 7 in the shared K-S2 detector); conjunction = same sign; trine = 5th or 9th sign.",
+    "Agrees with U4 for Saturn on the Sun.",
+    "Rahu/Ketu sign/nakshatra changes: the 2026 document's almanac prints the 5 Dec 2026 node ingress 40 min earlier (21:52 IST) than the mean node computed here (22:32 IST) - a known 5-arcsecond formulation gap (config/conventions.yaml)."
+   ],
+   "checks": [
+    "start = astronomy-layer sign ingress of Mars \u2713",
+    "end = astronomy-layer sign ingress of Sun \u2713"
+   ],
+   "rule_ids": [
+    "user_k_s2_karaka_aspected_by_saturn_ketu"
+   ]
+  },
+  {
    "start_ET": "Mon 27 Dec 2027 15:12 EST",
-   "end_ET": "Wed 29 Dec 2027 03:34 EST",
+   "end_ET": "Wed 29 Dec 2027 03:33 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
    "verdicts": [
@@ -5296,7 +7807,7 @@
    ]
   },
   {
-   "start_ET": "Wed 29 Dec 2027 03:34 EST",
+   "start_ET": "Wed 29 Dec 2027 03:33 EST",
    "end_ET": "Sun 02 Jan 2028 10:25 EST",
    "title": "Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note)",
    "tone": "Bullish",
@@ -5322,8 +7833,8 @@
    ]
   },
   {
-   "start_ET": "Wed 29 Dec 2027 08:21 EST",
-   "end_ET": "Fri 31 Dec 2027 16:57 EST",
+   "start_ET": "Wed 29 Dec 2027 08:20 EST",
+   "end_ET": "Fri 31 Dec 2027 16:56 EST",
    "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
    "tone": "Bearish",
    "verdicts": [
@@ -5348,8 +7859,8 @@
    ]
   },
   {
-   "start_ET": "Wed 29 Dec 2027 08:21 EST",
-   "end_ET": "Tue 11 Jan 2028 10:21 EST",
+   "start_ET": "Wed 29 Dec 2027 08:20 EST",
+   "end_ET": "Tue 11 Jan 2028 10:20 EST",
    "title": "Sun in a Venus, Mercury or Jupiter nakshatra (user note)",
    "tone": "Bullish",
    "verdicts": [

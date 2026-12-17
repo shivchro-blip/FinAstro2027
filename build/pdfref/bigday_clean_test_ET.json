@@ -1,5 +1,5 @@
 {
- "made": "2026-11-28 01:01 UTC",
+ "made": "2026-12-17 03:26 UTC",
  "pick": "2000-11-20 to 2013-11-19",
  "test": "2013-11-20 to 2026-10-31",
  "markets": {
@@ -842,7 +842,7 @@
   "gold": {
    "name": "Gold",
    "threshold": 2.0,
-   "n_factors": 258,
+   "n_factors": 269,
    "clean": [
     {
      "factor": "Event: Sun-Uranus opposition",
@@ -850,7 +850,7 @@
      "big": 16,
      "exp": 5.5,
      "p": 0.000193,
-     "q": 0.045,
+     "q": 0.047,
      "lift_a": 2.24,
      "lift_b": 3.26,
      "xc_p": 0.0008
@@ -931,22 +931,23 @@
      "Event: Sun-Uranus opposition",
      "Event: full moon",
      "Rule: Mars in Pushya [Bullish]",
+     "Rule: Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) [Bearish]",
      "Rule: Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold) [Bullish]",
      "State: Jupiter in Capricorn",
      "State: Venus retrograde"
     ],
     "test": {
      "days": 3255,
-     "factor_days": 2353,
-     "share": 72.3,
+     "factor_days": 2955,
+     "share": 90.8,
      "big": 198,
-     "obs": 156,
-     "exp": 157.8,
-     "lift": 0.99,
-     "p": 0.5663,
-     "rate_on": 6.6,
-     "rate_off": 4.7,
-     "p_rates": 0.035
+     "obs": 187,
+     "exp": 186.2,
+     "lift": 1.0,
+     "p": 0.4853,
+     "rate_on": 6.3,
+     "rate_off": 3.7,
+     "p_rates": 0.0661
     }
    },
    "full": {

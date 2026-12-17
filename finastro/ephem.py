@@ -6,12 +6,14 @@ node type and ephemeris backend are set in exactly one place.
 from __future__ import annotations
 
 import datetime as dt
+import hashlib
 import os
 from dataclasses import dataclass
 
 import swisseph as swe
 
 from .config import CONF
+from .ephe_manifest import EPHE_FILES
 
 UTC = dt.timezone.utc
 
@@ -53,41 +55,127 @@ _NAK_ARC = 360.0 / 27.0
 _PADA_ARC = _NAK_ARC / 4.0
 
 _INITIALISED = False
+_BACKEND = None
+_CONFIGURED_PATH = None
+_CONFIGURED_RAW = None  # raw environment value seen at initialization (fast re-entry check)
 _REPO_EPHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ephe")
 
 
+def _verify_ephe_files(path: str) -> dict[str, str]:
+    """Validate that the supplied files are the reviewed scientific inputs."""
+    checksums = {}
+    for name, expected in EPHE_FILES.items():
+        file = os.path.join(path, name)
+        if not os.path.isfile(file):
+            raise RuntimeError(f"Swiss Ephemeris required file missing: {file}")
+        digest = hashlib.sha256()
+        with open(file, "rb") as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+                digest.update(chunk)
+        actual = digest.hexdigest()
+        if actual != expected:
+            raise RuntimeError(f"Swiss Ephemeris checksum mismatch for {name}: {actual} != {expected}")
+        checksums[name] = actual
+    return checksums
+
+
 def init() -> str:
-    """Configure Swiss Ephemeris. Returns the backend actually in use."""
-    global _INITIALISED, _BACKEND
-    if _INITIALISED:
+    """Initialize Swiss Ephemeris deterministically for this process.
+
+    The historical files are required for production calculations.  A requested
+    Swiss-file calculation must never silently fall back to Moshier.
+    """
+    global _INITIALISED, _BACKEND, _CONFIGURED_PATH, _CONFIGURED_RAW
+    raw = os.environ.get(CONF["ephemeris"]["se_ephe_path_env"])
+    # Fast re-entry: an unchanged unset or absolute value cannot resolve to a
+    # different directory. Relative values still take the full check below,
+    # because their meaning depends on the current working directory.
+    if _INITIALISED and raw == _CONFIGURED_RAW and (raw is None or os.path.isabs(raw)):
         return _BACKEND
+    path = os.path.abspath(raw or _REPO_EPHE)
+    if _INITIALISED:
+        if path != _CONFIGURED_PATH:
+            raise RuntimeError("Swiss Ephemeris path changed after initialization; start a fresh process")
+        return _BACKEND
+
+    if not os.path.isdir(path):
+        raise RuntimeError(f"Swiss Ephemeris directory is missing: {path}; run tools/fetch_ephe.py")
+    _verify_ephe_files(path)
+
+    swe.set_ephe_path(path)
     swe.set_sid_mode(SIDM[CONF["ayanamsha"]])
-    # SE_EPHE_PATH wins; otherwise the repo's own ephe/ (filled by
-    # tools/fetch_ephe.py, gitignored as third-party data).
-    path = os.environ.get(CONF["ephemeris"]["se_ephe_path_env"]) or _REPO_EPHE
-    _BACKEND = "moshier"
-    if path and os.path.isdir(path):
-        swe.set_ephe_path(path)
-        # Swiss Ephemeris does NOT raise when the files are missing: it falls
-        # back to Moshier and says so only in the returned flag. The old check
-        # caught an exception that never comes, so any existing directory --
-        # empty or not -- was reported as "swisseph_files" while Moshier ran.
-        # Probe the planetary file (Sun) and the lunar file (Moon) by flag.
+    jd = swe.julday(2027, 1, 1)
+    for body in (swe.SUN, swe.MOON, swe.MARS, swe.MEAN_NODE):
         try:
-            ok = all(swe.calc_ut(swe.julday(2027, 1, 1), b, swe.FLG_SWIEPH)[1]
-                     & swe.FLG_SWIEPH for b in (swe.SUN, swe.MOON))
-        except swe.Error:
-            ok = False
-        if ok:
-            _BACKEND = "swisseph_files"
-        else:
-            swe.set_ephe_path(None)
+            _, returned = swe.calc_ut(jd, body, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)
+        except swe.Error as exc:
+            raise RuntimeError(f"Swiss Ephemeris initialization failed for body {body}: {exc}") from exc
+        if not returned & swe.FLG_SWIEPH:
+            raise RuntimeError(f"Swiss Ephemeris unexpectedly used a non-file backend for body {body}")
+    _CONFIGURED_PATH = path
+    _CONFIGURED_RAW = raw
+    _BACKEND = "swisseph_files"
     _INITIALISED = True
     return _BACKEND
 
 
 def backend_flag() -> int:
-    return swe.FLG_SWIEPH if init() == "swisseph_files" else swe.FLG_MOSEPH
+    init()
+    return swe.FLG_SWIEPH
+
+
+def calc_ut_checked(jd: float, body: int, flags: int):
+    """Swiss calculation with checked *actual* backend, including historical dates.
+
+    An intended file calculation must not become an unnoticed Moshier result.
+    Explicitly selected Moshier research variants require a separate interface.
+    """
+    init()
+    if flags & swe.FLG_MOSEPH:
+        raise RuntimeError("Implicit Moshier fallback is prohibited")
+    vals, returned = swe.calc_ut(jd, body, flags | swe.FLG_SWIEPH)
+    if not returned & swe.FLG_SWIEPH:
+        raise RuntimeError(
+            f"Swiss Ephemeris backend fallback at JD={jd}, body={body}: "
+            f"requested={flags}, actual={returned}"
+        )
+    return vals, returned
+
+
+# The pinned sepl_18/semo_18 files start at 1800-01-01 00:07:52 UT (JD 2378496.5055,
+# measured). Dates before PINNED_FILE_START_JD are outside the pinned files.
+PINNED_FILE_START_JD = 2378497.0
+MOSHIER_EXPLICIT_CALLS = 0
+
+
+def calc_ut_before_pinned_files(jd: float, body: int, flags: int):
+    """Explicit, audited Moshier calculation for dates before the pinned Swiss files.
+
+    Used only for the 18th-century reference charts (NYSE 1792, USA 1776). It
+    refuses any date the pinned files cover, so it can never mask a missing or
+    damaged file, and it verifies that Moshier was actually used.
+    """
+    global MOSHIER_EXPLICIT_CALLS
+    init()
+    if jd >= PINNED_FILE_START_JD:
+        raise RuntimeError(f"JD={jd} is covered by the pinned Swiss files; use calc_ut_checked")
+    vals, returned = swe.calc_ut(jd, body, (flags & ~swe.FLG_SWIEPH) | swe.FLG_MOSEPH)
+    if not returned & swe.FLG_MOSEPH:
+        raise RuntimeError(f"Explicit Moshier request not honoured at JD={jd}, body={body}: actual={returned}")
+    MOSHIER_EXPLICIT_CALLS += 1
+    return vals, returned
+
+
+def calc_ut_auto(jd: float, body: int, flags: int = swe.FLG_SWIEPH | swe.FLG_SPEED):
+    """Drop-in for ``swisseph.calc_ut`` in tools: pinned Swiss files, checked.
+
+    Before the pinned files (the 1776/1792 reference charts) planets use the
+    explicit audited Moshier route; the analytic lunar nodes stay on the checked
+    path, which serves them with the Swiss flag at any date.
+    """
+    if jd >= PINNED_FILE_START_JD or body in (swe.MEAN_NODE, swe.TRUE_NODE):
+        return calc_ut_checked(jd, body, flags)
+    return calc_ut_before_pinned_files(jd, body, flags)
 
 
 def node_body() -> int:
@@ -187,12 +275,12 @@ def position(when: dt.datetime, body: str, sidereal: bool = True) -> Position:
     jd = to_jd(when)
     flags = backend_flag() | swe.FLG_SPEED | (swe.FLG_SIDEREAL if sidereal else 0)
     if body == "Ketu":
-        vals = swe.calc_ut(jd, node_body(), flags)[0]
+        vals = calc_ut_checked(jd, node_body(), flags)[0]
         of_date = vals[3] if "Ketu" in _NEVER_STATION or not sidereal else \
-            swe.calc_ut(jd, node_body(), backend_flag() | swe.FLG_SPEED)[0][3]
+            calc_ut_checked(jd, node_body(), backend_flag() | swe.FLG_SPEED)[0][3]
         return Position((vals[0] + 180) % 360, -vals[1], vals[2], vals[3], "Ketu",
                         of_date)
-    vals = swe.calc_ut(jd, body_id(body), flags)[0]
+    vals = calc_ut_checked(jd, body_id(body), flags)[0]
     # The of-date speed is read off a tropical call, not derived: sidereal and
     # tropical speeds differ by the ayanamsha rate PLUS the nutation rate
     # (~6.0e-5 deg/day in Dec-2026, of which precession is only 3.8e-5), and
@@ -200,7 +288,7 @@ def position(when: dt.datetime, body: str, sidereal: bool = True) -> Position:
     # luminaries never station and the mean node never does, so their sign
     # cannot differ and the second call is skipped.
     if sidereal and body not in _NEVER_STATION:
-        of_date = swe.calc_ut(jd, body_id(body),
+        of_date = calc_ut_checked(jd, body_id(body),
                               backend_flag() | swe.FLG_SPEED)[0][3]
     else:
         of_date = vals[3]
@@ -671,9 +759,9 @@ def declination(when: dt.datetime, body: str) -> float:
     jd = to_jd(when)
     flags = backend_flag() | swe.FLG_SPEED | swe.FLG_EQUATORIAL
     if body == "Ketu":
-        vals = swe.calc_ut(jd, node_body(), flags)[0]
+        vals = calc_ut_checked(jd, node_body(), flags)[0]
         return -vals[1]
-    return swe.calc_ut(jd, body_id(body), flags)[0][1]
+    return calc_ut_checked(jd, body_id(body), flags)[0][1]
 
 
 # ---------------------------------------------------------------- dignity
@@ -868,7 +956,7 @@ def lunations(start: dt.datetime, end: dt.datetime):
 def geometric_distance(when: dt.datetime, body: str) -> float:
     """True geometric distance in AU: no light-time, no aberration."""
     init()
-    return swe.calc_ut(to_jd(when), body_id(body),
+    return calc_ut_checked(to_jd(when), body_id(body),
                        backend_flag() | swe.FLG_TRUEPOS)[0][2]
 
 

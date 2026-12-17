@@ -32,6 +32,10 @@ import sys
 
 import numpy as np
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
@@ -63,7 +67,7 @@ def ephemeris():
     for i in range(n):
         j = j0 + i / 24
         for b, k in BODIES.items():
-            x = swe.calc_ut(j, k, swe.FLG_SWIEPH | swe.FLG_SPEED)[0]
+            x = calc_ut_auto(j, k, swe.FLG_SWIEPH | swe.FLG_SPEED)[0]
             lon[b][i], spd[b][i] = x[0], x[3]
     return lon, spd, n
 

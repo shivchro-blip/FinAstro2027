@@ -27,6 +27,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -55,7 +59,7 @@ def sep(a, b):
 
 def pos(t, b):
     u = t.astimezone(UTC)
-    r = swe.calc_ut(swe.julday(u.year, u.month, u.day, u.hour + u.minute / 60), BODY[b], FL)[0]
+    r = calc_ut_auto(swe.julday(u.year, u.month, u.day, u.hour + u.minute / 60), BODY[b], FL)[0]
     return r[0] % 360, r[3]
 
 

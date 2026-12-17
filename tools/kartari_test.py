@@ -30,6 +30,10 @@ import pathlib
 import sys
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -104,8 +108,8 @@ def merge_spans(spans, touch=dt.timedelta(seconds=120)):
 
 def combust_mercury(t):
     jd = swe.julday(t.year, t.month, t.day, t.hour + t.minute / 60)
-    m = swe.calc_ut(jd, swe.MERCURY, swe.FLG_SWIEPH)[0][0]
-    s = swe.calc_ut(jd, swe.SUN, swe.FLG_SWIEPH)[0][0]
+    m = calc_ut_auto(jd, swe.MERCURY, swe.FLG_SWIEPH)[0][0]
+    s = calc_ut_auto(jd, swe.SUN, swe.FLG_SWIEPH)[0][0]
     return abs((m - s + 180) % 360 - 180) <= 14
 
 

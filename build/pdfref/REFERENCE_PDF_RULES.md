@@ -397,6 +397,17 @@ Grouped by first source page. **Status**: `new` = new calendar events; `annotate
 | Venus, Mercury, Jupiter or waxing Moon with / aspecting the Sun (user note) | User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md) | Can trigger gold price hike (Bullish) | new: 74 in 2027 |
 | Sun in a Saturn or Rahu nakshatra (user note) | User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md) | Can trigger fall in gold prices (Bearish) | new: 6 in 2027 |
 | Saturn or Rahu with / aspecting the Sun (user note) | User note (project chat, 20 Nov 2026; Reference_materials/user_notes_gold.md) | Can crash the gold price (Bearish) | new: 8 in 2027 |
+| Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for rising gold prices (Bullish) | new: 19 in 2027 |
+| Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for rising gold prices (Bullish) | new: 17 in 2027 |
+| Sun with Jupiter or Venus in a sign friendly to the Sun (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for rising gold prices (Bullish) | new: 5 in 2027 |
+| Mars, Saturn or Jupiter retrograde (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for rising gold prices; stronger when more than one (Bullish) | new: 4 in 2027 |
+| Rahu or Saturn in a watery sign (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for rising gold prices (Bullish) | new: 2 in 2027 |
+| Sun, Mars or Jupiter in trine with or conjunct Rahu (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for rising gold prices (Bullish) | new: 6 in 2027 |
+| Sun, Jupiter or Mars in debilitation or an inimical sign (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for falling or suppressed gold prices (Bearish) | new: 8 in 2027 |
+| Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for falling or suppressed gold prices (Bearish) | new: 10 in 2027 |
+| Sun, Mars or Jupiter conjunct Saturn or Ketu (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for falling or suppressed gold prices (Bearish) | new: 6 in 2027 |
+| Ketu in a watery sign (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for falling or suppressed gold prices (Bearish) | new: 1 in 2027 |
+| Sun, Mars or Jupiter in trine with or conjunct Ketu (user note, karakas) | User note (project chat, 9 Dec 2026; Reference_materials/user_notes_gold_karakas.md) | Favourable for falling or suppressed gold prices (Bearish) | new: 9 in 2027 |
 | New / full Moon in Aries or Capricorn with a benefic (Brihat Samhita 42.14) | Brihat Samhita, tr. P.S. Sastri 1946, Ch.42 sl.14 (PDF p.334); Brihat Samhita, tr. P.S. Sastri 1946, Ch.41 sl.2, 7 (PDF pp.327, 329) | Gold price promoted (Bullish): 'promotes invariably the price of articles belonging to that particular Rasi occupied by her' | new: 2 in 2027 |
 | Sun in Aries or Capricorn with or aspected by a malefic (Brihat Samhita 42.14) | Brihat Samhita, tr. P.S. Sastri 1946, Ch.42 sl.14 (PDF p.334); Brihat Samhita, tr. P.S. Sastri 1946, Ch.41 sl.2, 7 (PDF pp.327, 329) | Gold price destroyed (Bearish): 'the Sun, conjoined with and aspected by malefics, destroys the price of the articles of that Rasi' | new: 1 in 2027 |
 | Saturn in Uttara Bhadrapada (Brihat Samhita 10.17) | Brihat Samhita, tr. P.S. Sastri 1946, Ch.10 sl.17 (PDF p.144) | Gold afflicted (Bearish): '... so do those living on the banks of rivers, cart-wrights, women and gold when he is in Uttarabhadra' | new: 1 in 2027 |
@@ -484,8 +495,8 @@ Grouped by first source page. **Status**: `new` = new calendar events; `annotate
 | Moon-Venus 7th (opposition) (TA p.95) | Bearish | Moon layer (15 in 2027) |
 | Moon-Venus 6/8 (Shadashtak) (TA p.95) | Bearish | Moon layer (29 in 2027) |
 | Moon-Venus 5/9 (Trine) (TA p.95) | First small fall than sudden upmove | Moon layer (29 in 2027) |
-| Moon-Venus 3/11 (Trikadash) (TA p.95) | Bearish | Moon layer (28 in 2027) |
-| Moon-Venus 2/12 (Dwidwadash) (TA p.95) | Mild fall than sudden spurt | Moon layer (29 in 2027) |
+| Moon-Venus 3/11 (Trikadash) (TA p.95) | Bearish | Moon layer (29 in 2027) |
+| Moon-Venus 2/12 (Dwidwadash) (TA p.95) | Mild fall than sudden spurt | Moon layer (30 in 2027) |
 | Moon-Venus 4/10 (Kendra) (TA p.95) | If Venus Combust or Retrograde than Bearish else flat | Moon layer (29 in 2027) |
 | Moon-Saturn conjunction (same sign) (TA p.96) | Bullish | Moon layer (14 in 2027) |
 | Moon-Saturn 7th (opposition) (TA p.96) | If Moon 5 deg behind / 10 deg above Bullish else flat | Moon layer (13 in 2027) |
@@ -705,21 +716,21 @@ Grouped by first source page. **Status**: `new` = new calendar events; `annotate
 
 | Pair | Result | Status |
 |---|---|---|
-| Sun-Moon conjunction in Navamsh (D9) | Bullish | Moon layer (135 in 2027) |
+| Sun-Moon conjunction in Navamsh (D9) | Bullish | Moon layer (136 in 2027) |
 | Sun-Mars conjunction in Navamsh (D9) | Bullish | new: 14 in 2027 |
 | Sun-Mercury conjunction in Navamsh (D9) | Bullish | new: 17 in 2027 |
 | Sun-Jupiter conjunction in Navamsh (D9) | Bullish | new: 9 in 2027 |
-| Sun-Venus conjunction in Navamsh (D9) | Bullish | new: 19 in 2027 |
+| Sun-Venus conjunction in Navamsh (D9) | Bullish | new: 20 in 2027 |
 | Sun-Saturn conjunction in Navamsh (D9) | Bearish | new: 10 in 2027 |
 | Sun-Rahu conjunction in Navamsh (D9) | Bearish | new: 10 in 2027 |
 | Sun-Ketu conjunction in Navamsh (D9) | Bearish | new: 9 in 2027 |
 | Sun-Herschel conjunction in Navamsh (D9) | Bullish | new: 9 in 2027 |
 | Sun-Neptune conjunction in Navamsh (D9) | Bearish | new: 9 in 2027 |
 | Sun-Pluto conjunction in Navamsh (D9) | Bullish | new: 9 in 2027 |
-| Moon-Mars conjunction in Navamsh (D9) | Bullish | Moon layer (120 in 2027) |
+| Moon-Mars conjunction in Navamsh (D9) | Bullish | Moon layer (123 in 2027) |
 | Moon-Mercury conjunction in Navamsh (D9) | Temporary Bounce | annotates existing `sub_moon_mercury_in_the_same_navamsh` |
 | Moon-Jupiter conjunction in Navamsh (D9) | Bearish | Moon layer (121 in 2027) |
-| Moon-Venus conjunction in Navamsh (D9) | Bearish | Moon layer (136 in 2027) |
+| Moon-Venus conjunction in Navamsh (D9) | Bearish | Moon layer (139 in 2027) |
 | Moon-Saturn conjunction in Navamsh (D9) | Bullish | Moon layer (121 in 2027) |
 | Moon-Herschel conjunction in Navamsh (D9) | Bullish | Moon layer (120 in 2027) |
 | Moon-Neptune conjunction in Navamsh (D9) | Bearish | Moon layer (120 in 2027) |
@@ -727,14 +738,14 @@ Grouped by first source page. **Status**: `new` = new calendar events; `annotate
 | Moon-Rahu conjunction in Navamsh (D9) | Bullish | Moon layer (120 in 2027) |
 | Moon-Ketu conjunction in Navamsh (D9) | Bearish | Moon layer (121 in 2027) |
 | Mars-Mercury conjunction in Navamsh (D9) | Bullish | new: 14 in 2027 |
-| Mars-Jupiter conjunction in Navamsh (D9) | Bullish | new: 4 in 2027 |
+| Mars-Jupiter conjunction in Navamsh (D9) | Bullish | new: 5 in 2027 |
 | Mars-Venus conjunction in Navamsh (D9) | Bullish | new: 16 in 2027 |
 | Mars-Saturn conjunction in Navamsh (D9) | Bullish | new: 3 in 2027 |
 | Mars-Rahu conjunction in Navamsh (D9) | Bearish | new: 4 in 2027 |
 | Mars-Herschel conjunction in Navamsh (D9) | Sudden Rally | new: 5 in 2027 |
 | Mars-Neptune conjunction in Navamsh (D9) | Bearish | new: 4 in 2027 |
 | Mars-Pluto conjunction in Navamsh (D9) | Bullish | new: 5 in 2027 |
-| Mercury-Jupiter conjunction in Navamsh (D9) | Bullish | new: 9 in 2027 |
+| Mercury-Jupiter conjunction in Navamsh (D9) | Bullish | new: 10 in 2027 |
 | Mercury-Venus conjunction in Navamsh (D9) | Turning | new: 25 in 2027 |
 | Mercury-Saturn conjunction in Navamsh (D9) | Bullish | new: 11 in 2027 |
 | Mercury-Rahu conjunction in Navamsh (D9) | Bullish | new: 10 in 2027 |
@@ -852,33 +863,33 @@ Grouped by first source page. **Status**: `new` = new calendar events; `annotate
 | Result | Item | Source | Source says | Computed (IST) | Note |
 |---|---|---|---|---|---|
 | OK | Shani Chandra Dwidwadash 2026 (13 windows) | KD p.94 | 13 printed start/end times | 13 windows; worst endpoint difference 1.4 min | Moon in 12th sign from Saturn (Aquarius-Pisces axis) |
-| OK | Saturn-Mars conjunction | KD p.96 | same sign 2 Apr-11 May 2026; exact 20 Apr 04:13 | same sign 02-Apr-2026 15:30 - 11-May-2026 12:38; exact 20-Apr-2026 04:14 |  |
+| OK | Saturn-Mars conjunction | KD p.96 | same sign 2 Apr-11 May 2026; exact 20 Apr 04:13 | same sign 02-Apr-2026 15:29 - 11-May-2026 12:38; exact 20-Apr-2026 04:14 |  |
 | OK | Venus-Herschel conjunction | KD p.98 | 24 April 2026 | 24-Apr-2026 07:28 |  |
 | OK | Sun-Mercury conjunction | KD p.108 | 13 Jul 2026 | 13-Jul-2026 06:56 |  |
 | OK | Sun-Mercury conjunction | KD p.117 | 27 Aug 2026 | 27-Aug-2026 22:34 |  |
 | OK | Sun-Mercury conjunction | KD p.126 | 04 Nov 2026 | 04-Nov-2026 19:54 |  |
 | OK | Sun-Mercury conjunction (May) | KD p.100 | '14 May 2026' (title) / '1? May' (body, illegible) | 14-May-2026 19:54 |  |
 | OK | Jupiter Vargottam | KD p.101 / p.104 | Gemini 14 May-2 Jun 2026; Cancer 2 Jun-18 Jun 2026 | Gemini 14-May-2026 06:36 - 02-Jun-2026 01:50; Cancer 02-Jun-2026 01:50 - 18-Jun-2026 21:02 |  |
-| OK | Mercury & Venus alone in a sign | KD p.102 | 2-8 June 2026 | Gemini 02-Jun-2026 01:50 - 08-Jun-2026 17:43; Libra 26-Sep-2026 12:38 - 17-Oct-2026 19:52; Libra 22-Nov-2026 17:21 - 02-Dec-2026 17:27 |  |
-| OK | Mercury & Venus alone in a sign | KD p.121 | 26 Sep-17 Oct 2026 | Gemini 02-Jun-2026 01:50 - 08-Jun-2026 17:43; Libra 26-Sep-2026 12:38 - 17-Oct-2026 19:52; Libra 22-Nov-2026 17:21 - 02-Dec-2026 17:27 | KD's 17 Oct is the post-conjunction reversal date it names; compared on the start |
+| OK | Mercury & Venus alone in a sign | KD p.102 | 2-8 June 2026 | Gemini 02-Jun-2026 01:50 - 08-Jun-2026 17:43; Libra 26-Sep-2026 12:38 - 17-Oct-2026 19:51; Libra 22-Nov-2026 17:21 - 02-Dec-2026 17:27 |  |
+| OK | Mercury & Venus alone in a sign | KD p.121 | 26 Sep-17 Oct 2026 | Gemini 02-Jun-2026 01:50 - 08-Jun-2026 17:43; Libra 26-Sep-2026 12:38 - 17-Oct-2026 19:51; Libra 22-Nov-2026 17:21 - 02-Dec-2026 17:27 | KD's 17 Oct is the post-conjunction reversal date it names; compared on the start |
 | OK | Jupiter direct opposite retrograde Pluto | KD p.103 | 2 Jun-16 Oct 2026 | 02-Jun-2026 01:50 - 16-Oct-2026 08:10 | whole-sign opposition, motions as printed |
-| OK | Venus behind / ahead of Jupiter (same sign) | KD p.105 | behind until 10 Jun; ahead 10 Jun-4 Jul 2026 | behind 14-May-2026 10:53 - 02-Jun-2026 01:50; behind 08-Jun-2026 17:43 - 10-Jun-2026 01:29; ahead 10-Jun-2026 01:29 - 04-Jul-2026 19:14 |  |
-| OK | Jupiter in Pushya & Rahu in Shatabhisha (mutual Vedh) | KD p.107 | 18 Jun-2 Aug 2026 | 18-Jun-2026 21:02 - 02-Aug-2026 03:13 |  |
+| OK | Venus behind / ahead of Jupiter (same sign) | KD p.105 | behind until 10 Jun; ahead 10 Jun-4 Jul 2026 | behind 14-May-2026 10:53 - 02-Jun-2026 01:50; behind 08-Jun-2026 17:43 - 10-Jun-2026 01:29; ahead 10-Jun-2026 01:29 - 04-Jul-2026 19:13 |  |
+| OK | Jupiter in Pushya & Rahu in Shatabhisha (mutual Vedh) | KD p.107 | 18 Jun-2 Aug 2026 | 18-Jun-2026 21:02 - 02-Aug-2026 03:12 |  |
 | OK | Pushya <-> Shatabhisha on the TA wheel | TA pp.131-133 / KD p.107 | mutual Vedh | Pushya vedhas {'Left': 'Purva Phalguni', 'Right': 'Shatabhisha', 'Front': 'Jyeshtha'}; Shatabhisha vedhas {'Left': 'Pushya', 'Right': 'Abhijeet', 'Front': 'Swati'} |  |
 | OK | Jupiter combust in West | KD p.109 | 16 Jul 2026 | 16-Jul-2026 (IST civil date), West |  |
 | OK | Venus combust in West | KD p.122 | 15 Oct 2026 | 15-Oct-2026 (IST civil date), West |  |
 | OK | Venus rise (East) | KD p.122/124 | 27 Oct 2026 | 27-Oct-2026 (IST civil date), East |  |
 | OK | Mars rise in East | KD p.97 | 10 Apr 2026 | 11-Apr-2026 (IST civil date), East |  |
 | OK | Saturn rise in East | KD p.97 | 15 Apr 2026 | 15-Apr-2026 (IST civil date), East |  |
-| OK | Rahu enters Dhanishta | KD p.111 | 02-Aug-2026 00:00 | 02-Aug-2026 03:13 |  |
+| OK | Rahu enters Dhanishta | KD p.111 | 02-Aug-2026 00:00 | 02-Aug-2026 03:12 |  |
 | OK | Mars enters Ardra | KD p.115 | 12-Aug-2026 22:35 | 12-Aug-2026 22:34 |  |
-| **DIFF** | Vargottam Mars in Cancer | KD p.119 | 13-18 Sep 2026 | 18-Sep-2026 16:36 - 24-Sep-2026 05:41 |  |
-| OK | Mars behind Jupiter in same sign | KD p.120 | 18 Sep-31 Oct 2026 | Mars behind 18-Sep-2026 16:36 - 31-Oct-2026 12:02; Mars behind 12-Nov-2026 20:18 - 16-Nov-2026 11:53; Mars ahead 16-Nov-2026 11:53 - 25-Jan-2027 01:31 |  |
-| OK | Mars & Jupiter same sign; Mars ahead | KD p.128 | together from 12 Nov; Mars behind 12-16 Nov, ahead from 16 Nov 2026 | Mars behind 18-Sep-2026 16:36 - 31-Oct-2026 12:02; Mars behind 12-Nov-2026 20:18 - 16-Nov-2026 11:53; Mars ahead 16-Nov-2026 11:53 - 25-Jan-2027 01:31 |  |
+| **DIFF** | Vargottam Mars in Cancer | KD p.119 | 13-18 Sep 2026 | 18-Sep-2026 16:35 - 24-Sep-2026 05:41 |  |
+| OK | Mars behind Jupiter in same sign | KD p.120 | 18 Sep-31 Oct 2026 | Mars behind 18-Sep-2026 16:35 - 31-Oct-2026 12:02; Mars behind 12-Nov-2026 20:18 - 16-Nov-2026 11:53; Mars ahead 16-Nov-2026 11:53 - 25-Jan-2027 01:31 |  |
+| OK | Mars & Jupiter same sign; Mars ahead | KD p.128 | together from 12 Nov; Mars behind 12-16 Nov, ahead from 16 Nov 2026 | Mars behind 18-Sep-2026 16:35 - 31-Oct-2026 12:02; Mars behind 12-Nov-2026 20:18 - 16-Nov-2026 11:53; Mars ahead 16-Nov-2026 11:53 - 25-Jan-2027 01:31 |  |
 | OK | Jupiter in Ashlesha & Ketu in Magha (mutual Vedh) | KD p.116 | 19 Aug-31 Oct 2026 | residency overlap: 19-Aug-2026 03:12 - 31-Oct-2026 12:02 | mutual under this engine's direction doctrine: none | Ashlesha-Magha: TA wheel has Ashlesha->Magha (Right) and Magha->Ashlesha (Left); which pairs count as 'mutual' depends on the direction doctrine |
 | OK | Mars in Ashlesha & Ketu in Magha (mutual Vedh) | KD p.125 | 17 Oct-12 Nov 2026 | residency overlap: 17-Oct-2026 12:46 - 12-Nov-2026 20:18 | mutual under this engine's direction doctrine: none | Ashlesha-Magha: TA wheel has Ashlesha->Magha (Right) and Magha->Ashlesha (Left); which pairs count as 'mutual' depends on the direction doctrine |
 | OK | Mars speed falls below TA normal speed (0d31m26.46s) | KD p.123 + TA p.144 | 26 Oct 2026 | 25-Oct-2026 11:22 | Independent confirmation that KD uses TA p.144's normal speed |
-| OK | Atichari Mars in Purva Bhadrapada | KD p.88 | 20 Mar-06 Apr 2026 | 20-Mar-2026 21:22 - 06-Apr-2026 21:56; above TA normal speed: True |  |
+| OK | Atichari Mars in Purva Bhadrapada | KD p.88 | 20 Mar-06 Apr 2026 | 20-Mar-2026 21:21 - 06-Apr-2026 21:56; above TA normal speed: True |  |
 | OK | Solar eclipse | KD p.114 | 12 Aug 2026; Wednesday, Shravan, Cancer | 12-Aug-2026 21:04, Wednesday, Shravan, Cancer |  |
 | OK | Lunar eclipse | KD p.118 | 28 Aug 2026; Shravan, Aquarius | 28-Aug-2026 06:53, Friday, Shravan, Aquarius |  |
 | OK | Mercury manifestation (Mercury's speed overtakes Venus's) | KD p.99 | 10 Apr 2026 | 09-Apr-2026 21:44 | TA p.70: 'Bullishness returns after speed of Mercury cross speed of Venus' |
@@ -893,13 +904,13 @@ Grouped by first source page. **Status**: `new` = new calendar events; `annotate
 | OK | Mercury in middle (sun ahead) | TA p.262 | 01 Jul 2020 - 18 Aug 2020 | 01-Jul-2020 08:22 - 17-Aug-2020 20:37 |  |
 | OK | Mercury in middle (sun ahead) | KD p.126/127 | from 04 Nov 2026 | 04-Nov-2026 19:54 - 01-Jan-2027 22:37 |  |
 | **DIFF** | Mercury Paap Kartari (TA definition) | TA p.22 | 28 Oct 2011 - 2 Jan 2012 | Sun behind, Rahu ahead (retrograde): 15-Nov-2011 01:19 - 15-Nov-2011 20:15; Sun behind, Rahu ahead (retrograde): 02-Dec-2011 14:29 - 04-Dec-2011 14:22; Saturn behind, Rahu ahead (retrograde): 07-Dec-2011 00:45 - 27-Dec-2011 01:12 | Not reproduced: the TA definition gives only part of the window |
-| **DIFF** | Saturn & Mars together in Capricorn 2020 | TA p.259 | 23 Mar 2020 14:42 - 4 May 2020 20:42 | 22-Mar-2020 14:40 - 04-May-2020 20:40 |  |
-| OK | Mars enters Sagittarius 2020 | TA p.257 | 8 Feb 2020 03:52 | 08-Feb-2020 03:52 |  |
+| **DIFF** | Saturn & Mars together in Capricorn 2020 | TA p.259 | 23 Mar 2020 14:42 - 4 May 2020 20:42 | 22-Mar-2020 14:40 - 04-May-2020 20:39 |  |
+| OK | Mars enters Sagittarius 2020 | TA p.257 | 8 Feb 2020 03:52 | 08-Feb-2020 03:51 |  |
 | OK | Venus retrograde 2020 | TA p.260 | 13 May 2020 12:16 - 25 Jun 2020 11:19 | 13-May-2020 12:15 - 25-Jun-2020 12:18 |  |
 | OK | Saturn & Mars both retrograde 2020 | TA p.263 | 10 Sep 2020 03:54 - 29 Sep 2020 10:43 | 10-Sep-2020 03:52 - 29-Sep-2020 10:41 |  |
 | OK | Mars in Aries & Vargottam 2020 | TA p.263 | 16 Aug 2020 18:35 - 31 Aug 2020 12:23 | 16-Aug-2020 18:28 - 31-Aug-2020 12:09; 19-Sep-2020 16:07 - 04-Oct-2020 10:07; 24-Dec-2020 10:19 - 31-Dec-2020 05:30 |  |
 | OK | Saturn enters Capricorn navamsa 2020 | TA p.256 | 24 Jan 2020 09:50 | 24-Jan-2020 09:56 |  |
-| OK | Jupiter leaves Sagittarius 2020 | TA p.258 | 30 Mar 2020 03:55 | 30-Mar-2020 03:55, 20-Nov-2020 13:23 |  |
+| OK | Jupiter leaves Sagittarius 2020 | TA p.258 | 30 Mar 2020 03:55 | 30-Mar-2020 03:54, 20-Nov-2020 13:23 |  |
 | OK | Venus-Herschel within 7 deg 2020 | TA p.258 | 1-16 Mar 2020 | 02-Mar-2020 09:37 - 15-Mar-2020 22:10 |  |
 | OK | Mercury-Venus conjunction 2020 | TA p.254-255 | 22 May 2020 late evening (contra-directional) | 22-May-2020 14:11 |  |
 | OK | Venus-Neptune conjunction 2020 | TA p.265 a | 27 Jan 2020 | 28-Jan-2020 01:30 |  |

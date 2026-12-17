@@ -33,6 +33,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "tools"))
+from finastro import ephem as EPHE  # noqa: E402
 from model_check_60d import load, table_rows  # noqa: E402
 from finastro.panchang import YOGA_NAMES, tithi_name  # noqa: E402
 
@@ -324,7 +325,7 @@ def verify(res, sr, a, b):
             dup += k in seen
             seen.add(k)
     add("No duplicated planetary changes", dup == 0, f"{len(seen)} changes listed")
-    swe.set_sid_mode(swe.SIDM_LAHIRI)
+    EPHE.init()
     worst = 0.0
     for x in days:
         d = dt.date.fromisoformat(x["date"])
@@ -334,7 +335,7 @@ def verify(res, sr, a, b):
             if p["planet"] not in ("Sun", "Moon", "Saturn"):
                 continue
             k = {"Sun": swe.SUN, "Moon": swe.MOON, "Saturn": swe.SATURN}[p["planet"]]
-            lon = swe.calc_ut(jd, k, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0] % 360
+            lon = EPHE.calc_ut_checked(jd, k, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0] % 360
             dg, mn = p["deg"].rstrip("'").split("°")
             shown = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"].index(p["sign"]) * 30 + int(dg) + int(mn) / 60
             worst = max(worst, abs((lon - shown + 180) % 360 - 180) * 60)
@@ -345,7 +346,7 @@ def verify(res, sr, a, b):
             continue
         t = m["start"].astimezone(dt.timezone.utc)
         jd = swe.julday(t.year, t.month, t.day, t.hour + t.minute / 60 + t.second / 3600)
-        sun = swe.calc_ut(jd, swe.SUN, swe.FLG_SWIEPH)[0][0] % 30
+        sun = EPHE.calc_ut_checked(jd, swe.SUN, swe.FLG_SWIEPH)[0][0] % 30
         if abs(sun - 27.3) > 0.01:
             off.append(f"{m['start']:%d %b} {sun:.3f}°")
     add("Solar return months start at tropical Sun 27°18'", not off, "; ".join(off) or ", ".join(f"{m['start']:%d %b %Y %H:%M}" for m in sr["months"]))

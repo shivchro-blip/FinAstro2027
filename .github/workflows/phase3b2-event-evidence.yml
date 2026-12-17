@@ -1,0 +1,80 @@
+name: Phase 3B.2 event evidence
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/phase3b2-event-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        revision: [baseline, candidate]
+        family: [historical, calendar]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Generate only requested event family
+        env:
+          PYTHONHASHSEED: '0'
+          TZ: UTC
+        run: |
+          set -o pipefail
+          cp tools/phase3b2_capture_events.py "$RUNNER_TEMP/capture.py"
+          if [ "${{ matrix.revision }}" = baseline ]; then
+            git fetch --depth=1 origin 78a23a361e2ccb4c1bce0ddf485d493115795a74
+            git checkout --detach FETCH_HEAD
+          fi
+          mkdir -p evidence/events
+          python -m pip install -r requirements.txt -r nitya_yoga/requirements.txt
+          python -m pip freeze > evidence/events/dependencies.txt
+          python tools/fetch_ephe.py
+          if [ "${{ matrix.family }}" = historical ]; then
+            python tools/market_events.py 2>&1 | tee evidence/events/generation.log
+          else
+            python tools/build_pdf_calendar.py 2>&1 | tee evidence/events/generation.log
+          fi
+          python "$RUNNER_TEMP/capture.py" evidence/events ${{ matrix.family }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: events-${{ matrix.revision }}-${{ matrix.family }}
+          path: evidence/events/
+  compare:
+    needs: capture
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: events-*
+          path: evidence/input
+      - run: |
+          mkdir -p evidence/ledgers
+          for family in historical major moon; do
+            group=calendar
+            if [ "$family" = historical ]; then group=historical; fi
+            python tools/phase3b2_event_compare.py evidence/input/events-baseline-$group/$family.json.gz evidence/input/events-candidate-$group/$family.json.gz evidence/ledgers/$family.json
+            gzip -n evidence/ledgers/$family.json
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: event-comparison-ledgers
+          path: evidence/ledgers/

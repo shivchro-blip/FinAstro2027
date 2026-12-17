@@ -1,0 +1,51 @@
+{
+  "baseline": 161252,
+  "candidate": 161502,
+  "exact_unchanged": 35144,
+  "component_counts": {
+    "boundary_change_candidate": 88802,
+    "unexplained": 8299,
+    "unmatched_baseline": 879,
+    "unmatched_candidate": 1091,
+    "split_candidate": 32
+  },
+  "component_record_counts": {
+    "boundary_change_candidate": [
+      88802,
+      88802
+    ],
+    "unexplained": [
+      36395,
+      36401
+    ],
+    "unmatched_baseline": [
+      879,
+      0
+    ],
+    "unmatched_candidate": [
+      0,
+      1091
+    ],
+    "split_candidate": [
+      32,
+      64
+    ]
+  },
+  "tone_unchanged_one_to_one": {
+    "Bullish": 42362,
+    "Bearish": 34820,
+    "Neutral": 9325,
+    "Mixed": 2295
+  },
+  "net_additional_directional": 237,
+  "net_additional_d9": 169,
+  "scope": "provisional structural, no causal or financial accuracy claims",
+  "artifacts": [
+    17044725436,
+    17049551078
+  ],
+  "dataset_sha256": [
+    "8c4492b6d30c673be0464fbcbf31985e6bea6d6ca1536010dd68db7d847a0cdd",
+    "173ff14923228a280c0319678919e5b10c4ebebacd5dcba93f4f631979d0b052"
+  ]
+}

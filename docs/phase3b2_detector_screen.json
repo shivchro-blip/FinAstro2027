@@ -1,0 +1,824 @@
+{
+ "workstream": "A6",
+ "executed": "2026-12-17 UTC, local container, not CI",
+ "tool": "tools/phase3b2_detector_screen.py",
+ "revisions": {
+  "baseline": "78a23a3",
+  "candidate": "f053e89 (engine identical to 85167ba)"
+ },
+ "scope": "157 catalogue rules outside the 588 window factories",
+ "coverage": {
+  "reversal probe screen (7,016 probes, 2000-2027)": {
+   "rules": 45,
+   "detail": "20 entries factories, 25 Sarvatobhadra vedha window rules (predicate built per context, captured by intercepting catalogue.windows)"
+  },
+  "independent instant roots (2000-2027)": {
+   "rules": 19,
+   "detail": "6 station, 5 conjunction, 2 overtaking, 6 Sankranti rules; engine primitives crossings()/conjunction_instants() vs bisection roots (1e-9 day) on Swiss of-date speed, wrapped longitude difference and Sun sidereal longitude"
+  },
+  "independent eclipse maxima (2000-2027)": {
+   "rules": 16,
+   "detail": "astronomy-layer eclipse maxima vs swe.lun_eclipse_when / swe.sol_eclipse_when_glob"
+  },
+  "sankranti-derived bespoke": {
+   "rules": 3,
+   "ids": [
+    "ta_s36a21_15_then_45_muhurta_saturday",
+    "ta_s27_yearly_majority",
+    "ta_s30_yearly_cabinet"
+   ],
+   "detail": "consume the Sankranti instants verified above (cabinet also uses spans)"
+  },
+  "single-instant evaluation, no boundary refinement": {
+   "rules": 38,
+   "detail": "29 daily factories at New York sunrise, 4 kshay-tithi lambdas, Paush Wednesdays, Rahu kaal Thursday, Chaitra pratipada, Vaisakh adhik, Sun-then-Moon eclipse; read sunrise/sunset/lunation records from astronomy layers identical across revisions (Cache Determinism)"
+  },
+  "astronomy-layer spans (date precision)": {
+   "rules": 22,
+   "detail": "13 combustion rules, 6 Moon darshan rules, Moon joins combust Mercury; combustion records are date_only by design, darshan evaluated at layer sunsets; Purnima under 5 ghadi and Bhadra read the layer tithi and karana spans"
+  },
+  "no detector": {
+   "rules": 9,
+   "detail": "not computable from the sources; nothing to screen"
+  },
+  "window-engine bespoke vs independent roots (2000-2027)": {
+   "rules": 5,
+   "ids": [
+    "ta_s23_panchak",
+    "ta_s36_stambhi_mars",
+    "kd_032_hemisphere_dates",
+    "bs_42_14a_lunation_benefic_gold",
+    "bs_42_06_sun_leo_store_gold_silver"
+   ],
+   "detail": "engine crossings of each predicate vs bisection roots (Moon 293 1/3 deg and 0 deg, Mars sign, tropical Sun 0/180, elongation 0/180; Leo ingress via the Sankranti check); Mars stations measured from sign cusps"
+  }
+ },
+ "instants": {
+  "baseline": {
+   "station Jupiter": {
+    "engine": 50,
+    "independent": 50,
+    "matched": 50,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.622,
+    "median_abs_s": 10.796,
+    "within_1s": 0,
+    "within_30s": 50,
+    "mean_signed_s": 13.002
+   },
+   "station Mercury": {
+    "engine": 176,
+    "independent": 176,
+    "matched": 176,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.943,
+    "median_abs_s": 14.358,
+    "within_1s": 6,
+    "within_30s": 176,
+    "mean_signed_s": 14.192
+   },
+   "station Saturn": {
+    "engine": 55,
+    "independent": 55,
+    "matched": 55,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.855,
+    "median_abs_s": 16.444,
+    "within_1s": 0,
+    "within_30s": 55,
+    "mean_signed_s": 15.834
+   },
+   "station Pluto": {
+    "engine": 56,
+    "independent": 56,
+    "matched": 56,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.894,
+    "median_abs_s": 16.257,
+    "within_1s": 3,
+    "within_30s": 56,
+    "mean_signed_s": 15.06
+   },
+   "conjunction Sun-Mercury": {
+    "engine": 177,
+    "independent": 177,
+    "matched": 177,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.936,
+    "median_abs_s": 16.098,
+    "within_1s": 5,
+    "within_30s": 177,
+    "mean_signed_s": 14.936
+   },
+   "conjunction Sun-Neptune": {
+    "engine": 28,
+    "independent": 28,
+    "matched": 28,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.401,
+    "median_abs_s": 12.917,
+    "within_1s": 1,
+    "within_30s": 28,
+    "mean_signed_s": 12.904
+   },
+   "conjunction Mercury-Venus": {
+    "engine": 69,
+    "independent": 69,
+    "matched": 69,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.783,
+    "median_abs_s": 15.054,
+    "within_1s": 0,
+    "within_30s": 69,
+    "mean_signed_s": 13.944
+   },
+   "conjunction Venus-Neptune": {
+    "engine": 30,
+    "independent": 30,
+    "matched": 30,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.977,
+    "median_abs_s": 11.948,
+    "within_1s": 2,
+    "within_30s": 30,
+    "mean_signed_s": 12.895
+   },
+   "conjunction Mercury-Neptune": {
+    "engine": 36,
+    "independent": 36,
+    "matched": 36,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.912,
+    "median_abs_s": 15.968,
+    "within_1s": 1,
+    "within_30s": 36,
+    "mean_signed_s": 14.73
+   },
+   "conjunction Mars-Jupiter": {
+    "engine": 13,
+    "independent": 13,
+    "matched": 13,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 25.578,
+    "median_abs_s": 5.064,
+    "within_1s": 2,
+    "within_30s": 13,
+    "mean_signed_s": 9.535
+   },
+   "sankranti (Sun sign)": {
+    "engine": 336,
+    "independent": 336,
+    "matched": 336,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.417,
+    "median_abs_s": 13.73,
+    "within_1s": 18,
+    "within_30s": 336,
+    "mean_signed_s": 13.402
+   }
+  },
+  "candidate": {
+   "station Jupiter": {
+    "engine": 50,
+    "independent": 50,
+    "matched": 50,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.622,
+    "median_abs_s": 8.061,
+    "within_1s": 16,
+    "within_30s": 50,
+    "mean_signed_s": 9.302
+   },
+   "station Mercury": {
+    "engine": 176,
+    "independent": 176,
+    "matched": 176,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.943,
+    "median_abs_s": 9.959,
+    "within_1s": 46,
+    "within_30s": 176,
+    "mean_signed_s": 11.107
+   },
+   "station Saturn": {
+    "engine": 55,
+    "independent": 55,
+    "matched": 55,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.855,
+    "median_abs_s": 10.239,
+    "within_1s": 12,
+    "within_30s": 55,
+    "mean_signed_s": 11.107
+   },
+   "station Pluto": {
+    "engine": 56,
+    "independent": 56,
+    "matched": 56,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.894,
+    "median_abs_s": 4.751,
+    "within_1s": 16,
+    "within_30s": 56,
+    "mean_signed_s": 9.614
+   },
+   "conjunction Sun-Mercury": {
+    "engine": 177,
+    "independent": 177,
+    "matched": 177,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.936,
+    "median_abs_s": 16.098,
+    "within_1s": 5,
+    "within_30s": 177,
+    "mean_signed_s": 14.936
+   },
+   "conjunction Sun-Neptune": {
+    "engine": 28,
+    "independent": 28,
+    "matched": 28,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.401,
+    "median_abs_s": 12.917,
+    "within_1s": 1,
+    "within_30s": 28,
+    "mean_signed_s": 12.904
+   },
+   "conjunction Mercury-Venus": {
+    "engine": 69,
+    "independent": 69,
+    "matched": 69,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.783,
+    "median_abs_s": 15.054,
+    "within_1s": 0,
+    "within_30s": 69,
+    "mean_signed_s": 13.944
+   },
+   "conjunction Venus-Neptune": {
+    "engine": 30,
+    "independent": 30,
+    "matched": 30,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.977,
+    "median_abs_s": 11.948,
+    "within_1s": 2,
+    "within_30s": 30,
+    "mean_signed_s": 12.895
+   },
+   "conjunction Mercury-Neptune": {
+    "engine": 36,
+    "independent": 36,
+    "matched": 36,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.912,
+    "median_abs_s": 15.968,
+    "within_1s": 1,
+    "within_30s": 36,
+    "mean_signed_s": 14.73
+   },
+   "conjunction Mars-Jupiter": {
+    "engine": 13,
+    "independent": 13,
+    "matched": 13,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 25.578,
+    "median_abs_s": 5.064,
+    "within_1s": 2,
+    "within_30s": 13,
+    "mean_signed_s": 9.535
+   },
+   "sankranti (Sun sign)": {
+    "engine": 336,
+    "independent": 336,
+    "matched": 336,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 1.0,
+    "median_abs_s": 0.5,
+    "within_1s": 336,
+    "within_30s": 336,
+    "mean_signed_s": 0.494
+   }
+  }
+ },
+ "eclipses": {
+  "lunar": {
+   "engine": 65,
+   "independent": 64,
+   "matched": 64,
+   "extra": [
+    "2028-01-12T04:13:07+00:00"
+   ],
+   "missed": [],
+   "max_abs_s": 0.493,
+   "median_abs_s": 0.25,
+   "within_1s": 64,
+   "within_30s": 64,
+   "mean_signed_s": 0.016
+  },
+  "solar": {
+   "engine": 63,
+   "independent": 62,
+   "matched": 62,
+   "extra": [
+    "2028-01-26T15:07:50+00:00"
+   ],
+   "missed": [],
+   "max_abs_s": 0.498,
+   "median_abs_s": 0.263,
+   "within_1s": 62,
+   "within_30s": 62,
+   "mean_signed_s": -0.084
+  }
+ },
+ "reversal": {
+  "baseline": {
+   "probes": 7016,
+   "entry_rules": 20,
+   "vedha_rules": 25,
+   "flagged": 16,
+   "flagged_by_kind": {
+    "window": 16
+   },
+   "flagged_rules": 7,
+   "omitted": 13,
+   "omitted_by_rule": {
+    "ta_s32e_venus_moon": 3,
+    "ta_s35b07_moon_venus_mutual_vedha": 3,
+    "ta_s32e_mercury_moon": 3,
+    "ta_s35a13_mercury_moon_mutual_vedha": 3,
+    "ta_s32e_jupiter_moon": 1
+   },
+   "omitted_rows": [
+    {
+     "id": "ta_s32e_venus_moon",
+     "kind": "window",
+     "hour_utc": "2001-01-16T20:00:00+00:00",
+     "from_utc": "2001-01-16T20:00:47+00:00",
+     "until_utc": "2001-01-16T20:15:26+00:00",
+     "midpoint_value": "Venus in Shatabhisha vedhas Swati (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35b07_moon_venus_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2001-01-16T20:00:00+00:00",
+     "from_utc": "2001-01-16T20:00:47+00:00",
+     "until_utc": "2001-01-16T20:15:26+00:00",
+     "midpoint_value": "Moon in Swati vedhas Shatabhisha (Front side) where Venus is; Venus in Shatabhisha vedhas Swati (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s32e_venus_moon",
+     "kind": "window",
+     "hour_utc": "2001-05-30T18:00:00+00:00",
+     "from_utc": "2001-05-30T18:21:49+00:00",
+     "until_utc": "2001-05-30T18:29:08+00:00",
+     "midpoint_value": "Venus in Ashwini vedhas Purva Phalguni (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35b07_moon_venus_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2001-05-30T18:00:00+00:00",
+     "from_utc": "2001-05-30T18:21:49+00:00",
+     "until_utc": "2001-05-30T18:29:08+00:00",
+     "midpoint_value": "Moon in Purva Phalguni vedhas Ashwini (Front side) where Venus is; Venus in Ashwini vedhas Purva Phalguni (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s32e_mercury_moon",
+     "kind": "window",
+     "hour_utc": "2002-01-30T20:00:00+00:00",
+     "from_utc": "2002-01-30T20:09:24+00:00",
+     "until_utc": "2002-01-30T20:50:02+00:00",
+     "midpoint_value": "False"
+    },
+    {
+     "id": "ta_s35a13_mercury_moon_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2002-01-30T20:00:00+00:00",
+     "from_utc": "2002-01-30T20:09:24+00:00",
+     "until_utc": "2002-01-30T20:50:02+00:00",
+     "midpoint_value": "False"
+    },
+    {
+     "id": "ta_s32e_venus_moon",
+     "kind": "window",
+     "hour_utc": "2009-07-08T23:00:00+00:00",
+     "from_utc": "2009-07-08T23:10:46+00:00",
+     "until_utc": "2009-07-08T23:52:54+00:00",
+     "midpoint_value": "Venus in Krittika vedhas Shravana (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35b07_moon_venus_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2009-07-08T23:00:00+00:00",
+     "from_utc": "2009-07-08T23:10:46+00:00",
+     "until_utc": "2009-07-08T23:52:54+00:00",
+     "midpoint_value": "Moon in Shravana vedhas Krittika (Front side) where Venus is; Venus in Krittika vedhas Shravana (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s32e_mercury_moon",
+     "kind": "window",
+     "hour_utc": "2017-02-18T13:00:00+00:00",
+     "from_utc": "2017-02-18T13:36:08+00:00",
+     "until_utc": "2017-02-18T13:40:18+00:00",
+     "midpoint_value": "Mercury in Dhanishta vedhas Vishakha (Front side) where Moon is"
+    },
+    {
+     "id": "ta_s35a13_mercury_moon_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2017-02-18T13:00:00+00:00",
+     "from_utc": "2017-02-18T13:36:08+00:00",
+     "until_utc": "2017-02-18T13:40:18+00:00",
+     "midpoint_value": "Mercury in Dhanishta vedhas Vishakha (Front side) where Moon is; Moon in Vishakha vedhas Dhanishta (Front side) where Mercury is"
+    },
+    {
+     "id": "ta_s32e_mercury_moon",
+     "kind": "window",
+     "hour_utc": "2023-06-27T09:00:00+00:00",
+     "from_utc": "2023-06-27T09:13:24+00:00",
+     "until_utc": "2023-06-27T09:47:54+00:00",
+     "midpoint_value": "Mercury in Mrigashira vedhas Chitra (Left side) where Moon is"
+    },
+    {
+     "id": "ta_s35a13_mercury_moon_mutual_vedha",
+     "kind": "window",
+     "hour_utc": "2023-06-27T09:00:00+00:00",
+     "from_utc": "2023-06-27T09:13:24+00:00",
+     "until_utc": "2023-06-27T09:47:54+00:00",
+     "midpoint_value": "Mercury in Mrigashira vedhas Chitra (Left side) where Moon is; Moon in Chitra vedhas Mrigashira (Right side) where Mercury is"
+    },
+    {
+     "id": "ta_s32e_jupiter_moon",
+     "kind": "window",
+     "hour_utc": "2025-06-13T17:00:00+00:00",
+     "from_utc": "2025-06-13T17:50:58+00:00",
+     "until_utc": "2025-06-13T17:59:24+00:00",
+     "midpoint_value": "Jupiter in Mrigashira vedhas Uttara Ashadha (Front side) where Moon is"
+    }
+   ]
+  },
+  "candidate": {
+   "probes": 7016,
+   "entry_rules": 20,
+   "vedha_rules": 25,
+   "flagged": 16,
+   "flagged_by_kind": {
+    "window": 16
+   },
+   "flagged_rules": 7,
+   "omitted": 0,
+   "omitted_by_rule": {},
+   "omitted_rows": []
+  }
+ },
+ "findings": [
+  "Instants: every engine station, conjunction, overtaking and Sankranti instant 2000-2027 matches one independent root (1,026 per engine, 0 missed, 0 extra); all within 30 s (the RESOLUTION policy) with positive mean signed error (engine late, 9-16 s); candidate Sankrantis within 1 s and more stations within 1 s, through the competing-edge refinement.",
+  "Eclipses: 64/64 lunar and 62/62 solar maxima within 0.5 s; the single extra of each is a January 2028 eclipse carried in the 2027 layer, beyond the independent search range.",
+  "Reversal screen: entries factories flag no hidden state; the baseline engine omits 13 hidden Moon vedha states in 5 rules (Venus-Moon, Mercury-Moon, Jupiter-Moon and their mutual forms); the candidate omits 0. This is the same defect class as the 500 window omissions, now shown in rules the original screen could not see, and fixed by the same change.",
+  "Bespoke window-engine rules: Panchak 749, Mars sign 193, equinox 56 and lunation 693 engine crossings match independent roots one-to-one on both engines (0 missed, 0 extra); baseline all within 30 s, candidate within 1 s except equinoxes (single-primitive, 30 s policy). The closest Mars station to a sign cusp in 2000-2027 is 0.105 deg, so no hidden double crossing can occur within a grid step."
+ ],
+ "bespoke": {
+  "baseline": {
+   "panchak (Moon 293 1/3 deg and 0 deg)": {
+    "engine": 749,
+    "independent": 749,
+    "matched": 749,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.781,
+    "median_abs_s": 13.944,
+    "within_1s": 30,
+    "within_30s": 749,
+    "mean_signed_s": 13.883
+   },
+   "stambhi Mars (Mars sign)": {
+    "engine": 193,
+    "independent": 193,
+    "matched": 193,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.824,
+    "median_abs_s": 13.374,
+    "within_1s": 9,
+    "within_30s": 193,
+    "mean_signed_s": 14.761
+   },
+   "equinox (tropical Sun 0/180)": {
+    "engine": 56,
+    "independent": 56,
+    "matched": 56,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.913,
+    "median_abs_s": 16.332,
+    "within_1s": 1,
+    "within_30s": 56,
+    "mean_signed_s": 14.929
+   },
+   "lunation (elongation 0/180)": {
+    "engine": 693,
+    "independent": 693,
+    "matched": 693,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 28.849,
+    "median_abs_s": 14.133,
+    "within_1s": 22,
+    "within_30s": 693,
+    "mean_signed_s": 14.141
+   },
+   "Mars stations nearest sign cusp": {
+    "stations": 26,
+    "min_deg": 0.105,
+    "rows": [
+     {
+      "utc": "2001-05-11T16:08:00.588247+00:00",
+      "deg_from_cusp": 5.178
+     },
+     {
+      "utc": "2001-07-19T22:44:56.696042+00:00",
+      "deg_from_cusp": 8.7661
+     },
+     {
+      "utc": "2003-07-29T07:36:40.951155+00:00",
+      "deg_from_cusp": 13.7696
+     },
+     {
+      "utc": "2003-09-27T07:52:06.833721+00:00",
+      "deg_from_cusp": 6.2132
+     },
+     {
+      "utc": "2005-10-01T22:03:39.184072+00:00",
+      "deg_from_cusp": 0.5638
+     },
+     {
+      "utc": "2005-12-10T04:03:30.109569+00:00",
+      "deg_from_cusp": 14.2965
+     },
+     {
+      "utc": "2007-11-15T08:24:29.713627+00:00",
+      "deg_from_cusp": 11.5179
+     },
+     {
+      "utc": "2008-01-30T22:33:20.919087+00:00",
+      "deg_from_cusp": 0.105
+     },
+     {
+      "utc": "2009-12-20T13:26:20.211814+00:00",
+      "deg_from_cusp": 4.3056
+     },
+     {
+      "utc": "2010-03-10T17:08:47.273677+00:00",
+      "deg_from_cusp": 6.2906
+     },
+     {
+      "utc": "2012-01-24T00:53:38.420000+00:00",
+      "deg_from_cusp": 0.9377
+     },
+     {
+      "utc": "2012-04-14T03:53:00.214213+00:00",
+      "deg_from_cusp": 9.6491
+     },
+     {
+      "utc": "2014-03-01T16:23:32.231313+00:00",
+      "deg_from_cusp": 3.475
+     },
+     {
+      "utc": "2014-05-20T01:31:10.967750+00:00",
+      "deg_from_cusp": 14.9654
+     },
+     {
+      "utc": "2016-04-17T12:13:50.682237+00:00",
+      "deg_from_cusp": 14.817
+     },
+     {
+      "utc": "2016-06-29T23:38:18.944454+00:00",
+      "deg_from_cusp": 1.0285
+     },
+     {
+      "utc": "2018-06-26T21:04:25.811111+00:00",
+      "deg_from_cusp": 14.8935
+     },
+     {
+      "utc": "2018-08-27T14:04:57.263016+00:00",
+      "deg_from_cusp": 4.4959
+     },
+     {
+      "utc": "2020-09-09T22:22:20.827315+00:00",
+      "deg_from_cusp": 4.0003
+     },
+     {
+      "utc": "2020-11-14T00:35:45.397456+00:00",
+      "deg_from_cusp": 8.9101
+     },
+     {
+      "utc": "2022-10-30T13:25:40.386401+00:00",
+      "deg_from_cusp": 1.4416
+     },
+     {
+      "utc": "2023-01-12T20:56:20.740316+00:00",
+      "deg_from_cusp": 13.953
+     },
+     {
+      "utc": "2024-12-06T23:33:11.425140+00:00",
+      "deg_from_cusp": 11.9661
+     },
+     {
+      "utc": "2025-02-24T01:59:48.278733+00:00",
+      "deg_from_cusp": 7.1936
+     },
+     {
+      "utc": "2027-01-10T12:59:17.135846+00:00",
+      "deg_from_cusp": 13.8088
+     },
+     {
+      "utc": "2027-04-01T14:08:14.791214+00:00",
+      "deg_from_cusp": 3.3142
+     }
+    ]
+   }
+  },
+  "candidate": {
+   "panchak (Moon 293 1/3 deg and 0 deg)": {
+    "engine": 749,
+    "independent": 749,
+    "matched": 749,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 0.995,
+    "median_abs_s": 0.442,
+    "within_1s": 749,
+    "within_30s": 749,
+    "mean_signed_s": 0.47
+   },
+   "stambhi Mars (Mars sign)": {
+    "engine": 193,
+    "independent": 193,
+    "matched": 193,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 0.992,
+    "median_abs_s": 0.551,
+    "within_1s": 193,
+    "within_30s": 193,
+    "mean_signed_s": 0.517
+   },
+   "equinox (tropical Sun 0/180)": {
+    "engine": 56,
+    "independent": 56,
+    "matched": 56,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 27.913,
+    "median_abs_s": 14.63,
+    "within_1s": 1,
+    "within_30s": 56,
+    "mean_signed_s": 14.393
+   },
+   "lunation (elongation 0/180)": {
+    "engine": 693,
+    "independent": 693,
+    "matched": 693,
+    "extra": [],
+    "missed": [],
+    "max_abs_s": 0.999,
+    "median_abs_s": 0.508,
+    "within_1s": 693,
+    "within_30s": 693,
+    "mean_signed_s": 0.509
+   },
+   "Mars stations nearest sign cusp": {
+    "stations": 26,
+    "min_deg": 0.105,
+    "rows": [
+     {
+      "utc": "2001-05-11T16:08:00.588247+00:00",
+      "deg_from_cusp": 5.178
+     },
+     {
+      "utc": "2001-07-19T22:44:56.696042+00:00",
+      "deg_from_cusp": 8.7661
+     },
+     {
+      "utc": "2003-07-29T07:36:40.951155+00:00",
+      "deg_from_cusp": 13.7696
+     },
+     {
+      "utc": "2003-09-27T07:52:06.833721+00:00",
+      "deg_from_cusp": 6.2132
+     },
+     {
+      "utc": "2005-10-01T22:03:39.184072+00:00",
+      "deg_from_cusp": 0.5638
+     },
+     {
+      "utc": "2005-12-10T04:03:30.109569+00:00",
+      "deg_from_cusp": 14.2965
+     },
+     {
+      "utc": "2007-11-15T08:24:29.713627+00:00",
+      "deg_from_cusp": 11.5179
+     },
+     {
+      "utc": "2008-01-30T22:33:20.919087+00:00",
+      "deg_from_cusp": 0.105
+     },
+     {
+      "utc": "2009-12-20T13:26:20.211814+00:00",
+      "deg_from_cusp": 4.3056
+     },
+     {
+      "utc": "2010-03-10T17:08:47.273677+00:00",
+      "deg_from_cusp": 6.2906
+     },
+     {
+      "utc": "2012-01-24T00:53:38.420000+00:00",
+      "deg_from_cusp": 0.9377
+     },
+     {
+      "utc": "2012-04-14T03:53:00.214213+00:00",
+      "deg_from_cusp": 9.6491
+     },
+     {
+      "utc": "2014-03-01T16:23:32.231313+00:00",
+      "deg_from_cusp": 3.475
+     },
+     {
+      "utc": "2014-05-20T01:31:10.967750+00:00",
+      "deg_from_cusp": 14.9654
+     },
+     {
+      "utc": "2016-04-17T12:13:50.682237+00:00",
+      "deg_from_cusp": 14.817
+     },
+     {
+      "utc": "2016-06-29T23:38:18.944454+00:00",
+      "deg_from_cusp": 1.0285
+     },
+     {
+      "utc": "2018-06-26T21:04:25.811111+00:00",
+      "deg_from_cusp": 14.8935
+     },
+     {
+      "utc": "2018-08-27T14:04:57.263016+00:00",
+      "deg_from_cusp": 4.4959
+     },
+     {
+      "utc": "2020-09-09T22:22:20.827315+00:00",
+      "deg_from_cusp": 4.0003
+     },
+     {
+      "utc": "2020-11-14T00:35:45.397456+00:00",
+      "deg_from_cusp": 8.9101
+     },
+     {
+      "utc": "2022-10-30T13:25:40.386401+00:00",
+      "deg_from_cusp": 1.4416
+     },
+     {
+      "utc": "2023-01-12T20:56:20.740316+00:00",
+      "deg_from_cusp": 13.953
+     },
+     {
+      "utc": "2024-12-06T23:33:11.425140+00:00",
+      "deg_from_cusp": 11.9661
+     },
+     {
+      "utc": "2025-02-24T01:59:48.278733+00:00",
+      "deg_from_cusp": 7.1936
+     },
+     {
+      "utc": "2027-01-10T12:59:17.135846+00:00",
+      "deg_from_cusp": 13.8088
+     },
+     {
+      "utc": "2027-04-01T14:08:14.791214+00:00",
+      "deg_from_cusp": 3.3142
+     }
+    ]
+   }
+  }
+ },
+ "solver_note": "Roots use plain bisection (no third-party solver, so CI can run the tests). A first run with scipy brentq gave identical matched/missed/extra counts; station roots differ by at most 0.19 s between solvers because the speed is nearly flat at a station."
+}

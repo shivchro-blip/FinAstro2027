@@ -35,6 +35,7 @@ import swisseph as swe
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT))
+from finastro import ephem as E  # noqa: E402
 import backtest_market as BM  # noqa: E402
 import new_sources_test as T  # noqa: E402
 
@@ -56,9 +57,10 @@ def lon(x, b, sid=True):
     if b in T.BODY:
         return T.pos(x, b, sid)[0]
     if b in EXTRA:
-        r = swe.calc_ut(x, EXTRA[b], swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0][0]
+        calc = E.calc_ut_checked if x >= E.PINNED_FILE_START_JD else E.calc_ut_before_pinned_files
+        r = calc(x, EXTRA[b], swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0][0]
         return r % 360
-    n = swe.calc_ut(x, swe.MEAN_NODE, swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0][0] % 360
+    n = E.calc_ut_checked(x, swe.MEAN_NODE, swe.FLG_SWIEPH | (swe.FLG_SIDEREAL if sid else 0))[0][0] % 360
     return n if b == "Rahu" else (n + 180) % 360
 
 
@@ -84,7 +86,7 @@ def aspect_times(a, b, ang):
 
 def speed(x, b):
     code = T.BODY.get(b) or EXTRA.get(b)
-    return swe.calc_ut(x, code, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3]
+    return E.calc_ut_checked(x, code, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][3]
 
 
 L_COMB = {"Mercury", "Venus", "Mars", "Jupiter", "Saturn"}
@@ -102,7 +104,7 @@ def combust_times(b, kind="combust"):
 def sun_apsis_times(which):
     """The Sun at perihelion (distance minimum, early January) or aphelion (maximum, early July)."""
     out, x, end = [], T.jd(H0), T.jd(H1)
-    f = lambda y: swe.calc_ut(y, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]
+    f = lambda y: E.calc_ut_checked(y, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]
     fx = f(x)
     while x < end:
         y = x + 1.0
@@ -117,7 +119,7 @@ def eclipse_start(which, x):
     """(start, maximum) of the next eclipse after jd x. The calendar (build_2027.py) marks an eclipse at the start of its window:
     a solar eclipse at its global first contact (tret[2]), a lunar eclipse at its penumbral first contact (tret[6])."""
     fn = swe.sol_eclipse_when_glob if which == "solar" else swe.lun_eclipse_when
-    tret = fn(x, swe.FLG_SWIEPH)[1]
+    tret = fn(x, E.backend_flag())[1]
     st = tret[2] if which == "solar" else tret[6]
     return (st or tret[0]), tret[0]
 
@@ -180,7 +182,7 @@ def station_times(b, direction):
 def apsis_times(which):
     """Moon perigee (distance minimum) or apogee (maximum)."""
     out, x, end = [], T.jd(H0), T.jd(H1)
-    f = lambda y: swe.calc_ut(y, swe.MOON, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]        # distance speed
+    f = lambda y: E.calc_ut_checked(y, swe.MOON, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]        # distance speed
     fx = f(x)
     while x < end:
         y = x + 0.25
@@ -495,12 +497,12 @@ def checks(per_day, classes, cache, MK, unclassified):
                 if not ((s0 < lv <= s1) if k[2] == "fast_start" else (s0 >= lv > s1)):
                     bad.append(f"{e['text']}: speed {s0:.4f} -> {s1:.4f} around level {lv}")
             elif k[0] == "sunapsis":
-                g = lambda y: swe.calc_ut(y, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]
+                g = lambda y: E.calc_ut_checked(y, swe.SUN, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]
                 a0, a1 = g(T.jd(t - dt.timedelta(hours=12))), g(T.jd(t + dt.timedelta(hours=12)))
                 if not ((a0 < 0 <= a1) if k[1] == "perihelion" else (a0 >= 0 > a1)):
                     bad.append(f"{e['text']}: distance speed {a0:.6f} -> {a1:.6f}")
             elif k[0] == "apsis":
-                g = lambda y: swe.calc_ut(y, swe.MOON, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]
+                g = lambda y: E.calc_ut_checked(y, swe.MOON, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][5]
                 a0, a1 = g(T.jd(t - dt.timedelta(hours=3))), g(T.jd(t + dt.timedelta(hours=3)))
                 if not ((a0 < 0 <= a1) if k[1] == "perigee" else (a0 >= 0 > a1)):
                     bad.append(f"{e['text']}: distance speed {a0:.5f} -> {a1:.5f}")

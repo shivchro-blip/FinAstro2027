@@ -1,4 +1,8 @@
 {
+ "method": "phase2",
+ "fit_from": "2007-01-01",
+ "selection": "2010-01-01",
+ "validation": "2013-01-01",
  "start": "2026-09-24",
  "end": "2026-11-23",
  "shrink": 200,
@@ -14,24 +18,24 @@
      "all": {
       "n": 3452,
       "actual": 51.8,
-      "base": 53.8,
-      "brier": 0.251,
-      "brier_base": 0.2501,
-      "skill": -0.35,
-      "avg_p": 53.8,
-      "calls_up": 389,
+      "base": 54.9,
+      "brier": 0.2511,
+      "brier_base": 0.2506,
+      "skill": -0.18,
+      "avg_p": 55.1,
+      "calls_up": 601,
       "right_up": 51,
-      "calls_down": 429,
-      "right_down": 41,
-      "hit": 46,
+      "calls_down": 184,
+      "right_down": 48,
+      "hit": 50,
       "bands": {
        "50-55%": {
-        "n": 2361,
-        "actual": 53
+        "n": 1649,
+        "actual": 52
        },
        "55-60%": {
-        "n": 1091,
-        "actual": 50
+        "n": 1803,
+        "actual": 51
        }
       }
      },
@@ -39,54 +43,62 @@
     },
     "up5": {
      "all": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 57.2,
-      "brier": 0.25,
-      "brier_base": 0.2486,
-      "skill": -0.55,
-      "avg_p": 57.5,
-      "calls_up": 1153,
-      "right_up": 54,
-      "calls_down": 820,
-      "right_down": 45,
-      "hit": 50,
+      "n": 3448,
+      "actual": 54.6,
+      "base": 57.7,
+      "brier": 0.2497,
+      "brier_base": 0.2488,
+      "skill": -0.35,
+      "avg_p": 58.3,
+      "calls_up": 1205,
+      "right_up": 55,
+      "calls_down": 458,
+      "right_down": 48,
+      "hit": 53,
       "bands": {
+       "45-50%": {
+        "n": 53,
+        "actual": 64
+       },
        "50-55%": {
-        "n": 723,
-        "actual": 55
+        "n": 405,
+        "actual": 51
        },
        "55-60%": {
-        "n": 1874,
+        "n": 1916,
         "actual": 55
        },
        "60-100%": {
-        "n": 855,
-        "actual": 54
+        "n": 1074,
+        "actual": 55
        }
       }
      },
      "kept": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 57.2,
-      "brier": 0.2483,
-      "brier_base": 0.2486,
-      "skill": 0.13,
-      "avg_p": 57.5,
-      "calls_up": 974,
-      "right_up": 59,
-      "calls_down": 660,
+      "n": 3448,
+      "actual": 54.6,
+      "base": 57.7,
+      "brier": 0.2491,
+      "brier_base": 0.2488,
+      "skill": -0.11,
+      "avg_p": 58.2,
+      "calls_up": 886,
+      "right_up": 54,
+      "calls_down": 362,
       "right_down": 48,
-      "hit": 54,
+      "hit": 52,
       "bands": {
        "50-55%": {
-        "n": 660,
+        "n": 362,
         "actual": 52
        },
        "55-60%": {
-        "n": 2792,
+        "n": 2200,
         "actual": 55
+       },
+       "60-100%": {
+        "n": 886,
+        "actual": 54
        }
       }
      }
@@ -95,21 +107,21 @@
      "all": {
       "n": 3452,
       "actual": 6.2,
-      "base": 8.3,
-      "brier": 0.0594,
-      "brier_base": 0.0589,
-      "skill": -0.87,
-      "avg_p": 8.2,
-      "p_on_big": 7.9,
-      "p_on_other": 8.2,
+      "base": 10.9,
+      "brier": 0.0607,
+      "brier_base": 0.0605,
+      "skill": -0.18,
+      "avg_p": 10.8,
+      "p_on_big": 10.9,
+      "p_on_other": 10.8,
       "bands": {
        "6-10%": {
-        "n": 3134,
-        "actual": 6
+        "n": 1765,
+        "actual": 5
        },
        "10-20%": {
-        "n": 318,
-        "actual": 4
+        "n": 1687,
+        "actual": 7
        }
       }
      },
@@ -124,21 +136,21 @@
       "base": 52.7,
       "brier": 0.2525,
       "brier_base": 0.2539,
-      "skill": 0.56,
+      "skill": 0.55,
       "avg_p": 52.6,
-      "calls_up": 1,
-      "right_up": 100,
-      "calls_down": 3,
-      "right_down": 67,
-      "hit": 75,
+      "calls_up": 3,
+      "right_up": 33,
+      "calls_down": 11,
+      "right_down": 64,
+      "hit": 57,
       "bands": {
-       "45-50%": {
-        "n": 1,
-        "actual": 0
-       },
        "50-55%": {
-        "n": 42,
+        "n": 40,
         "actual": 45
+       },
+       "55-60%": {
+        "n": 3,
+        "actual": 33
        }
       }
      },
@@ -148,48 +160,52 @@
      "all": {
       "n": 39,
       "actual": 25.6,
-      "base": 55.8,
-      "brier": 0.2755,
-      "brier_base": 0.2817,
-      "skill": 2.22,
-      "avg_p": 55.8,
-      "calls_up": 10,
-      "right_up": 50,
-      "calls_down": 1,
-      "right_down": 100,
-      "hit": 55,
+      "base": 55.5,
+      "brier": 0.2729,
+      "brier_base": 0.28,
+      "skill": 2.56,
+      "avg_p": 55.5,
+      "calls_up": 7,
+      "right_up": 57,
+      "calls_down": 11,
+      "right_down": 91,
+      "hit": 78,
       "bands": {
        "50-55%": {
-        "n": 26,
-        "actual": 15
+        "n": 11,
+        "actual": 9
        },
        "55-60%": {
-        "n": 12,
-        "actual": 42
+        "n": 26,
+        "actual": 35
        },
        "60-100%": {
-        "n": 1,
-        "actual": 100
+        "n": 2,
+        "actual": 0
        }
       }
      },
      "kept": {
       "n": 39,
       "actual": 25.6,
-      "base": 55.8,
-      "brier": 0.2795,
-      "brier_base": 0.2817,
-      "skill": 0.78,
-      "avg_p": 56.0,
+      "base": 55.5,
+      "brier": 0.2765,
+      "brier_base": 0.28,
+      "skill": 1.25,
+      "avg_p": 55.6,
       "calls_up": 9,
       "right_up": 44,
       "calls_down": 0,
       "right_down": null,
       "hit": 44,
       "bands": {
+       "50-55%": {
+        "n": 28,
+        "actual": 18
+       },
        "55-60%": {
-        "n": 39,
-        "actual": 26
+        "n": 11,
+        "actual": 45
        }
       }
      }
@@ -198,21 +214,25 @@
      "all": {
       "n": 43,
       "actual": 20.9,
-      "base": 7.2,
-      "brier": 0.1843,
-      "brier_base": 0.1843,
-      "skill": 0.02,
-      "avg_p": 8.2,
+      "base": 7.6,
+      "brier": 0.1837,
+      "brier_base": 0.1832,
+      "skill": -0.31,
+      "avg_p": 7.7,
       "p_on_big": 7.6,
-      "p_on_other": 8.3,
+      "p_on_other": 7.8,
       "bands": {
+       "3-6%": {
+        "n": 7,
+        "actual": 14
+       },
        "6-10%": {
-        "n": 34,
-        "actual": 24
+        "n": 35,
+        "actual": 23
        },
        "10-20%": {
-        "n": 9,
-        "actual": 11
+        "n": 1,
+        "actual": 0
        }
       }
      },
@@ -229,37 +249,13 @@
    "layer_test": {
     "up1": {
      "table": {
-      "n": 3452,
-      "actual": 51.8,
-      "base": 53.8,
-      "brier": 0.2507,
-      "brier_base": 0.2501,
-      "skill": -0.25,
-      "avg_p": 53.7,
-      "calls_up": 0,
-      "right_up": null,
-      "calls_down": 800,
-      "right_down": 45,
-      "hit": 45,
-      "bands": {
-       "50-55%": {
-        "n": 3165,
-        "actual": 52
-       },
-       "55-60%": {
-        "n": 287,
-        "actual": 53
-       }
-      }
-     },
-     "v1": {
-      "n": 3452,
-      "actual": 51.8,
-      "base": 53.8,
-      "brier": 0.2503,
-      "brier_base": 0.2501,
-      "skill": -0.1,
-      "avg_p": 53.9,
+      "n": 754,
+      "actual": 56.2,
+      "base": 53.5,
+      "brier": 0.247,
+      "brier_base": 0.2469,
+      "skill": -0.07,
+      "avg_p": 53.5,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -267,102 +263,118 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 52
+        "n": 754,
+        "actual": 56
+       }
+      }
+     },
+     "v1": {
+      "n": 754,
+      "actual": 56.2,
+      "base": 53.5,
+      "brier": 0.2472,
+      "brier_base": 0.2469,
+      "skill": -0.14,
+      "avg_p": 54.0,
+      "calls_up": 231,
+      "right_up": 53,
+      "calls_down": 57,
+      "right_down": 39,
+      "hit": 50,
+      "bands": {
+       "50-55%": {
+        "n": 523,
+        "actual": 58
+       },
+       "55-60%": {
+        "n": 231,
+        "actual": 53
        }
       }
      }
     },
     "up5": {
      "table": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 57.2,
-      "brier": 0.2504,
-      "brier_base": 0.2486,
-      "skill": -0.7,
-      "avg_p": 57.2,
-      "calls_up": 1086,
-      "right_up": 53,
-      "calls_down": 954,
-      "right_down": 41,
-      "hit": 48,
+      "n": 750,
+      "actual": 57.7,
+      "base": 57.4,
+      "brier": 0.2443,
+      "brier_base": 0.244,
+      "skill": -0.09,
+      "avg_p": 57.6,
+      "calls_up": 321,
+      "right_up": 60,
+      "calls_down": 112,
+      "right_down": 39,
+      "hit": 55,
       "bands": {
        "50-55%": {
-        "n": 800,
-        "actual": 57
+        "n": 112,
+        "actual": 61
        },
        "55-60%": {
-        "n": 1566,
-        "actual": 54
-       },
-       "60-100%": {
-        "n": 1086,
-        "actual": 53
+        "n": 638,
+        "actual": 57
        }
       }
      },
      "v1": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 57.2,
-      "brier": 0.2483,
-      "brier_base": 0.2486,
-      "skill": 0.13,
-      "avg_p": 57.5,
-      "calls_up": 974,
-      "right_up": 59,
-      "calls_down": 660,
-      "right_down": 48,
-      "hit": 54,
+      "n": 750,
+      "actual": 57.7,
+      "base": 57.4,
+      "brier": 0.2438,
+      "brier_base": 0.244,
+      "skill": 0.1,
+      "avg_p": 58.5,
+      "calls_up": 426,
+      "right_up": 60,
+      "calls_down": 56,
+      "right_down": 46,
+      "hit": 58,
       "bands": {
        "50-55%": {
-        "n": 660,
-        "actual": 52
+        "n": 56,
+        "actual": 54
        },
        "55-60%": {
-        "n": 2792,
-        "actual": 55
+        "n": 694,
+        "actual": 58
        }
       }
      }
     },
     "big": {
      "table": {
-      "n": 3452,
-      "actual": 6.2,
-      "base": 8.3,
-      "brier": 0.0591,
-      "brier_base": 0.0589,
-      "skill": -0.38,
-      "avg_p": 8.2,
-      "p_on_big": 8.1,
-      "p_on_other": 8.2,
+      "n": 754,
+      "actual": 7.4,
+      "base": 14.3,
+      "brier": 0.0742,
+      "brier_base": 0.0734,
+      "skill": -1.01,
+      "avg_p": 14.4,
+      "p_on_big": 14.0,
+      "p_on_other": 14.4,
       "bands": {
-       "6-10%": {
-        "n": 3165,
-        "actual": 6
-       },
        "10-20%": {
-        "n": 287,
-        "actual": 3
+        "n": 754,
+        "actual": 7
        }
       }
      },
      "v1": {
-      "n": 3452,
-      "actual": 6.2,
-      "base": 8.3,
-      "brier": 0.0591,
-      "brier_base": 0.0589,
-      "skill": -0.48,
-      "avg_p": 8.3,
-      "p_on_big": 8.1,
-      "p_on_other": 8.3,
+      "n": 754,
+      "actual": 7.4,
+      "base": 14.3,
+      "brier": 0.0745,
+      "brier_base": 0.0734,
+      "skill": -1.4,
+      "avg_p": 14.9,
+      "p_on_big": 15.0,
+      "p_on_other": 14.9,
       "bands": {
-       "6-10%": {
-        "n": 3452,
-        "actual": 6
+       "10-20%": {
+        "n": 754,
+        "actual": 7
        }
       }
      }
@@ -373,220 +385,205 @@
      "base": 52.7,
      "w": {
       "table": {
-       "Bearish High": {
-        "n": 1,
-        "rate": 100.0,
-        "shift": 0.009
-       },
        "Bearish Low": {
-        "n": 389,
-        "rate": 53.7,
-        "shift": 0.027
+        "n": 311,
+        "rate": 55.3,
+        "shift": 0.064
        },
        "Bearish Moderate": {
-        "n": 105,
-        "rate": 43.8,
-        "shift": -0.123
+        "n": 101,
+        "rate": 53.5,
+        "shift": 0.01
        },
        "Bullish High": {
         "n": 404,
-        "rate": 52.2,
-        "shift": -0.013
+        "rate": 51.5,
+        "shift": -0.033
        },
        "Bullish Low": {
-        "n": 2567,
-        "rate": 52.8,
-        "shift": 0.004
-       },
-       "Bullish Moderate": {
-        "n": 697,
-        "rate": 54.2,
-        "shift": 0.047
-       },
-       "Volatile": {
-        "n": 326,
+        "n": 1799,
         "rate": 52.8,
         "shift": 0.001
        },
+       "Bullish Moderate": {
+        "n": 814,
+        "rate": 53.3,
+        "shift": 0.02
+       },
+       "Volatile": {
+        "n": 359,
+        "rate": 53.5,
+        "shift": 0.02
+       },
        "no signal": {
-        "n": 1995,
-        "rate": 52.4,
-        "shift": -0.012
+        "n": 1175,
+        "rate": 51.7,
+        "shift": -0.036
        }
       },
       "v1": {
        "bearish": {
-        "n": 528,
-        "rate": 52.3,
-        "shift": -0.013
+        "n": 364,
+        "rate": 51.4,
+        "shift": -0.035
        },
        "bullish": {
-        "n": 1757,
-        "rate": 53.8,
-        "shift": 0.039
+        "n": 1367,
+        "rate": 54.4,
+        "shift": 0.06
        },
        "mild bullish": {
-        "n": 1747,
-        "rate": 52.1,
-        "shift": -0.022
+        "n": 1362,
+        "rate": 51.4,
+        "shift": -0.046
        },
        "neutral": {
-        "n": 1614,
-        "rate": 53.5,
-        "shift": 0.029
+        "n": 1256,
+        "rate": 54.0,
+        "shift": 0.044
        },
        "strong bullish": {
-        "n": 838,
-        "rate": 50.5,
-        "shift": -0.072
+        "n": 614,
+        "rate": 50.0,
+        "shift": -0.082
        }
       }
      }
     },
     "up5": {
-     "base": 55.8,
+     "base": 55.5,
      "w": {
       "table": {
-       "Bearish High": {
-        "n": 1,
-        "rate": 100.0,
-        "shift": 0.009
-       },
        "Bearish Low": {
-        "n": 389,
-        "rate": 55.3,
-        "shift": -0.015
+        "n": 311,
+        "rate": 58.8,
+        "shift": 0.082
        },
        "Bearish Moderate": {
-        "n": 105,
-        "rate": 56.2,
-        "shift": 0.005
+        "n": 101,
+        "rate": 59.4,
+        "shift": 0.053
        },
        "Bullish High": {
         "n": 404,
         "rate": 57.9,
-        "shift": 0.057
+        "shift": 0.065
        },
        "Bullish Low": {
-        "n": 2564,
-        "rate": 55.5,
-        "shift": -0.011
+        "n": 1796,
+        "rate": 56.3,
+        "shift": 0.028
        },
        "Bullish Moderate": {
-        "n": 697,
-        "rate": 59.5,
-        "shift": 0.118
+        "n": 814,
+        "rate": 56.6,
+        "shift": 0.036
        },
        "Volatile": {
-        "n": 326,
-        "rate": 50.0,
-        "shift": -0.145
+        "n": 359,
+        "rate": 53.2,
+        "shift": -0.06
        },
        "no signal": {
-        "n": 1994,
-        "rate": 55.5,
-        "shift": -0.013
+        "n": 1174,
+        "rate": 52.3,
+        "shift": -0.111
        }
       },
       "v1": {
        "bearish": {
-        "n": 527,
-        "rate": 52.4,
-        "shift": -0.101
+        "n": 363,
+        "rate": 52.9,
+        "shift": -0.069
        },
        "bullish": {
-        "n": 1757,
+        "n": 1367,
         "rate": 59.2,
-        "shift": 0.126
+        "shift": 0.13
        },
        "mild bullish": {
-        "n": 1744,
-        "rate": 55.0,
-        "shift": -0.03
+        "n": 1359,
+        "rate": 54.4,
+        "shift": -0.041
        },
        "neutral": {
-        "n": 1614,
-        "rate": 55.5,
-        "shift": -0.011
+        "n": 1256,
+        "rate": 56.1,
+        "shift": 0.021
        },
        "strong bullish": {
-        "n": 838,
-        "rate": 53.1,
-        "shift": -0.088
+        "n": 614,
+        "rate": 50.3,
+        "shift": -0.158
        }
       }
      }
     },
     "big": {
-     "base": 7.2,
+     "base": 7.6,
      "w": {
       "table": {
-       "Bearish High": {
-        "n": 1,
-        "rate": 0.0,
-        "shift": -0.005
-       },
        "Bearish Low": {
-        "n": 389,
-        "rate": 11.8,
-        "shift": 0.385
+        "n": 311,
+        "rate": 5.8,
+        "shift": -0.172
        },
        "Bearish Moderate": {
-        "n": 105,
-        "rate": 14.3,
-        "shift": 0.317
+        "n": 101,
+        "rate": 8.9,
+        "shift": 0.059
        },
        "Bullish High": {
         "n": 404,
-        "rate": 10.4,
-        "shift": 0.281
+        "rate": 11.4,
+        "shift": 0.312
        },
        "Bullish Low": {
-        "n": 2567,
-        "rate": 6.4,
-        "shift": -0.115
+        "n": 1799,
+        "rate": 6.8,
+        "shift": -0.107
        },
        "Bullish Moderate": {
-        "n": 697,
-        "rate": 8.5,
-        "shift": 0.136
+        "n": 814,
+        "rate": 6.1,
+        "shift": -0.184
        },
        "Volatile": {
-        "n": 326,
-        "rate": 8.0,
-        "shift": 0.068
+        "n": 359,
+        "rate": 9.7,
+        "shift": 0.178
        },
        "no signal": {
-        "n": 1995,
-        "rate": 5.8,
-        "shift": -0.216
+        "n": 1175,
+        "rate": 8.3,
+        "shift": 0.082
        }
       },
       "v1": {
        "bearish": {
-        "n": 528,
-        "rate": 7.6,
-        "shift": 0.038
+        "n": 364,
+        "rate": 9.1,
+        "shift": 0.124
        },
        "bullish": {
-        "n": 1757,
-        "rate": 6.4,
-        "shift": -0.119
+        "n": 1367,
+        "rate": 6.1,
+        "shift": -0.201
        },
        "mild bullish": {
-        "n": 1747,
-        "rate": 7.8,
-        "shift": 0.074
+        "n": 1362,
+        "rate": 8.7,
+        "shift": 0.129
        },
        "neutral": {
-        "n": 1614,
-        "rate": 7.6,
-        "shift": 0.044
+        "n": 1256,
+        "rate": 8.4,
+        "shift": 0.094
        },
        "strong bullish": {
-        "n": 838,
-        "rate": 6.9,
-        "shift": -0.036
+        "n": 614,
+        "rate": 6.0,
+        "shift": -0.186
        }
       }
      }
@@ -599,13 +596,13 @@
      "r5": -3.05,
      "big": false,
      "p": {
-      "up1": 51.9,
-      "up5": 54.8,
-      "big": 6.3
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -619,13 +616,13 @@
      "r5": -2.23,
      "big": false,
      "p": {
-      "up1": 51.9,
-      "up5": 54.8,
-      "big": 6.3
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -639,13 +636,13 @@
      "r5": -3.68,
      "big": true,
      "p": {
-      "up1": 54.3,
-      "up5": 58.5,
-      "big": 9.2
+      "up1": 55.8,
+      "up5": 60.7,
+      "big": 5.4
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
@@ -659,13 +656,13 @@
      "r5": -0.28,
      "big": false,
      "p": {
-      "up1": 54.3,
-      "up5": 58.5,
-      "big": 9.2
+      "up1": 55.8,
+      "up5": 60.7,
+      "big": 5.4
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
@@ -679,17 +676,17 @@
      "r5": 0.18,
      "big": false,
      "p": {
-      "up1": 54.3,
-      "up5": 58.5,
-      "big": 9.2
+      "up1": 54.7,
+      "up5": 59.6,
+      "big": 5.3
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "Bullish Moderate",
       "v1": "bullish"
      }
     },
@@ -699,17 +696,17 @@
      "r5": -1.1,
      "big": false,
      "p": {
-      "up1": 54.3,
-      "up5": 58.5,
-      "big": 9.2
+      "up1": 54.7,
+      "up5": 59.6,
+      "big": 5.3
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "Bullish Moderate",
       "v1": "bullish"
      }
     },
@@ -719,17 +716,17 @@
      "r5": -1.08,
      "big": false,
      "p": {
-      "up1": 54.1,
-      "up5": 55.2,
-      "big": 10.7
+      "up1": 53.8,
+      "up5": 56.7,
+      "big": 7.5
      },
      "pk": {
       "up1": null,
-      "up5": 55.5,
+      "up5": 56.0,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "Bullish Low",
       "v1": "neutral"
      }
     },
@@ -739,17 +736,17 @@
      "r5": 1.3,
      "big": false,
      "p": {
-      "up1": 54.3,
-      "up5": 58.5,
-      "big": 9.2
+      "up1": 54.2,
+      "up5": 59.4,
+      "big": 5.7
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "Bullish Low",
       "v1": "bullish"
      }
     },
@@ -759,17 +756,17 @@
      "r5": 0.81,
      "big": false,
      "p": {
-      "up1": 54.3,
-      "up5": 58.5,
-      "big": 9.2
+      "up1": 54.2,
+      "up5": 59.4,
+      "big": 5.7
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "Bullish Low",
       "v1": "bullish"
      }
     },
@@ -779,17 +776,17 @@
      "r5": -0.23,
      "big": false,
      "p": {
-      "up1": 50.6,
-      "up5": 59.0,
-      "big": 8.7
+      "up1": 54.7,
+      "up5": 57.2,
+      "big": 7.5
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
-      "table": "Bearish Moderate",
+      "table": "Volatile",
       "v1": "bullish"
      }
     },
@@ -799,17 +796,17 @@
      "r5": -0.79,
      "big": false,
      "p": {
-      "up1": 50.6,
-      "up5": 59.0,
-      "big": 8.7
+      "up1": 54.7,
+      "up5": 57.2,
+      "big": 7.5
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
-      "table": "Bearish Moderate",
+      "table": "Volatile",
       "v1": "bullish"
      }
     },
@@ -819,17 +816,17 @@
      "r5": 0.32,
      "big": false,
      "p": {
-      "up1": 52.8,
-      "up5": 54.7,
-      "big": 11.0
+      "up1": 52.1,
+      "up5": 53.0,
+      "big": 10.1
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "Volatile",
       "v1": "mild bullish"
      }
     },
@@ -839,17 +836,17 @@
      "r5": -0.83,
      "big": false,
      "p": {
-      "up1": 49.1,
-      "up5": 55.2,
-      "big": 10.3
+      "up1": 53.1,
+      "up5": 56.5,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bearish Moderate",
+      "table": "Bearish Low",
       "v1": "mild bullish"
      }
     },
@@ -859,13 +856,13 @@
      "r5": -0.73,
      "big": false,
      "p": {
-      "up1": 52.8,
-      "up5": 54.7,
-      "big": 11.0
+      "up1": 53.1,
+      "up5": 56.5,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -879,13 +876,13 @@
      "r5": -0.83,
      "big": false,
      "p": {
-      "up1": 52.8,
-      "up5": 54.7,
-      "big": 11.0
+      "up1": 53.1,
+      "up5": 56.5,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -899,13 +896,13 @@
      "r5": 1.02,
      "big": false,
      "p": {
-      "up1": 52.8,
-      "up5": 54.7,
-      "big": 11.0
+      "up1": 53.1,
+      "up5": 56.5,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -919,17 +916,17 @@
      "r5": -2.63,
      "big": false,
      "p": {
-      "up1": 52.8,
-      "up5": 54.7,
-      "big": 11.0
+      "up1": 51.8,
+      "up5": 55.8,
+      "big": 9.1
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "Bearish Moderate",
       "v1": "mild bullish"
      }
     },
@@ -939,17 +936,17 @@
      "r5": -4.14,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bullish Low",
+      "table": "no signal",
       "v1": "mild bullish"
      }
     },
@@ -959,17 +956,17 @@
      "r5": -2.93,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bullish Low",
+      "table": "no signal",
       "v1": "mild bullish"
      }
     },
@@ -979,17 +976,17 @@
      "r5": -1.64,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bullish Low",
+      "table": "no signal",
       "v1": "mild bullish"
      }
     },
@@ -999,17 +996,17 @@
      "r5": -2.37,
      "big": true,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bullish Low",
+      "table": "no signal",
       "v1": "mild bullish"
      }
     },
@@ -1019,13 +1016,13 @@
      "r5": -0.71,
      "big": false,
      "p": {
-      "up1": 51.9,
-      "up5": 54.8,
-      "big": 6.3
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1039,17 +1036,17 @@
      "r5": -2.72,
      "big": false,
      "p": {
-      "up1": 52.8,
-      "up5": 54.7,
-      "big": 11.0
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bearish Low",
+      "table": "no signal",
       "v1": "mild bullish"
      }
     },
@@ -1059,17 +1056,17 @@
      "r5": -1.7,
      "big": false,
      "p": {
-      "up1": 51.9,
-      "up5": 54.8,
-      "big": 6.3
+      "up1": 53.1,
+      "up5": 56.5,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "no signal",
+      "table": "Bearish Low",
       "v1": "mild bullish"
      }
     },
@@ -1079,17 +1076,17 @@
      "r5": -3.29,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 53.1,
+      "up5": 56.5,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bullish Low",
+      "table": "Bearish Low",
       "v1": "mild bullish"
      }
     },
@@ -1099,13 +1096,13 @@
      "r5": 0.53,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1119,13 +1116,13 @@
      "r5": 2.04,
      "big": true,
      "p": {
-      "up1": 54.6,
-      "up5": 58.4,
-      "big": 8.5
+      "up1": 54.3,
+      "up5": 56.9,
+      "big": 7.0
      },
      "pk": {
       "up1": null,
-      "up5": 55.5,
+      "up5": 56.0,
       "big": null
      },
      "st": {
@@ -1139,13 +1136,13 @@
      "r5": 4.51,
      "big": false,
      "p": {
-      "up1": 54.9,
-      "up5": 61.7,
-      "big": 7.3
+      "up1": 54.7,
+      "up5": 59.6,
+      "big": 5.3
      },
      "pk": {
       "up1": null,
-      "up5": 58.9,
+      "up5": 58.7,
       "big": null
      },
      "st": {
@@ -1159,17 +1156,17 @@
      "r5": 3.65,
      "big": false,
      "p": {
-      "up1": 51.8,
-      "up5": 56.5,
-      "big": 10.0
+      "up1": 52.1,
+      "up5": 55.4,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bullish High",
+      "table": "Bullish Moderate",
       "v1": "mild bullish"
      }
     },
@@ -1179,17 +1176,17 @@
      "r5": 2.28,
      "big": true,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 52.1,
+      "up5": 55.4,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Bullish Low",
+      "table": "Bullish Moderate",
       "v1": "mild bullish"
      }
     },
@@ -1199,13 +1196,13 @@
      "r5": -1.78,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1219,13 +1216,13 @@
      "r5": -5.55,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1239,13 +1236,13 @@
      "r5": -4.63,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1259,13 +1256,13 @@
      "r5": -6.36,
      "big": true,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1279,13 +1276,13 @@
      "r5": -4.12,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1299,13 +1296,13 @@
      "r5": -6.46,
      "big": true,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1319,13 +1316,13 @@
      "r5": -5.14,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 54.8,
-      "big": 6.9
+      "up1": 51.6,
+      "up5": 55.2,
+      "big": 7.8
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1339,17 +1336,17 @@
      "r5": -9.54,
      "big": false,
      "p": {
-      "up1": 52.2,
-      "up5": 51.5,
-      "big": 8.2
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "Volatile",
+      "table": "no signal",
       "v1": "mild bullish"
      }
     },
@@ -1359,13 +1356,13 @@
      "r5": -5.23,
      "big": false,
      "p": {
-      "up1": 51.9,
-      "up5": 54.8,
-      "big": 6.3
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1379,13 +1376,13 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 51.9,
-      "up5": 54.8,
-      "big": 6.3
+      "up1": 50.7,
+      "up5": 51.8,
+      "big": 9.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
@@ -1399,13 +1396,13 @@
      "r5": null,
      "big": false,
      "p": {
-      "up1": 53.1,
-      "up5": 55.2,
-      "big": 6.1
+      "up1": 52.9,
+      "up5": 53.3,
+      "big": 9.0
      },
      "pk": {
       "up1": null,
-      "up5": 55.5,
+      "up5": 56.0,
       "big": null
      },
      "st": {
@@ -1419,13 +1416,13 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 54.1,
-      "up5": 55.2,
-      "big": 10.7
+      "up1": 55.4,
+      "up5": 58.1,
+      "big": 7.1
      },
      "pk": {
       "up1": null,
-      "up5": 55.5,
+      "up5": 56.0,
       "big": null
      },
      "st": {
@@ -1439,17 +1436,17 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 51.9,
-      "up5": 54.8,
-      "big": 6.3
+      "up1": 53.1,
+      "up5": 56.5,
+      "big": 7.3
      },
      "pk": {
       "up1": null,
-      "up5": 55.1,
+      "up5": 54.5,
       "big": null
      },
      "st": {
-      "table": "no signal",
+      "table": "Bearish Low",
       "v1": "mild bullish"
      }
     }
@@ -1465,122 +1462,106 @@
      "all": {
       "n": 3451,
       "actual": 51.4,
-      "base": 54.6,
-      "brier": 0.2508,
-      "brier_base": 0.2508,
-      "skill": 0.02,
-      "avg_p": 54.5,
-      "calls_up": 374,
-      "right_up": 51,
-      "calls_down": 215,
-      "right_down": 53,
-      "hit": 51,
+      "base": 54.4,
+      "brier": 0.2506,
+      "brier_base": 0.2507,
+      "skill": 0.05,
+      "avg_p": 54.1,
+      "calls_up": 125,
+      "right_up": 54,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": 54,
       "bands": {
        "50-55%": {
-        "n": 3077,
-        "actual": 52
-       },
-       "55-60%": {
-        "n": 374,
+        "n": 2966,
         "actual": 51
-       }
-      }
-     },
-     "kept": {
-      "n": 3451,
-      "actual": 51.4,
-      "base": 54.6,
-      "brier": 0.2508,
-      "brier_base": 0.2508,
-      "skill": 0.02,
-      "avg_p": 54.5,
-      "calls_up": 374,
-      "right_up": 51,
-      "calls_down": 215,
-      "right_down": 53,
-      "hit": 51,
-      "bands": {
-       "50-55%": {
-        "n": 3077,
-        "actual": 52
        },
        "55-60%": {
-        "n": 374,
-        "actual": 51
-       }
-      }
-     }
-    },
-    "up5": {
-     "all": {
-      "n": 3451,
-      "actual": 51.3,
-      "base": 56.1,
-      "brier": 0.2526,
-      "brier_base": 0.2521,
-      "skill": -0.18,
-      "avg_p": 56.0,
-      "calls_up": 1567,
-      "right_up": 52,
-      "calls_down": 811,
-      "right_down": 48,
-      "hit": 51,
-      "bands": {
-       "50-55%": {
-        "n": 1313,
-        "actual": 50
-       },
-       "55-60%": {
-        "n": 2138,
-        "actual": 52
+        "n": 485,
+        "actual": 54
        }
       }
      },
      "kept": null
     },
-    "big": {
+    "up5": {
      "all": {
-      "n": 3451,
-      "actual": 8.3,
-      "base": 8.2,
-      "brier": 0.0765,
-      "brier_base": 0.0765,
-      "skill": 0.04,
-      "avg_p": 8.3,
-      "p_on_big": 8.4,
-      "p_on_other": 8.3,
+      "n": 3447,
+      "actual": 51.3,
+      "base": 55.9,
+      "brier": 0.2545,
+      "brier_base": 0.2519,
+      "skill": -1.02,
+      "avg_p": 55.9,
+      "calls_up": 1480,
+      "right_up": 50,
+      "calls_down": 772,
+      "right_down": 46,
+      "hit": 48,
       "bands": {
-       "3-6%": {
-        "n": 374,
-        "actual": 7
+       "45-50%": {
+        "n": 772,
+        "actual": 54
        },
-       "6-10%": {
-        "n": 3077,
-        "actual": 8
+       "50-55%": {
+        "n": 38,
+        "actual": 63
+       },
+       "55-60%": {
+        "n": 2637,
+        "actual": 50
        }
       }
      },
      "kept": {
-      "n": 3451,
-      "actual": 8.3,
-      "base": 8.2,
-      "brier": 0.0765,
-      "brier_base": 0.0765,
-      "skill": 0.04,
-      "avg_p": 8.3,
-      "p_on_big": 8.4,
-      "p_on_other": 8.3,
+      "n": 3447,
+      "actual": 51.3,
+      "base": 55.9,
+      "brier": 0.2545,
+      "brier_base": 0.2519,
+      "skill": -1.02,
+      "avg_p": 55.9,
+      "calls_up": 1480,
+      "right_up": 50,
+      "calls_down": 772,
+      "right_down": 46,
+      "hit": 48,
       "bands": {
-       "3-6%": {
-        "n": 374,
-        "actual": 7
+       "45-50%": {
+        "n": 772,
+        "actual": 54
        },
-       "6-10%": {
-        "n": 3077,
-        "actual": 8
+       "50-55%": {
+        "n": 38,
+        "actual": 63
+       },
+       "55-60%": {
+        "n": 2637,
+        "actual": 50
        }
       }
      }
+    },
+    "big": {
+     "all": {
+      "n": 3451,
+      "actual": 8.3,
+      "base": 11.5,
+      "brier": 0.0779,
+      "brier_base": 0.0775,
+      "skill": -0.51,
+      "avg_p": 11.6,
+      "p_on_big": 11.4,
+      "p_on_other": 11.6,
+      "bands": {
+       "10-20%": {
+        "n": 3451,
+        "actual": 8
+       }
+      }
+     },
+     "kept": null
     }
    },
    "window": {
@@ -1588,11 +1569,11 @@
      "all": {
       "n": 43,
       "actual": 39.5,
-      "base": 52.9,
-      "brier": 0.256,
-      "brier_base": 0.2569,
-      "skill": 0.36,
-      "avg_p": 52.8,
+      "base": 52.3,
+      "brier": 0.2535,
+      "brier_base": 0.2554,
+      "skill": 0.76,
+      "avg_p": 51.6,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -1602,68 +1583,64 @@
        "50-55%": {
         "n": 43,
         "actual": 40
-       }
-      }
-     },
-     "kept": {
-      "n": 43,
-      "actual": 39.5,
-      "base": 52.9,
-      "brier": 0.256,
-      "brier_base": 0.2569,
-      "skill": 0.36,
-      "avg_p": 52.8,
-      "calls_up": 0,
-      "right_up": null,
-      "calls_down": 0,
-      "right_down": null,
-      "hit": null,
-      "bands": {
-       "50-55%": {
-        "n": 43,
-        "actual": 40
-       }
-      }
-     }
-    },
-    "up5": {
-     "all": {
-      "n": 39,
-      "actual": 17.9,
-      "base": 53.6,
-      "brier": 0.2705,
-      "brier_base": 0.2741,
-      "skill": 1.3,
-      "avg_p": 53.1,
-      "calls_up": 0,
-      "right_up": null,
-      "calls_down": 0,
-      "right_down": null,
-      "hit": null,
-      "bands": {
-       "50-55%": {
-        "n": 38,
-        "actual": 18
-       },
-       "55-60%": {
-        "n": 1,
-        "actual": 0
        }
       }
      },
      "kept": null
     },
+    "up5": {
+     "all": {
+      "n": 39,
+      "actual": 17.9,
+      "base": 52.8,
+      "brier": 0.2692,
+      "brier_base": 0.2685,
+      "skill": -0.28,
+      "avg_p": 52.9,
+      "calls_up": 0,
+      "right_up": null,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": null,
+      "bands": {
+       "50-55%": {
+        "n": 39,
+        "actual": 18
+       }
+      }
+     },
+     "kept": {
+      "n": 39,
+      "actual": 17.9,
+      "base": 52.8,
+      "brier": 0.2692,
+      "brier_base": 0.2685,
+      "skill": -0.28,
+      "avg_p": 52.9,
+      "calls_up": 0,
+      "right_up": null,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": null,
+      "bands": {
+       "50-55%": {
+        "n": 39,
+        "actual": 18
+       }
+      }
+     }
+    },
     "big": {
      "all": {
       "n": 43,
       "actual": 23.3,
-      "base": 8.3,
-      "brier": 0.2043,
-      "brier_base": 0.2009,
-      "skill": -1.7,
-      "avg_p": 8.1,
-      "p_on_big": 7.5,
-      "p_on_other": 8.2,
+      "base": 9.3,
+      "brier": 0.1997,
+      "brier_base": 0.1979,
+      "skill": -0.89,
+      "avg_p": 8.8,
+      "p_on_big": 8.7,
+      "p_on_other": 8.8,
       "bands": {
        "6-10%": {
         "n": 43,
@@ -1671,106 +1648,92 @@
        }
       }
      },
-     "kept": {
-      "n": 43,
-      "actual": 23.3,
-      "base": 8.3,
-      "brier": 0.2043,
-      "brier_base": 0.2009,
-      "skill": -1.7,
-      "avg_p": 8.1,
-      "p_on_big": 7.5,
-      "p_on_other": 8.2,
-      "bands": {
-       "6-10%": {
-        "n": 43,
-        "actual": 23
-       }
-      }
-     }
+     "kept": null
     }
    },
    "kept": {
-    "up1": [
+    "up1": [],
+    "up5": [
      "table"
     ],
-    "up5": [],
-    "big": [
-     "table"
-    ]
+    "big": []
    },
    "layer_test": {
     "up1": {
      "table": {
-      "n": 3451,
-      "actual": 51.4,
-      "base": 54.6,
-      "brier": 0.2508,
-      "brier_base": 0.2508,
-      "skill": 0.02,
-      "avg_p": 54.5,
-      "calls_up": 374,
-      "right_up": 51,
-      "calls_down": 215,
-      "right_down": 53,
-      "hit": 51,
+      "n": 754,
+      "actual": 54.4,
+      "base": 54.4,
+      "brier": 0.2486,
+      "brier_base": 0.2481,
+      "skill": -0.19,
+      "avg_p": 54.2,
+      "calls_up": 23,
+      "right_up": 57,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": 57,
       "bands": {
        "50-55%": {
-        "n": 3077,
-        "actual": 52
+        "n": 417,
+        "actual": 56
        },
        "55-60%": {
-        "n": 374,
-        "actual": 51
+        "n": 337,
+        "actual": 52
        }
       }
      }
     },
     "up5": {
      "table": {
-      "n": 3451,
-      "actual": 51.3,
-      "base": 56.1,
-      "brier": 0.2526,
-      "brier_base": 0.2521,
-      "skill": -0.18,
-      "avg_p": 56.0,
-      "calls_up": 1567,
-      "right_up": 52,
-      "calls_down": 811,
-      "right_down": 48,
-      "hit": 51,
+      "n": 750,
+      "actual": 54.9,
+      "base": 56.7,
+      "brier": 0.246,
+      "brier_base": 0.2479,
+      "skill": 0.76,
+      "avg_p": 57.0,
+      "calls_up": 196,
+      "right_up": 57,
+      "calls_down": 140,
+      "right_down": 56,
+      "hit": 57,
       "bands": {
        "50-55%": {
-        "n": 1313,
-        "actual": 50
+        "n": 140,
+        "actual": 44
        },
        "55-60%": {
-        "n": 2138,
-        "actual": 52
+        "n": 414,
+        "actual": 58
+       },
+       "60-100%": {
+        "n": 196,
+        "actual": 57
        }
       }
      }
     },
     "big": {
      "table": {
-      "n": 3451,
-      "actual": 8.3,
-      "base": 8.2,
-      "brier": 0.0765,
-      "brier_base": 0.0765,
-      "skill": 0.04,
-      "avg_p": 8.3,
-      "p_on_big": 8.4,
-      "p_on_other": 8.3,
+      "n": 754,
+      "actual": 11.4,
+      "base": 11.6,
+      "brier": 0.1016,
+      "brier_base": 0.1011,
+      "skill": -0.53,
+      "avg_p": 11.9,
+      "p_on_big": 11.7,
+      "p_on_other": 11.9,
       "bands": {
-       "3-6%": {
-        "n": 374,
-        "actual": 7
-       },
        "6-10%": {
-        "n": 3077,
-        "actual": 8
+        "n": 141,
+        "actual": 11
+       },
+       "10-20%": {
+        "n": 613,
+        "actual": 11
        }
       }
      }
@@ -1778,127 +1741,127 @@
    },
    "weights": {
     "up1": {
-     "base": 52.9,
+     "base": 52.3,
      "w": {
       "table": {
        "Bearish Low": {
-        "n": 65,
-        "rate": 46.2,
-        "shift": -0.066
+        "n": 1410,
+        "rate": 50.9,
+        "shift": -0.049
        },
        "Bearish Moderate": {
-        "n": 14,
+        "n": 58,
         "rate": 50.0,
-        "shift": -0.008
+        "shift": -0.021
        },
        "Bullish High": {
-        "n": 2890,
-        "rate": 53.9,
-        "shift": 0.04
+        "n": 1069,
+        "rate": 52.9,
+        "shift": 0.021
        },
        "Bullish Low": {
-        "n": 1229,
-        "rate": 52.3,
-        "shift": -0.02
+        "n": 699,
+        "rate": 53.2,
+        "shift": 0.028
        },
        "Bullish Moderate": {
-        "n": 662,
-        "rate": 53.2,
-        "shift": 0.009
+        "n": 527,
+        "rate": 54.6,
+        "shift": 0.068
        },
        "Volatile": {
-        "n": 276,
-        "rate": 50.4,
-        "shift": -0.059
+        "n": 229,
+        "rate": 57.2,
+        "shift": 0.105
        },
        "no signal": {
-        "n": 1349,
-        "rate": 51.9,
-        "shift": -0.035
+        "n": 970,
+        "rate": 50.7,
+        "shift": -0.053
        }
       }
      }
     },
     "up5": {
-     "base": 53.6,
+     "base": 52.8,
      "w": {
       "table": {
        "Bearish Low": {
-        "n": 65,
-        "rate": 47.7,
-        "shift": -0.058
+        "n": 1406,
+        "rate": 52.2,
+        "shift": -0.02
        },
        "Bearish Moderate": {
-        "n": 14,
-        "rate": 57.1,
-        "shift": 0.009
+        "n": 58,
+        "rate": 55.2,
+        "shift": 0.022
        },
        "Bullish High": {
-        "n": 2890,
-        "rate": 54.3,
-        "shift": 0.028
+        "n": 1069,
+        "rate": 51.6,
+        "shift": -0.038
        },
        "Bullish Low": {
-        "n": 1225,
-        "rate": 51.8,
-        "shift": -0.059
+        "n": 699,
+        "rate": 54.2,
+        "shift": 0.046
        },
        "Bullish Moderate": {
-        "n": 662,
-        "rate": 56.0,
-        "shift": 0.077
+        "n": 527,
+        "rate": 54.6,
+        "shift": 0.055
        },
        "Volatile": {
-        "n": 276,
-        "rate": 52.9,
-        "shift": -0.015
+        "n": 229,
+        "rate": 53.3,
+        "shift": 0.011
        },
        "no signal": {
-        "n": 1349,
-        "rate": 52.7,
-        "shift": -0.03
+        "n": 970,
+        "rate": 52.5,
+        "shift": -0.01
        }
       }
      }
     },
     "big": {
-     "base": 8.3,
+     "base": 9.3,
      "w": {
       "table": {
        "Bearish Low": {
-        "n": 65,
-        "rate": 6.2,
-        "shift": -0.071
+        "n": 1410,
+        "rate": 8.4,
+        "shift": -0.102
        },
        "Bearish Moderate": {
-        "n": 14,
-        "rate": 14.3,
-        "shift": 0.051
+        "n": 58,
+        "rate": 12.1,
+        "shift": 0.071
        },
        "Bullish High": {
-        "n": 2890,
-        "rate": 9.3,
-        "shift": 0.124
+        "n": 1069,
+        "rate": 10.3,
+        "shift": 0.094
        },
        "Bullish Low": {
-        "n": 1229,
-        "rate": 8.1,
-        "shift": -0.016
+        "n": 699,
+        "rate": 9.3,
+        "shift": -0.001
        },
        "Bullish Moderate": {
-        "n": 662,
-        "rate": 9.2,
-        "shift": 0.091
+        "n": 527,
+        "rate": 11.4,
+        "shift": 0.166
        },
        "Volatile": {
-        "n": 276,
-        "rate": 7.6,
-        "shift": -0.052
+        "n": 229,
+        "rate": 7.9,
+        "shift": -0.095
        },
        "no signal": {
-        "n": 1349,
-        "rate": 5.9,
-        "shift": -0.317
+        "n": 970,
+        "rate": 8.7,
+        "shift": -0.066
        }
       }
      }
@@ -1911,17 +1874,17 @@
      "r5": -6.65,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -1930,17 +1893,17 @@
      "r5": -4.31,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -1949,17 +1912,17 @@
      "r5": -6.64,
      "big": true,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -1968,17 +1931,17 @@
      "r5": -0.57,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -1987,17 +1950,17 @@
      "r5": 0.82,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2006,17 +1969,17 @@
      "r5": -0.33,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2025,17 +1988,17 @@
      "r5": -2.74,
      "big": false,
      "p": {
-      "up1": 53.1,
-      "up5": 55.5,
-      "big": 9.0
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 53.1,
-      "up5": null,
-      "big": 9.0
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Moderate"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2044,17 +2007,17 @@
      "r5": 1.16,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2063,17 +2026,17 @@
      "r5": -1.2,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2082,17 +2045,17 @@
      "r5": -3.28,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2101,17 +2064,17 @@
      "r5": -7.26,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2120,17 +2083,17 @@
      "r5": -3.77,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2139,17 +2102,17 @@
      "r5": -6.06,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "no signal"
      }
     },
     {
@@ -2158,17 +2121,17 @@
      "r5": -5.27,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "no signal"
      }
     },
     {
@@ -2177,17 +2140,17 @@
      "r5": -2.46,
      "big": true,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "no signal"
      }
     },
     {
@@ -2196,17 +2159,17 @@
      "r5": 3.37,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "no signal"
      }
     },
     {
@@ -2215,17 +2178,17 @@
      "r5": -3.65,
      "big": false,
      "p": {
-      "up1": 52.4,
-      "up5": 52.1,
-      "big": 8.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.4,
-      "up5": null,
-      "big": 8.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low"
+      "table": "no signal"
      }
     },
     {
@@ -2234,14 +2197,14 @@
      "r5": -5.76,
      "big": false,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
       "table": "no signal"
@@ -2253,14 +2216,14 @@
      "r5": -5.03,
      "big": false,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
       "table": "no signal"
@@ -2272,14 +2235,14 @@
      "r5": -5.91,
      "big": false,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
       "table": "no signal"
@@ -2291,14 +2254,14 @@
      "r5": -6.91,
      "big": true,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
       "table": "no signal"
@@ -2310,14 +2273,14 @@
      "r5": -4.7,
      "big": false,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
       "table": "no signal"
@@ -2329,17 +2292,17 @@
      "r5": -8.59,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2348,17 +2311,17 @@
      "r5": -6.26,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2367,17 +2330,17 @@
      "r5": -8.67,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2386,17 +2349,17 @@
      "r5": -2.5,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2405,17 +2368,17 @@
      "r5": 0.08,
      "big": true,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2424,17 +2387,17 @@
      "r5": 5.51,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2443,17 +2406,17 @@
      "r5": 3.64,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
-      "big": 9.3
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "no signal"
      }
     },
     {
@@ -2462,17 +2425,17 @@
      "r5": 3.05,
      "big": true,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
-      "big": 9.3
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "no signal"
      }
     },
     {
@@ -2481,17 +2444,17 @@
      "r5": -0.46,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
-      "big": 9.3
+      "up1": 51.0,
+      "up5": 52.5,
+      "big": 8.8
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 52.5,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "no signal"
      }
     },
     {
@@ -2500,17 +2463,17 @@
      "r5": -4.33,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2519,17 +2482,17 @@
      "r5": -5.35,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2538,17 +2501,17 @@
      "r5": -10.99,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2557,17 +2520,17 @@
      "r5": -7.46,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2576,17 +2539,17 @@
      "r5": -13.26,
      "big": true,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2595,17 +2558,17 @@
      "r5": -11.31,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 54.2,
+      "up1": 53.0,
+      "up5": 53.9,
       "big": 9.3
      },
      "pk": {
-      "up1": 53.9,
-      "up5": null,
-      "big": 9.3
+      "up1": null,
+      "up5": 53.9,
+      "big": null
      },
      "st": {
-      "table": "Bullish High"
+      "table": "Bullish Low"
      }
     },
     {
@@ -2614,36 +2577,36 @@
      "r5": -16.31,
      "big": true,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "no signal"
+      "table": "Bearish Low"
      }
     },
     {
      "date": "2026-11-17",
      "r1": 1.08,
-     "r5": -7.77,
+     "r5": -7.78,
      "big": false,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "no signal"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2652,17 +2615,17 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "no signal"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2671,17 +2634,17 @@
      "r5": null,
      "big": false,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "no signal"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2690,17 +2653,17 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "no signal"
+      "table": "Bearish Low"
      }
     },
     {
@@ -2709,17 +2672,17 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 52.0,
-      "up5": 52.8,
-      "big": 6.2
+      "up1": 51.1,
+      "up5": 52.3,
+      "big": 8.5
      },
      "pk": {
-      "up1": 52.0,
-      "up5": null,
-      "big": 6.2
+      "up1": null,
+      "up5": 52.3,
+      "big": null
      },
      "st": {
-      "table": "no signal"
+      "table": "Bearish Low"
      }
     }
    ]
@@ -2727,8 +2690,6 @@
   "spx": {
    "name": "S&P 500",
    "layers": [
-    "table",
-    "bigmove",
     "USA gochara",
     "NYSE gochara",
     "USA chandra",
@@ -2742,142 +2703,134 @@
      "all": {
       "n": 3452,
       "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2491,
-      "brier_base": 0.2483,
-      "skill": -0.34,
-      "avg_p": 53.1,
-      "calls_up": 1195,
-      "right_up": 55,
-      "calls_down": 962,
-      "right_down": 46,
+      "base": 54.1,
+      "brier": 0.2489,
+      "brier_base": 0.248,
+      "skill": -0.35,
+      "avg_p": 54.9,
+      "calls_up": 1399,
+      "right_up": 54,
+      "calls_down": 776,
+      "right_down": 45,
       "hit": 51,
       "bands": {
-       "40-45%": {
-        "n": 91,
-        "actual": 47
-       },
        "45-50%": {
-        "n": 663,
+        "n": 288,
         "actual": 53
        },
        "50-55%": {
-        "n": 1543,
-        "actual": 55
+        "n": 1485,
+        "actual": 54
        },
        "55-60%": {
-        "n": 1035,
+        "n": 1560,
         "actual": 54
        },
        "60-100%": {
-        "n": 120,
-        "actual": 58
+        "n": 119,
+        "actual": 62
        }
       }
      },
      "kept": {
       "n": 3452,
       "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2477,
-      "brier_base": 0.2483,
-      "skill": 0.24,
-      "avg_p": 53.2,
-      "calls_up": 858,
-      "right_up": 58,
-      "calls_down": 495,
-      "right_down": 49,
-      "hit": 55,
+      "base": 54.1,
+      "brier": 0.2487,
+      "brier_base": 0.248,
+      "skill": -0.29,
+      "avg_p": 54.9,
+      "calls_up": 1239,
+      "right_up": 54,
+      "calls_down": 640,
+      "right_down": 44,
+      "hit": 51,
       "bands": {
        "45-50%": {
-        "n": 225,
-        "actual": 52
+        "n": 209,
+        "actual": 53
        },
        "50-55%": {
-        "n": 2452,
+        "n": 1380,
         "actual": 54
        },
        "55-60%": {
-        "n": 775,
-        "actual": 58
+        "n": 1744,
+        "actual": 54
+       },
+       "60-100%": {
+        "n": 119,
+        "actual": 62
        }
       }
      }
     },
     "up5": {
      "all": {
-      "n": 3452,
+      "n": 3448,
       "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2441,
-      "brier_base": 0.2436,
-      "skill": -0.21,
-      "avg_p": 53.9,
-      "calls_up": 1327,
-      "right_up": 62,
-      "calls_down": 1258,
-      "right_down": 41,
-      "hit": 52,
+      "base": 55.4,
+      "brier": 0.2427,
+      "brier_base": 0.2414,
+      "skill": -0.53,
+      "avg_p": 56.4,
+      "calls_up": 1515,
+      "right_up": 61,
+      "calls_down": 1054,
+      "right_down": 38,
+      "hit": 51,
       "bands": {
-       "0-40%": {
-        "n": 3,
-        "actual": 33
-       },
        "40-45%": {
-        "n": 146,
-        "actual": 58
+        "n": 14,
+        "actual": 64
        },
        "45-50%": {
-        "n": 669,
-        "actual": 59
+        "n": 356,
+        "actual": 62
        },
        "50-55%": {
-        "n": 1186,
-        "actual": 61
+        "n": 997,
+        "actual": 60
        },
        "55-60%": {
-        "n": 944,
-        "actual": 61
+        "n": 1186,
+        "actual": 59
        },
        "60-100%": {
-        "n": 504,
-        "actual": 64
+        "n": 895,
+        "actual": 62
        }
       }
      },
      "kept": {
-      "n": 3452,
+      "n": 3448,
       "actual": 60.7,
-      "base": 53.6,
+      "base": 55.4,
       "brier": 0.2425,
-      "brier_base": 0.2436,
-      "skill": 0.46,
-      "avg_p": 54.5,
-      "calls_up": 1429,
-      "right_up": 63,
-      "calls_down": 806,
-      "right_down": 42,
-      "hit": 55,
+      "brier_base": 0.2414,
+      "skill": -0.45,
+      "avg_p": 56.3,
+      "calls_up": 1442,
+      "right_up": 61,
+      "calls_down": 1074,
+      "right_down": 39,
+      "hit": 51,
       "bands": {
-       "40-45%": {
-        "n": 86,
-        "actual": 55
-       },
        "45-50%": {
-        "n": 588,
-        "actual": 57
+        "n": 382,
+        "actual": 63
        },
        "50-55%": {
-        "n": 1143,
-        "actual": 58
+        "n": 1045,
+        "actual": 61
        },
        "55-60%": {
-        "n": 1345,
-        "actual": 65
+        "n": 1342,
+        "actual": 58
        },
        "60-100%": {
-        "n": 290,
-        "actual": 65
+        "n": 679,
+        "actual": 64
        }
       }
      }
@@ -2886,54 +2839,54 @@
      "all": {
       "n": 3452,
       "actual": 5.2,
-      "base": 10.3,
+      "base": 13.7,
       "brier": 0.0576,
-      "brier_base": 0.0518,
-      "skill": -11.1,
-      "avg_p": 9.9,
-      "p_on_big": 9.6,
-      "p_on_other": 9.9,
+      "brier_base": 0.0564,
+      "skill": -2.09,
+      "avg_p": 12.0,
+      "p_on_big": 11.8,
+      "p_on_other": 12.0,
       "bands": {
-       "0-3%": {
-        "n": 503,
-        "actual": 5
-       },
        "3-6%": {
-        "n": 903,
-        "actual": 7
+        "n": 253,
+        "actual": 6
        },
        "6-10%": {
-        "n": 854,
-        "actual": 5
+        "n": 1468,
+        "actual": 6
        },
        "10-20%": {
-        "n": 680,
+        "n": 1051,
         "actual": 3
        },
        "20-100%": {
-        "n": 512,
-        "actual": 6
+        "n": 680,
+        "actual": 5
        }
       }
      },
      "kept": {
       "n": 3452,
       "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0516,
-      "brier_base": 0.0518,
-      "skill": 0.46,
-      "avg_p": 10.1,
-      "p_on_big": 10.5,
-      "p_on_other": 10.1,
+      "base": 13.7,
+      "brier": 0.0562,
+      "brier_base": 0.0564,
+      "skill": 0.37,
+      "avg_p": 11.9,
+      "p_on_big": 12.1,
+      "p_on_other": 11.9,
       "bands": {
        "6-10%": {
-        "n": 1716,
-        "actual": 4
+        "n": 1455,
+        "actual": 5
        },
        "10-20%": {
-        "n": 1736,
+        "n": 1285,
         "actual": 6
+       },
+       "20-100%": {
+        "n": 712,
+        "actual": 5
        }
       }
      }
@@ -2944,60 +2897,48 @@
      "all": {
       "n": 43,
       "actual": 44.2,
-      "base": 53.7,
-      "brier": 0.2559,
-      "brier_base": 0.2557,
-      "skill": -0.08,
-      "avg_p": 53.1,
-      "calls_up": 12,
-      "right_up": 42,
-      "calls_down": 15,
-      "right_down": 53,
-      "hit": 48,
+      "base": 54.4,
+      "brier": 0.2567,
+      "brier_base": 0.257,
+      "skill": 0.11,
+      "avg_p": 54.3,
+      "calls_up": 6,
+      "right_up": 50,
+      "calls_down": 9,
+      "right_down": 56,
+      "hit": 53,
       "bands": {
-       "45-50%": {
-        "n": 10,
-        "actual": 40
-       },
        "50-55%": {
-        "n": 18,
-        "actual": 44
+        "n": 22,
+        "actual": 41
        },
        "55-60%": {
-        "n": 13,
-        "actual": 46
-       },
-       "60-100%": {
-        "n": 2,
-        "actual": 50
+        "n": 21,
+        "actual": 48
        }
       }
      },
      "kept": {
       "n": 43,
       "actual": 44.2,
-      "base": 53.7,
-      "brier": 0.2578,
-      "brier_base": 0.2557,
-      "skill": -0.85,
-      "avg_p": 53.3,
-      "calls_up": 16,
-      "right_up": 38,
-      "calls_down": 12,
-      "right_down": 58,
-      "hit": 46,
+      "base": 54.4,
+      "brier": 0.2568,
+      "brier_base": 0.257,
+      "skill": 0.07,
+      "avg_p": 54.3,
+      "calls_up": 6,
+      "right_up": 50,
+      "calls_down": 9,
+      "right_down": 56,
+      "hit": 53,
       "bands": {
-       "45-50%": {
-        "n": 12,
-        "actual": 42
-       },
        "50-55%": {
-        "n": 15,
-        "actual": 53
+        "n": 22,
+        "actual": 41
        },
        "55-60%": {
-        "n": 16,
-        "actual": 38
+        "n": 21,
+        "actual": 48
        }
       }
      }
@@ -3006,60 +2947,48 @@
      "all": {
       "n": 39,
       "actual": 30.8,
-      "base": 57.3,
-      "brier": 0.2737,
-      "brier_base": 0.2831,
-      "skill": 3.33,
-      "avg_p": 55.7,
-      "calls_up": 10,
-      "right_up": 40,
-      "calls_down": 15,
-      "right_down": 80,
-      "hit": 64,
+      "base": 59.1,
+      "brier": 0.2921,
+      "brier_base": 0.2934,
+      "skill": 0.42,
+      "avg_p": 58.8,
+      "calls_up": 2,
+      "right_up": 50,
+      "calls_down": 4,
+      "right_down": 50,
+      "hit": 50,
       "bands": {
-       "45-50%": {
-        "n": 9,
-        "actual": 22
-       },
-       "50-55%": {
-        "n": 5,
-        "actual": 20
-       },
        "55-60%": {
-        "n": 16,
-        "actual": 38
+        "n": 32,
+        "actual": 28
        },
        "60-100%": {
-        "n": 9,
-        "actual": 33
+        "n": 7,
+        "actual": 43
        }
       }
      },
      "kept": {
       "n": 39,
       "actual": 30.8,
-      "base": 57.3,
-      "brier": 0.2814,
-      "brier_base": 0.2831,
-      "skill": 0.6,
-      "avg_p": 56.6,
-      "calls_up": 15,
-      "right_up": 27,
-      "calls_down": 12,
-      "right_down": 75,
-      "hit": 48,
+      "base": 59.1,
+      "brier": 0.2929,
+      "brier_base": 0.2934,
+      "skill": 0.15,
+      "avg_p": 59.0,
+      "calls_up": 2,
+      "right_up": 0,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": 0,
       "bands": {
-       "50-55%": {
-        "n": 12,
-        "actual": 25
-       },
        "55-60%": {
-        "n": 12,
-        "actual": 42
+        "n": 31,
+        "actual": 32
        },
        "60-100%": {
-        "n": 15,
-        "actual": 27
+        "n": 8,
+        "actual": 25
        }
       }
      }
@@ -3068,28 +2997,20 @@
      "all": {
       "n": 43,
       "actual": 11.6,
-      "base": 7.7,
-      "brier": 0.1145,
-      "brier_base": 0.1043,
-      "skill": -9.8,
-      "avg_p": 7.5,
-      "p_on_big": 3.6,
-      "p_on_other": 8.0,
+      "base": 7.8,
+      "brier": 0.109,
+      "brier_base": 0.1042,
+      "skill": -4.53,
+      "avg_p": 6.2,
+      "p_on_big": 4.9,
+      "p_on_other": 6.4,
       "bands": {
-       "0-3%": {
-        "n": 2,
-        "actual": 50
-       },
        "3-6%": {
-        "n": 14,
-        "actual": 29
+        "n": 16,
+        "actual": 31
        },
        "6-10%": {
-        "n": 15,
-        "actual": 0
-       },
-       "10-20%": {
-        "n": 12,
+        "n": 27,
         "actual": 0
        }
       }
@@ -3097,20 +3018,20 @@
      "kept": {
       "n": 43,
       "actual": 11.6,
-      "base": 7.7,
-      "brier": 0.1058,
-      "brier_base": 0.1043,
-      "skill": -1.45,
-      "avg_p": 8.3,
-      "p_on_big": 7.6,
-      "p_on_other": 8.4,
+      "base": 7.8,
+      "brier": 0.1086,
+      "brier_base": 0.1042,
+      "skill": -4.18,
+      "avg_p": 6.4,
+      "p_on_big": 5.1,
+      "p_on_other": 6.5,
       "bands": {
-       "6-10%": {
-        "n": 39,
-        "actual": 13
+       "3-6%": {
+        "n": 15,
+        "actual": 33
        },
-       "10-20%": {
-        "n": 4,
+       "6-10%": {
+        "n": 28,
         "actual": 0
        }
       }
@@ -3119,76 +3040,35 @@
    },
    "kept": {
     "up1": [
-     "table",
-     "bigmove",
-     "NYSE gochara"
-    ],
-    "up5": [
-     "table",
+     "USA gochara",
      "NYSE gochara",
+     "NYSE chandra",
+     "USA tara",
+     "NYSE tara",
      "jup-ven"
     ],
+    "up5": [
+     "USA gochara",
+     "NYSE gochara",
+     "USA chandra",
+     "NYSE tara"
+    ],
     "big": [
-     "bigmove",
-     "USA tara",
+     "NYSE gochara",
      "NYSE tara",
      "jup-ven"
     ]
    },
    "layer_test": {
     "up1": {
-     "table": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2481,
-      "brier_base": 0.2483,
-      "skill": 0.06,
-      "avg_p": 52.8,
-      "calls_up": 379,
-      "right_up": 56,
-      "calls_down": 520,
-      "right_down": 46,
-      "hit": 50,
-      "bands": {
-       "50-55%": {
-        "n": 3073,
-        "actual": 54
-       },
-       "55-60%": {
-        "n": 379,
-        "actual": 56
-       }
-      }
-     },
-     "bigmove": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2482,
-      "brier_base": 0.2483,
-      "skill": 0.02,
-      "avg_p": 52.9,
-      "calls_up": 0,
-      "right_up": null,
-      "calls_down": 0,
-      "right_down": null,
-      "hit": null,
-      "bands": {
-       "50-55%": {
-        "n": 3452,
-        "actual": 54
-       }
-      }
-     },
      "USA gochara": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2486,
-      "brier_base": 0.2483,
-      "skill": -0.13,
-      "avg_p": 52.7,
+      "n": 754,
+      "actual": 54.9,
+      "base": 53.3,
+      "brier": 0.2478,
+      "brier_base": 0.2478,
+      "skill": 0.04,
+      "avg_p": 53.1,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3196,43 +3076,19 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 54
+        "n": 754,
+        "actual": 55
        }
       }
      },
      "NYSE gochara": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2479,
-      "brier_base": 0.2483,
-      "skill": 0.13,
-      "avg_p": 53.3,
-      "calls_up": 1455,
-      "right_up": 57,
-      "calls_down": 712,
-      "right_down": 46,
-      "hit": 53,
-      "bands": {
-       "50-55%": {
-        "n": 1997,
-        "actual": 53
-       },
-       "55-60%": {
-        "n": 1455,
-        "actual": 57
-       }
-      }
-     },
-     "USA chandra": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2484,
-      "brier_base": 0.2483,
-      "skill": -0.05,
-      "avg_p": 52.8,
+      "n": 754,
+      "actual": 54.9,
+      "base": 53.3,
+      "brier": 0.2477,
+      "brier_base": 0.2478,
+      "skill": 0.07,
+      "avg_p": 54.3,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3240,19 +3096,43 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
+        "n": 754,
+        "actual": 55
+       }
+      }
+     },
+     "USA chandra": {
+      "n": 754,
+      "actual": 54.9,
+      "base": 53.3,
+      "brier": 0.2485,
+      "brier_base": 0.2478,
+      "skill": -0.26,
+      "avg_p": 53.3,
+      "calls_up": 0,
+      "right_up": null,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": null,
+      "bands": {
+       "50-55%": {
+        "n": 376,
+        "actual": 56
+       },
+       "55-60%": {
+        "n": 378,
         "actual": 54
        }
       }
      },
      "NYSE chandra": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2486,
-      "brier_base": 0.2483,
-      "skill": -0.13,
-      "avg_p": 52.8,
+      "n": 754,
+      "actual": 54.9,
+      "base": 53.3,
+      "brier": 0.2478,
+      "brier_base": 0.2478,
+      "skill": 0.03,
+      "avg_p": 53.3,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3260,19 +3140,19 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 54
+        "n": 754,
+        "actual": 55
        }
       }
      },
      "USA tara": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2485,
-      "brier_base": 0.2483,
-      "skill": -0.1,
-      "avg_p": 53.0,
+      "n": 754,
+      "actual": 54.9,
+      "base": 53.3,
+      "brier": 0.2475,
+      "brier_base": 0.2478,
+      "skill": 0.15,
+      "avg_p": 53.5,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3280,39 +3160,39 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 54
+        "n": 754,
+        "actual": 55
        }
       }
      },
      "NYSE tara": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2483,
-      "brier_base": 0.2483,
-      "skill": -0.0,
-      "avg_p": 52.9,
+      "n": 754,
+      "actual": 54.9,
+      "base": 53.3,
+      "brier": 0.2478,
+      "brier_base": 0.2478,
+      "skill": 0.03,
+      "avg_p": 53.6,
       "calls_up": 0,
       "right_up": null,
-      "calls_down": 0,
-      "right_down": null,
-      "hit": null,
+      "calls_down": 83,
+      "right_down": 45,
+      "hit": 45,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 54
+        "n": 754,
+        "actual": 55
        }
       }
      },
      "jup-ven": {
-      "n": 3452,
-      "actual": 54.5,
-      "base": 52.8,
-      "brier": 0.2483,
-      "brier_base": 0.2483,
-      "skill": -0.03,
-      "avg_p": 52.8,
+      "n": 754,
+      "actual": 54.9,
+      "base": 53.3,
+      "brier": 0.2478,
+      "brier_base": 0.2478,
+      "skill": 0.01,
+      "avg_p": 53.4,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3320,49 +3200,21 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 54
+        "n": 754,
+        "actual": 55
        }
       }
      }
     },
     "up5": {
-     "table": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2431,
-      "brier_base": 0.2436,
-      "skill": 0.19,
-      "avg_p": 53.6,
-      "calls_up": 839,
-      "right_up": 66,
-      "calls_down": 819,
-      "right_down": 41,
-      "hit": 53,
-      "bands": {
-       "45-50%": {
-        "n": 483,
-        "actual": 54
-       },
-       "50-55%": {
-        "n": 2130,
-        "actual": 60
-       },
-       "55-60%": {
-        "n": 839,
-        "actual": 66
-       }
-      }
-     },
-     "bigmove": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2436,
-      "brier_base": 0.2436,
-      "skill": -0.02,
-      "avg_p": 53.6,
+     "USA gochara": {
+      "n": 750,
+      "actual": 58.1,
+      "base": 52.4,
+      "brier": 0.2465,
+      "brier_base": 0.2467,
+      "skill": 0.09,
+      "avg_p": 52.6,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3370,71 +3222,43 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 61
-       }
-      }
-     },
-     "USA gochara": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2447,
-      "brier_base": 0.2436,
-      "skill": -0.46,
-      "avg_p": 53.1,
-      "calls_up": 699,
-      "right_up": 61,
-      "calls_down": 1315,
-      "right_down": 40,
-      "hit": 47,
-      "bands": {
-       "50-55%": {
-        "n": 2753,
-        "actual": 61
-       },
-       "55-60%": {
-        "n": 699,
-        "actual": 61
+        "n": 750,
+        "actual": 58
        }
       }
      },
      "NYSE gochara": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2432,
-      "brier_base": 0.2436,
-      "skill": 0.18,
-      "avg_p": 54.4,
-      "calls_up": 1455,
-      "right_up": 62,
-      "calls_down": 712,
-      "right_down": 39,
-      "hit": 54,
+      "n": 750,
+      "actual": 58.1,
+      "base": 52.4,
+      "brier": 0.2466,
+      "brier_base": 0.2467,
+      "skill": 0.01,
+      "avg_p": 54.0,
+      "calls_up": 259,
+      "right_up": 53,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": 53,
       "bands": {
-       "45-50%": {
-        "n": 712,
+       "50-55%": {
+        "n": 491,
         "actual": 61
        },
-       "50-55%": {
-        "n": 1285,
-        "actual": 59
-       },
        "55-60%": {
-        "n": 1455,
-        "actual": 62
+        "n": 259,
+        "actual": 53
        }
       }
      },
      "USA chandra": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2439,
-      "brier_base": 0.2436,
-      "skill": -0.12,
-      "avg_p": 53.6,
+      "n": 750,
+      "actual": 58.1,
+      "base": 52.4,
+      "brier": 0.2465,
+      "brier_base": 0.2467,
+      "skill": 0.09,
+      "avg_p": 52.4,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3442,19 +3266,19 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 61
+        "n": 750,
+        "actual": 58
        }
       }
      },
      "NYSE chandra": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2436,
-      "brier_base": 0.2436,
-      "skill": 0.0,
-      "avg_p": 53.6,
+      "n": 750,
+      "actual": 58.1,
+      "base": 52.4,
+      "brier": 0.2469,
+      "brier_base": 0.2467,
+      "skill": -0.08,
+      "avg_p": 52.4,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3462,19 +3286,19 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 61
+        "n": 750,
+        "actual": 58
        }
       }
      },
      "USA tara": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2437,
-      "brier_base": 0.2436,
-      "skill": -0.04,
-      "avg_p": 53.6,
+      "n": 750,
+      "actual": 58.1,
+      "base": 52.4,
+      "brier": 0.2469,
+      "brier_base": 0.2467,
+      "skill": -0.1,
+      "avg_p": 52.2,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3482,19 +3306,19 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 61
+        "n": 750,
+        "actual": 58
        }
       }
      },
      "NYSE tara": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2436,
-      "brier_base": 0.2436,
-      "skill": -0.01,
-      "avg_p": 53.6,
+      "n": 750,
+      "actual": 58.1,
+      "base": 52.4,
+      "brier": 0.2466,
+      "brier_base": 0.2467,
+      "skill": 0.02,
+      "avg_p": 52.3,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3502,19 +3326,19 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 61
+        "n": 750,
+        "actual": 58
        }
       }
      },
      "jup-ven": {
-      "n": 3452,
-      "actual": 60.7,
-      "base": 53.6,
-      "brier": 0.2435,
-      "brier_base": 0.2436,
-      "skill": 0.04,
-      "avg_p": 53.7,
+      "n": 750,
+      "actual": 58.1,
+      "base": 52.4,
+      "brier": 0.247,
+      "brier_base": 0.2467,
+      "skill": -0.13,
+      "avg_p": 52.2,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -3522,199 +3346,149 @@
       "hit": null,
       "bands": {
        "50-55%": {
-        "n": 3452,
-        "actual": 61
+        "n": 750,
+        "actual": 58
        }
       }
      }
     },
     "big": {
-     "table": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.052,
-      "brier_base": 0.0518,
-      "skill": -0.37,
-      "avg_p": 10.3,
-      "p_on_big": 10.2,
-      "p_on_other": 10.3,
-      "bands": {
-       "6-10%": {
-        "n": 899,
-        "actual": 6
-       },
-       "10-20%": {
-        "n": 2553,
-        "actual": 5
-       }
-      }
-     },
-     "bigmove": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0516,
-      "brier_base": 0.0518,
-      "skill": 0.39,
-      "avg_p": 10.3,
-      "p_on_big": 10.6,
-      "p_on_other": 10.2,
-      "bands": {
-       "6-10%": {
-        "n": 1929,
-        "actual": 4
-       },
-       "10-20%": {
-        "n": 1523,
-        "actual": 6
-       }
-      }
-     },
      "USA gochara": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0544,
-      "brier_base": 0.0518,
-      "skill": -4.96,
-      "avg_p": 10.9,
-      "p_on_big": 9.9,
-      "p_on_other": 10.9,
+      "n": 754,
+      "actual": 8.4,
+      "base": 19.0,
+      "brier": 0.0889,
+      "brier_base": 0.088,
+      "skill": -1.02,
+      "avg_p": 19.6,
+      "p_on_big": 19.8,
+      "p_on_other": 19.6,
       "bands": {
-       "3-6%": {
-        "n": 699,
-        "actual": 9
-       },
        "10-20%": {
-        "n": 2753,
-        "actual": 4
+        "n": 358,
+        "actual": 7
+       },
+       "20-100%": {
+        "n": 396,
+        "actual": 10
        }
       }
      },
      "NYSE gochara": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0534,
-      "brier_base": 0.0518,
-      "skill": -3.12,
-      "avg_p": 9.1,
-      "p_on_big": 9.3,
-      "p_on_other": 9.1,
+      "n": 754,
+      "actual": 8.4,
+      "base": 19.0,
+      "brier": 0.0856,
+      "brier_base": 0.088,
+      "skill": 2.76,
+      "avg_p": 16.4,
+      "p_on_big": 15.3,
+      "p_on_other": 16.5,
       "bands": {
-       "3-6%": {
-        "n": 1455,
-        "actual": 5
-       },
-       "6-10%": {
-        "n": 1285,
-        "actual": 6
-       },
        "10-20%": {
-        "n": 712,
-        "actual": 5
+        "n": 754,
+        "actual": 8
        }
       }
      },
      "USA chandra": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0519,
-      "brier_base": 0.0518,
-      "skill": -0.1,
-      "avg_p": 10.3,
-      "p_on_big": 10.3,
-      "p_on_other": 10.3,
+      "n": 754,
+      "actual": 8.4,
+      "base": 19.0,
+      "brier": 0.0883,
+      "brier_base": 0.088,
+      "skill": -0.3,
+      "avg_p": 19.0,
+      "p_on_big": 18.9,
+      "p_on_other": 19.0,
       "bands": {
-       "6-10%": {
-        "n": 1716,
-        "actual": 6
-       },
        "10-20%": {
-        "n": 1736,
-        "actual": 5
+        "n": 754,
+        "actual": 8
        }
       }
      },
      "NYSE chandra": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0519,
-      "brier_base": 0.0518,
-      "skill": -0.11,
-      "avg_p": 10.3,
-      "p_on_big": 10.3,
-      "p_on_other": 10.3,
+      "n": 754,
+      "actual": 8.4,
+      "base": 19.0,
+      "brier": 0.0886,
+      "brier_base": 0.088,
+      "skill": -0.68,
+      "avg_p": 19.1,
+      "p_on_big": 18.8,
+      "p_on_other": 19.1,
       "bands": {
-       "6-10%": {
-        "n": 1716,
-        "actual": 5
-       },
        "10-20%": {
-        "n": 1736,
-        "actual": 5
+        "n": 376,
+        "actual": 10
+       },
+       "20-100%": {
+        "n": 378,
+        "actual": 7
        }
       }
      },
      "USA tara": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0518,
-      "brier_base": 0.0518,
-      "skill": 0.02,
-      "avg_p": 10.3,
-      "p_on_big": 10.4,
-      "p_on_other": 10.3,
+      "n": 754,
+      "actual": 8.4,
+      "base": 19.0,
+      "brier": 0.0881,
+      "brier_base": 0.088,
+      "skill": -0.15,
+      "avg_p": 19.0,
+      "p_on_big": 19.0,
+      "p_on_other": 19.0,
       "bands": {
-       "6-10%": {
-        "n": 1924,
-        "actual": 5
-       },
        "10-20%": {
-        "n": 1528,
-        "actual": 5
+        "n": 502,
+        "actual": 9
+       },
+       "20-100%": {
+        "n": 252,
+        "actual": 8
        }
       }
      },
      "NYSE tara": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0518,
-      "brier_base": 0.0518,
-      "skill": 0.07,
-      "avg_p": 10.3,
-      "p_on_big": 10.3,
-      "p_on_other": 10.3,
+      "n": 754,
+      "actual": 8.4,
+      "base": 19.0,
+      "brier": 0.0874,
+      "brier_base": 0.088,
+      "skill": 0.7,
+      "avg_p": 18.7,
+      "p_on_big": 18.8,
+      "p_on_other": 18.7,
       "bands": {
-       "6-10%": {
-        "n": 1902,
-        "actual": 5
-       },
        "10-20%": {
-        "n": 1550,
-        "actual": 5
+        "n": 414,
+        "actual": 8
+       },
+       "20-100%": {
+        "n": 340,
+        "actual": 9
        }
       }
      },
      "jup-ven": {
-      "n": 3452,
-      "actual": 5.2,
-      "base": 10.3,
-      "brier": 0.0518,
-      "brier_base": 0.0518,
-      "skill": 0.08,
-      "avg_p": 10.3,
-      "p_on_big": 10.3,
-      "p_on_other": 10.3,
+      "n": 754,
+      "actual": 8.4,
+      "base": 19.0,
+      "brier": 0.0875,
+      "brier_base": 0.088,
+      "skill": 0.6,
+      "avg_p": 18.8,
+      "p_on_big": 18.8,
+      "p_on_other": 18.8,
       "bands": {
        "10-20%": {
-        "n": 3452,
-        "actual": 5
+        "n": 742,
+        "actual": 8
+       },
+       "20-100%": {
+        "n": 12,
+        "actual": 0
        }
       }
      }
@@ -3722,475 +3496,328 @@
    },
    "weights": {
     "up1": {
-     "base": 53.7,
+     "base": 54.4,
      "w": {
-      "table": {
-       "Bearish High": {
-        "n": 921,
-        "rate": 49.6,
-        "shift": -0.134
-       },
-       "Bearish Low": {
-        "n": 423,
-        "rate": 52.2,
-        "shift": -0.039
-       },
-       "Bearish Moderate": {
-        "n": 947,
-        "rate": 52.4,
-        "shift": -0.044
-       },
-       "Bullish High": {
-        "n": 748,
-        "rate": 57.1,
-        "shift": 0.108
-       },
-       "Bullish Low": {
-        "n": 634,
-        "rate": 54.6,
-        "shift": 0.027
-       },
-       "Bullish Moderate": {
-        "n": 880,
-        "rate": 54.7,
-        "shift": 0.032
-       },
-       "no signal": {
-        "n": 2167,
-        "rate": 54.5,
-        "shift": 0.028
-       }
-      },
-      "bigmove": {
-       "off": {
-        "n": 3665,
-        "rate": 54.3,
-        "shift": 0.024
-       },
-       "on": {
-        "n": 3055,
-        "rate": 52.9,
-        "shift": -0.029
-       }
-      },
       "USA gochara": {
        "adverse": {
-        "n": 2742,
-        "rate": 53.2,
-        "shift": -0.018
+        "n": 2167,
+        "rate": 54.3,
+        "shift": -0.002
        },
        "favourable": {
-        "n": 1649,
-        "rate": 54.2,
-        "shift": 0.017
+        "n": 932,
+        "rate": 54.1,
+        "shift": -0.01
        },
        "mixed": {
-        "n": 2329,
-        "rate": 53.9,
-        "shift": 0.009
+        "n": 1863,
+        "rate": 54.6,
+        "shift": 0.008
        }
       },
       "NYSE gochara": {
        "adverse": {
-        "n": 2481,
-        "rate": 56.2,
-        "shift": 0.093
+        "n": 1958,
+        "rate": 56.5,
+        "shift": 0.079
        },
        "favourable": {
-        "n": 1606,
-        "rate": 51.6,
-        "shift": -0.074
+        "n": 1201,
+        "rate": 52.9,
+        "shift": -0.052
        },
        "mixed": {
-        "n": 2633,
-        "rate": 52.6,
-        "shift": -0.041
+        "n": 1803,
+        "rate": 53.0,
+        "shift": -0.049
        }
       },
       "USA chandra": {
        "good": {
-        "n": 3369,
-        "rate": 53.4,
-        "shift": -0.011
+        "n": 2495,
+        "rate": 54.3,
+        "shift": -0.002
        },
        "weak": {
-        "n": 3351,
-        "rate": 54.0,
-        "shift": 0.011
+        "n": 2467,
+        "rate": 54.4,
+        "shift": 0.002
        }
       },
       "NYSE chandra": {
        "good": {
-        "n": 3356,
-        "rate": 54.4,
-        "shift": 0.027
+        "n": 2478,
+        "rate": 54.5,
+        "shift": 0.005
        },
        "weak": {
-        "n": 3364,
-        "rate": 53.0,
-        "shift": -0.027
+        "n": 2484,
+        "rate": 54.2,
+        "shift": -0.005
        }
       },
       "USA tara": {
        "bad": {
-        "n": 2239,
-        "rate": 53.5,
-        "shift": -0.008
+        "n": 1649,
+        "rate": 54.4,
+        "shift": 0.001
        },
        "good": {
-        "n": 3736,
-        "rate": 54.3,
-        "shift": 0.022
+        "n": 2765,
+        "rate": 54.8,
+        "shift": 0.016
        },
        "janma": {
-        "n": 745,
-        "rate": 51.5,
-        "shift": -0.068
+        "n": 548,
+        "rate": 52.2,
+        "shift": -0.064
        }
       },
       "NYSE tara": {
        "bad": {
-        "n": 2258,
-        "rate": 55.0,
-        "shift": 0.05
+        "n": 1665,
+        "rate": 56.3,
+        "shift": 0.069
        },
        "good": {
-        "n": 3709,
-        "rate": 52.7,
-        "shift": -0.037
+        "n": 2739,
+        "rate": 53.0,
+        "shift": -0.052
        },
        "janma": {
-        "n": 753,
-        "rate": 54.4,
-        "shift": 0.024
+        "n": 558,
+        "rate": 55.6,
+        "shift": 0.035
        }
       },
       "jup-ven": {
        "off": {
-        "n": 6531,
-        "rate": 53.7,
-        "shift": -0.0
+        "n": 4839,
+        "rate": 54.5,
+        "shift": 0.005
        },
        "on": {
-        "n": 189,
-        "rate": 54.0,
-        "shift": 0.005
+        "n": 123,
+        "rate": 49.6,
+        "shift": -0.073
        }
       }
      }
     },
     "up5": {
-     "base": 57.3,
+     "base": 59.1,
      "w": {
-      "table": {
-       "Bearish High": {
-        "n": 918,
-        "rate": 49.9,
-        "shift": -0.244
-       },
-       "Bearish Low": {
-        "n": 422,
-        "rate": 53.6,
-        "shift": -0.102
-       },
-       "Bearish Moderate": {
-        "n": 947,
-        "rate": 54.2,
-        "shift": -0.103
-       },
-       "Bullish High": {
-        "n": 748,
-        "rate": 63.5,
-        "shift": 0.205
-       },
-       "Bullish Low": {
-        "n": 634,
-        "rate": 59.1,
-        "shift": 0.059
-       },
-       "Bullish Moderate": {
-        "n": 880,
-        "rate": 62.2,
-        "shift": 0.166
-       },
-       "no signal": {
-        "n": 2167,
-        "rate": 57.7,
-        "shift": 0.018
-       }
-      },
-      "bigmove": {
-       "off": {
-        "n": 3661,
-        "rate": 58.3,
-        "shift": 0.039
-       },
-       "on": {
-        "n": 3055,
-        "rate": 56.0,
-        "shift": -0.046
-       }
-      },
       "USA gochara": {
        "adverse": {
-        "n": 2738,
-        "rate": 57.5,
-        "shift": 0.008
+        "n": 2163,
+        "rate": 59.2,
+        "shift": 0.002
        },
        "favourable": {
-        "n": 1649,
-        "rate": 59.2,
-        "shift": 0.071
+        "n": 932,
+        "rate": 61.6,
+        "shift": 0.085
        },
        "mixed": {
-        "n": 2329,
-        "rate": 55.6,
-        "shift": -0.06
+        "n": 1863,
+        "rate": 57.8,
+        "shift": -0.049
        }
       },
       "NYSE gochara": {
        "adverse": {
-        "n": 2481,
-        "rate": 60.7,
-        "shift": 0.132
+        "n": 1958,
+        "rate": 61.8,
+        "shift": 0.104
        },
        "favourable": {
-        "n": 1606,
-        "rate": 54.0,
-        "shift": -0.118
+        "n": 1201,
+        "rate": 55.8,
+        "shift": -0.117
        },
        "mixed": {
-        "n": 2629,
-        "rate": 56.0,
-        "shift": -0.048
+        "n": 1799,
+        "rate": 58.4,
+        "shift": -0.028
        }
       },
       "USA chandra": {
        "good": {
-        "n": 3368,
-        "rate": 57.4,
-        "shift": 0.004
+        "n": 2494,
+        "rate": 59.1,
+        "shift": -0.002
        },
        "weak": {
-        "n": 3348,
-        "rate": 57.1,
-        "shift": -0.004
+        "n": 2464,
+        "rate": 59.2,
+        "shift": 0.002
        }
       },
       "NYSE chandra": {
        "good": {
-        "n": 3353,
-        "rate": 56.7,
-        "shift": -0.021
+        "n": 2475,
+        "rate": 58.5,
+        "shift": -0.022
        },
        "weak": {
-        "n": 3363,
-        "rate": 57.8,
-        "shift": 0.021
+        "n": 2483,
+        "rate": 59.7,
+        "shift": 0.022
        }
       },
       "USA tara": {
        "bad": {
-        "n": 2238,
-        "rate": 57.3,
-        "shift": 0.003
+        "n": 1648,
+        "rate": 59.2,
+        "shift": 0.004
        },
        "good": {
-        "n": 3734,
-        "rate": 57.3,
-        "shift": 0.001
+        "n": 2763,
+        "rate": 59.1,
+        "shift": -0.002
        },
        "janma": {
-        "n": 744,
-        "rate": 56.9,
-        "shift": -0.013
+        "n": 547,
+        "rate": 59.0,
+        "shift": -0.002
        }
       },
       "NYSE tara": {
        "bad": {
-        "n": 2257,
-        "rate": 56.8,
-        "shift": -0.015
+        "n": 1664,
+        "rate": 58.5,
+        "shift": -0.024
        },
        "good": {
-        "n": 3707,
-        "rate": 57.4,
-        "shift": 0.004
+        "n": 2737,
+        "rate": 59.1,
+        "shift": -0.0
        },
        "janma": {
-        "n": 752,
-        "rate": 58.0,
-        "shift": 0.024
+        "n": 557,
+        "rate": 61.0,
+        "shift": 0.059
        }
       },
       "jup-ven": {
        "off": {
-        "n": 6527,
-        "rate": 57.4,
-        "shift": 0.006
+        "n": 4835,
+        "rate": 59.3,
+        "shift": 0.008
        },
        "on": {
-        "n": 189,
-        "rate": 52.4,
-        "shift": -0.096
+        "n": 123,
+        "rate": 51.2,
+        "shift": -0.123
        }
       }
      }
     },
     "big": {
-     "base": 7.7,
+     "base": 7.8,
      "w": {
-      "table": {
-       "Bearish High": {
-        "n": 921,
-        "rate": 8.8,
-        "shift": 0.121
-       },
-       "Bearish Low": {
-        "n": 423,
-        "rate": 10.2,
-        "shift": 0.216
-       },
-       "Bearish Moderate": {
-        "n": 947,
-        "rate": 7.7,
-        "shift": 0.002
-       },
-       "Bullish High": {
-        "n": 748,
-        "rate": 6.6,
-        "shift": -0.134
-       },
-       "Bullish Low": {
-        "n": 634,
-        "rate": 7.6,
-        "shift": -0.013
-       },
-       "Bullish Moderate": {
-        "n": 880,
-        "rate": 7.3,
-        "shift": -0.049
-       },
-       "no signal": {
-        "n": 2167,
-        "rate": 7.3,
-        "shift": -0.047
-       }
-      },
-      "bigmove": {
-       "off": {
-        "n": 3665,
-        "rate": 6.4,
-        "shift": -0.185
-       },
-       "on": {
-        "n": 3055,
-        "rate": 9.2,
-        "shift": 0.188
-       }
-      },
       "USA gochara": {
        "adverse": {
-        "n": 2742,
-        "rate": 9.2,
-        "shift": 0.182
+        "n": 2167,
+        "rate": 7.8,
+        "shift": 0.008
        },
        "favourable": {
-        "n": 1649,
-        "rate": 6.5,
-        "shift": -0.162
+        "n": 932,
+        "rate": 8.7,
+        "shift": 0.1
        },
        "mixed": {
-        "n": 2329,
-        "rate": 6.8,
-        "shift": -0.124
+        "n": 1863,
+        "rate": 7.2,
+        "shift": -0.069
        }
       },
       "NYSE gochara": {
        "adverse": {
-        "n": 2481,
-        "rate": 4.0,
-        "shift": -0.617
+        "n": 1958,
+        "rate": 5.0,
+        "shift": -0.427
        },
        "favourable": {
-        "n": 1606,
-        "rate": 14.1,
-        "shift": 0.616
+        "n": 1201,
+        "rate": 13.5,
+        "shift": 0.543
        },
        "mixed": {
-        "n": 2633,
-        "rate": 7.3,
-        "shift": -0.059
+        "n": 1803,
+        "rate": 7.0,
+        "shift": -0.096
        }
       },
       "USA chandra": {
        "good": {
-        "n": 3369,
-        "rate": 7.7,
-        "shift": 0.007
+        "n": 2495,
+        "rate": 7.6,
+        "shift": -0.027
        },
        "weak": {
-        "n": 3351,
-        "rate": 7.6,
-        "shift": -0.007
+        "n": 2467,
+        "rate": 8.0,
+        "shift": 0.026
        }
       },
       "NYSE chandra": {
        "good": {
-        "n": 3356,
-        "rate": 7.5,
-        "shift": -0.021
+        "n": 2478,
+        "rate": 7.9,
+        "shift": 0.017
        },
        "weak": {
-        "n": 3364,
-        "rate": 7.8,
-        "shift": 0.02
+        "n": 2484,
+        "rate": 7.6,
+        "shift": -0.017
        }
       },
       "USA tara": {
        "bad": {
-        "n": 2239,
+        "n": 1649,
         "rate": 8.3,
-        "shift": 0.077
+        "shift": 0.064
        },
        "good": {
-        "n": 3736,
+        "n": 2765,
         "rate": 7.4,
-        "shift": -0.045
+        "shift": -0.048
        },
        "janma": {
-        "n": 745,
-        "rate": 7.5,
-        "shift": -0.02
+        "n": 548,
+        "rate": 8.0,
+        "shift": 0.025
        }
       },
       "NYSE tara": {
        "bad": {
-        "n": 2258,
-        "rate": 7.6,
-        "shift": -0.016
+        "n": 1665,
+        "rate": 7.9,
+        "shift": 0.011
        },
        "good": {
-        "n": 3709,
+        "n": 2739,
         "rate": 7.4,
-        "shift": -0.034
+        "shift": -0.044
        },
        "janma": {
-        "n": 753,
-        "rate": 9.3,
-        "shift": 0.166
+        "n": 558,
+        "rate": 9.1,
+        "shift": 0.132
        }
       },
       "jup-ven": {
        "off": {
-        "n": 6531,
-        "rate": 7.7,
+        "n": 4839,
+        "rate": 7.8,
         "shift": -0.001
        },
        "on": {
-        "n": 189,
-        "rate": 7.9,
-        "shift": 0.017
+        "n": 123,
+        "rate": 8.1,
+        "shift": 0.018
        }
       }
      }
@@ -4203,25 +3830,23 @@
      "r5": -0.71,
      "big": false,
      "p": {
-      "up1": 50.3,
-      "up5": 51.6,
-      "big": 7.9
+      "up1": 55.1,
+      "up5": 58.5,
+      "big": 6.6
      },
      "pk": {
-      "up1": 49.9,
-      "up5": 50.2,
-      "big": 6.1
+      "up1": 55.2,
+      "up5": 57.9,
+      "big": 7.2
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "off",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4232,25 +3857,23 @@
      "r5": -0.49,
      "big": false,
      "p": {
-      "up1": 47.4,
-      "up5": 52.1,
-      "big": 8.7
+      "up1": 51.7,
+      "up5": 59.3,
+      "big": 7.0
      },
      "pk": {
-      "up1": 49.9,
-      "up5": 50.2,
-      "big": 6.7
+      "up1": 51.8,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "off",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4261,25 +3884,23 @@
      "r5": -0.27,
      "big": false,
      "p": {
-      "up1": 52.2,
-      "up5": 58.6,
-      "big": 6.6
+      "up1": 52.1,
+      "up5": 59.1,
+      "big": 6.3
      },
      "pk": {
-      "up1": 54.0,
-      "up5": 56.7,
-      "big": 6.0
+      "up1": 52.2,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4290,25 +3911,23 @@
      "r5": 1.17,
      "big": false,
      "p": {
-      "up1": 53.6,
-      "up5": 58.1,
-      "big": 7.5
+      "up1": 54.8,
+      "up5": 58.7,
+      "big": 7.4
      },
      "pk": {
-      "up1": 54.0,
-      "up5": 56.7,
-      "big": 6.9
+      "up1": 54.8,
+      "up5": 57.9,
+      "big": 7.2
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4319,25 +3938,23 @@
      "r5": 1.93,
      "big": false,
      "p": {
-      "up1": 54.1,
-      "up5": 57.3,
-      "big": 6.3
+      "up1": 52.5,
+      "up5": 58.2,
+      "big": 6.8
      },
      "pk": {
-      "up1": 54.0,
-      "up5": 56.7,
-      "big": 6.0
+      "up1": 52.4,
+      "up5": 58.5,
+      "big": 6.8
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4348,25 +3965,23 @@
      "r5": 1.96,
      "big": false,
      "p": {
-      "up1": 56.3,
-      "up5": 56.8,
-      "big": 6.4
+      "up1": 55.5,
+      "up5": 57.6,
+      "big": 7.2
      },
      "pk": {
-      "up1": 54.0,
-      "up5": 56.7,
-      "big": 6.1
+      "up1": 55.5,
+      "up5": 58.0,
+      "big": 7.2
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4377,25 +3992,23 @@
      "r5": 1.29,
      "big": false,
      "p": {
-      "up1": 50.5,
-      "up5": 58.0,
-      "big": 6.7
+      "up1": 50.2,
+      "up5": 59.2,
+      "big": 7.1
      },
      "pk": {
-      "up1": 54.0,
-      "up5": 56.7,
-      "big": 6.2
+      "up1": 50.2,
+      "up5": 58.5,
+      "big": 6.8
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "janma",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "weak",
+      "USA tara": "janma",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4406,25 +4019,23 @@
      "r5": 1.15,
      "big": false,
      "p": {
-      "up1": 50.9,
-      "up5": 60.1,
-      "big": 9.3
+      "up1": 52.1,
+      "up5": 59.1,
+      "big": 6.3
      },
      "pk": {
-      "up1": 52.8,
-      "up5": 60.2,
-      "big": 8.5
+      "up1": 52.2,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4435,25 +4046,23 @@
      "r5": 0.43,
      "big": false,
      "p": {
-      "up1": 51.7,
-      "up5": 60.6,
-      "big": 12.4
+      "up1": 53.9,
+      "up5": 60.7,
+      "big": 8.2
      },
      "pk": {
-      "up1": 52.8,
-      "up5": 60.2,
-      "big": 11.4
+      "up1": 54.0,
+      "up5": 59.9,
+      "big": 8.0
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "janma",
       "jup-ven": "off"
      }
@@ -4464,25 +4073,23 @@
      "r5": -0.17,
      "big": false,
      "p": {
-      "up1": 52.2,
-      "up5": 55.4,
-      "big": 9.0
+      "up1": 52.4,
+      "up5": 58.1,
+      "big": 6.5
      },
      "pk": {
-      "up1": 52.7,
-      "up5": 56.7,
-      "big": 8.5
+      "up1": 52.4,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4493,25 +4100,23 @@
      "r5": -1.06,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 59.0,
-      "big": 9.0
+      "up1": 52.4,
+      "up5": 58.1,
+      "big": 6.5
      },
      "pk": {
-      "up1": 52.8,
-      "up5": 60.2,
-      "big": 8.5
+      "up1": 52.4,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4522,25 +4127,23 @@
      "r5": -0.27,
      "big": false,
      "p": {
-      "up1": 55.0,
-      "up5": 58.4,
-      "big": 9.0
+      "up1": 55.5,
+      "up5": 57.6,
+      "big": 7.2
      },
      "pk": {
-      "up1": 52.8,
-      "up5": 60.2,
-      "big": 8.6
+      "up1": 55.5,
+      "up5": 58.0,
+      "big": 7.2
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4551,25 +4154,23 @@
      "r5": -1.95,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.3,
-      "big": 10.9
+      "up1": 55.2,
+      "up5": 58.6,
+      "big": 7.0
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 8.6
+      "up1": 55.2,
+      "up5": 58.0,
+      "big": 7.2
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4580,25 +4181,23 @@
      "r5": -1.49,
      "big": false,
      "p": {
-      "up1": 46.1,
-      "up5": 50.0,
-      "big": 12.1
+      "up1": 51.7,
+      "up5": 59.3,
+      "big": 7.0
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 9.5
+      "up1": 51.8,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4609,25 +4208,23 @@
      "r5": -1.19,
      "big": false,
      "p": {
-      "up1": 46.8,
-      "up5": 50.0,
-      "big": 10.9
+      "up1": 52.1,
+      "up5": 59.1,
+      "big": 6.3
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 8.5
+      "up1": 52.2,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4638,25 +4235,23 @@
      "r5": 0.5,
      "big": false,
      "p": {
-      "up1": 47.6,
-      "up5": 50.5,
-      "big": 14.4
+      "up1": 53.9,
+      "up5": 60.7,
+      "big": 8.2
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 11.4
+      "up1": 54.0,
+      "up5": 59.9,
+      "big": 8.0
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "janma",
       "jup-ven": "off"
      }
@@ -4667,25 +4262,23 @@
      "r5": -1.04,
      "big": false,
      "p": {
-      "up1": 48.2,
-      "up5": 48.9,
-      "big": 10.5
+      "up1": 52.4,
+      "up5": 58.1,
+      "big": 6.5
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 8.5
+      "up1": 52.4,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "strong",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4696,25 +4289,23 @@
      "r5": -0.47,
      "big": false,
      "p": {
-      "up1": 50.9,
-      "up5": 48.2,
-      "big": 10.5
+      "up1": 55.5,
+      "up5": 57.6,
+      "big": 7.2
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 8.6
+      "up1": 55.5,
+      "up5": 58.0,
+      "big": 7.2
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4725,25 +4316,23 @@
      "r5": -0.18,
      "big": false,
      "p": {
-      "up1": 46.5,
-      "up5": 48.3,
-      "big": 10.6
+      "up1": 50.5,
+      "up5": 58.2,
+      "big": 7.3
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 8.7
+      "up1": 50.4,
+      "up5": 58.5,
+      "big": 6.8
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "janma",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "janma",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4754,25 +4343,23 @@
      "r5": 0.13,
      "big": false,
      "p": {
-      "up1": 49.0,
-      "up5": 49.5,
-      "big": 11.0
+      "up1": 55.1,
+      "up5": 58.5,
+      "big": 6.6
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 8.6
+      "up1": 55.2,
+      "up5": 57.9,
+      "big": 7.2
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4783,25 +4370,23 @@
      "r5": -0.17,
      "big": false,
      "p": {
-      "up1": 46.1,
-      "up5": 50.0,
-      "big": 12.1
+      "up1": 51.7,
+      "up5": 59.3,
+      "big": 7.0
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 9.5
+      "up1": 51.8,
+      "up5": 58.4,
+      "big": 6.8
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4812,25 +4397,23 @@
      "r5": 0.74,
      "big": false,
      "p": {
-      "up1": 48.7,
-      "up5": 48.7,
-      "big": 10.3
+      "up1": 52.5,
+      "up5": 58.2,
+      "big": 6.8
      },
      "pk": {
-      "up1": 48.6,
-      "up5": 50.2,
-      "big": 8.5
+      "up1": 52.4,
+      "up5": 58.5,
+      "big": 6.8
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "strong",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4841,25 +4424,23 @@
      "r5": -0.57,
      "big": false,
      "p": {
-      "up1": 52.3,
-      "up5": 56.0,
-      "big": 10.6
+      "up1": 54.8,
+      "up5": 58.7,
+      "big": 7.4
      },
      "pk": {
-      "up1": 52.7,
-      "up5": 56.7,
-      "big": 9.6
+      "up1": 54.8,
+      "up5": 57.9,
+      "big": 7.2
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "mixed",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4870,25 +4451,23 @@
      "r5": -1.76,
      "big": false,
      "p": {
-      "up1": 52.8,
-      "up5": 55.2,
-      "big": 8.9
+      "up1": 52.5,
+      "up5": 58.2,
+      "big": 6.8
      },
      "pk": {
-      "up1": 52.7,
-      "up5": 56.7,
-      "big": 8.5
+      "up1": 52.4,
+      "up5": 58.5,
+      "big": 6.8
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4899,25 +4478,23 @@
      "r5": -1.99,
      "big": false,
      "p": {
-      "up1": 55.0,
-      "up5": 54.7,
-      "big": 9.0
+      "up1": 55.5,
+      "up5": 57.6,
+      "big": 7.2
      },
      "pk": {
-      "up1": 52.7,
-      "up5": 56.7,
-      "big": 8.6
+      "up1": 55.5,
+      "up5": 58.0,
+      "big": 7.2
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4929,24 +4506,22 @@
      "big": false,
      "p": {
       "up1": 50.5,
-      "up5": 54.8,
-      "big": 9.1
+      "up5": 58.2,
+      "big": 7.3
      },
      "pk": {
-      "up1": 52.7,
-      "up5": 56.7,
-      "big": 8.7
+      "up1": 50.4,
+      "up5": 58.5,
+      "big": 6.8
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "janma",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "janma",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -4957,25 +4532,23 @@
      "r5": -4.75,
      "big": false,
      "p": {
-      "up1": 53.6,
-      "up5": 55.8,
-      "big": 9.4
+      "up1": 55.2,
+      "up5": 58.6,
+      "big": 7.0
      },
      "pk": {
-      "up1": 52.7,
-      "up5": 56.7,
-      "big": 8.6
+      "up1": 55.2,
+      "up5": 58.0,
+      "big": 7.2
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "adverse",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "mixed",
+      "USA chandra": "weak",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -4986,25 +4559,23 @@
      "r5": -2.68,
      "big": false,
      "p": {
-      "up1": 55.9,
-      "up5": 60.8,
+      "up1": 55.4,
+      "up5": 59.5,
       "big": 5.7
      },
      "pk": {
-      "up1": 56.1,
-      "up5": 62.1,
-      "big": 11.5
+      "up1": 55.5,
+      "up5": 61.8,
+      "big": 6.0
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "janma",
       "jup-ven": "on"
      }
@@ -5015,25 +4586,23 @@
      "r5": 0.11,
      "big": false,
      "p": {
-      "up1": 56.3,
-      "up5": 55.7,
-      "big": 4.1
+      "up1": 53.9,
+      "up5": 56.8,
+      "big": 4.5
      },
      "pk": {
-      "up1": 56.0,
-      "up5": 58.6,
-      "big": 8.6
+      "up1": 54.0,
+      "up5": 60.4,
+      "big": 5.1
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "on"
      }
@@ -5044,25 +4613,23 @@
      "r5": -0.63,
      "big": false,
      "p": {
-      "up1": 57.9,
-      "up5": 58.8,
-      "big": 4.6
+      "up1": 56.5,
+      "up5": 56.4,
+      "big": 5.3
      },
      "pk": {
-      "up1": 56.1,
-      "up5": 62.1,
-      "big": 9.8
+      "up1": 56.6,
+      "up5": 59.8,
+      "big": 5.4
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "good",
+      "USA tara": "bad",
       "NYSE tara": "bad",
       "jup-ven": "on"
      }
@@ -5073,25 +4640,23 @@
      "r5": -0.9,
      "big": true,
      "p": {
-      "up1": 58.8,
-      "up5": 60.0,
-      "big": 3.7
+      "up1": 54.0,
+      "up5": 56.9,
+      "big": 4.7
      },
      "pk": {
-      "up1": 58.0,
-      "up5": 63.0,
-      "big": 8.6
+      "up1": 54.0,
+      "up5": 60.5,
+      "big": 5.1
      },
      "st": {
-      "table": "Bullish High",
-      "bigmove": "on",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "on"
      }
@@ -5102,25 +4667,23 @@
      "r5": 3.25,
      "big": false,
      "p": {
-      "up1": 61.0,
-      "up5": 59.6,
-      "big": 3.8
+      "up1": 57.0,
+      "up5": 56.3,
+      "big": 5.0
      },
      "pk": {
-      "up1": 58.0,
-      "up5": 63.0,
-      "big": 8.8
+      "up1": 56.9,
+      "up5": 59.9,
+      "big": 5.4
      },
      "st": {
-      "table": "Bullish High",
-      "bigmove": "on",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "on"
      }
@@ -5131,25 +4694,23 @@
      "r5": 2.51,
      "big": true,
      "p": {
-      "up1": 54.6,
-      "up5": 60.0,
-      "big": 4.8
+      "up1": 55.3,
+      "up5": 61.3,
+      "big": 5.0
      },
      "pk": {
-      "up1": 56.0,
-      "up5": 62.0,
-      "big": 9.5
+      "up1": 55.2,
+      "up5": 60.5,
+      "big": 5.0
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "weak",
-      "USA tara": "bad",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "weak",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -5160,25 +4721,23 @@
      "r5": -1.77,
      "big": false,
      "p": {
-      "up1": 54.8,
-      "up5": 60.2,
+      "up1": 55.5,
+      "up5": 61.1,
       "big": 4.3
      },
      "pk": {
-      "up1": 56.0,
-      "up5": 62.0,
-      "big": 8.5
+      "up1": 55.6,
+      "up5": 60.4,
+      "big": 5.0
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -5189,25 +4748,23 @@
      "r5": -2.4,
      "big": false,
      "p": {
-      "up1": 55.6,
-      "up5": 60.7,
-      "big": 5.8
+      "up1": 57.3,
+      "up5": 62.6,
+      "big": 5.6
      },
      "pk": {
-      "up1": 56.0,
-      "up5": 62.0,
-      "big": 11.4
+      "up1": 57.4,
+      "up5": 61.8,
+      "big": 5.9
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "janma",
       "jup-ven": "off"
      }
@@ -5218,25 +4775,23 @@
      "r5": -3.88,
      "big": false,
      "p": {
-      "up1": 56.2,
-      "up5": 59.2,
-      "big": 4.1
+      "up1": 55.8,
+      "up5": 60.0,
+      "big": 4.4
      },
      "pk": {
-      "up1": 56.0,
-      "up5": 62.0,
-      "big": 8.5
+      "up1": 55.9,
+      "up5": 60.4,
+      "big": 5.0
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -5247,25 +4802,23 @@
      "r5": -5.49,
      "big": false,
      "p": {
-      "up1": 57.6,
-      "up5": 58.7,
-      "big": 4.7
+      "up1": 58.4,
+      "up5": 59.6,
+      "big": 5.2
      },
      "pk": {
-      "up1": 56.0,
-      "up5": 62.0,
-      "big": 9.6
+      "up1": 58.5,
+      "up5": 59.8,
+      "big": 5.3
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "afflicted",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "good",
+      "USA tara": "bad",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -5276,25 +4829,23 @@
      "r5": -8.61,
      "big": false,
      "p": {
-      "up1": 60.1,
-      "up5": 60.5,
-      "big": 2.9
+      "up1": 58.9,
+      "up5": 59.5,
+      "big": 4.9
      },
      "pk": {
-      "up1": 57.3,
-      "up5": 62.0,
-      "big": 6.1
+      "up1": 58.8,
+      "up5": 59.9,
+      "big": 5.3
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -5305,25 +4856,23 @@
      "r5": -2.42,
      "big": false,
      "p": {
-      "up1": 53.9,
-      "up5": 61.9,
-      "big": 3.1
+      "up1": 53.6,
+      "up5": 61.1,
+      "big": 4.6
      },
      "pk": {
-      "up1": 57.3,
-      "up5": 62.0,
-      "big": 6.2
+      "up1": 53.6,
+      "up5": 60.4,
+      "big": 5.0
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "janma",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "janma",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -5334,25 +4883,23 @@
      "r5": null,
      "big": false,
      "p": {
-      "up1": 58.3,
-      "up5": 61.8,
-      "big": 3.1
+      "up1": 58.5,
+      "up5": 60.5,
+      "big": 4.5
      },
      "pk": {
-      "up1": 57.3,
-      "up5": 62.0,
-      "big": 6.1
+      "up1": 58.6,
+      "up5": 59.8,
+      "big": 5.3
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "good",
       "NYSE tara": "bad",
       "jup-ven": "off"
      }
@@ -5363,25 +4910,23 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 55.4,
-      "up5": 62.3,
-      "big": 3.4
+      "up1": 55.2,
+      "up5": 61.2,
+      "big": 4.8
      },
      "pk": {
-      "up1": 57.3,
-      "up5": 62.0,
-      "big": 6.7
+      "up1": 55.2,
+      "up5": 60.4,
+      "big": 5.0
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -5392,25 +4937,23 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 58.0,
-      "up5": 61.0,
-      "big": 2.8
+      "up1": 55.9,
+      "up5": 60.1,
+      "big": 4.7
      },
      "pk": {
-      "up1": 57.3,
-      "up5": 62.0,
-      "big": 6.0
+      "up1": 55.9,
+      "up5": 60.5,
+      "big": 5.0
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off",
-      "USA dasha": "afflicted",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "weak",
-      "USA tara": "good",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "weak",
       "NYSE chandra": "good",
+      "USA tara": "good",
       "NYSE tara": "good",
       "jup-ven": "off"
      }
@@ -5421,25 +4964,23 @@
      "r5": null,
      "big": true,
      "p": {
-      "up1": 57.7,
-      "up5": 58.4,
-      "big": 3.4
+      "up1": 56.2,
+      "up5": 57.5,
+      "big": 5.1
      },
      "pk": {
-      "up1": 57.3,
-      "up5": 58.6,
-      "big": 7.0
+      "up1": 56.3,
+      "up5": 59.8,
+      "big": 5.4
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off",
-      "USA dasha": "mixed",
+      "table": "excluded",
+      "bigmove": "excluded",
       "USA gochara": "mixed",
-      "USA chandra": "good",
-      "USA tara": "bad",
-      "NYSE dasha": "mixed",
       "NYSE gochara": "adverse",
+      "USA chandra": "good",
       "NYSE chandra": "weak",
+      "USA tara": "bad",
       "NYSE tara": "bad",
       "jup-ven": "on"
      }
@@ -5448,387 +4989,17 @@
   },
   "sensex": {
    "name": "BSE Sensex",
-   "layers": [
-    "table",
-    "bigmove"
-   ],
+   "layers": [],
    "walk_forward": {
     "up1": {
      "all": {
       "n": 3373,
       "actual": 53.2,
-      "base": 53.5,
-      "brier": 0.2488,
-      "brier_base": 0.249,
-      "skill": 0.09,
-      "avg_p": 53.5,
-      "calls_up": 839,
-      "right_up": 55,
-      "calls_down": 1067,
-      "right_down": 49,
-      "hit": 52,
-      "bands": {
-       "50-55%": {
-        "n": 2534,
-        "actual": 52
-       },
-       "55-60%": {
-        "n": 839,
-        "actual": 55
-       }
-      }
-     },
-     "kept": {
-      "n": 3373,
-      "actual": 53.2,
-      "base": 53.5,
-      "brier": 0.2488,
-      "brier_base": 0.249,
-      "skill": 0.09,
-      "avg_p": 53.4,
-      "calls_up": 839,
-      "right_up": 55,
-      "calls_down": 986,
-      "right_down": 50,
-      "hit": 52,
-      "bands": {
-       "50-55%": {
-        "n": 2534,
-        "actual": 52
-       },
-       "55-60%": {
-        "n": 839,
-        "actual": 55
-       }
-      }
-     }
-    },
-    "up5": {
-     "all": {
-      "n": 3373,
-      "actual": 56.4,
-      "base": 56.6,
-      "brier": 0.2455,
-      "brier_base": 0.2459,
-      "skill": 0.18,
-      "avg_p": 56.5,
-      "calls_up": 1639,
-      "right_up": 57,
-      "calls_down": 1110,
-      "right_down": 48,
-      "hit": 53,
-      "bands": {
-       "45-50%": {
-        "n": 323,
-        "actual": 50
-       },
-       "50-55%": {
-        "n": 787,
-        "actual": 53
-       },
-       "55-60%": {
-        "n": 1564,
-        "actual": 58
-       },
-       "60-100%": {
-        "n": 699,
-        "actual": 61
-       }
-      }
-     },
-     "kept": {
-      "n": 3373,
-      "actual": 56.4,
-      "base": 56.6,
-      "brier": 0.2453,
-      "brier_base": 0.2459,
-      "skill": 0.26,
-      "avg_p": 56.4,
-      "calls_up": 839,
-      "right_up": 59,
-      "calls_down": 986,
-      "right_down": 49,
-      "hit": 54,
-      "bands": {
-       "45-50%": {
-        "n": 477,
-        "actual": 49
-       },
-       "50-55%": {
-        "n": 831,
-        "actual": 57
-       },
-       "55-60%": {
-        "n": 1226,
-        "actual": 57
-       },
-       "60-100%": {
-        "n": 839,
-        "actual": 59
-       }
-      }
-     }
-    },
-    "big": {
-     "all": {
-      "n": 3373,
-      "actual": 4.2,
-      "base": 16.9,
-      "brier": 0.0555,
-      "brier_base": 0.0564,
-      "skill": 1.54,
-      "avg_p": 16.5,
-      "p_on_big": 18.6,
-      "p_on_other": 16.4,
-      "bands": {
-       "6-10%": {
-        "n": 198,
-        "actual": 1
-       },
-       "10-20%": {
-        "n": 2286,
-        "actual": 3
-       },
-       "20-100%": {
-        "n": 889,
-        "actual": 7
-       }
-      }
-     },
-     "kept": {
-      "n": 3373,
-      "actual": 4.2,
-      "base": 16.9,
-      "brier": 0.0549,
-      "brier_base": 0.0564,
-      "skill": 2.73,
-      "avg_p": 16.3,
-      "p_on_big": 18.4,
-      "p_on_other": 16.3,
-      "bands": {
-       "10-20%": {
-        "n": 2259,
-        "actual": 3
-       },
-       "20-100%": {
-        "n": 1114,
-        "actual": 7
-       }
-      }
-     }
-    }
-   },
-   "window": {
-    "up1": {
-     "all": {
-      "n": 40,
-      "actual": 55.0,
-      "base": 53.3,
-      "brier": 0.2389,
-      "brier_base": 0.2478,
-      "skill": 3.58,
-      "avg_p": 53.3,
-      "calls_up": 12,
-      "right_up": 83,
-      "calls_down": 11,
-      "right_down": 64,
-      "hit": 74,
-      "bands": {
-       "45-50%": {
-        "n": 11,
-        "actual": 36
-       },
-       "50-55%": {
-        "n": 17,
-        "actual": 47
-       },
-       "55-60%": {
-        "n": 12,
-        "actual": 83
-       }
-      }
-     },
-     "kept": {
-      "n": 40,
-      "actual": 55.0,
-      "base": 53.3,
-      "brier": 0.2395,
-      "brier_base": 0.2478,
-      "skill": 3.33,
-      "avg_p": 53.1,
-      "calls_up": 8,
-      "right_up": 88,
-      "calls_down": 11,
-      "right_down": 64,
-      "hit": 74,
-      "bands": {
-       "45-50%": {
-        "n": 11,
-        "actual": 36
-       },
-       "50-55%": {
-        "n": 12,
-        "actual": 33
-       },
-       "55-60%": {
-        "n": 17,
-        "actual": 82
-       }
-      }
-     }
-    },
-    "up5": {
-     "all": {
-      "n": 36,
-      "actual": 72.2,
-      "base": 56.5,
-      "brier": 0.2145,
-      "brier_base": 0.2252,
-      "skill": 4.76,
-      "avg_p": 55.6,
-      "calls_up": 8,
-      "right_up": 88,
-      "calls_down": 11,
-      "right_down": 55,
-      "hit": 68,
-      "bands": {
-       "45-50%": {
-        "n": 11,
-        "actual": 45
-       },
-       "55-60%": {
-        "n": 23,
-        "actual": 83
-       },
-       "60-100%": {
-        "n": 2,
-        "actual": 100
-       }
-      }
-     },
-     "kept": {
-      "n": 36,
-      "actual": 72.2,
-      "base": 56.5,
-      "brier": 0.2138,
-      "brier_base": 0.2252,
-      "skill": 5.04,
-      "avg_p": 55.7,
-      "calls_up": 8,
-      "right_up": 88,
-      "calls_down": 11,
-      "right_down": 55,
-      "hit": 68,
-      "bands": {
-       "45-50%": {
-        "n": 11,
-        "actual": 45
-       },
-       "55-60%": {
-        "n": 23,
-        "actual": 83
-       },
-       "60-100%": {
-        "n": 2,
-        "actual": 100
-       }
-      }
-     }
-    },
-    "big": {
-     "all": {
-      "n": 40,
-      "actual": 7.5,
-      "base": 10.4,
-      "brier": 0.0711,
-      "brier_base": 0.0702,
-      "skill": -1.23,
-      "avg_p": 12.6,
-      "p_on_big": 14.3,
-      "p_on_other": 12.4,
-      "bands": {
-       "3-6%": {
-        "n": 5,
-        "actual": 0
-       },
-       "6-10%": {
-        "n": 7,
-        "actual": 0
-       },
-       "10-20%": {
-        "n": 28,
-        "actual": 11
-       }
-      }
-     },
-     "kept": {
-      "n": 40,
-      "actual": 7.5,
-      "base": 10.4,
-      "brier": 0.0701,
-      "brier_base": 0.0702,
-      "skill": 0.19,
-      "avg_p": 12.9,
-      "p_on_big": 15.1,
-      "p_on_other": 12.7,
-      "bands": {
-       "6-10%": {
-        "n": 12,
-        "actual": 0
-       },
-       "10-20%": {
-        "n": 28,
-        "actual": 11
-       }
-      }
-     }
-    }
-   },
-   "kept": {
-    "up1": [
-     "table"
-    ],
-    "up5": [
-     "table"
-    ],
-    "big": [
-     "bigmove"
-    ]
-   },
-   "layer_test": {
-    "up1": {
-     "table": {
-      "n": 3373,
-      "actual": 53.2,
-      "base": 53.5,
-      "brier": 0.2488,
-      "brier_base": 0.249,
-      "skill": 0.09,
-      "avg_p": 53.4,
-      "calls_up": 839,
-      "right_up": 55,
-      "calls_down": 986,
-      "right_down": 50,
-      "hit": 52,
-      "bands": {
-       "50-55%": {
-        "n": 2534,
-        "actual": 52
-       },
-       "55-60%": {
-        "n": 839,
-        "actual": 55
-       }
-      }
-     },
-     "bigmove": {
-      "n": 3373,
-      "actual": 53.2,
-      "base": 53.5,
-      "brier": 0.249,
-      "brier_base": 0.249,
+      "base": 51.5,
+      "brier": 0.2493,
+      "brier_base": 0.2493,
       "skill": -0.0,
-      "avg_p": 53.5,
+      "avg_p": 51.5,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
@@ -5840,73 +5011,43 @@
         "actual": 53
        }
       }
-     }
+     },
+     "kept": null
     },
     "up5": {
-     "table": {
-      "n": 3373,
-      "actual": 56.4,
-      "base": 56.6,
-      "brier": 0.2453,
-      "brier_base": 0.2459,
-      "skill": 0.26,
-      "avg_p": 56.4,
-      "calls_up": 839,
-      "right_up": 59,
-      "calls_down": 986,
-      "right_down": 49,
-      "hit": 54,
-      "bands": {
-       "45-50%": {
-        "n": 477,
-        "actual": 49
-       },
-       "50-55%": {
-        "n": 831,
-        "actual": 57
-       },
-       "55-60%": {
-        "n": 1226,
-        "actual": 57
-       },
-       "60-100%": {
-        "n": 839,
-        "actual": 59
-       }
-      }
-     },
-     "bigmove": {
-      "n": 3373,
-      "actual": 56.4,
-      "base": 56.6,
+     "all": {
+      "n": 3369,
+      "actual": 56.5,
+      "base": 54.7,
       "brier": 0.2461,
-      "brier_base": 0.2459,
-      "skill": -0.07,
-      "avg_p": 56.7,
+      "brier_base": 0.2461,
+      "skill": 0.0,
+      "avg_p": 54.7,
       "calls_up": 0,
       "right_up": null,
       "calls_down": 0,
       "right_down": null,
       "hit": null,
       "bands": {
-       "55-60%": {
-        "n": 3373,
+       "50-55%": {
+        "n": 3369,
         "actual": 56
        }
       }
-     }
+     },
+     "kept": null
     },
     "big": {
-     "table": {
+     "all": {
       "n": 3373,
       "actual": 4.2,
-      "base": 16.9,
-      "brier": 0.0571,
-      "brier_base": 0.0564,
-      "skill": -1.24,
-      "avg_p": 17.0,
-      "p_on_big": 17.1,
-      "p_on_other": 17.0,
+      "base": 18.9,
+      "brier": 0.0618,
+      "brier_base": 0.0618,
+      "skill": 0.0,
+      "avg_p": 18.9,
+      "p_on_big": 18.9,
+      "p_on_other": 18.9,
       "bands": {
        "10-20%": {
         "n": 3373,
@@ -5914,191 +5055,99 @@
        }
       }
      },
-     "bigmove": {
-      "n": 3373,
-      "actual": 4.2,
-      "base": 16.9,
-      "brier": 0.0549,
-      "brier_base": 0.0564,
-      "skill": 2.73,
-      "avg_p": 16.3,
-      "p_on_big": 18.4,
-      "p_on_other": 16.3,
+     "kept": null
+    }
+   },
+   "window": {
+    "up1": {
+     "all": {
+      "n": 40,
+      "actual": 55.0,
+      "base": 52.7,
+      "brier": 0.248,
+      "brier_base": 0.248,
+      "skill": 0.0,
+      "avg_p": 52.7,
+      "calls_up": 0,
+      "right_up": null,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": null,
       "bands": {
-       "10-20%": {
-        "n": 2259,
-        "actual": 3
-       },
-       "20-100%": {
-        "n": 1114,
-        "actual": 7
+       "50-55%": {
+        "n": 40,
+        "actual": 55
        }
       }
-     }
+     },
+     "kept": null
+    },
+    "up5": {
+     "all": {
+      "n": 36,
+      "actual": 72.2,
+      "base": 56.0,
+      "brier": 0.227,
+      "brier_base": 0.227,
+      "skill": 0.0,
+      "avg_p": 56.0,
+      "calls_up": 0,
+      "right_up": null,
+      "calls_down": 0,
+      "right_down": null,
+      "hit": null,
+      "bands": {
+       "55-60%": {
+        "n": 36,
+        "actual": 72
+       }
+      }
+     },
+     "kept": null
+    },
+    "big": {
+     "all": {
+      "n": 40,
+      "actual": 7.5,
+      "base": 8.7,
+      "brier": 0.0695,
+      "brier_base": 0.0695,
+      "skill": 0.0,
+      "avg_p": 8.7,
+      "p_on_big": 8.7,
+      "p_on_other": 8.7,
+      "bands": {
+       "6-10%": {
+        "n": 40,
+        "actual": 8
+       }
+      }
+     },
+     "kept": null
     }
+   },
+   "kept": {
+    "up1": [],
+    "up5": [],
+    "big": []
+   },
+   "layer_test": {
+    "up1": {},
+    "up5": {},
+    "big": {}
    },
    "weights": {
     "up1": {
-     "base": 53.3,
-     "w": {
-      "table": {
-       "Bearish High": {
-        "n": 873,
-        "rate": 48.1,
-        "shift": -0.17
-       },
-       "Bearish Low": {
-        "n": 389,
-        "rate": 52.4,
-        "shift": -0.024
-       },
-       "Bearish Moderate": {
-        "n": 935,
-        "rate": 51.2,
-        "shift": -0.07
-       },
-       "Bullish High": {
-        "n": 738,
-        "rate": 56.5,
-        "shift": 0.1
-       },
-       "Bullish Low": {
-        "n": 629,
-        "rate": 55.8,
-        "shift": 0.075
-       },
-       "Bullish Moderate": {
-        "n": 893,
-        "rate": 56.1,
-        "shift": 0.091
-       },
-       "no signal": {
-        "n": 2131,
-        "rate": 53.6,
-        "shift": 0.009
-       }
-      },
-      "bigmove": {
-       "off": {
-        "n": 4246,
-        "rate": 53.1,
-        "shift": -0.01
-       },
-       "on": {
-        "n": 2342,
-        "rate": 53.8,
-        "shift": 0.017
-       }
-      }
-     }
+     "base": 52.7,
+     "w": {}
     },
     "up5": {
-     "base": 56.5,
-     "w": {
-      "table": {
-       "Bearish High": {
-        "n": 870,
-        "rate": 47.7,
-        "shift": -0.289
-       },
-       "Bearish Low": {
-        "n": 388,
-        "rate": 57.2,
-        "shift": 0.018
-       },
-       "Bearish Moderate": {
-        "n": 935,
-        "rate": 51.1,
-        "shift": -0.18
-       },
-       "Bullish High": {
-        "n": 738,
-        "rate": 64.0,
-        "shift": 0.242
-       },
-       "Bullish Low": {
-        "n": 629,
-        "rate": 58.3,
-        "shift": 0.056
-       },
-       "Bullish Moderate": {
-        "n": 893,
-        "rate": 59.8,
-        "shift": 0.109
-       },
-       "no signal": {
-        "n": 2131,
-        "rate": 58.0,
-        "shift": 0.053
-       }
-      },
-      "bigmove": {
-       "off": {
-        "n": 4242,
-        "rate": 56.6,
-        "shift": 0.004
-       },
-       "on": {
-        "n": 2342,
-        "rate": 56.4,
-        "shift": -0.007
-       }
-      }
-     }
+     "base": 56.0,
+     "w": {}
     },
     "big": {
-     "base": 10.4,
-     "w": {
-      "table": {
-       "Bearish High": {
-        "n": 873,
-        "rate": 10.2,
-        "shift": -0.018
-       },
-       "Bearish Low": {
-        "n": 389,
-        "rate": 9.0,
-        "shift": -0.103
-       },
-       "Bearish Moderate": {
-        "n": 935,
-        "rate": 10.1,
-        "shift": -0.031
-       },
-       "Bullish High": {
-        "n": 738,
-        "rate": 9.5,
-        "shift": -0.08
-       },
-       "Bullish Low": {
-        "n": 629,
-        "rate": 5.7,
-        "shift": -0.456
-       },
-       "Bullish Moderate": {
-        "n": 893,
-        "rate": 10.3,
-        "shift": -0.008
-       },
-       "no signal": {
-        "n": 2131,
-        "rate": 12.6,
-        "shift": 0.202
-       }
-      },
-      "bigmove": {
-       "off": {
-        "n": 4246,
-        "rate": 7.6,
-        "shift": -0.325
-       },
-       "on": {
-        "n": 2342,
-        "rate": 15.5,
-        "shift": 0.424
-       }
-      }
-     }
+     "base": 8.7,
+     "w": {}
     }
    },
    "days": [
@@ -6108,18 +5157,18 @@
      "r5": -3.14,
      "big": false,
      "p": {
-      "up1": 48.8,
-      "up5": 49.5,
-      "big": 7.6
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6128,18 +5177,18 @@
      "r5": -2.27,
      "big": false,
      "p": {
-      "up1": 48.8,
-      "up5": 49.5,
-      "big": 7.6
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6148,18 +5197,18 @@
      "r5": -2.05,
      "big": false,
      "p": {
-      "up1": 53.3,
-      "up5": 57.9,
-      "big": 9.3
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6168,18 +5217,18 @@
      "r5": 0.41,
      "big": false,
      "p": {
-      "up1": 53.3,
-      "up5": 57.9,
-      "big": 9.3
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6188,18 +5237,18 @@
      "r5": 0.15,
      "big": false,
      "p": {
-      "up1": 53.3,
-      "up5": 57.9,
-      "big": 9.3
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6208,18 +5257,18 @@
      "r5": -1.22,
      "big": false,
      "p": {
-      "up1": 53.3,
-      "up5": 57.9,
-      "big": 9.3
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6228,18 +5277,18 @@
      "r5": 0.78,
      "big": false,
      "p": {
-      "up1": 56.0,
-      "up5": 59.0,
-      "big": 15.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.6,
-      "up5": 59.2,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6248,18 +5297,18 @@
      "r5": -0.63,
      "big": false,
      "p": {
-      "up1": 56.0,
-      "up5": 59.0,
-      "big": 15.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.6,
-      "up5": 59.2,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6268,18 +5317,18 @@
      "r5": -0.05,
      "big": false,
      "p": {
-      "up1": 54.0,
-      "up5": 57.7,
-      "big": 17.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6288,18 +5337,18 @@
      "r5": 0.2,
      "big": false,
      "p": {
-      "up1": 56.0,
-      "up5": 59.0,
-      "big": 15.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.6,
-      "up5": 59.2,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6308,18 +5357,18 @@
      "r5": 3.8,
      "big": false,
      "p": {
-      "up1": 56.0,
-      "up5": 59.0,
-      "big": 15.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.6,
-      "up5": 59.2,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6328,18 +5377,18 @@
      "r5": 3.11,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6348,18 +5397,18 @@
      "r5": 2.68,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6368,18 +5417,18 @@
      "r5": 0.93,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6388,18 +5437,18 @@
      "r5": 0.64,
      "big": true,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6408,18 +5457,18 @@
      "r5": -1.6,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6428,18 +5477,18 @@
      "r5": -1.5,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6448,18 +5497,18 @@
      "r5": -0.34,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6468,18 +5517,18 @@
      "r5": -0.63,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6488,18 +5537,18 @@
      "r5": 1.23,
      "big": false,
      "p": {
-      "up1": 49.5,
-      "up5": 49.2,
-      "big": 14.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 49.1,
-      "up5": 49.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bearish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6508,18 +5557,18 @@
      "r5": 1.83,
      "big": false,
      "p": {
-      "up1": 54.0,
-      "up5": 57.7,
-      "big": 17.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6528,18 +5577,18 @@
      "r5": 2.83,
      "big": false,
      "p": {
-      "up1": 54.0,
-      "up5": 57.7,
-      "big": 17.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6548,18 +5597,18 @@
      "r5": 4.51,
      "big": false,
      "p": {
-      "up1": 54.0,
-      "up5": 57.7,
-      "big": 17.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6568,18 +5617,18 @@
      "r5": 5.54,
      "big": false,
      "p": {
-      "up1": 54.0,
-      "up5": 57.7,
-      "big": 17.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6588,18 +5637,18 @@
      "r5": 6.96,
      "big": false,
      "p": {
-      "up1": 54.0,
-      "up5": 57.7,
-      "big": 17.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6608,18 +5657,18 @@
      "r5": 8.82,
      "big": false,
      "p": {
-      "up1": 56.0,
-      "up5": 59.0,
-      "big": 15.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.6,
-      "up5": 59.2,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6628,18 +5677,18 @@
      "r5": 7.15,
      "big": false,
      "p": {
-      "up1": 54.0,
-      "up5": 57.7,
-      "big": 17.8
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6648,18 +5697,18 @@
      "r5": 6.45,
      "big": false,
      "p": {
-      "up1": 56.0,
-      "up5": 59.0,
-      "big": 15.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.6,
-      "up5": 59.2,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Moderate",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6668,18 +5717,18 @@
      "r5": 5.96,
      "big": true,
      "p": {
-      "up1": 56.2,
-      "up5": 62.2,
-      "big": 14.1
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.8,
-      "up5": 62.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6688,18 +5737,18 @@
      "r5": 2.88,
      "big": true,
      "p": {
-      "up1": 56.2,
-      "up5": 62.2,
-      "big": 14.1
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.8,
-      "up5": 62.4,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish High",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6708,18 +5757,18 @@
      "r5": 1.33,
      "big": false,
      "p": {
-      "up1": 55.6,
-      "up5": 57.7,
-      "big": 10.1
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6728,18 +5777,18 @@
      "r5": 1.76,
      "big": false,
      "p": {
-      "up1": 55.6,
-      "up5": 57.7,
-      "big": 10.1
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6748,18 +5797,18 @@
      "r5": 0.19,
      "big": false,
      "p": {
-      "up1": 55.6,
-      "up5": 57.7,
-      "big": 10.1
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6768,18 +5817,18 @@
      "r5": 1.36,
      "big": false,
      "p": {
-      "up1": 55.6,
-      "up5": 57.7,
-      "big": 10.1
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 15.1
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "on"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6788,18 +5837,18 @@
      "r5": 2.85,
      "big": false,
      "p": {
-      "up1": 55.0,
-      "up5": 58.0,
-      "big": 5.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6808,18 +5857,18 @@
      "r5": 0.4,
      "big": false,
      "p": {
-      "up1": 55.0,
-      "up5": 58.0,
-      "big": 5.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6828,18 +5877,18 @@
      "r5": null,
      "big": false,
      "p": {
-      "up1": 55.0,
-      "up5": 58.0,
-      "big": 5.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6848,18 +5897,18 @@
      "r5": null,
      "big": false,
      "p": {
-      "up1": 55.0,
-      "up5": 58.0,
-      "big": 5.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6868,18 +5917,18 @@
      "r5": null,
      "big": false,
      "p": {
-      "up1": 55.0,
-      "up5": 58.0,
-      "big": 5.0
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 55.2,
-      "up5": 57.9,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "Bullish Low",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     },
     {
@@ -6888,18 +5937,18 @@
      "r5": null,
      "big": false,
      "p": {
-      "up1": 53.3,
-      "up5": 57.9,
-      "big": 9.3
+      "up1": 52.7,
+      "up5": 56.0,
+      "big": 8.7
      },
      "pk": {
-      "up1": 53.6,
-      "up5": 57.8,
-      "big": 7.7
+      "up1": null,
+      "up5": null,
+      "big": null
      },
      "st": {
-      "table": "no signal",
-      "bigmove": "off"
+      "table": "excluded",
+      "bigmove": "excluded"
      }
     }
    ]

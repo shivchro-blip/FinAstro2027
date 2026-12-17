@@ -1,0 +1,1873 @@
+{
+ "checkpoint": "B2-EVIDENCE-11 continued: prior research reassessment with metal-specific captures",
+ "executed": "local disposable container, 2026-12-16 UTC; NOT GitHub Actions",
+ "revisions": {
+  "original_phase3b": "40433acfc3368dc3cda48f083992384e8994e453",
+  "baseline": "78a23a361e2ccb4c1bce0ddf485d493115795a74",
+  "candidate_checkout": "ba7de7e9936813ede9ed45ee39fafac1edd96a20",
+  "candidate_note": "git diff 2261f1f..ba7de7e over finastro/, tools/backtest_gold.py and config/ is empty"
+ },
+ "inputs": {
+  "gold_prices_sha256": "cd7c20a17ab6b812fce31f2116080520f0c03081ea0ae29f27c598d424c95cf0",
+  "silver_prices_sha256": "7bd780785d4860362e5e4d5a4f9071db62a37f2cfc9ccc34cca197a9bf48980f",
+  "prices_identical_baseline_candidate": "git diff 78a23a3 HEAD -- build/pdfref/backtest/ empty",
+  "swiss_files": {
+   "sepl_18.se1": "ca1393ce...",
+   "semo_18.se1": "1ca07bd6...",
+   "seas_18.se1": "a2cd8fc3..."
+  },
+  "swisseph": "2.10.03 (pyswisseph 2.10.3.2)"
+ },
+ "phase3b_pipeline_replay": {
+  "source": "docs/FinAstro_Phase3B_Evidence.zip scripts production.py, sky.py, study.py, stats.py, audit.py, extra.py, unmodified except one diagnostic print below",
+  "environment": "Python 3.12.3 venv pinned to the evidence requirements.txt (numpy 2.3.5, pandas 2.2.3, scipy 1.17.0, exchange_calendars 4.13.4)",
+  "control_at_original_commit": {
+   "result": "29 of 29 checksummed outputs byte-identical to determinism.sha256",
+   "not_produced": [
+    "run.log"
+   ],
+   "differs": []
+  },
+  "inputs_sha256_check": {
+   "baseline_failed": [
+    "finastro/pdfref/catalogue.py",
+    "finastro/pdfref/user_rules.py",
+    "finastro/pdfref/engine.py",
+    "tools/build_metal_report.py"
+   ],
+   "candidate_failed": [
+    "finastro/pdfref/catalogue.py",
+    "finastro/pdfref/user_rules.py",
+    "finastro/pdfref/engine.py",
+    "finastro/ephem.py",
+    "tools/combined_probability.py",
+    "tools/forward_daybyday.py",
+    "tools/build_metal_report.py"
+   ],
+   "note": "expected: code changed after 40433ac; prices, references, rules notes and ephemeris files all OK"
+  },
+  "harness_change": "study.py line 155 diagnostic print: .loc[[...,\"B1 missed\",...]] -> .reindex([...]).fillna(0); B1 missed group is empty once the Dec 2022 B1 fragment is detected. Affects study.log only.",
+  "expected_failures": {
+   "audit": "asserts the original B1 2022-12-02 defect still reproduces; fails at baseline and candidate because the defect is fixed",
+   "extra": "asserts equal event count with the original 7,800-event staged fixture; fails because B1 now has 38 events"
+  },
+  "steps": {
+   "orig": [
+    "sources rc=0 secs=.055961104",
+    "production rc=0 secs=85.434634286",
+    "sky rc=0 secs=8.951334322",
+    "study rc=0 secs=8.696021605",
+    "stats rc=0 secs=16.929746349",
+    "audit rc=0 secs=.331017536",
+    "extra rc=0 secs=.600232848",
+    "DONE",
+    ""
+   ],
+   "base": [
+    "sources rc=0 secs=.083309564",
+    "production rc=0 secs=83.095834211",
+    "sky rc=0 secs=11.211914465",
+    "study rc=1 secs=8.637083309",
+    "DONE",
+    "study rc=0 secs=5.773324985",
+    "stats rc=0 secs=14.550179246",
+    "audit rc=1 secs=.269453587",
+    "extra rc=1 secs=.635041232",
+    "DONE2",
+    ""
+   ],
+   "cand": [
+    "sources rc=0 secs=.063669495",
+    "production rc=0 secs=237.491636125",
+    "sky rc=0 secs=2.990920966",
+    "study rc=1 secs=5.540754607",
+    "DONE",
+    "study rc=0 secs=5.124046297",
+    "stats rc=0 secs=14.812900305",
+    "audit rc=1 secs=.250672873",
+    "extra rc=1 secs=.639853169",
+    "DONE2",
+    ""
+   ]
+  },
+  "baseline_vs_candidate": {
+   "Phase3A_source_evidence.csv": "identical",
+   "Phase3B_Astronomy_Verification.csv": "differs",
+   "Phase3B_Benchmark_Comparison.csv": "identical",
+   "Phase3B_Chronology.csv": "identical",
+   "Phase3B_Component_Audit.csv": "identical",
+   "Phase3B_Data_Quality_Report.csv": "identical",
+   "Phase3B_Decisions.csv": "identical",
+   "Phase3B_Event_Horizons.csv": "differs",
+   "Phase3B_Forward_Registry.csv": "differs",
+   "Phase3B_Historical_Events.csv": "differs",
+   "Phase3B_Nakshatra_Comparison.csv": "identical",
+   "Phase3B_Replication.csv": "identical",
+   "Phase3B_Robustness.csv": "identical",
+   "Phase3B_Rule_Conflict_Matrix.csv": "differs",
+   "Phase3B_Solar_Audit.csv": "identical",
+   "Phase3B_Source_Matrix.csv": "identical",
+   "Phase3B_Statistical_Results.csv": "identical",
+   "Phase3B_Strategy.csv": "identical",
+   "Phase3B_Within_Star.csv": "differs",
+   "schedule_exceptions.csv": "identical",
+   "solar_boundaries.csv": "identical",
+   "windows.csv": "identical",
+   "production.json": "differs",
+   "prod.log": "identical",
+   "sky.log": "identical",
+   "stats.log": "identical",
+   "study.log": "differs"
+  },
+  "original_vs_baseline": {
+   "Phase3A_source_evidence.csv": "identical",
+   "Phase3B_Astronomy_Verification.csv": "differs",
+   "Phase3B_Benchmark_Comparison.csv": "differs",
+   "Phase3B_Chronology.csv": "differs",
+   "Phase3B_Component_Audit.csv": "identical",
+   "Phase3B_Data_Quality_Report.csv": "identical",
+   "Phase3B_Decisions.csv": "differs",
+   "Phase3B_Event_Horizons.csv": "differs",
+   "Phase3B_Forward_Registry.csv": "identical",
+   "Phase3B_Historical_Events.csv": "differs",
+   "Phase3B_Nakshatra_Comparison.csv": "differs",
+   "Phase3B_Replication.csv": "differs",
+   "Phase3B_Robustness.csv": "differs",
+   "Phase3B_Rule_Conflict_Matrix.csv": "differs",
+   "Phase3B_Solar_Audit.csv": "identical",
+   "Phase3B_Source_Matrix.csv": "identical",
+   "Phase3B_Statistical_Results.csv": "differs",
+   "Phase3B_Strategy.csv": "identical",
+   "Phase3B_Within_Star.csv": "differs",
+   "schedule_exceptions.csv": "identical",
+   "solar_boundaries.csv": "identical",
+   "windows.csv": "identical",
+   "production.json": "differs",
+   "prod.log": "differs",
+   "sky.log": "identical",
+   "stats.log": "differs",
+   "study.log": "differs"
+  },
+  "counts": {
+   "U1": "234 events, 114 worked / 91 failed / 29 flat at original, baseline and candidate",
+   "A10": "70 events, 30/31/9 at all three; docs/phase3a_a10.csv 70/70 rows match entry session, return (2 dp) and outcome at baseline and candidate",
+   "U3": "157 events, 60/74/23 at all three",
+   "B1": "original 37 (10/16/11); baseline and candidate 38 (10/16/12) after remediation restored the flat 2022-12-02 fragment"
+  },
+  "production_event_pairing": "2,731 events each side, index-aligned; all fields except start/end/score_timing identical; start shifts 0 to -28 s",
+  "independent_root_offsets": {
+   "baseline": "1,261 surveyed windows, |start| max 28.94 s median 9.79 s, |end| max 28.90 s median 9.84 s, 0 session changes",
+   "candidate": "1,261 windows, |start| and |end| max 1.00 s (production whole-second rounding) median 0.36/0.35 s, 0 session changes"
+  },
+  "rule_conflict_matrix": "U2-B1 intersections 78 -> 77; overlap hours change <= 0.072 h; descriptive only"
+ },
+ "metal_captures": {
+  "command": "python tools/backtest_gold.py --metal {gold|silver} --years 26 in /home/user/p3b2_base (78a23a3) and /home/user/p3b2 (candidate), run 4-way parallel on 4 vCPU; environment Python 3.13.18, pandas 3.0.5, numpy 2.5.3 on both sides",
+  "runs": {
+   "base-gold": {
+    "timing": {
+     "exit": 0,
+     "wall_s": 774.27,
+     "user_s": 645.75,
+     "sys_s": 3.34,
+     "max_rss_kb": 1760840
+    },
+    "summary": "7801 events; totals {'FAILED': 2300, 'WORKED': 2563, 'FLAT': 795, 'NOT SCORED': 614}; rules 59; worked/mixed/failed 5/42/9",
+    "output_sha256": "edaa3178f9c89da1655c4e38f8e6a17651fee53a9835d60cb145aa8e0e75902d"
+   },
+   "base-silver": {
+    "timing": {
+     "exit": 0,
+     "wall_s": 647.16,
+     "user_s": 520.19,
+     "sys_s": 3.35,
+     "max_rss_kb": 1710480
+    },
+    "summary": "2684 events; totals {'FLAT': 220, 'WORKED': 1075, 'FAILED': 1053, 'NOT SCORED': 335, 'NO DATA': 1}; rules 57; worked/mixed/failed 5/36/12",
+    "output_sha256": "26a39ac9c9afb2935c8fe7562995b93f66bced87de5fa4419dd45d25a3bd3de7"
+   },
+   "cand-gold": {
+    "timing": {
+     "exit": 0,
+     "wall_s": 1123.37,
+     "user_s": 989.3,
+     "sys_s": 3.7,
+     "max_rss_kb": 1771976
+    },
+    "summary": "7808 events; totals {'FAILED': 2300, 'WORKED': 2563, 'FLAT': 797, 'NOT SCORED': 615}; rules 59; worked/mixed/failed 5/42/9",
+    "output_sha256": "c8d928fa4895386576a819e673fbb4cf94cc0e7e13ee09d7b9c84e93673e1d23"
+   },
+   "cand-silver": {
+    "timing": {
+     "exit": 0,
+     "wall_s": 993.61,
+     "user_s": 858.22,
+     "sys_s": 3.58,
+     "max_rss_kb": 1718312
+    },
+    "summary": "2691 events; totals {'FLAT': 220, 'WORKED': 1078, 'FAILED': 1057, 'NOT SCORED': 335, 'NO DATA': 1}; rules 57; worked/mixed/failed 5/35/13",
+    "output_sha256": "9571a472511749252ccf6420a25a65dc54cecee198292239f84ea48b9372eaf2"
+   }
+  },
+  "tracked_output_note": "the runs overwrote tracked build/pdfref/{gold,silver}_backtest_2000-11-20_to_2026-11-20_ET.json in both worktrees; copies kept outside the repository and the tracked files restored with git checkout; nothing regenerated was committed"
+ },
+ "gold": {
+  "end_shift_hist": {
+   "0": 1141,
+   "<=1s": 240,
+   "<=30s": 6420
+  },
+  "events": [
+   7801,
+   7808
+  ],
+  "ingress_checks": [
+   {
+    "end": "2022-12-02T20:21:04-05:00",
+    "end_root": {
+     "body": "Sun",
+     "from": [
+      7,
+      16
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.829,
+     "root": "2022-12-02T20:21:03.171-05:00",
+     "to": [
+      7,
+      17
+     ]
+    },
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "set": "only_cand",
+    "start": "2022-12-02T20:17:30-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      7,
+      17
+     ],
+     "kind": "sign",
+     "offset_s": 0.797,
+     "root": "2022-12-02T20:17:29.203-05:00",
+     "to": [
+      8,
+      18
+     ]
+    }
+   },
+   {
+    "end": "2025-12-28T20:53:57-05:00",
+    "end_root": {
+     "body": "Mercury",
+     "from": [
+      7,
+      17
+     ],
+     "kind": "sign",
+     "offset_s": 0.252,
+     "root": "2025-12-28T20:53:56.748-05:00",
+     "to": [
+      8,
+      18
+     ]
+    },
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "set": "only_cand",
+    "start": "2025-12-28T20:00:48-05:00",
+    "start_root": {
+     "body": "Sun",
+     "from": [
+      8,
+      18
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.345,
+     "root": "2025-12-28T20:00:47.655-05:00",
+     "to": [
+      8,
+      19
+     ]
+    }
+   },
+   {
+    "end": "2006-01-14T04:48:08-05:00",
+    "end_root": {
+     "body": "Moon",
+     "from": [
+      2,
+      6
+     ],
+     "kind": "sign",
+     "offset_s": 1025.023,
+     "root": "2006-01-14T04:31:02.977-05:00",
+     "to": [
+      3,
+      6
+     ]
+    },
+    "rule_id": "user_k_b2_sun_aspected_by_benefic",
+    "set": "only_cand",
+    "start": "2006-01-14T04:31:03-05:00",
+    "start_root": {
+     "body": "Moon",
+     "from": [
+      2,
+      6
+     ],
+     "kind": "sign",
+     "offset_s": 0.023,
+     "root": "2006-01-14T04:31:02.977-05:00",
+     "to": [
+      3,
+      6
+     ]
+    }
+   },
+   {
+    "end": "2001-11-03T10:59:24-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.591,
+     "root": "2001-11-03T10:59:23.409-05:00",
+     "to": [
+      6,
+      13
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "only_cand",
+    "start": "2001-11-03T10:14:25-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.463,
+     "root": "2001-11-03T10:14:24.537-05:00",
+     "to": [
+      6,
+      13
+     ]
+    }
+   },
+   {
+    "end": "2022-12-02T20:21:04-05:00",
+    "end_root": {
+     "body": "Sun",
+     "from": [
+      7,
+      16
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.829,
+     "root": "2022-12-02T20:21:03.171-05:00",
+     "to": [
+      7,
+      17
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "only_cand",
+    "start": "2022-12-02T20:17:30-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      7,
+      17
+     ],
+     "kind": "sign",
+     "offset_s": 0.797,
+     "root": "2022-12-02T20:17:29.203-05:00",
+     "to": [
+      8,
+      18
+     ]
+    }
+   },
+   {
+    "end": "2024-02-19T19:41:02-05:00",
+    "end_root": {
+     "body": "Sun",
+     "from": [
+      10,
+      22
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.474,
+     "root": "2024-02-19T19:41:01.526-05:00",
+     "to": [
+      10,
+      23
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "only_cand",
+    "start": "2024-02-19T19:31:44-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      9,
+      22
+     ],
+     "kind": "sign",
+     "offset_s": 0.897,
+     "root": "2024-02-19T19:31:43.103-05:00",
+     "to": [
+      10,
+      22
+     ]
+    }
+   },
+   {
+    "end": "2025-12-28T20:53:57-05:00",
+    "end_root": {
+     "body": "Mercury",
+     "from": [
+      7,
+      17
+     ],
+     "kind": "sign",
+     "offset_s": 0.252,
+     "root": "2025-12-28T20:53:56.748-05:00",
+     "to": [
+      8,
+      18
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "only_cand",
+    "start": "2025-12-28T20:00:48-05:00",
+    "start_root": {
+     "body": "Sun",
+     "from": [
+      8,
+      18
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.345,
+     "root": "2025-12-28T20:00:47.655-05:00",
+     "to": [
+      8,
+      19
+     ]
+    }
+   },
+   {
+    "end": "2022-12-11T19:53:24-05:00",
+    "end_root": {
+     "body": "Mercury",
+     "from": [
+      8,
+      18
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.957,
+     "root": "2022-12-11T19:53:23.043-05:00",
+     "to": [
+      8,
+      19
+     ]
+    },
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "set": "moved_cand",
+    "start": "2022-12-02T20:21:04-05:00",
+    "start_root": {
+     "body": "Sun",
+     "from": [
+      7,
+      16
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.829,
+     "root": "2022-12-02T20:21:03.171-05:00",
+     "to": [
+      7,
+      17
+     ]
+    }
+   },
+   {
+    "end": "2026-01-06T13:31:32-05:00",
+    "end_root": {
+     "body": "Mercury",
+     "from": [
+      8,
+      18
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.578,
+     "root": "2026-01-06T13:31:31.422-05:00",
+     "to": [
+      8,
+      19
+     ]
+    },
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "set": "moved_cand",
+    "start": "2025-12-28T20:53:57-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      7,
+      17
+     ],
+     "kind": "sign",
+     "offset_s": 0.252,
+     "root": "2025-12-28T20:53:56.748-05:00",
+     "to": [
+      8,
+      18
+     ]
+    }
+   },
+   {
+    "end": "2022-12-05T07:27:13-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      7,
+      17
+     ],
+     "kind": "sign",
+     "offset_s": 0.117,
+     "root": "2022-12-05T07:27:12.883-05:00",
+     "to": [
+      8,
+      18
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "moved_cand",
+    "start": "2022-12-02T20:21:04-05:00",
+    "start_root": {
+     "body": "Sun",
+     "from": [
+      7,
+      16
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.829,
+     "root": "2022-12-02T20:21:03.171-05:00",
+     "to": [
+      7,
+      17
+     ]
+    }
+   },
+   {
+    "end": "2024-03-04T02:03:54-05:00",
+    "end_root": {
+     "body": "Sun",
+     "from": [
+      10,
+      23
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.314,
+     "root": "2024-03-04T02:03:53.686-05:00",
+     "to": [
+      10,
+      24
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "moved_cand",
+    "start": "2024-02-19T19:41:02-05:00",
+    "start_root": {
+     "body": "Sun",
+     "from": [
+      10,
+      22
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.474,
+     "root": "2024-02-19T19:41:01.526-05:00",
+     "to": [
+      10,
+      23
+     ]
+    }
+   },
+   {
+    "end": "2001-11-06T00:45:58-05:00",
+    "end_root": {
+     "body": "Sun",
+     "from": [
+      6,
+      14
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.846,
+     "root": "2001-11-06T00:45:57.154-05:00",
+     "to": [
+      6,
+      15
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "moved_cand",
+    "start": "2001-11-03T10:59:24-05:00",
+    "start_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.591,
+     "root": "2001-11-03T10:59:23.409-05:00",
+     "to": [
+      6,
+      13
+     ]
+    }
+   },
+   {
+    "end": "2026-01-10T22:06:14-05:00",
+    "end_root": {
+     "body": "Sun",
+     "from": [
+      8,
+      19
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.415,
+     "root": "2026-01-10T22:06:13.585-05:00",
+     "to": [
+      8,
+      20
+     ]
+    },
+    "rule_id": "user_sun_state_net",
+    "set": "moved_cand",
+    "start": "2025-12-28T20:53:57-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      7,
+      17
+     ],
+     "kind": "sign",
+     "offset_s": 0.252,
+     "root": "2025-12-28T20:53:56.748-05:00",
+     "to": [
+      8,
+      18
+     ]
+    }
+   }
+  ],
+  "input_sha256": {
+   "base": "edaa3178f9c89da1655c4e38f8e6a17651fee53a9835d60cb145aa8e0e75902d",
+   "cand": "c8d928fa4895386576a819e673fbb4cf94cc0e7e13ee09d7b9c84e93673e1d23"
+  },
+  "large_boundary_moves": [
+   {
+    "base": {
+     "end": "2022-12-11T19:53:26-05:00",
+     "entry_date": "2022-12-02",
+     "exit_date": "2022-12-09",
+     "n_days": 5,
+     "outcome": "NOT SCORED",
+     "ret": 0.06,
+     "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+     "start": "2022-12-02T20:17:48-05:00",
+     "tone": "Mixed"
+    },
+    "cand": {
+     "end": "2022-12-11T19:53:24-05:00",
+     "entry_date": "2022-12-02",
+     "exit_date": "2022-12-09",
+     "n_days": 5,
+     "outcome": "NOT SCORED",
+     "ret": 0.06,
+     "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+     "start": "2022-12-02T20:21:04-05:00",
+     "tone": "Mixed"
+    },
+    "end_shift_s": -2.0,
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "start_shift_s": 196.0
+   },
+   {
+    "base": {
+     "end": "2026-01-06T13:31:52-05:00",
+     "entry_date": "2025-12-26",
+     "exit_date": "2026-01-05",
+     "n_days": 5,
+     "outcome": "NOT SCORED",
+     "ret": -2.22,
+     "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+     "start": "2025-12-28T20:00:56-05:00",
+     "tone": "Mixed"
+    },
+    "cand": {
+     "end": "2026-01-06T13:31:32-05:00",
+     "entry_date": "2025-12-26",
+     "exit_date": "2026-01-05",
+     "n_days": 5,
+     "outcome": "NOT SCORED",
+     "ret": -2.22,
+     "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+     "start": "2025-12-28T20:53:57-05:00",
+     "tone": "Mixed"
+    },
+    "end_shift_s": -20.0,
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "start_shift_s": 3181.0
+   },
+   {
+    "base": {
+     "end": "2022-12-05T07:27:39-05:00",
+     "entry_date": "2022-12-02",
+     "exit_date": "2022-12-09",
+     "n_days": 5,
+     "outcome": "FLAT",
+     "ret": 0.06,
+     "rule_id": "user_sun_state_net",
+     "start": "2022-12-02T20:17:48-05:00",
+     "tone": "Bullish"
+    },
+    "cand": {
+     "end": "2022-12-05T07:27:13-05:00",
+     "entry_date": "2022-12-02",
+     "exit_date": "2022-12-09",
+     "n_days": 5,
+     "outcome": "FLAT",
+     "ret": 0.06,
+     "rule_id": "user_sun_state_net",
+     "start": "2022-12-02T20:21:04-05:00",
+     "tone": "Bullish"
+    },
+    "end_shift_s": -26.0,
+    "rule_id": "user_sun_state_net",
+    "start_shift_s": 196.0
+   },
+   {
+    "base": {
+     "end": "2024-03-04T02:04:13-05:00",
+     "entry_date": "2024-02-16",
+     "exit_date": "2024-03-01",
+     "n_days": 9,
+     "outcome": "FAILED",
+     "ret": 3.54,
+     "rule_id": "user_sun_state_net",
+     "start": "2024-02-19T19:31:52-05:00",
+     "tone": "Bearish"
+    },
+    "cand": {
+     "end": "2024-03-04T02:03:54-05:00",
+     "entry_date": "2024-02-16",
+     "exit_date": "2024-03-01",
+     "n_days": 9,
+     "outcome": "FAILED",
+     "ret": 3.54,
+     "rule_id": "user_sun_state_net",
+     "start": "2024-02-19T19:41:02-05:00",
+     "tone": "Bearish"
+    },
+    "end_shift_s": -19.0,
+    "rule_id": "user_sun_state_net",
+    "start_shift_s": 550.0
+   },
+   {
+    "base": {
+     "end": "2001-11-06T00:46:24-05:00",
+     "entry_date": "2001-11-02",
+     "exit_date": "2001-11-09",
+     "n_days": 5,
+     "outcome": "FAILED",
+     "ret": -0.86,
+     "rule_id": "user_sun_state_net",
+     "start": "2001-11-03T10:14:31-05:00",
+     "tone": "Bullish"
+    },
+    "cand": {
+     "end": "2001-11-06T00:45:58-05:00",
+     "entry_date": "2001-11-02",
+     "exit_date": "2001-11-09",
+     "n_days": 5,
+     "outcome": "FAILED",
+     "ret": -0.86,
+     "rule_id": "user_sun_state_net",
+     "start": "2001-11-03T10:59:24-05:00",
+     "tone": "Bullish"
+    },
+    "end_shift_s": -26.0,
+    "rule_id": "user_sun_state_net",
+    "start_shift_s": 2693.0
+   },
+   {
+    "base": {
+     "end": "2026-01-10T22:06:33-05:00",
+     "entry_date": "2025-12-26",
+     "exit_date": "2026-01-09",
+     "n_days": 9,
+     "outcome": "FAILED",
+     "ret": -1.14,
+     "rule_id": "user_sun_state_net",
+     "start": "2025-12-28T20:00:56-05:00",
+     "tone": "Bullish"
+    },
+    "cand": {
+     "end": "2026-01-10T22:06:14-05:00",
+     "entry_date": "2025-12-26",
+     "exit_date": "2026-01-09",
+     "n_days": 9,
+     "outcome": "FAILED",
+     "ret": -1.14,
+     "rule_id": "user_sun_state_net",
+     "start": "2025-12-28T20:53:57-05:00",
+     "tone": "Bullish"
+    },
+    "end_shift_s": -19.0,
+    "rule_id": "user_sun_state_net",
+    "start_shift_s": 3181.0
+   }
+  ],
+  "metal": "gold",
+  "only_base": [],
+  "only_cand": [
+   {
+    "end": "2022-12-02T20:21:04-05:00",
+    "entry_date": "2022-12-02",
+    "exit_date": "2022-12-09",
+    "n_days": 5,
+    "outcome": "FLAT",
+    "ret": 0.06,
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "start": "2022-12-02T20:17:30-05:00",
+    "tone": "Bearish"
+   },
+   {
+    "end": "2025-12-28T20:53:57-05:00",
+    "entry_date": "2025-12-26",
+    "exit_date": "2026-01-05",
+    "n_days": 5,
+    "outcome": "NOT SCORED",
+    "ret": -2.22,
+    "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+    "start": "2025-12-28T20:00:48-05:00",
+    "tone": "Mixed"
+   },
+   {
+    "end": "2006-01-14T04:48:08-05:00",
+    "entry_date": "2006-01-13",
+    "exit_date": "2006-01-23",
+    "n_days": 5,
+    "outcome": "FLAT",
+    "ret": 0.4,
+    "rule_id": "user_k_b2_sun_aspected_by_benefic",
+    "start": "2006-01-14T04:31:03-05:00",
+    "tone": "Bullish"
+   },
+   {
+    "end": "2001-11-03T10:59:24-05:00",
+    "entry_date": "2001-11-02",
+    "exit_date": "2001-11-09",
+    "n_days": 5,
+    "outcome": "FAILED",
+    "ret": -0.86,
+    "rule_id": "user_sun_state_net",
+    "start": "2001-11-03T10:14:25-05:00",
+    "tone": "Bullish"
+   },
+   {
+    "end": "2022-12-02T20:21:04-05:00",
+    "entry_date": "2022-12-02",
+    "exit_date": "2022-12-09",
+    "n_days": 5,
+    "outcome": "FLAT",
+    "ret": 0.06,
+    "rule_id": "user_sun_state_net",
+    "start": "2022-12-02T20:17:30-05:00",
+    "tone": "Bullish"
+   },
+   {
+    "end": "2024-02-19T19:41:02-05:00",
+    "entry_date": "2024-02-16",
+    "exit_date": "2024-02-26",
+    "n_days": 5,
+    "outcome": "NOT SCORED",
+    "ret": 0.73,
+    "rule_id": "user_sun_state_net",
+    "start": "2024-02-19T19:31:44-05:00",
+    "tone": "Neutral"
+   },
+   {
+    "end": "2025-12-28T20:53:57-05:00",
+    "entry_date": "2025-12-26",
+    "exit_date": "2026-01-05",
+    "n_days": 5,
+    "outcome": "FAILED",
+    "ret": -2.22,
+    "rule_id": "user_sun_state_net",
+    "start": "2025-12-28T20:00:48-05:00",
+    "tone": "Bullish"
+   }
+  ],
+  "paired_financial_changes": [
+   {
+    "base": {
+     "end": "2021-03-11T02:04:41-05:00",
+     "entry_date": "2021-01-27",
+     "exit_date": "2021-03-10",
+     "n_days": 29,
+     "outcome": "WORKED",
+     "ret": -6.67,
+     "rule_id": "ta_s34b08_jupiter_sag_cap_aries_benefic",
+     "start": "2021-01-27T17:00:00-05:00",
+     "tone": "Bearish"
+    },
+    "cand": {
+     "end": "2021-03-11T02:04:36-05:00",
+     "entry_date": "2021-01-26",
+     "exit_date": "2021-03-10",
+     "n_days": 30,
+     "outcome": "WORKED",
+     "ret": -6.97,
+     "rule_id": "ta_s34b08_jupiter_sag_cap_aries_benefic",
+     "start": "2021-01-27T16:59:49-05:00",
+     "tone": "Bearish"
+    },
+    "rule_id": "ta_s34b08_jupiter_sag_cap_aries_benefic"
+   },
+   {
+    "base": {
+     "end": "2021-02-04T12:35:09-05:00",
+     "entry_date": "2021-01-27",
+     "exit_date": "2021-02-03",
+     "n_days": 5,
+     "outcome": "FAILED",
+     "ret": -0.53,
+     "rule_id": "user_sun_state_net",
+     "start": "2021-01-27T17:00:00-05:00",
+     "tone": "Bullish"
+    },
+    "cand": {
+     "end": "2021-02-04T12:34:55-05:00",
+     "entry_date": "2021-01-26",
+     "exit_date": "2021-02-03",
+     "n_days": 6,
+     "outcome": "FAILED",
+     "ret": -0.85,
+     "rule_id": "user_sun_state_net",
+     "start": "2021-01-27T16:59:49-05:00",
+     "tone": "Bullish"
+    },
+    "rule_id": "user_sun_state_net"
+   },
+   {
+    "base": {
+     "end": "2021-02-12T10:42:39-05:00",
+     "entry_date": "2021-01-27",
+     "exit_date": "2021-02-11",
+     "n_days": 11,
+     "outcome": "FAILED",
+     "ret": -0.98,
+     "rule_id": "user_u2_venus",
+     "start": "2021-01-27T17:00:00-05:00",
+     "tone": "Bullish"
+    },
+    "cand": {
+     "end": "2021-02-12T10:42:22-05:00",
+     "entry_date": "2021-01-26",
+     "exit_date": "2021-02-11",
+     "n_days": 12,
+     "outcome": "FAILED",
+     "ret": -1.3,
+     "rule_id": "user_u2_venus",
+     "start": "2021-01-27T16:59:49-05:00",
+     "tone": "Bullish"
+    },
+    "rule_id": "user_u2_venus"
+   }
+  ],
+  "pairs": {
+   "exact": 744,
+   "shift": 7057
+  },
+  "rule_summary_changes": {
+   "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta": {
+    "flat": [
+     108,
+     109
+    ],
+    "n": [
+     1118,
+     1120
+    ],
+    "not_scored": [
+     533,
+     534
+    ]
+   },
+   "ta_s34b08_jupiter_sag_cap_aries_benefic": {
+    "avg_dir_ret": [
+     -2.14,
+     -2.13
+    ],
+    "p_value": [
+     0.115,
+     0.116
+    ],
+    "p_value_fail": [
+     0.954,
+     0.953
+    ]
+   },
+   "user_k_b2_sun_aspected_by_benefic": {
+    "flat": [
+     89,
+     90
+    ],
+    "n": [
+     488,
+     489
+    ]
+   },
+   "user_sun_state_net": {
+    "failed": [
+     417,
+     419
+    ],
+    "flat": [
+     195,
+     196
+    ],
+    "n": [
+     1529,
+     1533
+    ],
+    "not_scored": [
+     409,
+     410
+    ],
+    "p_value": [
+     0.228,
+     0.249
+    ],
+    "p_value_fail": [
+     0.792,
+     0.772
+    ],
+    "years_wrong": [
+     6,
+     7
+    ]
+   }
+  },
+  "start_shift_hist": {
+   "0": 1153,
+   "<=1s": 223,
+   "<=30s": 6419,
+   ">30s": 6
+  },
+  "swisseph_version": "2.10.03",
+  "totals": [
+   {
+    "FAILED": 2300,
+    "FLAT": 795,
+    "NOT SCORED": 614,
+    "WORKED": 2563
+   },
+   {
+    "FAILED": 2300,
+    "FLAT": 797,
+    "NOT SCORED": 615,
+    "WORKED": 2563
+   }
+  ],
+  "verdict_changes": {}
+ },
+ "silver": {
+  "end_shift_hist": {
+   "0": 1110,
+   "<=1s": 55,
+   "<=30s": 1518
+  },
+  "events": [
+   2684,
+   2691
+  ],
+  "ingress_checks": [
+   {
+    "end": "2015-11-02T21:01:05-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      4,
+      11
+     ],
+     "kind": "sign",
+     "offset_s": 0.675,
+     "root": "2015-11-02T21:01:04.325-05:00",
+     "to": [
+      5,
+      11
+     ]
+    },
+    "rule_id": "ta_s35a03_venus_mars_or_sun_mars",
+    "set": "only_cand",
+    "start": "2015-09-30T18:46:16-04:00",
+    "start_root": {
+     "body": "Venus",
+     "from": [
+      3,
+      8
+     ],
+     "kind": "sign",
+     "offset_s": 0.894,
+     "root": "2015-09-30T18:46:15.106-04:00",
+     "to": [
+      4,
+      9
+     ]
+    }
+   },
+   {
+    "end": "2015-11-29T21:16:46-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.598,
+     "root": "2015-11-29T21:16:45.402-05:00",
+     "to": [
+      6,
+      13
+     ]
+    },
+    "rule_id": "ta_s35a03_venus_mars_or_sun_mars",
+    "set": "only_cand",
+    "start": "2015-11-02T21:38:05-05:00",
+    "start_root": {
+     "body": "Mars",
+     "from": [
+      4,
+      11
+     ],
+     "kind": "sign",
+     "offset_s": 0.056,
+     "root": "2015-11-02T21:38:04.944-05:00",
+     "to": [
+      5,
+      11
+     ]
+    }
+   },
+   {
+    "end": "2015-11-02T21:38:05-05:00",
+    "end_root": {
+     "body": "Mars",
+     "from": [
+      4,
+      11
+     ],
+     "kind": "sign",
+     "offset_s": 0.056,
+     "root": "2015-11-02T21:38:04.944-05:00",
+     "to": [
+      5,
+      11
+     ]
+    },
+    "rule_id": "ta_s35a07_venus_virgo_malefic",
+    "set": "only_cand",
+    "start": "2015-11-02T21:01:05-05:00",
+    "start_root": {
+     "body": "Venus",
+     "from": [
+      4,
+      11
+     ],
+     "kind": "sign",
+     "offset_s": 0.675,
+     "root": "2015-11-02T21:01:04.325-05:00",
+     "to": [
+      5,
+      11
+     ]
+    }
+   },
+   {
+    "end": "2001-11-03T10:59:24-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.591,
+     "root": "2001-11-03T10:59:23.409-05:00",
+     "to": [
+      6,
+      13
+     ]
+    },
+    "rule_id": "ta_s35a17_sun_or_moon_mercury_alone",
+    "set": "only_cand",
+    "start": "2001-11-03T10:14:25-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.463,
+     "root": "2001-11-03T10:14:24.537-05:00",
+     "to": [
+      6,
+      13
+     ]
+    }
+   },
+   {
+    "end": "2001-01-16T15:15:26-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      10,
+      23
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.127,
+     "root": "2001-01-16T15:15:25.873-05:00",
+     "to": [
+      10,
+      24
+     ]
+    },
+    "rule_id": "ta_s35b07_moon_venus_mutual_vedha",
+    "set": "only_cand",
+    "start": "2001-01-16T15:00:47-05:00",
+    "start_root": {
+     "body": "Moon",
+     "from": [
+      6,
+      13
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.01,
+     "root": "2001-01-16T15:00:46.990-05:00",
+     "to": [
+      6,
+      14
+     ]
+    }
+   },
+   {
+    "end": "2001-05-30T14:29:08-04:00",
+    "end_root": {
+     "body": "Moon",
+     "from": [
+      4,
+      10
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.49,
+     "root": "2001-05-30T14:29:07.510-04:00",
+     "to": [
+      4,
+      11
+     ]
+    },
+    "rule_id": "ta_s35b07_moon_venus_mutual_vedha",
+    "set": "only_cand",
+    "start": "2001-05-30T14:21:49-04:00",
+    "start_root": {
+     "body": "Venus",
+     "from": [
+      11,
+      26
+     ],
+     "kind": "sign",
+     "offset_s": 0.703,
+     "root": "2001-05-30T14:21:48.297-04:00",
+     "to": [
+      0,
+      0
+     ]
+    }
+   },
+   {
+    "end": "2009-07-08T19:52:54-04:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      1,
+      2
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.66,
+     "root": "2009-07-08T19:52:53.340-04:00",
+     "to": [
+      1,
+      3
+     ]
+    },
+    "rule_id": "ta_s35b07_moon_venus_mutual_vedha",
+    "set": "only_cand",
+    "start": "2009-07-08T19:10:46-04:00",
+    "start_root": {
+     "body": "Moon",
+     "from": [
+      9,
+      20
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.643,
+     "root": "2009-07-08T19:10:45.357-04:00",
+     "to": [
+      9,
+      21
+     ]
+    }
+   },
+   {
+    "end": "2001-11-03T10:59:24-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.591,
+     "root": "2001-11-03T10:59:23.409-05:00",
+     "to": [
+      6,
+      13
+     ]
+    },
+    "rule_id": "ta_s35b13_sun_vir_lib_pis_benefic",
+    "set": "only_cand",
+    "start": "2001-11-03T10:14:25-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.463,
+     "root": "2001-11-03T10:14:24.537-05:00",
+     "to": [
+      6,
+      13
+     ]
+    }
+   },
+   {
+    "end": "2015-11-29T21:16:52-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 6.599,
+     "root": "2015-11-29T21:16:45.401-05:00",
+     "to": [
+      6,
+      13
+     ]
+    },
+    "rule_id": "ta_s35a03_venus_mars_or_sun_mars",
+    "set": "only_base",
+    "start": "2015-09-30T18:46:24-04:00",
+    "start_root": {
+     "body": "Venus",
+     "from": [
+      3,
+      8
+     ],
+     "kind": "sign",
+     "offset_s": 8.894,
+     "root": "2015-09-30T18:46:15.106-04:00",
+     "to": [
+      4,
+      9
+     ]
+    }
+   },
+   {
+    "end": "2015-11-29T21:16:46-05:00",
+    "end_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.598,
+     "root": "2015-11-29T21:16:45.402-05:00",
+     "to": [
+      6,
+      13
+     ]
+    },
+    "rule_id": "ta_s35a07_venus_virgo_malefic",
+    "set": "moved_cand",
+    "start": "2015-11-02T21:38:05-05:00",
+    "start_root": {
+     "body": "Mars",
+     "from": [
+      4,
+      11
+     ],
+     "kind": "sign",
+     "offset_s": 0.056,
+     "root": "2015-11-02T21:38:04.944-05:00",
+     "to": [
+      5,
+      11
+     ]
+    }
+   },
+   {
+    "end": "2002-01-31T12:28:43-05:00",
+    "end_root": {
+     "body": "Moon",
+     "from": [
+      4,
+      10
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.87,
+     "root": "2002-01-31T12:28:42.130-05:00",
+     "to": [
+      4,
+      11
+     ]
+    },
+    "rule_id": "ta_s35a13_mercury_combust_retro_mutual_moon",
+    "set": "moved_cand",
+    "start": "2002-01-30T15:50:02-05:00",
+    "start_root": {
+     "body": "Mercury",
+     "from": [
+      9,
+      21
+     ],
+     "kind": "nakshatra",
+     "offset_s": 0.349,
+     "root": "2002-01-30T15:50:01.651-05:00",
+     "to": [
+      9,
+      20
+     ]
+    }
+   },
+   {
+    "end": "2001-11-15T23:26:07-05:00",
+    "end_root": {
+     "body": "Sun",
+     "from": [
+      6,
+      15
+     ],
+     "kind": "sign",
+     "offset_s": 0.141,
+     "root": "2001-11-15T23:26:06.859-05:00",
+     "to": [
+      7,
+      15
+     ]
+    },
+    "rule_id": "ta_s35b13_sun_vir_lib_pis_benefic",
+    "set": "moved_cand",
+    "start": "2001-11-03T10:59:24-05:00",
+    "start_root": {
+     "body": "Venus",
+     "from": [
+      5,
+      13
+     ],
+     "kind": "sign",
+     "offset_s": 0.591,
+     "root": "2001-11-03T10:59:23.409-05:00",
+     "to": [
+      6,
+      13
+     ]
+    }
+   }
+  ],
+  "input_sha256": {
+   "base": "26a39ac9c9afb2935c8fe7562995b93f66bced87de5fa4419dd45d25a3bd3de7",
+   "cand": "9571a472511749252ccf6420a25a65dc54cecee198292239f84ea48b9372eaf2"
+  },
+  "large_boundary_moves": [
+   {
+    "base": {
+     "end": "2015-11-29T21:16:52-05:00",
+     "entry_date": "2015-11-02",
+     "exit_date": "2015-11-27",
+     "n_days": 18,
+     "outcome": "FAILED",
+     "ret": -9.12,
+     "rule_id": "ta_s35a07_venus_virgo_malefic",
+     "start": "2015-11-02T21:01:24-05:00",
+     "tone": "Bullish"
+    },
+    "cand": {
+     "end": "2015-11-29T21:16:46-05:00",
+     "entry_date": "2015-11-02",
+     "exit_date": "2015-11-27",
+     "n_days": 18,
+     "outcome": "FAILED",
+     "ret": -9.12,
+     "rule_id": "ta_s35a07_venus_virgo_malefic",
+     "start": "2015-11-02T21:38:05-05:00",
+     "tone": "Bullish"
+    },
+    "end_shift_s": -6.0,
+    "rule_id": "ta_s35a07_venus_virgo_malefic",
+    "start_shift_s": 2201.0
+   },
+   {
+    "base": {
+     "end": "2002-01-31T12:29:03-05:00",
+     "entry_date": "2002-01-29",
+     "exit_date": "2002-02-05",
+     "n_days": 5,
+     "outcome": "WORKED",
+     "ret": 2.45,
+     "rule_id": "ta_s35a13_mercury_combust_retro_mutual_moon",
+     "start": "2002-01-30T15:09:50-05:00",
+     "tone": "Bullish"
+    },
+    "cand": {
+     "end": "2002-01-31T12:28:43-05:00",
+     "entry_date": "2002-01-29",
+     "exit_date": "2002-02-05",
+     "n_days": 5,
+     "outcome": "WORKED",
+     "ret": 2.45,
+     "rule_id": "ta_s35a13_mercury_combust_retro_mutual_moon",
+     "start": "2002-01-30T15:50:02-05:00",
+     "tone": "Bullish"
+    },
+    "end_shift_s": -20.0,
+    "rule_id": "ta_s35a13_mercury_combust_retro_mutual_moon",
+    "start_shift_s": 2412.0
+   },
+   {
+    "base": {
+     "end": "2001-11-15T23:26:15-05:00",
+     "entry_date": "2001-11-02",
+     "exit_date": "2001-11-15",
+     "n_days": 9,
+     "outcome": "FLAT",
+     "ret": 0.17,
+     "rule_id": "ta_s35b13_sun_vir_lib_pis_benefic",
+     "start": "2001-11-03T10:14:31-05:00",
+     "tone": "Bearish"
+    },
+    "cand": {
+     "end": "2001-11-15T23:26:07-05:00",
+     "entry_date": "2001-11-02",
+     "exit_date": "2001-11-15",
+     "n_days": 9,
+     "outcome": "FLAT",
+     "ret": 0.17,
+     "rule_id": "ta_s35b13_sun_vir_lib_pis_benefic",
+     "start": "2001-11-03T10:59:24-05:00",
+     "tone": "Bearish"
+    },
+    "end_shift_s": -8.0,
+    "rule_id": "ta_s35b13_sun_vir_lib_pis_benefic",
+    "start_shift_s": 2693.0
+   }
+  ],
+  "metal": "silver",
+  "only_base": [
+   {
+    "end": "2015-11-29T21:16:52-05:00",
+    "entry_date": "2015-09-30",
+    "exit_date": "2015-11-27",
+    "n_days": 41,
+    "outcome": "FAILED",
+    "ret": -3.48,
+    "rule_id": "ta_s35a03_venus_mars_or_sun_mars",
+    "start": "2015-09-30T18:46:24-04:00",
+    "tone": "Bullish"
+   }
+  ],
+  "only_cand": [
+   {
+    "end": "2015-11-02T21:01:05-05:00",
+    "entry_date": "2015-09-30",
+    "exit_date": "2015-11-02",
+    "n_days": 23,
+    "outcome": "WORKED",
+    "ret": 6.2,
+    "rule_id": "ta_s35a03_venus_mars_or_sun_mars",
+    "start": "2015-09-30T18:46:16-04:00",
+    "tone": "Bullish"
+   },
+   {
+    "end": "2015-11-29T21:16:46-05:00",
+    "entry_date": "2015-11-02",
+    "exit_date": "2015-11-27",
+    "n_days": 18,
+    "outcome": "FAILED",
+    "ret": -9.12,
+    "rule_id": "ta_s35a03_venus_mars_or_sun_mars",
+    "start": "2015-11-02T21:38:05-05:00",
+    "tone": "Bullish"
+   },
+   {
+    "end": "2015-11-02T21:38:05-05:00",
+    "entry_date": "2015-11-02",
+    "exit_date": "2015-11-09",
+    "n_days": 5,
+    "outcome": "FAILED",
+    "ret": -6.46,
+    "rule_id": "ta_s35a07_venus_virgo_malefic",
+    "start": "2015-11-02T21:01:05-05:00",
+    "tone": "Bullish"
+   },
+   {
+    "end": "2001-11-03T10:59:24-05:00",
+    "entry_date": "2001-11-02",
+    "exit_date": "2001-11-09",
+    "n_days": 5,
+    "outcome": "FAILED",
+    "ret": -0.71,
+    "rule_id": "ta_s35a17_sun_or_moon_mercury_alone",
+    "start": "2001-11-03T10:14:25-05:00",
+    "tone": "Bullish"
+   },
+   {
+    "end": "2001-01-16T15:15:26-05:00",
+    "entry_date": "2001-01-12",
+    "exit_date": "2001-01-22",
+    "n_days": 5,
+    "outcome": "FAILED",
+    "ret": 3.29,
+    "rule_id": "ta_s35b07_moon_venus_mutual_vedha",
+    "start": "2001-01-16T15:00:47-05:00",
+    "tone": "Bearish"
+   },
+   {
+    "end": "2001-05-30T14:29:08-04:00",
+    "entry_date": "2001-05-29",
+    "exit_date": "2001-06-05",
+    "n_days": 5,
+    "outcome": "WORKED",
+    "ret": -4.29,
+    "rule_id": "ta_s35b07_moon_venus_mutual_vedha",
+    "start": "2001-05-30T14:21:49-04:00",
+    "tone": "Bearish"
+   },
+   {
+    "end": "2009-07-08T19:52:54-04:00",
+    "entry_date": "2009-07-08",
+    "exit_date": "2009-07-15",
+    "n_days": 5,
+    "outcome": "FAILED",
+    "ret": 2.82,
+    "rule_id": "ta_s35b07_moon_venus_mutual_vedha",
+    "start": "2009-07-08T19:10:46-04:00",
+    "tone": "Bearish"
+   },
+   {
+    "end": "2001-11-03T10:59:24-05:00",
+    "entry_date": "2001-11-02",
+    "exit_date": "2001-11-09",
+    "n_days": 5,
+    "outcome": "WORKED",
+    "ret": -0.71,
+    "rule_id": "ta_s35b13_sun_vir_lib_pis_benefic",
+    "start": "2001-11-03T10:14:25-05:00",
+    "tone": "Bearish"
+   }
+  ],
+  "paired_financial_changes": [],
+  "pairs": {
+   "exact": 986,
+   "shift": 1697
+  },
+  "rule_summary_changes": {
+   "ta_s35a03_venus_mars_or_sun_mars": {
+    "hit_rate": [
+     51,
+     52
+    ],
+    "n": [
+     150,
+     151
+    ],
+    "p_value": [
+     0.77,
+     0.74
+    ],
+    "p_value_fail": [
+     0.284,
+     0.316
+    ],
+    "worked": [
+     74,
+     75
+    ]
+   },
+   "ta_s35a07_venus_virgo_malefic": {
+    "avg_dir_ret": [
+     -0.59,
+     -0.79
+    ],
+    "base_rate": [
+     55,
+     54
+    ],
+    "failed": [
+     14,
+     15
+    ],
+    "hit_rate": [
+     46,
+     44
+    ],
+    "n": [
+     28,
+     29
+    ],
+    "p_value": [
+     0.856,
+     0.884
+    ],
+    "p_value_fail": [
+     0.251,
+     0.209
+    ],
+    "verdict": [
+     "Mixed",
+     "Failed"
+    ]
+   },
+   "ta_s35a17_sun_or_moon_mercury_alone": {
+    "avg_dir_ret": [
+     0.74,
+     0.73
+    ],
+    "failed": [
+     74,
+     75
+    ],
+    "n": [
+     189,
+     190
+    ],
+    "p_value": [
+     0.212,
+     0.232
+    ],
+    "p_value_fail": [
+     0.83,
+     0.812
+    ]
+   },
+   "ta_s35b07_moon_venus_mutual_vedha": {
+    "failed": [
+     174,
+     176
+    ],
+    "n": [
+     373,
+     376
+    ],
+    "p_value": [
+     0.581,
+     0.606
+    ],
+    "p_value_fail": [
+     0.463,
+     0.438
+    ],
+    "worked": [
+     148,
+     149
+    ]
+   },
+   "ta_s35b13_sun_vir_lib_pis_benefic": {
+    "avg_dir_ret": [
+     -0.4,
+     -0.39
+    ],
+    "n": [
+     176,
+     177
+    ],
+    "p_value": [
+     0.275,
+     0.255
+    ],
+    "p_value_fail": [
+     0.775,
+     0.793
+    ],
+    "worked": [
+     79,
+     80
+    ]
+   }
+  },
+  "start_shift_hist": {
+   "0": 1107,
+   "<=1s": 53,
+   "<=30s": 1520,
+   ">30s": 3
+  },
+  "swisseph_version": "2.10.03",
+  "totals": [
+   {
+    "FAILED": 1053,
+    "FLAT": 220,
+    "NO DATA": 1,
+    "NOT SCORED": 335,
+    "WORKED": 1075
+   },
+   {
+    "FAILED": 1057,
+    "FLAT": 220,
+    "NO DATA": 1,
+    "NOT SCORED": 335,
+    "WORKED": 1078
+   }
+  ],
+  "verdict_changes": {
+   "ta_s35a07_venus_virgo_malefic": [
+    "Mixed",
+    "Failed"
+   ]
+  }
+ },
+ "classification": {
+  "U1 114/205": "UNCHANGED - identical events, details and financial fields; Phase 3A matched-benchmark statistics depend only on these inputs and prices but the Phase 3A study script is not in the repository, so the statistics were not re-executed",
+  "U1 Mercury 43/66, Revati 18/21": "UNCHANGED inputs (subsets of identical U1 events with identical star labels); statistics not re-executed (as above)",
+  "A10 inclusive 30/61": "UNCHANGED - 70/70 ledger rows identical",
+  "A10 aspect-only 55/106": "UNRESOLVED - research variant not produced by production code and its script is not in the repository",
+  "U3 59/132 and subsets Saturn, Rahu, Pushya, Anuradha, Uttara Bhadrapada, Ardra, Swati, Shatabhisha": "UNCHANGED - Phase 3B Statistical_Results, Benchmark_Comparison, Decisions, Replication, Robustness, Chronology and Nakshatra_Comparison byte-identical baseline vs candidate",
+  "B1 10/25": "UNCHANGED by Phase 3B.2 (baseline = candidate); the earlier remediation already added one flat 2022 fragment (nonoverlap 31 -> 32, decisive unchanged)",
+  "Gold other rules": "7 new candidate events, 0 lost; 3 paired rows changed entry session and return (not outcome) because Venus entered Capricorn at 16:59:48.96 ET on 2021-01-27, 11 s before the 17:00 close proxy; no verdict change; user_sun_state_net years_wrong 6 -> 7",
+  "Silver other rules": "8 new, 1 split; ta_s35a07_venus_virgo_malefic verdict Mixed -> Failed (n 28 -> 29) from one genuine 37-minute fragment 2015-11-02 21:01:05-21:38:05 ET (Venus entered Virgo with Rahu before Mars followed)",
+  "Combined probability": "NOT ASSESSED HERE - needs gold/silver label-history replay and frozen model parameters; no refit"
+ },
+ "boundary_verification": "every new or >60 s moved candidate boundary lies within 1 s after an independent Swiss sign/nakshatra root, except the K-B2 end, which equals the independent full-Moon (elongation 180 deg) root 2006-01-14 04:48:07.568 ET; K-B2 start = Moon ingress root (+0.023 s)"
+}

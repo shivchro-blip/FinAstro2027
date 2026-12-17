@@ -5,12 +5,12 @@
  "min_q": 0.0020245664661684426,
  "split": {
   "split": "2013-11-20",
-  "n_leads": 87,
+  "n_leads": 86,
   "n_held": 39,
-  "pooled_obs": 1275,
-  "pooled_exp": 1234.1,
+  "pooled_obs": 1268,
+  "pooled_exp": 1225.7,
   "pooled_lift": 1.03,
-  "pooled_p": 0.12506738304561305,
+  "pooled_p": 0.11624981279907196,
   "leads": [
    {
     "factor": "Event: Mercury-Neptune opposition",
@@ -532,9 +532,9 @@
     "factor": "Rule: Moon-Mercury 4/10 (Kendra) [Bullish]",
     "side": "down",
     "h1_obs": 56,
-    "h1_exp": 43.1,
-    "h1_lift": 1.3,
-    "h1_p": 0.03368842038109088,
+    "h1_exp": 43.5,
+    "h1_lift": 1.29,
+    "h1_p": 0.03895068339769514,
     "h2_obs": 21,
     "h2_exp": 25.0,
     "h2_lift": 0.84,
@@ -661,18 +661,6 @@
     "held": false
    },
    {
-    "factor": "Rule: Sun-Ketu conjunction in Navamsh (D9) [Bearish]",
-    "side": "up",
-    "h1_obs": 24,
-    "h1_exp": 16.3,
-    "h1_lift": 1.48,
-    "h1_p": 0.042841083513390665,
-    "h2_obs": 7,
-    "h2_exp": 8.3,
-    "h2_lift": 0.84,
-    "held": false
-   },
-   {
     "factor": "Rule: Sun-Mars conjunction (same sign) [Bearish]",
     "side": "any",
     "h1_obs": 72,
@@ -716,7 +704,7 @@
     "h1_lift": 1.33,
     "h1_p": 0.02174565544262097,
     "h2_obs": 33,
-    "h2_exp": 26.9,
+    "h2_exp": 26.8,
     "h2_lift": 1.23,
     "held": true
    },
@@ -1510,6 +1498,38 @@
    "episodes": 51
   },
   {
+   "factor": "Rule: Mars-Venus conjunction in Navamsh (D9) [Bullish]",
+   "sides": [
+    {
+     "side": "any",
+     "obs": 99,
+     "exp": 77.0,
+     "lift": 1.29,
+     "p": 0.00911550509448622,
+     "h1": 1.16,
+     "h2": 1.49,
+     "held": true
+    },
+    {
+     "side": "up",
+     "obs": 52,
+     "exp": 34.7,
+     "lift": 1.5,
+     "p": 0.0037143285314006347,
+     "h1": 1.29,
+     "h2": 1.86,
+     "held": true
+    }
+   ],
+   "lean": "up",
+   "both_halves": true,
+   "outer": false,
+   "kind": "Rule",
+   "big_rate": 10.5,
+   "up_share": 52.5,
+   "episodes": 47
+  },
+  {
    "factor": "Rule: Mercury-Saturn 2/12 (Dwidwadash) [Bullish]",
    "sides": [
     {
@@ -1614,38 +1634,6 @@
    "big_rate": 13.9,
    "up_share": 39.8,
    "episodes": 16
-  },
-  {
-   "factor": "Rule: Mars-Venus conjunction in Navamsh (D9) [Bullish]",
-   "sides": [
-    {
-     "side": "any",
-     "obs": 98,
-     "exp": 76.5,
-     "lift": 1.28,
-     "p": 0.010129137691060497,
-     "h1": 1.15,
-     "h2": 1.49,
-     "held": true
-    },
-    {
-     "side": "up",
-     "obs": 51,
-     "exp": 34.5,
-     "lift": 1.48,
-     "p": 0.004990711398667691,
-     "h1": 1.26,
-     "h2": 1.86,
-     "held": true
-    }
-   ],
-   "lean": "up",
-   "both_halves": true,
-   "outer": false,
-   "kind": "Rule",
-   "big_rate": 10.5,
-   "up_share": 52.0,
-   "episodes": 46
   },
   {
    "factor": "State: Jupiter in Taurus",
@@ -2079,9 +2067,9 @@
     {
      "side": "any",
      "obs": 153,
-     "exp": 127.5,
+     "exp": 127.3,
      "lift": 1.2,
-     "p": 0.015441710160170485,
+     "p": 0.014803046893500205,
      "h1": 1.19,
      "h2": 1.22,
      "held": true
@@ -2089,9 +2077,9 @@
     {
      "side": "down",
      "obs": 91,
-     "exp": 70.6,
+     "exp": 70.5,
      "lift": 1.29,
-     "p": 0.011050950790382874,
+     "p": 0.010723767129287132,
      "h1": 1.33,
      "h2": 1.23,
      "held": true
@@ -2208,11 +2196,11 @@
    "sides": [
     {
      "side": "down",
-     "obs": 82,
-     "exp": 67.5,
+     "obs": 83,
+     "exp": 67.8,
      "lift": 1.22,
-     "p": 0.046946560944429505,
-     "h1": 1.17,
+     "p": 0.040300245333316775,
+     "h1": 1.19,
      "h2": 1.28,
      "held": true
     }
@@ -2222,7 +2210,7 @@
    "outer": false,
    "kind": "Rule",
    "big_rate": 7.7,
-   "up_share": 34.9,
+   "up_share": 34.6,
    "episodes": 85
   },
   {

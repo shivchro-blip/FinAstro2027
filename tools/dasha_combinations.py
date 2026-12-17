@@ -37,6 +37,10 @@ import sys
 from zoneinfo import ZoneInfo
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -111,7 +115,7 @@ def sky(t):
     jd = swe.julday(t.year, t.month, t.day, t.hour + t.minute / 60)
     p = {}
     for b, k in DT.BODY.items():
-        r = swe.calc_ut(jd, k, FL)[0]
+        r = calc_ut_auto(jd, k, FL)[0]
         p[b] = (r[0] % 360, r[3])
     p["Ketu"] = ((p["Rahu"][0] + 180) % 360, p["Rahu"][1])
     return p

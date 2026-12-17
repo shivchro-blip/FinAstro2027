@@ -21,6 +21,10 @@ import math
 import pathlib
 
 import swisseph as swe
+import sys as _sys
+import pathlib as _pl
+_sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1]))
+from finastro.ephem import calc_ut_auto  # noqa: E402  checked pinned files; explicit Moshier only before 1800
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
@@ -119,7 +123,7 @@ def score(f, P):
 
 # --------------------------------------------------------------------------- astronomy check
 def lonspd(d, body, sid=True):
-    r = swe.calc_ut(swe.julday(d.year, d.month, d.day, 17), B[body], FL_S if sid else FL_T)[0]
+    r = calc_ut_auto(swe.julday(d.year, d.month, d.day, 17), B[body], FL_S if sid else FL_T)[0]
     return r[0] % 360, r[3]
 
 
@@ -137,7 +141,7 @@ def astro_checks():
         m, s = lonspd(d, "Mars")
         if prev is not None and (prev < 0) != (s < 0):
             ke_m = (lonspd(d, "Rahu")[0] + 180) % 360
-            ke_t = (swe.calc_ut(swe.julday(d.year, d.month, d.day, 17), swe.TRUE_NODE, FL_S)[0][0] + 180) % 360
+            ke_t = (calc_ut_auto(swe.julday(d.year, d.month, d.day, 17), swe.TRUE_NODE, FL_S)[0][0] + 180) % 360
             stations.append((d, "retrograde" if s < 0 else "direct", m, sep(m, ke_m), sep(m, ke_t)))
         prev = s
     st_r = [x for x in stations if x[1] == "retrograde"]
@@ -200,12 +204,12 @@ def tests(conds=None):
         if i == 0 or i + 5 >= len(D):
             continue
         jd = swe.julday(d.year, d.month, d.day, 19)
-        x = {b: swe.calc_ut(jd, k, FL_S)[0][0] % 360 for b, k in B.items()}
+        x = {b: calc_ut_auto(jd, k, FL_S)[0][0] % 360 for b, k in B.items()}
         x["Ketu"] = (x["Rahu"] + 180) % 360
-        x["mars_spd"] = swe.calc_ut(jd, swe.MARS, FL_S)[0][3]
-        x["mer_t"] = swe.calc_ut(jd, swe.MERCURY, FL_T)[0][0] % 360
-        x["Moon"] = swe.calc_ut(jd, swe.MOON, FL_S)[0][0] % 360
-        x["Uranus_spd"] = swe.calc_ut(jd, swe.URANUS, FL_S)[0][3]
+        x["mars_spd"] = calc_ut_auto(jd, swe.MARS, FL_S)[0][3]
+        x["mer_t"] = calc_ut_auto(jd, swe.MERCURY, FL_T)[0][0] % 360
+        x["Moon"] = calc_ut_auto(jd, swe.MOON, FL_S)[0][0] % 360
+        x["Uranus_spd"] = calc_ut_auto(jd, swe.URANUS, FL_S)[0][3]
         rows.append(dict(d=d, r=(C[i] / C[i - 1] - 1) * 100, r5=(C[i + 4] / C[i - 1] - 1) * 100,
                          rev=abs((C[i] / C[i - 1] - 1) * 100) >= 1 and abs((C[i - 1] / C[i - 2] - 1) * 100) >= 1 and (C[i] - C[i - 1]) * (C[i - 1] - C[i - 2]) < 0 if i >= 2 else False, x=x))
     yr = {}

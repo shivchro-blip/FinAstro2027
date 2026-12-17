@@ -27,6 +27,7 @@ import collections
 import csv
 import datetime as dt
 import gzip
+import sys
 import html
 import importlib.util
 import json
@@ -35,6 +36,8 @@ import pathlib
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from finastro.cache_identity import require_compatible
 OUT = ROOT / "build" / "pdfref"
 CACHE = OUT / "backtest" / "market_events_2000-2026.json.gz"
 P0, P1 = dt.date(2000, 11, 20), dt.date(2026, 11, 20)
@@ -225,6 +228,7 @@ def forward(best_ids, a=dt.date(2026, 11, 22), b=dt.date(2027, 12, 31)):
 
 
 def main():
+    require_compatible(CACHE, ROOT)
     T = load_tracker()
     with gzip.open(CACHE, "rt", encoding="utf-8") as fh:
         events = json.load(fh)
