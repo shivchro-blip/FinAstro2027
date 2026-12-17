@@ -94,6 +94,53 @@ def pair(base, cand, tol=3 * 86400):
     return pairs, only_b, only_c
 
 
+def pair_sweep(base, cand, tol=3 * 86400):
+    """Same contract as pair() but O(n log n) per rule: candidates limited by start-time window."""
+    import bisect
+    by_b, by_c = collections.defaultdict(list), collections.defaultdict(list)
+    for i, e in enumerate(base):
+        by_b[e["rule_id"]].append(i)
+    for j, e in enumerate(cand):
+        by_c[e["rule_id"]].append(j)
+    pairs, only_b, only_c = [], [], []
+    for rule in sorted(set(by_b) | set(by_c)):
+        bi, ci = by_b.get(rule, []), by_c.get(rule, [])
+        used_b, used_c = set(), set()
+        exact = {}
+        for j in ci:
+            exact.setdefault((cand[j]["start"], cand[j].get("end")), []).append(j)
+        for i in bi:
+            for j in exact.get((base[i]["start"], base[i].get("end")), []):
+                if j not in used_c:
+                    pairs.append((i, j, "exact"))
+                    used_b.add(i)
+                    used_c.add(j)
+                    break
+        rest_c = sorted((ts(cand[j]["start"]).timestamp(), j) for j in ci if j not in used_c)
+        keys = [k for k, _ in rest_c]
+        scored = []
+        for i in bi:
+            if i in used_b:
+                continue
+            bs, be = ts(base[i]["start"]), ts(_end(base[i]))
+            lo = bisect.bisect_left(keys, bs.timestamp() - tol)
+            hi = bisect.bisect_right(keys, bs.timestamp() + tol)
+            for _, j in rest_c[lo:hi]:
+                cs, ce = ts(cand[j]["start"]), ts(_end(cand[j]))
+                d = abs((cs - bs).total_seconds()) + abs((ce - be).total_seconds())
+                if d <= tol and ((cs < be and bs < ce) or d <= 60):
+                    scored.append((d, i, j))
+        for d, i, j in sorted(scored):
+            if i in used_b or j in used_c:
+                continue
+            pairs.append((i, j, "shift"))
+            used_b.add(i)
+            used_c.add(j)
+        only_b += [i for i in bi if i not in used_b]
+        only_c += [j for j in ci if j not in used_c]
+    return pairs, only_b, only_c
+
+
 def _bucket(s):
     s = abs(s)
     return "0" if s == 0 else "<=1s" if s <= 1 else "<=30s" if s <= 30 else ">30s"

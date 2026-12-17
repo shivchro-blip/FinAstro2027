@@ -46,3 +46,14 @@ or client round-trip has been executed.
 The read-only inventory job records tracked archive hashes, duplicate UIDs and
 exporter source locations. The historical 29 gold / 23 silver counts still
 require original generated inputs and independent legacy-seed reproduction.
+
+## Archive recovery and reproduction, 2026-12-16 (Workstream E)
+Published fast-trigger ICS files were tracked in git until 889dba6 (27 Nov 2026) removed them. Recovered archives: gold 72f32db (10 events, UID `fast-DATE-N`), gold f1b7d61 (10 events, `fast-gold-DATE-N`; all 10 UIDs differ from 72f32db for identical date and summary), silver f1b7d61 (23 events). Full refreshes in disposable checkouts regenerated 29 gold and 23 silver events at baseline 78a23a3 and at the candidate. Date, item and summary are identical on both sides (29/29 and 23/23).
+
+Using the regenerated item texts as input (`tools/phase3b2_ics_continuity.py`, local):
+- The legacy formula `abs(hash(item)) % 10**6` changes in 29/29 gold and 23/23 silver events between two fresh processes (PYTHONHASHSEED 1 and 137). This reproduces the 29/23 instability at the level of the real inputs, not only for one expression.
+- The candidate SHA-256 identifier changes in 0 events, and the candidate files' UIDs equal the recomputed values 52/52.
+
+Continuity of the archived published events to the candidate, keyed on metal, DTSTART and item text: 33 rows continue (all 23 silver and 5 gold in each archive version). 10 rows (5 distinct gold events, each in both archive versions) have no candidate match. Their item text changed before Phase 3B.2: the 9 Dec karaka rules entered the watch-window text, and two dates no longer occur. The mapping is in [phase3b2_ics_continuity.json](phase3b2_ics_continuity.json).
+
+Under the identity policy above, every archived legacy UID is already unreproducible: the original process seeds were random. Migration therefore means publishing the candidate UIDs and sending `STATUS:CANCELLED` for each archived UID. Both steps are deferred until a live feed is confirmed and Google, Apple and Outlook round trips have been tested. No feed was found in the repository (the files were last published 22 Nov and deleted 27 Nov). Status: identity reproduction PASS (self-assessed); live migration not executed and not authorized.

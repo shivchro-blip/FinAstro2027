@@ -1,0 +1,460 @@
+{
+ "archives": [
+  {
+   "metal": "gold",
+   "commit": "72f32db",
+   "events": 10,
+   "unique_uids": 10,
+   "sha256": "236ac3025eda075ff8bb067d32c546015f50a2ba182e9ea760861b922186d1f0"
+  },
+  {
+   "metal": "gold",
+   "commit": "f1b7d61",
+   "events": 10,
+   "unique_uids": 10,
+   "sha256": "5dc7afbc9e81ed87488f5dc5750d03a499b15356f4192c46138a135928f1302e"
+  },
+  {
+   "metal": "silver",
+   "commit": "f1b7d61",
+   "events": 23,
+   "unique_uids": 23,
+   "sha256": "6e01a80ae5ad3165a203406be117711fbf131b3f8ec7b590ec76b81d0b60e130"
+  }
+ ],
+ "baseline": {
+  "gold": {
+   "events": 29,
+   "unique_uids": 29,
+   "items_parsed": 29,
+   "legacy_uids_changed_between_seeds": 29,
+   "candidate_uids_changed_between_seeds": 0,
+   "file_uids_equal_candidate_formula": 0,
+   "sha256": "e5933f0eb0406da0671be485ceebc3678b687a1e1acb3f0ac44e0175134c5693"
+  },
+  "silver": {
+   "events": 23,
+   "unique_uids": 23,
+   "items_parsed": 23,
+   "legacy_uids_changed_between_seeds": 23,
+   "candidate_uids_changed_between_seeds": 0,
+   "file_uids_equal_candidate_formula": 0,
+   "sha256": "577d5417fbf0a9a4527595a4fe9438c6ae78a3f99af221d9a41b84d7902d9618"
+  }
+ },
+ "candidate": {
+  "gold": {
+   "events": 29,
+   "unique_uids": 29,
+   "items_parsed": 29,
+   "legacy_uids_changed_between_seeds": 29,
+   "candidate_uids_changed_between_seeds": 0,
+   "file_uids_equal_candidate_formula": 29,
+   "sha256": "fefaf0ae8e231c6688b2b83a90d043a221f2f01885ce09b1160bf8832aae1a2d"
+  },
+  "silver": {
+   "events": 23,
+   "unique_uids": 23,
+   "items_parsed": 23,
+   "legacy_uids_changed_between_seeds": 23,
+   "candidate_uids_changed_between_seeds": 0,
+   "file_uids_equal_candidate_formula": 23,
+   "sha256": "b6406d41987bfc33c7730b82121f6b64516bfd98bad1381b32ff1d5c15d8c188"
+  }
+ },
+ "continuity": [
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-01-22-623159@finastro2027",
+   "dtstart": "20270122",
+   "item": "Big-move watch: Jupiter changes nakshatra; Jupiter changes sign; full moon",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-03-22-184701@finastro2027",
+   "dtstart": "20270322",
+   "item": "Big-move watch: Saturn combustion begins; full moon",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-03-23-184701@finastro2027",
+   "dtstart": "20270323",
+   "item": "Big-move watch: Saturn combustion begins; full moon",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-07-19-997846@finastro2027",
+   "dtstart": "20270719",
+   "item": "Venus combust in East \u2013 Gemini / Punarvasu",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-07-19-2256a69b8bd1c9651647@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-07-20-997846@finastro2027",
+   "dtstart": "20270720",
+   "item": "Venus combust in East \u2013 Gemini / Punarvasu",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-07-20-2256a69b8bd1c9651647@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-08-30-89611@finastro2027",
+   "dtstart": "20270830",
+   "item": "Single lead: Jupiter changes nakshatra",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-08-30-814db3e77efac16b9c36@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-09-06-311523@finastro2027",
+   "dtstart": "20270906",
+   "item": "Venus rises in West \u2013 Leo / Uttara Phalguni with Sun (qualified: sharp upturn after a small dip)",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-09-06-a2b87f1b3538156ca083@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-09-07-311523@finastro2027",
+   "dtstart": "20270907",
+   "item": "Venus rises in West \u2013 Leo / Uttara Phalguni with Sun (qualified: sharp upturn after a small dip)",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-09-07-a2b87f1b3538156ca083@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-11-25-5600@finastro2027",
+   "dtstart": "20271125",
+   "item": "Single lead: Jupiter changes sign",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "72f32db",
+   "old_uid": "fast-2027-11-26-5600@finastro2027",
+   "dtstart": "20271126",
+   "item": "Single lead: Jupiter changes sign",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-01-22-508551@finastro2027",
+   "dtstart": "20270122",
+   "item": "Big-move watch: Jupiter changes nakshatra; Jupiter changes sign; full moon",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-03-22-864538@finastro2027",
+   "dtstart": "20270322",
+   "item": "Big-move watch: Saturn combustion begins; full moon",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-03-23-864538@finastro2027",
+   "dtstart": "20270323",
+   "item": "Big-move watch: Saturn combustion begins; full moon",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-07-19-768273@finastro2027",
+   "dtstart": "20270719",
+   "item": "Venus combust in East \u2013 Gemini / Punarvasu",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-07-19-2256a69b8bd1c9651647@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-07-20-768273@finastro2027",
+   "dtstart": "20270720",
+   "item": "Venus combust in East \u2013 Gemini / Punarvasu",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-07-20-2256a69b8bd1c9651647@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-08-30-138211@finastro2027",
+   "dtstart": "20270830",
+   "item": "Single lead: Jupiter changes nakshatra",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-08-30-814db3e77efac16b9c36@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-09-06-483716@finastro2027",
+   "dtstart": "20270906",
+   "item": "Venus rises in West \u2013 Leo / Uttara Phalguni with Sun (qualified: sharp upturn after a small dip)",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-09-06-a2b87f1b3538156ca083@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-09-07-483716@finastro2027",
+   "dtstart": "20270907",
+   "item": "Venus rises in West \u2013 Leo / Uttara Phalguni with Sun (qualified: sharp upturn after a small dip)",
+   "status": "continuing",
+   "new_uid": "fast-gold-2027-09-07-a2b87f1b3538156ca083@finastro2027"
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-11-25-550496@finastro2027",
+   "dtstart": "20271125",
+   "item": "Single lead: Jupiter changes sign",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "gold",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-gold-2027-11-26-550496@finastro2027",
+   "dtstart": "20271126",
+   "item": "Single lead: Jupiter changes sign",
+   "status": "retired_or_changed",
+   "new_uid": null
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2026-12-29-708588@finastro2027",
+   "dtstart": "20261229",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "status": "continuing",
+   "new_uid": "fast-silver-2026-12-29-488d1ec4c82bf2a18877@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2026-12-30-708588@finastro2027",
+   "dtstart": "20261230",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "status": "continuing",
+   "new_uid": "fast-silver-2026-12-30-488d1ec4c82bf2a18877@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2026-12-31-708588@finastro2027",
+   "dtstart": "20261231",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "status": "continuing",
+   "new_uid": "fast-silver-2026-12-31-488d1ec4c82bf2a18877@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-02-09-373562@finastro2027",
+   "dtstart": "20270209",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Mercury-Mars opposition",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-02-09-75f82b8b638b47e3d4ba@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-02-10-373562@finastro2027",
+   "dtstart": "20270210",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Mercury-Mars opposition",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-02-10-75f82b8b638b47e3d4ba@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-03-29-302075@finastro2027",
+   "dtstart": "20270329",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Mercury-Mars opposition; Venus-Jupiter opposition; Saturn combustion begins",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-03-29-482700893fb72583f2eb@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-03-30-302075@finastro2027",
+   "dtstart": "20270330",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Mercury-Mars opposition; Venus-Jupiter opposition; Saturn combustion begins",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-03-30-482700893fb72583f2eb@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-03-31-302075@finastro2027",
+   "dtstart": "20270331",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Jupiter retrograde; Jupiter aspects the Sun; Mercury-Mars opposition; Venus-Jupiter opposition; Saturn combustion begins",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-03-31-482700893fb72583f2eb@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-04-28-758972@finastro2027",
+   "dtstart": "20270428",
+   "item": "Single lead: Mercury in Aries or Virgo [Bearish]",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-04-28-63522b18830d53ccbe61@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-04-29-758972@finastro2027",
+   "dtstart": "20270429",
+   "item": "Single lead: Mercury in Aries or Virgo [Bearish]",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-04-29-63522b18830d53ccbe61@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-05-27-403488@finastro2027",
+   "dtstart": "20270527",
+   "item": "Single lead: Saturn aspects the Sun",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-05-27-306704e74299230f7968@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-05-28-403488@finastro2027",
+   "dtstart": "20270528",
+   "item": "Single lead: Saturn aspects the Sun",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-05-28-306704e74299230f7968@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-06-11-963738@finastro2027",
+   "dtstart": "20270611",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Saturn aspects the Sun; Venus with the Sun; Venus-Uranus conjunction",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-06-11-849531398901059cf4ef@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-09-06-758972@finastro2027",
+   "dtstart": "20270906",
+   "item": "Single lead: Mercury in Aries or Virgo [Bearish]",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-09-06-63522b18830d53ccbe61@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-09-07-758972@finastro2027",
+   "dtstart": "20270907",
+   "item": "Single lead: Mercury in Aries or Virgo [Bearish]",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-09-07-63522b18830d53ccbe61@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-09-16-758972@finastro2027",
+   "dtstart": "20270916",
+   "item": "Single lead: Mercury in Aries or Virgo [Bearish]",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-09-16-63522b18830d53ccbe61@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-09-17-758972@finastro2027",
+   "dtstart": "20270917",
+   "item": "Single lead: Mercury in Aries or Virgo [Bearish]",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-09-17-63522b18830d53ccbe61@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-09-06-542490@finastro2027",
+   "dtstart": "20270906",
+   "item": "Venus rises in West \u2013 Leo / Uttara Phalguni with Sun (qualified: sharp upturn after a small dip)",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-09-06-a2b87f1b3538156ca083@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-09-07-542490@finastro2027",
+   "dtstart": "20270907",
+   "item": "Venus rises in West \u2013 Leo / Uttara Phalguni with Sun (qualified: sharp upturn after a small dip)",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-09-07-a2b87f1b3538156ca083@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-10-21-938887@finastro2027",
+   "dtstart": "20271021",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Venus with the Sun; Mercury in Aries or Virgo [Bearish]; Saturn aspects the Sun",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-10-21-888303b351f30c990177@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-10-22-938887@finastro2027",
+   "dtstart": "20271022",
+   "item": "Big-move watch: Retrograde Mercury or Jupiter [Bullish]; Venus with the Sun; Mercury in Aries or Virgo [Bearish]; Saturn aspects the Sun",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-10-22-888303b351f30c990177@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-12-20-27747@finastro2027",
+   "dtstart": "20271220",
+   "item": "Big-move watch: Mars in Sagittarius; Mars with the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-12-20-30cb6162d89a6bc49855@finastro2027"
+  },
+  {
+   "metal": "silver",
+   "archive_commit": "f1b7d61",
+   "old_uid": "fast-silver-2027-12-21-27747@finastro2027",
+   "dtstart": "20271221",
+   "item": "Big-move watch: Mars in Sagittarius; Mars with the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "status": "continuing",
+   "new_uid": "fast-silver-2027-12-21-30cb6162d89a6bc49855@finastro2027"
+  }
+ ],
+ "candidate_only": 24,
+ "continuity_summary": {
+  "continuing": 33,
+  "ambiguous": 0,
+  "retired_or_changed": 10
+ }
+}

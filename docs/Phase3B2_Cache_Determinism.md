@@ -32,3 +32,6 @@ This safeguard covers the general-market event cache only. The combined
 probability's market label history and other caches still need separate
 provenance migration and cold/warm replay. No old published archive was
 replaced by the source-code commit.
+
+## Cold-build determinism, 2026-12-16 (Workstreams C/D, local)
+`tools/build_year.py 2006` was built cold twice per revision in fresh processes with different PYTHONHASHSEED (1 / 987), TZ (UTC / Asia/Kolkata), working directory and `LC_ALL=C`. All four outputs, plus the copies each full refresh built inside its own run, are byte-identical: JSON SHA-256 304c3955…, summary 55a88955…, 6,787 records. All 29 astronomy year layers 1999–2027 built by the two independent full refreshes are byte-identical between baseline 78a23a3 and candidate (e.g. 1999 1f13d75d…, 2027 dc62a71c…). The Phase 3B.2 changes therefore act only in the detector sampling and refinement layer (`finastro/pdfref/engine.py`), not in the astronomy cache. Still open: cache sidecar migration for previously published caches and numerical replay of the label-history caches across processes.

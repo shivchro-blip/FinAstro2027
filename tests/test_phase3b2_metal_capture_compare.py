@@ -59,3 +59,21 @@ def test_probe_screen_one_year_has_no_omissions():
     r = s.screen(2006, 2007)
     assert (r["probes"], r["flagged"], r["window_predicates"]) == (227, 21, 588)
     assert r["omitted"] == 0
+
+
+def test_sweep_pairing_matches_quadratic():
+    import random
+    random.seed(3)
+    b, c = [], []
+    for k in range(200):
+        s = 978307200 + k * 50000 + random.randint(0, 40000)
+        e = s + random.randint(600, 200000)
+        iso = lambda x: __import__("datetime").datetime.fromtimestamp(x, __import__("datetime").timezone.utc).isoformat()
+        r = random.choice("abc")
+        b.append(ev(r, iso(s), iso(e)))
+        if random.random() < 0.9:
+            d = random.choice([0, 0, -11, -28, 3])
+            c.append(ev(r, iso(s + d), iso(e + d)))
+    p1 = m.pair(b, c)
+    p2 = m.pair_sweep(b, c)
+    assert sorted(p1[0]) == sorted(p2[0]) and sorted(p1[1]) == sorted(p2[1]) and sorted(p1[2]) == sorted(p2[2])
