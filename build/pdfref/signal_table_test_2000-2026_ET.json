@@ -2,14 +2,14 @@
  "recent": [
   {
    "date": "2026-08-03",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": -0.402
   },
   {
    "date": "2026-08-04",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": 1.518
   },
   {
@@ -98,32 +98,32 @@
   },
   {
    "date": "2026-08-25",
-   "sig": "Bullish",
+   "sig": "Bearish",
    "st": "Low",
    "ret": -0.07
   },
   {
    "date": "2026-08-26",
-   "sig": "Bullish",
+   "sig": "Bearish",
    "st": "Low",
    "ret": -0.878
   },
   {
    "date": "2026-08-27",
-   "sig": "Bullish",
+   "sig": "Bearish",
    "st": "Low",
    "ret": 0.23
   },
   {
    "date": "2026-08-28",
-   "sig": "Bullish",
+   "sig": "Bearish",
    "st": "Low",
    "ret": -2.875
   },
   {
    "date": "2026-08-31",
-   "sig": "Bullish",
-   "st": "Low",
+   "sig": null,
+   "st": null,
    "ret": -1.068
   },
   {
@@ -152,44 +152,44 @@
   },
   {
    "date": "2026-09-08",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": -0.84
   },
   {
    "date": "2026-09-09",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": 0.489
   },
   {
    "date": "2026-09-10",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": -1.197
   },
   {
    "date": "2026-09-11",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": 0.036
   },
   {
    "date": "2026-09-14",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": -1.293
   },
   {
    "date": "2026-09-15",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": -0.439
   },
   {
    "date": "2026-09-16",
-   "sig": null,
-   "st": null,
+   "sig": "Volatile",
+   "st": "Low",
    "ret": 1.262
   },
   {
@@ -218,20 +218,20 @@
   },
   {
    "date": "2026-09-23",
-   "sig": null,
-   "st": null,
+   "sig": "Bearish",
+   "st": "Low",
    "ret": -1.325
   },
   {
    "date": "2026-09-24",
-   "sig": null,
-   "st": null,
+   "sig": "Bearish",
+   "st": "Low",
    "ret": -0.472
   },
   {
    "date": "2026-09-25",
-   "sig": null,
-   "st": null,
+   "sig": "Bearish",
+   "st": "Low",
    "ret": 0.54
   },
   {
@@ -478,34 +478,34 @@
  "pooled": {
   "in_sample": {
    "Bullish": {
-    "worked": 162,
-    "decided": 263,
-    "hit": 62,
+    "worked": 195,
+    "decided": 324,
+    "hit": 60,
     "base": 56,
-    "p": 0.038
+    "p": 0.055
    },
    "Bearish": {
-    "worked": 23,
-    "decided": 44,
-    "hit": 52,
-    "base": 42,
-    "p": 0.112
+    "worked": 57,
+    "decided": 125,
+    "hit": 46,
+    "base": 44,
+    "p": 0.399
    }
   },
   "walk_forward": {
    "Bullish": {
-    "worked": 61,
-    "decided": 102,
-    "hit": 60,
-    "base": 54,
-    "p": 0.127
+    "worked": 140,
+    "decided": 249,
+    "hit": 56,
+    "base": 53,
+    "p": 0.147
    },
    "Bearish": {
-    "worked": 40,
-    "decided": 85,
-    "hit": 47,
-    "base": 44,
-    "p": 0.326
+    "worked": 15,
+    "decided": 35,
+    "hit": 43,
+    "base": 47,
+    "p": 0.745
    }
   },
   "source_only": {
@@ -513,8 +513,8 @@
     "worked": 38,
     "decided": 57,
     "hit": 67,
-    "base": 56,
-    "p": 0.058
+    "base": 55,
+    "p": 0.042
    }
   }
  },
@@ -522,282 +522,268 @@
   {
    "signal": "Bullish",
    "strength": "High",
-   "episodes": 98,
-   "days": 405,
-   "worked": 52,
-   "decided": 83,
-   "hit": 63,
+   "episodes": 149,
+   "days": 510,
+   "worked": 74,
+   "decided": 122,
+   "hit": 61,
+   "base": 55,
+   "p": 0.144,
+   "avg": 0.49,
+   "d_hit": 61,
+   "d_base": 55
+  },
+  {
+   "signal": "Bullish",
+   "strength": "Moderate",
+   "episodes": 259,
+   "days": 737,
+   "worked": 121,
+   "decided": 202,
+   "hit": 60,
    "base": 56,
-   "p": 0.147,
-   "avg": 0.5,
+   "p": 0.139,
+   "avg": 0.44,
    "d_hit": 59,
    "d_base": 56
   },
   {
    "signal": "Bullish",
-   "strength": "Moderate",
-   "episodes": 214,
-   "days": 699,
-   "worked": 110,
-   "decided": 180,
-   "hit": 61,
-   "base": 56,
-   "p": 0.104,
-   "avg": 0.65,
-   "d_hit": 61,
-   "d_base": 57
-  },
-  {
-   "signal": "Bullish",
    "strength": "Low",
-   "episodes": 459,
-   "days": 2581,
-   "worked": 212,
-   "decided": 386,
+   "episodes": 485,
+   "days": 2237,
+   "worked": 225,
+   "decided": 408,
    "hit": 55,
-   "base": 57,
-   "p": 0.812,
-   "avg": 0.32,
+   "base": 56,
+   "p": 0.718,
+   "avg": 0.29,
    "d_hit": 56,
    "d_base": 57
   },
   {
    "signal": "Bearish",
    "strength": "High",
-   "episodes": 1,
-   "days": 1,
-   "worked": 0,
-   "decided": 1,
-   "hit": 0,
-   "base": 45,
-   "p": 1.0,
-   "avg": 1.19,
-   "d_hit": 0,
-   "d_base": 45
+   "episodes": 3,
+   "days": 3,
+   "worked": 1,
+   "decided": 3,
+   "hit": 33,
+   "base": 47,
+   "p": 0.848,
+   "avg": 0.18,
+   "d_hit": 33,
+   "d_base": 47
   },
   {
    "signal": "Bearish",
    "strength": "Moderate",
-   "episodes": 54,
-   "days": 108,
-   "worked": 23,
-   "decided": 43,
-   "hit": 53,
-   "base": 42,
-   "p": 0.091,
-   "avg": -0.46,
-   "d_hit": 45,
-   "d_base": 43
-  },
-  {
-   "signal": "Bearish",
-   "strength": "Low",
-   "episodes": 148,
-   "days": 402,
-   "worked": 50,
-   "decided": 120,
-   "hit": 42,
-   "base": 42,
-   "p": 0.57,
-   "avg": 0.0,
-   "d_hit": 46,
-   "d_base": 41
-  },
-  {
-   "signal": "Volatile",
-   "strength": "Low",
-   "episodes": 98,
-   "days": 0,
-   "big": 20,
-   "big_exp": 17.0
-  }
- ],
- "in_sample_2013": [
-  {
-   "signal": "Bullish",
-   "strength": "High",
-   "episodes": 54,
-   "days": 215,
-   "worked": 25,
-   "decided": 42,
-   "hit": 60,
-   "base": 54,
-   "p": 0.274,
-   "avg": 0.48,
-   "d_hit": 60,
-   "d_base": 54
-  },
-  {
-   "signal": "Bullish",
-   "strength": "Moderate",
-   "episodes": 107,
-   "days": 340,
-   "worked": 52,
-   "decided": 88,
-   "hit": 59,
-   "base": 54,
-   "p": 0.193,
-   "avg": 0.39,
-   "d_hit": 54,
-   "d_base": 55
-  },
-  {
-   "signal": "Bullish",
-   "strength": "Low",
-   "episodes": 230,
-   "days": 1306,
-   "worked": 103,
-   "decided": 189,
-   "hit": 54,
-   "base": 56,
-   "p": 0.661,
-   "avg": 0.33,
-   "d_hit": 55,
-   "d_base": 55
-  },
-  {
-   "signal": "Bearish",
-   "strength": "High",
-   "episodes": 1,
-   "days": 1,
-   "worked": 0,
-   "decided": 1,
-   "hit": 0,
-   "base": 45,
-   "p": 1.0,
-   "avg": 1.19,
-   "d_hit": 0,
-   "d_base": 45
-  },
-  {
-   "signal": "Bearish",
-   "strength": "Moderate",
-   "episodes": 28,
-   "days": 61,
-   "worked": 11,
-   "decided": 23,
-   "hit": 48,
-   "base": 42,
-   "p": 0.369,
-   "avg": 0.24,
+   "episodes": 155,
+   "days": 354,
+   "worked": 56,
+   "decided": 122,
+   "hit": 46,
+   "base": 44,
+   "p": 0.384,
+   "avg": -0.08,
    "d_hit": 44,
    "d_base": 43
   },
   {
    "signal": "Bearish",
    "strength": "Low",
-   "episodes": 69,
-   "days": 196,
-   "worked": 23,
-   "decided": 55,
-   "hit": 42,
-   "base": 42,
-   "p": 0.576,
-   "avg": -0.14,
-   "d_hit": 47,
-   "d_base": 41
+   "episodes": 287,
+   "days": 679,
+   "worked": 103,
+   "decided": 234,
+   "hit": 44,
+   "base": 43,
+   "p": 0.397,
+   "avg": 0.04,
+   "d_hit": 43,
+   "d_base": 43
   },
   {
    "signal": "Volatile",
    "strength": "Low",
-   "episodes": 52,
+   "episodes": 258,
    "days": 0,
-   "big": 8,
-   "big_exp": 8.8
+   "big": 54,
+   "big_exp": 60.4
+  }
+ ],
+ "in_sample_2013": [
+  {
+   "signal": "Bullish",
+   "strength": "High",
+   "episodes": 86,
+   "days": 295,
+   "worked": 37,
+   "decided": 66,
+   "hit": 56,
+   "base": 52,
+   "p": 0.31,
+   "avg": 0.22,
+   "d_hit": 59,
+   "d_base": 53
+  },
+  {
+   "signal": "Bullish",
+   "strength": "Moderate",
+   "episodes": 135,
+   "days": 387,
+   "worked": 60,
+   "decided": 106,
+   "hit": 57,
+   "base": 53,
+   "p": 0.249,
+   "avg": 0.25,
+   "d_hit": 53,
+   "d_base": 54
+  },
+  {
+   "signal": "Bullish",
+   "strength": "Low",
+   "episodes": 256,
+   "days": 1179,
+   "worked": 115,
+   "decided": 213,
+   "hit": 54,
+   "base": 54,
+   "p": 0.535,
+   "avg": 0.22,
+   "d_hit": 55,
+   "d_base": 54
+  },
+  {
+   "signal": "Bearish",
+   "strength": "High",
+   "episodes": 2,
+   "days": 2,
+   "worked": 1,
+   "decided": 2,
+   "hit": 50,
+   "base": 50,
+   "p": 0.754,
+   "avg": -0.63,
+   "d_hit": 50,
+   "d_base": 50
+  },
+  {
+   "signal": "Bearish",
+   "strength": "Moderate",
+   "episodes": 83,
+   "days": 194,
+   "worked": 28,
+   "decided": 67,
+   "hit": 42,
+   "base": 46,
+   "p": 0.772,
+   "avg": 0.2,
+   "d_hit": 41,
+   "d_base": 44
+  },
+  {
+   "signal": "Bearish",
+   "strength": "Low",
+   "episodes": 148,
+   "days": 363,
+   "worked": 55,
+   "decided": 114,
+   "hit": 48,
+   "base": 45,
+   "p": 0.286,
+   "avg": -0.08,
+   "d_hit": 47,
+   "d_base": 45
+  },
+  {
+   "signal": "Volatile",
+   "strength": "Low",
+   "episodes": 128,
+   "days": 0,
+   "big": 21,
+   "big_exp": 27.5
   }
  ],
  "walk_forward": [
   {
    "signal": "Bullish",
    "strength": "High",
-   "episodes": 37,
-   "days": 142,
-   "worked": 21,
-   "decided": 33,
-   "hit": 64,
-   "base": 53,
-   "p": 0.16,
-   "avg": 0.78,
-   "d_hit": 68,
-   "d_base": 54
+   "episodes": 101,
+   "days": 295,
+   "worked": 46,
+   "decided": 75,
+   "hit": 61,
+   "base": 52,
+   "p": 0.076,
+   "avg": 0.35,
+   "d_hit": 62,
+   "d_base": 52
   },
   {
    "signal": "Bullish",
    "strength": "Moderate",
-   "episodes": 87,
-   "days": 277,
-   "worked": 40,
-   "decided": 69,
-   "hit": 58,
-   "base": 54,
-   "p": 0.321,
-   "avg": 0.49,
-   "d_hit": 57,
-   "d_base": 54
+   "episodes": 215,
+   "days": 586,
+   "worked": 94,
+   "decided": 174,
+   "hit": 54,
+   "base": 53,
+   "p": 0.428,
+   "avg": 0.13,
+   "d_hit": 56,
+   "d_base": 53
   },
   {
    "signal": "Bullish",
    "strength": "Low",
-   "episodes": 190,
-   "days": 762,
-   "worked": 81,
-   "decided": 149,
-   "hit": 54,
-   "base": 55,
-   "p": 0.612,
-   "avg": 0.25,
-   "d_hit": 52,
+   "episodes": 290,
+   "days": 1214,
+   "worked": 116,
+   "decided": 227,
+   "hit": 51,
+   "base": 54,
+   "p": 0.862,
+   "avg": 0.08,
+   "d_hit": 54,
    "d_base": 55
   },
   {
    "signal": "Bearish",
-   "strength": "High",
-   "episodes": 6,
-   "days": 8,
-   "worked": 2,
-   "decided": 5,
-   "hit": 40,
-   "base": 45,
-   "p": 0.75,
-   "avg": 0.59,
-   "d_hit": 43,
-   "d_base": 44
-  },
-  {
-   "signal": "Bearish",
    "strength": "Moderate",
-   "episodes": 103,
-   "days": 236,
-   "worked": 38,
-   "decided": 80,
-   "hit": 48,
-   "base": 44,
-   "p": 0.329,
-   "avg": 0.29,
-   "d_hit": 39,
-   "d_base": 45
+   "episodes": 42,
+   "days": 69,
+   "worked": 15,
+   "decided": 35,
+   "hit": 43,
+   "base": 47,
+   "p": 0.748,
+   "avg": 0.44,
+   "d_hit": 38,
+   "d_base": 46
   },
   {
    "signal": "Bearish",
    "strength": "Low",
-   "episodes": 226,
-   "days": 775,
-   "worked": 76,
-   "decided": 172,
-   "hit": 44,
-   "base": 44,
-   "p": 0.517,
-   "avg": 0.31,
-   "d_hit": 43,
-   "d_base": 44
+   "episodes": 100,
+   "days": 225,
+   "worked": 39,
+   "decided": 80,
+   "hit": 49,
+   "base": 47,
+   "p": 0.404,
+   "avg": -0.09,
+   "d_hit": 44,
+   "d_base": 46
   },
   {
    "signal": "Volatile",
    "strength": "Low",
-   "episodes": 60,
+   "episodes": 75,
    "days": 0,
-   "big": 11,
-   "big_exp": 10.4
+   "big": 15,
+   "big_exp": 13.5
   }
  ],
  "source_only": [
@@ -809,11 +795,11 @@
    "worked": 19,
    "decided": 29,
    "hit": 66,
-   "base": 57,
-   "p": 0.217,
+   "base": 55,
+   "p": 0.183,
    "avg": 0.56,
    "d_hit": 57,
-   "d_base": 56
+   "d_base": 55
   },
   {
    "signal": "Bullish",
@@ -824,7 +810,7 @@
    "decided": 28,
    "hit": 68,
    "base": 54,
-   "p": 0.108,
+   "p": 0.098,
    "avg": 1.03,
    "d_hit": 65,
    "d_base": 57
@@ -837,8 +823,8 @@
    "worked": 157,
    "decided": 268,
    "hit": 59,
-   "base": 58,
-   "p": 0.408,
+   "base": 57,
+   "p": 0.373,
    "avg": 0.56,
    "d_hit": 57,
    "d_base": 57
@@ -851,25 +837,25 @@
    "worked": 4,
    "decided": 12,
    "hit": 33,
-   "base": 43,
-   "p": 0.834,
+   "base": 44,
+   "p": 0.844,
    "avg": 0.74,
    "d_hit": 41,
-   "d_base": 42
+   "d_base": 43
   }
  ],
- "n_leads_h1": 14,
+ "n_leads_h1": 7,
  "fast_h1": [
-  "Sun changes nakshatra (\u00b11 day)",
-  "Venus retrograde"
+  "Moon aspected by Saturn",
+  "Moon opposite Saturn"
  ],
  "day_share": {
-  "Bullish Low": 2581,
-  "Volatile Low": 327,
-  "Bearish Moderate": 108,
-  "Bearish Low": 403,
-  "Bullish Moderate": 699,
-  "Bullish High": 405,
-  "Bearish High": 1
+  "Volatile Low": 1166,
+  "Bullish Low": 2237,
+  "Bearish Low": 680,
+  "Bearish Moderate": 354,
+  "Bullish Moderate": 737,
+  "Bullish High": 510,
+  "Bearish High": 3
  }
 }

@@ -12,7 +12,7 @@ Phase 3B.2 found and fixed three classes of astronomical defect and showed they 
 
 **Financial and research impact (no refit, identical prices):** every recorded conclusion is unchanged. S&P 500 and Sensex stay at chance; the gold and silver label tables (and so the gold Moderate/High trading-test input) are identical; U1, A10, U3, B1, the Mercury/Revati/Pushya/Anuradha/Ardra subsets and the combined probability are unchanged. Three marginal threshold effects are reported as provisional sensitivity: one S&P rule status, the Sensex walk-forward selection (15 → 14 rules, still at chance) and one silver rule verdict (Mixed → Failed).
 
-**Production:** baseline, candidate and the final code revision (f053e89) each refreshed end to end; the final run completed every production step unaided. 2027 monthly calls: 0 signal or strength changes. 2027 master calendar +3 events, moon layer +12. Three page-regression pins change and need your approval to update. Nothing outside `build/pdfref/` and `reports/` changes.
+**Production:** baseline, candidate and the final code revision (f053e89) each refreshed end to end; the final run completed every production step unaided. 2027 monthly calls: 0 signal or strength changes. 2027 master calendar +3 events, moon layer +12. Three page-regression pins changed; you approved the update on 17 Dec and the refreshed outputs are committed with them. Nothing outside `build/pdfref/` and `reports/` changes.
 
 ## 2. Workstream results (details in the linked documents)
 
@@ -53,15 +53,15 @@ PASS = supported by actual applicable evidence; FAIL = demonstrated defect or un
 | E2 | Live client migration | BLOCKED | — | — | ICS Migration | no live feed exists; not authorized | Google/Apple/Outlook round trips; user decision on 2027 master UID scheme |
 | F1 | Historical financial impact quantified | PASS | 85167ba vs 78a23a3 | unchanged scorers, identical prices | `phase3b2_financial_impact.json`, CI replay 49912063269 | see Financial Impact | risk-adjusted measures and intervals not added (pooled outcomes are not independent trades) |
 | G1 | Prior research reassessed | PASS (A10 aspect-only partial) | 85167ba, f053e89 | event-level comparison, original pipeline replay, independent `sky.py` replay | Research Reassessment | all conclusions unchanged; `sky.py` windows and solar boundaries byte-identical to archive | Phase 3A A10 aspect-only generator not in repo; Phase 3A stats by input identity |
-| H1 | Full production integration | FAIL (approval) | f053e89 | end-to-end refresh of baseline, candidate and final revision | Integration, `phase3b2_final_refresh.json` | 80/80 production steps; post-test steps rc 0; 3 pinned tests fail by design | update the 3 pins after your approval |
+| H1 | Full production integration | PASS | f053e89 outputs, pins updated with your approval (17 Dec) | end-to-end refresh of baseline, candidate and final revision; refreshed outputs committed with the new pins | Integration, `phase3b2_final_refresh.json` | 80/80 production steps; post-test steps rc 0; pins now 2,298 events, table 799e8b67…, Sensex 586/360 | the 12 open 2027 call files are among the committed outputs (signals unchanged; tally text and freeze stamps) |
 | I1 | Frozen archives and weights protected | PASS | both | before/after SHA-256 inventories | `int_*.sha256` in evidence ZIP | only `build/pdfref/`, `reports/` change; no frozen call file exists yet for 2027 months | open 2027 call files would be rewritten by a post-merge refresh |
 | J1 | Performance assessed | PASS (measured), BLOCKED (controlled repeat) | 85167ba, ee446f5, f053e89 | refresh timings, detector profile | Integration, §4 | refresh 1.67× (candidate), 1.62× (final); detector 2.55× → 2.0× after ee446f5 | dedicated runner needed for repeated controlled runs |
 | K1 | CI reliability | BLOCKED | — | workflow inspection | CI Reliability | proposal only; protection API 403 | owner to confirm required checks |
 | L1 | Phase 3C protocol only | PASS | — | document | Phase 3C Protocol | written; no outcomes inspected | — |
-| M1 | Final regression at final code | PASS (committed outputs); FAIL by design in the refreshed tree | f053e89 code, branch head tree | `pytest tests/` locally and in CI | §4 | 330 passed, 1 skipped at the branch head; refreshed tree 326 passed, 3 pinned failures | CI on the newly pushed head to be confirmed |
+| M1 | Final regression at final code | PASS | f053e89 code, branch head with refreshed outputs | `pytest tests/` locally on committed outputs and with `FINASTRO_TEST_BUILD=1`, and in CI | §4 | 331 passed, 1 skipped; build-copy page tests 37 passed | CI on the pushed head to be confirmed |
 | M2 | Independent final review | BLOCKED | — | — | — | no separate reviewer in this session | reviewer to update ACCEPTANCE.md |
 
-**Phase 3B.2 is not complete**: A4 and H1 are FAIL and E2, K1 and M2 are BLOCKED. Each needs either your decision (A4, E2, H1 pins, K1) or an independent reviewer (M2).
+**Phase 3B.2 is not complete**: A4 is FAIL and E2, K1 and M2 are BLOCKED. Each needs either your decision (A4, E2, K1) or an independent reviewer (M2).
 
 ## 4. Final-revision refresh (f053e89)
 
@@ -82,7 +82,7 @@ At the branch head (this commit's tree, committed outputs) `pytest tests/` gives
 
 ## 5. Decisions needed from you
 1. D9/single-primitive resolution: keep 30 s, or authorise 1 s with a versioned replay.
-2. Approve updating the three page-regression pins (2027 calendar 2,298 events and table hash; Sensex record 586/360).
+2. ~~Approve updating the three page-regression pins~~ — approved 17 Dec 2026 and done: refreshed f053e89 outputs committed with pins 2,298 events, table 799e8b67…, Sensex 586/360.
 3. ICS: keep content-hash UIDs for the 2027 master (1,337 change on this fix) or move to a stable rule-plus-date identity; live migration only once a feed exists.
 4. After a merge, refreshing before 31 Dec rewrites the open 2027 monthly call files (signals unchanged on this evidence).
 5. CI gating proposal (`Phase3B2_CI_Reliability.md`).

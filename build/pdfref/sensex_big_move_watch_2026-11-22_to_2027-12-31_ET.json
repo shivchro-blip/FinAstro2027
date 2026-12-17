@@ -7,10 +7,10 @@
   "split": "2013-11-20",
   "n_leads": 95,
   "n_held": 52,
-  "pooled_obs": 1231,
-  "pooled_exp": 1124.7,
+  "pooled_obs": 1232,
+  "pooled_exp": 1125.6,
   "pooled_lift": 1.09,
-  "pooled_p": 0.000803131026361845,
+  "pooled_p": 0.0007984117597630963,
   "leads": [
    {
     "factor": "Event: Venus leaves combustion",
@@ -283,9 +283,9 @@
     "h1_exp": 23.3,
     "h1_lift": 1.59,
     "h1_p": 0.0053208342741326575,
-    "h2_obs": 3,
-    "h2_exp": 6.8,
-    "h2_lift": 0.44,
+    "h2_obs": 4,
+    "h2_exp": 6.9,
+    "h2_lift": 0.58,
     "held": false
    },
    {
@@ -608,17 +608,17 @@
     "h1_lift": 1.25,
     "h1_p": 0.039604722656871094,
     "h2_obs": 18,
-    "h2_exp": 17.0,
-    "h2_lift": 1.06,
+    "h2_exp": 17.1,
+    "h2_lift": 1.05,
     "held": true
    },
    {
     "factor": "Rule: Moon-Mars 4/10 (Kendra) [Bearish]",
     "side": "any",
-    "h1_obs": 141,
-    "h1_exp": 117.7,
+    "h1_obs": 142,
+    "h1_exp": 118.2,
     "h1_lift": 1.2,
-    "h1_p": 0.020070904925727162,
+    "h1_p": 0.018224547987266693,
     "h2_obs": 35,
     "h2_exp": 31.2,
     "h2_lift": 1.12,
@@ -627,10 +627,10 @@
    {
     "factor": "Rule: Moon-Mars 4/10 (Kendra) [Bearish]",
     "side": "down",
-    "h1_obs": 76,
-    "h1_exp": 58.0,
-    "h1_lift": 1.31,
-    "h1_p": 0.013175021250683039,
+    "h1_obs": 77,
+    "h1_exp": 58.2,
+    "h1_lift": 1.32,
+    "h1_p": 0.010374813963974105,
     "h2_obs": 21,
     "h2_exp": 17.0,
     "h2_lift": 1.24,
@@ -640,11 +640,11 @@
     "factor": "Rule: Moon-Mercury 4/10 (Kendra) [Bullish]",
     "side": "any",
     "h1_obs": 150,
-    "h1_exp": 128.0,
+    "h1_exp": 128.6,
     "h1_lift": 1.17,
-    "h1_p": 0.03081232349948737,
+    "h1_p": 0.03514672025882515,
     "h2_obs": 33,
-    "h2_exp": 30.8,
+    "h2_exp": 30.9,
     "h2_lift": 1.07,
     "held": true
    },
@@ -652,9 +652,9 @@
     "factor": "Rule: Moon-Mercury 4/10 (Kendra) [Bullish]",
     "side": "up",
     "h1_obs": 83,
-    "h1_exp": 64.2,
+    "h1_exp": 64.5,
     "h1_lift": 1.29,
-    "h1_p": 0.013514570093702938,
+    "h1_p": 0.015152365297758985,
     "h2_obs": 17,
     "h2_exp": 14.1,
     "h2_lift": 1.21,
@@ -736,9 +736,9 @@
     "factor": "Rule: Sun-Mars conjunction in Navamsh (D9) [Bullish]",
     "side": "any",
     "h1_obs": 82,
-    "h1_exp": 64.6,
-    "h1_lift": 1.27,
-    "h1_p": 0.020594751253046106,
+    "h1_exp": 65.5,
+    "h1_lift": 1.25,
+    "h1_p": 0.02692686873744854,
     "h2_obs": 16,
     "h2_exp": 17.3,
     "h2_lift": 0.92,
@@ -748,9 +748,9 @@
     "factor": "Rule: Sun-Mars conjunction in Navamsh (D9) [Bullish]",
     "side": "up",
     "h1_obs": 49,
-    "h1_exp": 32.5,
-    "h1_lift": 1.51,
-    "h1_p": 0.004202579058854572,
+    "h1_exp": 33.0,
+    "h1_lift": 1.48,
+    "h1_p": 0.00550694220627912,
     "h2_obs": 9,
     "h2_exp": 8.0,
     "h2_lift": 1.12,
@@ -764,8 +764,8 @@
     "h1_lift": 1.16,
     "h1_p": 0.045453753456110024,
     "h2_obs": 36,
-    "h2_exp": 33.8,
-    "h2_lift": 1.07,
+    "h2_exp": 34.2,
+    "h2_lift": 1.05,
     "held": true
    },
    {
@@ -776,8 +776,8 @@
     "h1_lift": 1.23,
     "h1_p": 0.04341176787096834,
     "h2_obs": 15,
-    "h2_exp": 15.4,
-    "h2_lift": 0.97,
+    "h2_exp": 15.6,
+    "h2_lift": 0.96,
     "held": false
    },
    {
@@ -1986,6 +1986,28 @@
    "episodes": 29
   },
   {
+   "factor": "Rule: Sun-Mars conjunction in Navamsh (D9) [Bullish]",
+   "sides": [
+    {
+     "side": "up",
+     "obs": 58,
+     "exp": 41.1,
+     "lift": 1.41,
+     "p": 0.0072685635516146485,
+     "h1": 1.48,
+     "h2": 1.13,
+     "held": true
+    }
+   ],
+   "lean": "up",
+   "both_halves": true,
+   "outer": false,
+   "kind": "Rule",
+   "big_rate": 11.3,
+   "up_share": 59.2,
+   "episodes": 38
+  },
+  {
    "factor": "Rule: Venus-Rahu 3/11 (Trikadash) [Bullish]",
    "sides": [
     {
@@ -2136,6 +2158,38 @@
    "episodes": 53
   },
   {
+   "factor": "Rule: Moon-Mars 4/10 (Kendra) [Bearish]",
+   "sides": [
+    {
+     "side": "any",
+     "obs": 177,
+     "exp": 149.5,
+     "lift": 1.18,
+     "p": 0.015265351648983239,
+     "h1": 1.2,
+     "h2": 1.12,
+     "held": true
+    },
+    {
+     "side": "down",
+     "obs": 98,
+     "exp": 75.1,
+     "lift": 1.3,
+     "p": 0.006520146575320074,
+     "h1": 1.32,
+     "h2": 1.24,
+     "held": true
+    }
+   ],
+   "lean": "down",
+   "both_halves": true,
+   "outer": false,
+   "kind": "Rule",
+   "big_rate": 11.1,
+   "up_share": 44.6,
+   "episodes": 137
+  },
+  {
    "factor": "Rule: Mercury-Venus 3/11 (Trikadash) [Bullish]",
    "sides": [
     {
@@ -2168,70 +2222,6 @@
    "episodes": 68
   },
   {
-   "factor": "Rule: Moon-Mars 4/10 (Kendra) [Bearish]",
-   "sides": [
-    {
-     "side": "any",
-     "obs": 176,
-     "exp": 149.0,
-     "lift": 1.18,
-     "p": 0.016770158138895486,
-     "h1": 1.2,
-     "h2": 1.12,
-     "held": true
-    },
-    {
-     "side": "down",
-     "obs": 97,
-     "exp": 75.0,
-     "lift": 1.29,
-     "p": 0.008190673768253665,
-     "h1": 1.31,
-     "h2": 1.24,
-     "held": true
-    }
-   ],
-   "lean": "down",
-   "both_halves": true,
-   "outer": false,
-   "kind": "Rule",
-   "big_rate": 11.1,
-   "up_share": 44.9,
-   "episodes": 137
-  },
-  {
-   "factor": "Rule: Moon-Mercury 4/10 (Kendra) [Bullish]",
-   "sides": [
-    {
-     "side": "any",
-     "obs": 183,
-     "exp": 158.8,
-     "lift": 1.15,
-     "p": 0.03243395022652795,
-     "h1": 1.17,
-     "h2": 1.07,
-     "held": true
-    },
-    {
-     "side": "up",
-     "obs": 100,
-     "exp": 78.3,
-     "lift": 1.28,
-     "p": 0.010324131197612552,
-     "h1": 1.29,
-     "h2": 1.2,
-     "held": true
-    }
-   ],
-   "lean": "up",
-   "both_halves": true,
-   "outer": false,
-   "kind": "Rule",
-   "big_rate": 11.0,
-   "up_share": 54.6,
-   "episodes": 140
-  },
-  {
    "factor": "State: Mars in Aquarius",
    "sides": [
     {
@@ -2252,6 +2242,38 @@
    "big_rate": 11.6,
    "up_share": 58.2,
    "episodes": 20
+  },
+  {
+   "factor": "Rule: Moon-Mercury 4/10 (Kendra) [Bullish]",
+   "sides": [
+    {
+     "side": "any",
+     "obs": 183,
+     "exp": 159.6,
+     "lift": 1.15,
+     "p": 0.03688257838930653,
+     "h1": 1.17,
+     "h2": 1.07,
+     "held": true
+    },
+    {
+     "side": "up",
+     "obs": 100,
+     "exp": 78.7,
+     "lift": 1.27,
+     "p": 0.011565195819289054,
+     "h1": 1.29,
+     "h2": 1.2,
+     "held": true
+    }
+   ],
+   "lean": "up",
+   "both_halves": true,
+   "outer": false,
+   "kind": "Rule",
+   "big_rate": 10.9,
+   "up_share": 54.6,
+   "episodes": 140
   },
   {
    "factor": "Rule: Jupiter-Rahu 5/9 (Trine) (Strong Bullish Permutation Combination) [Bullish]",
@@ -2367,11 +2389,11 @@
     {
      "side": "down",
      "obs": 88,
-     "exp": 73.0,
-     "lift": 1.21,
-     "p": 0.0478515257560419,
+     "exp": 73.1,
+     "lift": 1.2,
+     "p": 0.048972934655391764,
      "h1": 1.25,
-     "h2": 1.06,
+     "h2": 1.05,
      "held": true
     }
    ],
@@ -2455,11 +2477,11 @@
     {
      "side": "any",
      "obs": 177,
-     "exp": 155.1,
+     "exp": 155.6,
      "lift": 1.14,
-     "p": 0.04528828850383759,
+     "p": 0.04885704545550751,
      "h1": 1.16,
-     "h2": 1.07,
+     "h2": 1.05,
      "held": true
     }
    ],
@@ -2730,38 +2752,6 @@
    "episodes": 14
   },
   {
-   "factor": "Rule: Sun-Mars conjunction in Navamsh (D9) [Bullish]",
-   "sides": [
-    {
-     "side": "any",
-     "obs": 98,
-     "exp": 82.0,
-     "lift": 1.2,
-     "p": 0.046568007804599465,
-     "h1": 1.27,
-     "h2": 0.92,
-     "held": false
-    },
-    {
-     "side": "up",
-     "obs": 58,
-     "exp": 40.6,
-     "lift": 1.43,
-     "p": 0.005762536757801695,
-     "h1": 1.51,
-     "h2": 1.13,
-     "held": true
-    }
-   ],
-   "lean": "up",
-   "both_halves": false,
-   "outer": false,
-   "kind": "Rule",
-   "big_rate": 11.4,
-   "up_share": 59.2,
-   "episodes": 38
-  },
-  {
    "factor": "State: Sun in Pisces",
    "sides": [
     {
@@ -2834,6 +2824,28 @@
    "big_rate": 12.2,
    "up_share": 47.9,
    "episodes": 77
+  },
+  {
+   "factor": "Rule: Mars-Herschel conjunction (same sign) [Bearish]",
+   "sides": [
+    {
+     "side": "up",
+     "obs": 41,
+     "exp": 30.1,
+     "lift": 1.36,
+     "p": 0.033334605695905184,
+     "h1": 1.59,
+     "h2": 0.58,
+     "held": false
+    }
+   ],
+   "lean": "up",
+   "both_halves": false,
+   "outer": false,
+   "kind": "Rule",
+   "big_rate": 10.7,
+   "up_share": 67.2,
+   "episodes": 23
   },
   {
    "factor": "Rule: Mercury-Rahu conjunction (same sign) (Strong Bullish Short Term Yoga'S) [Bullish]",
@@ -2942,28 +2954,6 @@
    "big_rate": 11.0,
    "up_share": 38.7,
    "episodes": 20
-  },
-  {
-   "factor": "Rule: Mars-Herschel conjunction (same sign) [Bearish]",
-   "sides": [
-    {
-     "side": "up",
-     "obs": 40,
-     "exp": 30.0,
-     "lift": 1.33,
-     "p": 0.04608589214444503,
-     "h1": 1.59,
-     "h2": 0.44,
-     "held": false
-    }
-   ],
-   "lean": "up",
-   "both_halves": false,
-   "outer": false,
-   "kind": "Rule",
-   "big_rate": 10.4,
-   "up_share": 67.8,
-   "episodes": 22
   },
   {
    "factor": "Rule: Jupiter-Herschel 7th (opposition) [Bearish]",
@@ -4393,25 +4383,6 @@
   },
   {
    "frm": "2027-09-20",
-   "to": "2027-10-15",
-   "leads": [
-    "State: Jupiter in Leo",
-    "Rule: Sun-Mars conjunction in Navamsh (D9) [Bullish]",
-    "Rule: Moon-Herschel 2/12 (Dwidwadash) [Bearish]",
-    "Rule: Moon-Mars 4/10 (Kendra) [Bearish]",
-    "Rule: Sun-Moon 3/11 (Trikadash) [Bearish]",
-    "Rule: Sun-Saturn conjunction in Navamsh (D9) [Bearish]",
-    "Rule: Moon-Mercury 4/10 (Kendra) [Bullish]",
-    "Rule: Moon-Saturn 7th (opposition) [Bullish]"
-   ],
-   "peak": 6,
-   "peak_day": "2027-09-27",
-   "up": 3,
-   "down": 3,
-   "lean": "either"
-  },
-  {
-   "frm": "2027-10-19",
    "to": "2027-12-31",
    "leads": [
     "Rule: Neptune With Sun, Mars, Venus, Saturn & Rahu [Bullish]",
@@ -4420,22 +4391,22 @@
     "Rule: Jupiter-Rahu 5/9 (Trine) (Strong Bullish Permutation Combination) [Bullish]",
     "Rule: Jupiter-Rahu 5/9 (Trine) [Bullish]",
     "Rule: Sun-Jupiter 4/10 (Kendra) [Bearish]",
-    "Rule: Venus-Rahu 3/11 (Trikadash) [Bullish]",
-    "Rule: Sun-Moon 3/11 (Trikadash) [Bearish]",
     "Rule: Moon-Mars 4/10 (Kendra) [Bearish]",
-    "Rule: Mercury-Rahu 3/11 (Trikadash) [Bullish]",
+    "Rule: Sun-Moon 3/11 (Trikadash) [Bearish]",
     "Rule: Moon-Herschel 2/12 (Dwidwadash) [Bearish]",
+    "Rule: Venus-Rahu 3/11 (Trikadash) [Bullish]",
     "Rule: Moon-Mercury 4/10 (Kendra) [Bullish]",
+    "Rule: Sun-Mars conjunction in Navamsh (D9) [Bullish]",
+    "Rule: Mercury-Rahu 3/11 (Trikadash) [Bullish]",
     "Rule: Saturn-Mars mutual Vedha [Bullish]",
     "Rule: Mercury-Venus 3/11 (Trikadash) [Bullish]",
-    "Rule: Moon-Saturn 7th (opposition) [Bullish]",
     "Rule: Sun-Saturn conjunction in Navamsh (D9) [Bearish]",
+    "Rule: Moon-Saturn 7th (opposition) [Bullish]",
     "Rule: Ashtami on Saturday [Bullish]",
     "Rule: Atichari (very fast) Mars in Capricorn [Bearish]",
     "Rule: Mars With Saturn Rahu in Bullish signs [Bullish]",
     "Rule: Mars-Herschel 5/9 (Trine) [Bullish]",
-    "State: Mars in Capricorn",
-    "Rule: Sun-Mars conjunction in Navamsh (D9) [Bullish]"
+    "State: Mars in Capricorn"
    ],
    "peak": 9,
    "peak_day": "2027-12-31",
@@ -5048,7 +5019,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 8,
-   "n_strong": 5,
+   "n_strong": 6,
    "up": 4,
    "down": 4
   },
@@ -5066,7 +5037,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 8,
-   "n_strong": 5,
+   "n_strong": 6,
    "up": 4,
    "down": 4
   },
@@ -5085,7 +5056,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 9,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 4,
    "down": 4
   },
@@ -5103,7 +5074,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 8,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 3,
    "down": 3
   },
@@ -5721,7 +5692,7 @@
     "Rule: Sun-Rahu conjunction (same sign) [Bearish]"
    ],
    "n": 6,
-   "n_strong": 3,
+   "n_strong": 4,
    "up": 2,
    "down": 3
   },
@@ -5737,7 +5708,7 @@
     "Rule: Sun-Rahu conjunction (same sign) [Bearish]"
    ],
    "n": 6,
-   "n_strong": 3,
+   "n_strong": 4,
    "up": 2,
    "down": 3
   },
@@ -5753,7 +5724,7 @@
     "Rule: Sun-Rahu conjunction (same sign) [Bearish]"
    ],
    "n": 6,
-   "n_strong": 3,
+   "n_strong": 4,
    "up": 2,
    "down": 3
   },
@@ -5769,7 +5740,7 @@
     "Rule: Sun-Rahu conjunction (same sign) [Bearish]"
    ],
    "n": 6,
-   "n_strong": 3,
+   "n_strong": 4,
    "up": 2,
    "down": 3
   },
@@ -6198,7 +6169,7 @@
     "State: Sun in Aquarius"
    ],
    "n": 6,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 4
   },
@@ -6214,7 +6185,7 @@
     "State: Sun in Aquarius"
    ],
    "n": 6,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 4
   },
@@ -6230,7 +6201,7 @@
     "State: Sun in Aquarius"
    ],
    "n": 6,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 4
   },
@@ -6246,7 +6217,7 @@
     "State: Sun in Aquarius"
    ],
    "n": 6,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 4
   },
@@ -6263,7 +6234,7 @@
     "State: Sun in Aquarius"
    ],
    "n": 7,
-   "n_strong": 3,
+   "n_strong": 4,
    "up": 3,
    "down": 4
   },
@@ -6865,7 +6836,7 @@
     "State: Sun in Pisces"
    ],
    "n": 10,
-   "n_strong": 5,
+   "n_strong": 6,
    "up": 4,
    "down": 2
   },
@@ -6886,7 +6857,7 @@
     "State: Sun in Pisces"
    ],
    "n": 11,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 5,
    "down": 3
   },
@@ -6906,7 +6877,7 @@
     "State: Sun in Pisces"
    ],
    "n": 10,
-   "n_strong": 5,
+   "n_strong": 6,
    "up": 5,
    "down": 3
   },
@@ -6927,7 +6898,7 @@
     "State: Sun in Pisces"
    ],
    "n": 11,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 5,
    "down": 4
   },
@@ -6947,7 +6918,7 @@
     "Rule: Venus-Neptune 2/12 (Dwidwadash) [Bearish]"
    ],
    "n": 10,
-   "n_strong": 5,
+   "n_strong": 6,
    "up": 5,
    "down": 4
   },
@@ -7902,7 +7873,7 @@
     "State: Sun in Taurus"
    ],
    "n": 11,
-   "n_strong": 10,
+   "n_strong": 11,
    "up": 2,
    "down": 7
   },
@@ -7922,7 +7893,7 @@
     "State: Sun in Taurus"
    ],
    "n": 10,
-   "n_strong": 9,
+   "n_strong": 10,
    "up": 2,
    "down": 6
   },
@@ -7944,7 +7915,7 @@
     "State: Sun in Taurus"
    ],
    "n": 12,
-   "n_strong": 11,
+   "n_strong": 12,
    "up": 2,
    "down": 7
   },
@@ -7965,7 +7936,7 @@
     "State: Sun in Taurus"
    ],
    "n": 11,
-   "n_strong": 10,
+   "n_strong": 11,
    "up": 2,
    "down": 6
   },
@@ -7985,7 +7956,7 @@
     "State: Sun in Taurus"
    ],
    "n": 10,
-   "n_strong": 9,
+   "n_strong": 10,
    "up": 1,
    "down": 6
   },
@@ -8005,7 +7976,7 @@
     "State: Sun in Taurus"
    ],
    "n": 10,
-   "n_strong": 8,
+   "n_strong": 9,
    "up": 1,
    "down": 6
   },
@@ -8026,7 +7997,7 @@
     "State: Sun in Taurus"
    ],
    "n": 11,
-   "n_strong": 9,
+   "n_strong": 10,
    "up": 2,
    "down": 6
   },
@@ -8047,7 +8018,7 @@
     "State: Sun in Taurus"
    ],
    "n": 11,
-   "n_strong": 9,
+   "n_strong": 10,
    "up": 2,
    "down": 6
   },
@@ -8069,7 +8040,7 @@
     "State: Sun in Taurus"
    ],
    "n": 12,
-   "n_strong": 9,
+   "n_strong": 10,
    "up": 2,
    "down": 7
   },
@@ -8090,7 +8061,7 @@
     "State: Sun in Taurus"
    ],
    "n": 11,
-   "n_strong": 8,
+   "n_strong": 9,
    "up": 1,
    "down": 7
   },
@@ -8110,7 +8081,7 @@
     "Rule: Venus-Herschel conjunction within 7 degrees [Bullish]"
    ],
    "n": 10,
-   "n_strong": 7,
+   "n_strong": 8,
    "up": 1,
    "down": 6
   },
@@ -8131,7 +8102,7 @@
     "Rule: Venus-Herschel conjunction within 7 degrees [Bullish]"
    ],
    "n": 11,
-   "n_strong": 8,
+   "n_strong": 9,
    "up": 1,
    "down": 7
   },
@@ -8150,7 +8121,7 @@
     "Rule: Venus-Herschel conjunction within 7 degrees [Bullish]"
    ],
    "n": 9,
-   "n_strong": 8,
+   "n_strong": 9,
    "up": 1,
    "down": 6
   },
@@ -8169,7 +8140,7 @@
     "Rule: Venus-Herschel conjunction within 7 degrees [Bullish]"
    ],
    "n": 9,
-   "n_strong": 8,
+   "n_strong": 9,
    "up": 1,
    "down": 6
   },
@@ -8187,7 +8158,7 @@
     "Rule: Venus-Herschel conjunction within 7 degrees [Bullish]"
    ],
    "n": 8,
-   "n_strong": 7,
+   "n_strong": 8,
    "up": 1,
    "down": 5
   },
@@ -8204,7 +8175,7 @@
     "Rule: Venus-Herschel conjunction (same sign) [Mixed]"
    ],
    "n": 7,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 1,
    "down": 4
   },
@@ -8221,7 +8192,7 @@
     "Rule: Venus-Herschel conjunction (same sign) [Mixed]"
    ],
    "n": 7,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 1,
    "down": 4
   },
@@ -8238,7 +8209,7 @@
     "Rule: Venus-Herschel conjunction (same sign) [Mixed]"
    ],
    "n": 7,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 1,
    "down": 4
   },
@@ -8255,7 +8226,7 @@
     "Rule: Venus-Herschel conjunction (same sign) [Mixed]"
    ],
    "n": 7,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 1,
    "down": 4
   },
@@ -8272,7 +8243,7 @@
     "Rule: Venus-Herschel conjunction (same sign) [Mixed]"
    ],
    "n": 7,
-   "n_strong": 6,
+   "n_strong": 7,
    "up": 1,
    "down": 4
   },
@@ -8290,7 +8261,7 @@
     "Rule: Venus-Herschel conjunction (same sign) [Mixed]"
    ],
    "n": 8,
-   "n_strong": 7,
+   "n_strong": 8,
    "up": 1,
    "down": 5
   },
@@ -9646,7 +9617,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 6,
-   "n_strong": 5,
+   "n_strong": 6,
    "up": 3,
    "down": 1
   },
@@ -9659,7 +9630,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 0
   },
@@ -9684,7 +9655,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 0
   },
@@ -9697,7 +9668,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 1,
+   "n_strong": 2,
    "up": 2,
    "down": 1
   },
@@ -9710,7 +9681,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 1,
+   "n_strong": 2,
    "up": 2,
    "down": 1
   },
@@ -9736,7 +9707,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 0
   },
@@ -9749,7 +9720,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 0
   },
@@ -9761,7 +9732,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 2,
-   "n_strong": 1,
+   "n_strong": 2,
    "up": 2,
    "down": 0
   },
@@ -9773,7 +9744,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 2,
-   "n_strong": 1,
+   "n_strong": 2,
    "up": 2,
    "down": 0
   },
@@ -9786,7 +9757,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 3,
    "down": 0
   },
@@ -9799,7 +9770,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 3,
    "down": 0
   },
@@ -9813,7 +9784,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 4,
-   "n_strong": 3,
+   "n_strong": 4,
    "up": 3,
    "down": 1
   },
@@ -9838,7 +9809,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 1
   },
@@ -9851,7 +9822,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 1
   },
@@ -9863,7 +9834,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 2,
-   "n_strong": 1,
+   "n_strong": 2,
    "up": 2,
    "down": 0
   },
@@ -9876,7 +9847,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 1
   },
@@ -9889,7 +9860,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 1
   },
@@ -9902,7 +9873,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 2,
+   "n_strong": 3,
    "up": 2,
    "down": 1
   },
@@ -9914,7 +9885,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 2,
-   "n_strong": 1,
+   "n_strong": 2,
    "up": 2,
    "down": 0
   },
@@ -9927,7 +9898,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 3,
-   "n_strong": 1,
+   "n_strong": 2,
    "up": 3,
    "down": 0
   },
@@ -9942,7 +9913,7 @@
     "State: Jupiter in Leo"
    ],
    "n": 5,
-   "n_strong": 3,
+   "n_strong": 4,
    "up": 4,
    "down": 1
   },

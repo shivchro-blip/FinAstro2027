@@ -1,67 +1,60 @@
 {
  "rules": {
-  "ta_s24_62_mrigashira_monday": {
-   "title": "Mrigashira on Monday",
-   "tone": "Bullish",
-   "st": "Low",
-   "src": "PDF",
-   "record": "S&P 26/40 (65% vs 58%, p 0.2516); Sensex 31/43 (72% vs 58%, p 0.0385)"
-  },
   "ta_s25_mars_saturn_2": {
    "title": "Mars-Saturn 2/12 (Dwidwadash)",
    "tone": "Bearish",
    "st": "Moderate",
    "src": "PDF",
-   "record": "S&P 17/34 (50% vs 38%, p 0.1027); Sensex 18/31 (58% vs 38%, p 0.0213)"
+   "record": "S&P 17/34 (50% vs 38%, p 0.1023); Sensex 18/31 (58% vs 39%, p 0.0217)"
   },
   "ta_s25_mars_saturn_4": {
    "title": "Mars-Saturn 4/10 (Kendra)",
    "tone": "Bullish",
    "st": "Moderate",
    "src": "PDF",
-   "record": "S&P 27/31 (87% vs 68%, p 0.0124); Sensex 25/33 (76% vs 63%, p 0.0973)"
+   "record": "S&P 27/31 (87% vs 68%, p 0.0128); Sensex 25/33 (76% vs 63%, p 0.0968)"
   },
   "ta_s25_mercury_rahu_1": {
    "title": "Mercury-Rahu conjunction (same sign)",
    "tone": "Bearish",
    "st": "Moderate",
    "src": "PDF",
-   "record": "S&P 16/34 (47% vs 35%, p 0.1008); Sensex 20/35 (57% vs 40%, p 0.0289)"
+   "record": "S&P 16/34 (47% vs 35%, p 0.1014); Sensex 20/35 (57% vs 40%, p 0.0288)"
   },
   "ta_s25_moon_rahu_6": {
    "title": "Moon-Rahu 6/8 (Shadashtak)",
    "tone": "Bullish",
    "st": "Moderate",
    "src": "PDF",
-   "record": "S&P 334/545 (61% vs 59%, p 0.1452); Sensex 359/585 (61% vs 58%, p 0.0349)"
+   "record": "S&P 335/546 (61% vs 59%, p 0.1396); Sensex 360/586 (61% vs 58%, p 0.0323)"
   },
   "ta_s25_venus_herschel_7": {
    "title": "Venus-Herschel 7th (opposition)",
    "tone": "Bearish",
    "st": "Low",
    "src": "PDF",
-   "record": "S&P 14/24 (58% vs 37%, p 0.0307); Sensex 11/24 (46% vs 38%, p 0.2635)"
+   "record": "S&P 14/24 (58% vs 37%, p 0.0306); Sensex 11/24 (46% vs 38%, p 0.2621)"
   },
   "ta_s25_venus_rahu_6": {
    "title": "Venus-Rahu 6/8 (Shadashtak)",
    "tone": "Bullish",
    "st": "Low",
    "src": "PDF",
-   "record": "S&P 40/52 (77% vs 64%, p 0.0382); Sensex 33/50 (66% vs 61%, p 0.287)"
+   "record": "S&P 40/52 (77% vs 64%, p 0.0387); Sensex 33/50 (66% vs 61%, p 0.2879)"
   },
   "ta_s32e_mars_mercury": {
    "title": "Mars-Mercury Vedha",
    "tone": "Bullish",
    "st": "High",
    "src": "PDF",
-   "record": "S&P 29/40 (72% vs 58%, p 0.0449); Sensex 32/41 (78% vs 58%, p 0.0057)"
+   "record": "S&P 29/40 (72% vs 58%, p 0.0448); Sensex 32/41 (78% vs 58%, p 0.0058)"
   },
   "b100_shukla_shasthi_on_friday": {
    "title": "Shukla Shasthi on a Friday",
    "tone": "Bearish",
    "st": "High",
    "src": "calendar",
-   "record": "S&P 41/77 (53% vs 41%, p 0.0244); Sensex 40/76 (53% vs 42%, p 0.0446)"
+   "record": "S&P 40/77 (52% vs 42%, p 0.0498); Sensex 41/75 (55% vs 44%, p 0.046)"
   },
   "b101_three_saturdays_in_shukla_paksha": {
    "title": "Three Saturday in Shukla Paksh",
@@ -99,6 +92,18 @@
    },
    {
     "frm": "2026-12-23",
+    "to": "2026-12-24",
+    "sig": "Bullish",
+    "st": "Moderate",
+    "why": [
+     "Moon-Rahu 6/8 (Shadashtak)"
+    ],
+    "ids": [
+     "ta_s25_moon_rahu_6"
+    ]
+   },
+   {
+    "frm": "2026-12-28",
     "to": "2026-12-29",
     "sig": "Bullish",
     "st": "Moderate",
@@ -110,7 +115,7 @@
     ]
    },
    {
-    "frm": "2027-01-01",
+    "frm": "2027-01-04",
     "to": "2027-01-08",
     "sig": "Bearish",
     "st": "Low",
@@ -123,7 +128,7 @@
    },
    {
     "frm": "2027-01-11",
-    "to": "2027-01-18",
+    "to": "2027-01-15",
     "sig": "Bearish",
     "st": "High",
     "why": [
@@ -248,7 +253,7 @@
    },
    {
     "frm": "2027-02-12",
-    "to": "2027-02-15",
+    "to": "2027-02-12",
     "sig": "Bearish",
     "st": "High",
     "why": [
@@ -284,10 +289,12 @@
     "sig": "Bearish",
     "st": "High",
     "why": [
+     "Shukla Shasthi on a Friday",
      "Three Saturday in Shukla Paksh",
      "big-move factor: Mercury-Saturn 2/12 (Dwidwadash)"
     ],
     "ids": [
+     "b100_shukla_shasthi_on_friday",
      "b101_three_saturdays_in_shukla_paksha"
     ]
    },
@@ -379,13 +386,11 @@
     "why": [
      "Mars-Mercury Vedha",
      "Moon-Rahu 6/8 (Shadashtak)",
-     "Mrigashira on Monday",
      "big-move factor: Mercury-Saturn 2/12 (Dwidwadash)"
     ],
     "ids": [
      "ta_s32e_mars_mercury",
-     "ta_s25_moon_rahu_6",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s25_moon_rahu_6"
     ]
    },
    {
@@ -395,12 +400,10 @@
     "st": "High",
     "why": [
      "Mars-Mercury Vedha",
-     "Mrigashira on Monday",
      "big-move factor: Mercury-Saturn 2/12 (Dwidwadash)"
     ],
     "ids": [
-     "ta_s32e_mars_mercury",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s32e_mars_mercury"
     ]
    },
    {
@@ -410,18 +413,26 @@
     "st": "High",
     "why": [
      "Mars-Mercury Vedha",
-     "Mrigashira on Monday",
      "Moon-Rahu 6/8 (Shadashtak)",
      "big-move factor: Mercury-Saturn 2/12 (Dwidwadash)"
     ],
     "ids": [
      "ta_s32e_mars_mercury",
-     "ta_s24_62_mrigashira_monday",
      "ta_s25_moon_rahu_6"
     ]
    },
    {
     "frm": "2027-03-22",
+    "to": "2027-03-25",
+    "sig": "Volatile",
+    "st": "\u2013",
+    "why": [
+     "big-move factor: Mercury-Saturn 2/12 (Dwidwadash)"
+    ],
+    "ids": []
+   },
+   {
+    "frm": "2027-03-29",
     "to": "2027-04-05",
     "sig": "Volatile",
     "st": "\u2013",
@@ -523,20 +534,6 @@
     "ids": [
      "ta_s25_venus_rahu_6",
      "ta_s25_moon_rahu_6"
-    ]
-   },
-   {
-    "frm": "2027-07-05",
-    "to": "2027-07-05",
-    "sig": "Bearish",
-    "st": "Moderate",
-    "why": [
-     "Venus-Rahu 6/8 (Shadashtak)",
-     "Three Saturday in Shukla Paksh"
-    ],
-    "ids": [
-     "ta_s25_venus_rahu_6",
-     "b101_three_saturdays_in_shukla_paksha"
     ]
    },
    {
@@ -661,6 +658,18 @@
    },
    {
     "frm": "2027-09-02",
+    "to": "2027-09-03",
+    "sig": "Bullish",
+    "st": "Low",
+    "why": [
+     "Venus-Rahu 6/8 (Shadashtak)"
+    ],
+    "ids": [
+     "ta_s25_venus_rahu_6"
+    ]
+   },
+   {
+    "frm": "2027-09-07",
     "to": "2027-09-09",
     "sig": "Bullish",
     "st": "Low",
@@ -793,7 +802,7 @@
    },
    {
     "frm": "2027-11-23",
-    "to": "2027-11-25",
+    "to": "2027-11-24",
     "sig": "Bullish",
     "st": "Moderate",
     "why": [
@@ -875,30 +884,26 @@
     "why": [
      "Mars-Saturn 4/10 (Kendra)",
      "Moon-Rahu 6/8 (Shadashtak)",
-     "Mrigashira on Monday",
      "big-move factor: Jupiter-Neptune 7th (opposition)",
      "big-move factor: Jupiter-Pluto 5/9 (Trine)"
     ],
     "ids": [
      "ta_s25_mars_saturn_4",
-     "ta_s25_moon_rahu_6",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s25_moon_rahu_6"
     ]
    },
    {
     "frm": "2027-12-16",
     "to": "2027-12-16",
     "sig": "Bullish",
-    "st": "High",
+    "st": "Moderate",
     "why": [
      "Mars-Saturn 4/10 (Kendra)",
-     "Mrigashira on Monday",
      "big-move factor: Jupiter-Neptune 7th (opposition)",
      "big-move factor: Jupiter-Pluto 5/9 (Trine)"
     ],
     "ids": [
-     "ta_s25_mars_saturn_4",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s25_mars_saturn_4"
     ]
    },
    {
@@ -908,19 +913,31 @@
     "st": "High",
     "why": [
      "Mars-Saturn 4/10 (Kendra)",
-     "Mrigashira on Monday",
      "Moon-Rahu 6/8 (Shadashtak)",
      "big-move factor: Jupiter-Neptune 7th (opposition)",
      "big-move factor: Jupiter-Pluto 5/9 (Trine)"
     ],
     "ids": [
      "ta_s25_mars_saturn_4",
-     "ta_s24_62_mrigashira_monday",
      "ta_s25_moon_rahu_6"
     ]
    },
    {
     "frm": "2027-12-20",
+    "to": "2027-12-23",
+    "sig": "Bullish",
+    "st": "Moderate",
+    "why": [
+     "Mars-Saturn 4/10 (Kendra)",
+     "big-move factor: Jupiter-Neptune 7th (opposition)",
+     "big-move factor: Jupiter-Pluto 5/9 (Trine)"
+    ],
+    "ids": [
+     "ta_s25_mars_saturn_4"
+    ]
+   },
+   {
+    "frm": "2027-12-27",
     "to": "2027-12-27",
     "sig": "Bullish",
     "st": "Moderate",
@@ -972,6 +989,18 @@
    },
    {
     "frm": "2026-12-23",
+    "to": "2026-12-24",
+    "sig": "Bullish",
+    "st": "Moderate",
+    "why": [
+     "Moon-Rahu 6/8 (Shadashtak)"
+    ],
+    "ids": [
+     "ta_s25_moon_rahu_6"
+    ]
+   },
+   {
+    "frm": "2026-12-28",
     "to": "2026-12-29",
     "sig": "Bullish",
     "st": "Moderate",
@@ -1055,7 +1084,7 @@
     ]
    },
    {
-    "frm": "2027-01-26",
+    "frm": "2027-01-27",
     "to": "2027-01-27",
     "sig": "Bearish",
     "st": "High",
@@ -1191,13 +1220,11 @@
     "st": "High",
     "why": [
      "Mars-Mercury Vedha",
-     "Moon-Rahu 6/8 (Shadashtak)",
-     "Mrigashira on Monday"
+     "Moon-Rahu 6/8 (Shadashtak)"
     ],
     "ids": [
      "ta_s32e_mars_mercury",
-     "ta_s25_moon_rahu_6",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s25_moon_rahu_6"
     ]
    },
    {
@@ -1206,12 +1233,10 @@
     "sig": "Bullish",
     "st": "High",
     "why": [
-     "Mars-Mercury Vedha",
-     "Mrigashira on Monday"
+     "Mars-Mercury Vedha"
     ],
     "ids": [
-     "ta_s32e_mars_mercury",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s32e_mars_mercury"
     ]
    },
    {
@@ -1221,12 +1246,10 @@
     "st": "High",
     "why": [
      "Mars-Mercury Vedha",
-     "Mrigashira on Monday",
      "Moon-Rahu 6/8 (Shadashtak)"
     ],
     "ids": [
      "ta_s32e_mars_mercury",
-     "ta_s24_62_mrigashira_monday",
      "ta_s25_moon_rahu_6"
     ]
    },
@@ -1706,27 +1729,23 @@
     "st": "High",
     "why": [
      "Mars-Saturn 4/10 (Kendra)",
-     "Moon-Rahu 6/8 (Shadashtak)",
-     "Mrigashira on Monday"
+     "Moon-Rahu 6/8 (Shadashtak)"
     ],
     "ids": [
      "ta_s25_mars_saturn_4",
-     "ta_s25_moon_rahu_6",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s25_moon_rahu_6"
     ]
    },
    {
     "frm": "2027-12-16",
     "to": "2027-12-16",
     "sig": "Bullish",
-    "st": "High",
+    "st": "Moderate",
     "why": [
-     "Mars-Saturn 4/10 (Kendra)",
-     "Mrigashira on Monday"
+     "Mars-Saturn 4/10 (Kendra)"
     ],
     "ids": [
-     "ta_s25_mars_saturn_4",
-     "ta_s24_62_mrigashira_monday"
+     "ta_s25_mars_saturn_4"
     ]
    },
    {
@@ -1736,12 +1755,10 @@
     "st": "High",
     "why": [
      "Mars-Saturn 4/10 (Kendra)",
-     "Mrigashira on Monday",
      "Moon-Rahu 6/8 (Shadashtak)"
     ],
     "ids": [
      "ta_s25_mars_saturn_4",
-     "ta_s24_62_mrigashira_monday",
      "ta_s25_moon_rahu_6"
     ]
    },

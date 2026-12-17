@@ -1,29 +1,30 @@
 # Silver findings tracker
 
-Generated 14 Dec 2026 19:44 EST by `tools/gold_tracker.py --metal silver` (`--refresh` re-runs both backtests). HTML version: `SILVER_TRACKER.html`.
+Generated 16 Dec 2026 20:58 EST by `tools/gold_tracker.py --metal silver` (`--refresh` re-runs both backtests). HTML version: `SILVER_TRACKER.html`.
 
 ## Recent findings
 
 | Finding | Evidence | What it means | Status |
 |---|---|---|---|
-| Rule set as a whole | 5 yr: 201 worked / 219 failed (48%); 1 yr: 45 / 46 | No better than chance in total; use individual rules, not the count of rules. | Confirmed (5 yr) |
-| Stacking rules (bullish minus bearish count) | 5 yr: next-5-day move +0.17% on bullish-majority days vs +0.47% on bearish-majority days; corr -0.059 | The net count pointed the WRONG way (bearish-majority days did better). | Did not hold up |
-| Rule set over 26 years (2000-2026) | 26 yr: 1083 worked / 1050 failed (51%) | No rule beat chance at p < 0.05 over 26 years. Significantly WRONG: Mars rising (after combustion) (2/10) | Confirmed (26 yr) |
-| Silver follows gold | 5 yr: when gold moved against a silver rule it failed 155/180; when gold moved its way it worked 147/176 | Silver rule outcomes were decided mostly by gold's direction; the silver rules add little that is specific to silver. | Confirmed (5 yr) |
+| Rule set as a whole | 5 yr: 198 worked / 221 failed (47%); 1 yr: 44 / 46 | No better than chance in total; use individual rules, not the count of rules. | Confirmed (5 yr) |
+| Stacking rules (bullish minus bearish count) | 5 yr: next-5-day move +0.21% on bullish-majority days vs +0.47% on bearish-majority days; corr -0.060 | The net count pointed the WRONG way (bearish-majority days did better). | Did not hold up |
+| Rule set over 26 years (2000-2026) | 26 yr: 1078 worked / 1057 failed (50%) | No rule beat chance at p < 0.05 over 26 years. Significantly WRONG: Mars rising (after combustion) (2/10) | Confirmed (26 yr) |
+| Silver follows gold | 5 yr: when gold moved against a silver rule it failed 155/180; when gold moved its way it worked 145/174 | Silver rule outcomes were decided mostly by gold's direction; the silver rules add little that is specific to silver. | Confirmed (5 yr) |
 | 'Alone' qualifier: Venus alone in Leo or Libra vs Venus in Leo or Libra | 26 yr: with 'alone' 16/38 (42%); without 22/54 (41%) | The qualifier makes no clear difference. | At chance |
 | 'Alone' qualifier: Mercury alone in Aries or Virgo vs Mercury in Aries or Virgo | 26 yr: with 'alone' 11/33 (33%); without 27/56 (48%) | The qualifier makes no clear difference. | Did not hold up |
-| Retrograde Mercury or Jupiter | 26 yr: 78/126 (62% vs base 54%), avg +1.80%, p = 0.052, right in 15/26 yrs | Consistent across years; dates below. | Strongest |
-| Only Moon and Mercury alone in a sign | 26 yr: 49/80 (61% vs base 53%), avg +0.80%, p = 0.081, right in 15/26 yrs | Consistent across years; dates below. | Strongest |
-| Mars Vargottam in Cancer | 26 yr: 8/14 (57% vs base 45%), avg +0.36%, p = 0.254, right in 8/14 yrs | Held up, fewer occurrences. | Supported |
-| Mercury does Vedha of Venus | 1 yr: 1/1 worked; 26 yr: 8/18 (44% vs base 54%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
+| Retrograde Mercury or Jupiter | 26 yr: 78/126 (62% vs base 55%), avg +1.80%, p = 0.058, right in 15/26 yrs | Consistent across years; dates below. | Strongest |
+| Only Moon and Mercury alone in a sign | 26 yr: 49/80 (61% vs base 53%), avg +0.80%, p = 0.08, right in 15/26 yrs | Consistent across years; dates below. | Strongest |
+| Mars Vargottam in Cancer | 26 yr: 8/14 (57% vs base 44%), avg +0.36%, p = 0.246, right in 8/14 yrs | Held up, fewer occurrences. | Supported |
+| Mercury does Vedha of Venus | 1 yr: 1/1 worked; 26 yr: 8/18 (44% vs base 55%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
 | Mercury alone in Aries or Virgo | 1 yr: 1/1 worked; 26 yr: 11/33 (33% vs base 45%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
-| Mars rising (after combustion) | 1 yr: 1/1 worked; 26 yr: 2/10 (20% vs base 54%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
+| Mars rising (after combustion) | 1 yr: 1/1 worked; 26 yr: 2/10 (20% vs base 55%) | Looked good only in the falling 2025-26 year; do not rely on it. | Did not hold up |
+| Venus in Virgo with malefic | 26 yr: 12/27 (44% vs base 54%), avg -0.79%, right in 7/17 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Saturn direct from retrograde | 26 yr: 8/23 (35% vs base 46%), avg -1.49%, right in 8/23 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Jupiter turns direct from retrograde | 26 yr: 9/21 (43% vs base 54%), avg -1.01%, right in 9/21 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
-| Venus combust in West | 26 yr: 5/13 (38% vs base 54%), avg -1.32%, right in 5/13 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
+| Venus combust in West | 26 yr: 5/13 (38% vs base 55%), avg -1.32%, right in 5/13 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Moon eclipse on Sunday | 26 yr: 2/11 (18% vs base 45%), avg -1.87%, right in 1/9 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
 | Mars in Gemini with any 2 other planets | 26 yr: 1/7 (14% vs base 48%), avg -1.59%, right in 1/6 yrs | Went the wrong way more often than chance would; treat as unreliable. | Did not hold up |
-| New Moon -> full Moon hold (Timing Solutions / Silver guide; excluded source) | 2000-2026: new->full +0.19% per half-cycle vs full->new +0.90% (324 each) | Ran the opposite way to the claim in every 5-year block; Moon-based silver rules showed no effect. | Did not hold up |
+| New Moon -> full Moon hold (Timing Solutions / Silver guide; excluded source) | 2000-2026: new->full +0.18% per half-cycle vs full->new +0.91% (325 each) | Ran the opposite way to the claim in every 5-year block; Moon-based silver rules showed no effect. | Did not hold up |
 | Financial Astrology Model v1.0 for silver | Brihat Samhita Ch.41 assigns no sign to silver | Insufficient data (by methodology safeguard 7). | Not computable |
 
 ## Best-performing rules: dates 20 Nov 2026 - 31 Dec 2027 (ET)
@@ -33,11 +34,11 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 | From (ET) | To (ET) | Days | Rule | Effect | Detail |
 |---|---|---|---|---|---|
 | Sat 12 Dec 2026 19:56 EST | Tue 09 Feb 2027 12:36 EST | 58.7 | Retrograde Mercury or Jupiter | Bullish | ('Jupiter',) |
-| Sun 07 Feb 2027 00:07 EST | Tue 09 Feb 2027 10:47 EST | 2.4 | Only Moon and Mercury alone in a sign | Bullish | Aquarius |
+| Sun 07 Feb 2027 00:06 EST | Tue 09 Feb 2027 10:47 EST | 2.4 | Only Moon and Mercury alone in a sign | Bullish | Aquarius |
 | Tue 09 Feb 2027 12:36 EST | Wed 03 Mar 2027 07:32 EST | 21.8 | Retrograde Mercury or Jupiter | Bullish | ('Mercury', 'Jupiter') |
 | Wed 03 Mar 2027 07:32 EST | Mon 12 Apr 2027 22:11 EDT | 40.6 | Retrograde Mercury or Jupiter | Bullish | ('Jupiter',) |
 | Thu 06 May 2027 21:26 EDT | Sat 08 May 2027 23:26 EDT | 2.1 | Only Moon and Mercury alone in a sign | Bullish | Taurus |
-| Sat 05 Jun 2027 08:21 EDT | Mon 07 Jun 2027 08:50 EDT | 2.0 | Only Moon and Mercury alone in a sign | Bullish | Gemini |
+| Sat 05 Jun 2027 08:20 EDT | Mon 07 Jun 2027 08:50 EDT | 2.0 | Only Moon and Mercury alone in a sign | Bullish | Gemini |
 | Thu 10 Jun 2027 14:15 EDT | Sun 04 Jul 2027 15:39 EDT | 24.1 | Retrograde Mercury or Jupiter | Bullish | ('Mercury',) |
 | Fri 30 Jul 2027 05:00 EDT | Fri 30 Jul 2027 09:01 EDT | 0.2 | Only Moon and Mercury alone in a sign | Bullish | Gemini |
 | Wed 01 Sep 2027 15:43 EDT | Fri 03 Sep 2027 17:46 EDT | 2.1 | Only Moon and Mercury alone in a sign | Bullish | Virgo |
@@ -49,59 +50,59 @@ Best (from the 26 yr data): Retrograde Mercury or Jupiter, Only Moon and Mercury
 
 | Rule | Effect | 1 yr | 5 yr | 26 yr | Avg (26 yr) | p (26 yr) | Years right (26 yr) | Status | Upcoming |
 |---|---|---|---|---|---|---|---|---|---|
-| Retrograde Mercury or Jupiter ★ | Bullish | 2/6 (33% vs 44%) | 15/24 (62% vs 56%) | 78/126 (62% vs 54%) p = 0.052; Mixed | +1.80% | 0.052 | 15/26 | Strongest | 5 |
-| Only Moon and Mercury alone in a sign ★ | Bullish | 2/3 (67% vs 48%) | 8/17 (47% vs 53%) | 49/80 (61% vs 53%) p = 0.081; Mixed | +0.80% | 0.081 | 15/26 | Strongest | 7 |
-| Mars Vargottam in Cancer | Bearish | 1/1 (100% vs 49%) | 3/4 (75% vs 43%) | 8/14 (57% vs 45%) p = 0.254; Worked | +0.36% | 0.254 | 8/14 | Supported | 0 |
-| Moon is Mantri of the year | Bearish | 0/1 (0% vs 52%) | 0/1 (0% vs 52%) | 4/6 (67% vs 50%) p = 0.349; Worked | +1.29% | 0.349 | 4/6 | Supported | 0 |
-| Moon-Venus mutual Vedha | Bearish | 8/14 (57% vs 52%) | 31/68 (46% vs 46%) | 149/323 (46% vs 46%) p = 0.559; Mixed | -0.30% | 0.559 | 10/26 | At chance | 17 |
-| Only Sun-Mercury or Moon-Mercury alone in a sign | Bullish | 1/5 (20% vs 48%) | 16/28 (57% vs 54%) | 98/172 (57% vs 54%) p = 0.227; Mixed | +0.74% | 0.227 | 14/26 | At chance | 10 |
-| Shukla Paksha of 16 days or Krishna Paksha of 14 days | Bullish | 2/6 (33% vs 44%) | 18/34 (53% vs 53%) | 90/165 (55% vs 53%) p = 0.413; Mixed | +0.37% | 0.413 | 13/26 | At chance | 8 |
-| Sun in Virgo, Libra or Pisces with or aspected by benefics | Bearish | 4/4 (100% vs 54%) | 14/32 (44% vs 46%) | 79/164 (48% vs 46%) p = 0.28; Mixed | -0.40% | 0.28 | 9/26 | At chance | 7 |
-| Venus-Mars or Sun-Mars together in any sign | Bullish | 6/9 (67% vs 47%) | 19/30 (63% vs 52%) | 74/144 (51% vs 54%) p = 0.762; Mixed | +0.20% | 0.762 | 11/21 | At chance | 6 |
-| Moon darshan on Friday or Saturday | Bullish | 2/4 (50% vs 48%) | 8/16 (50% vs 53%) | 42/81 (52% vs 54%) p = 0.663; Mixed | -0.20% | 0.663 | 12/26 | At chance | 5 |
-| Retrograde Mercury goes combust | Bullish | 0/4 (0% vs 45%) | 8/16 (50% vs 54%) | 44/80 (55% vs 54%) p = 0.448; Mixed | -0.04% | 0.448 | 13/26 | At chance | 3 |
+| Retrograde Mercury or Jupiter ★ | Bullish | 2/6 (33% vs 42%) | 15/24 (62% vs 56%) | 78/126 (62% vs 55%) p = 0.058; Mixed | +1.80% | 0.058 | 15/26 | Strongest | 5 |
+| Only Moon and Mercury alone in a sign ★ | Bullish | 2/3 (67% vs 48%) | 8/17 (47% vs 53%) | 49/80 (61% vs 53%) p = 0.08; Mixed | +0.80% | 0.08 | 15/26 | Strongest | 7 |
+| Mars Vargottam in Cancer | Bearish | 1/1 (100% vs 49%) | 3/4 (75% vs 42%) | 8/14 (57% vs 44%) p = 0.246; Worked | +0.36% | 0.246 | 8/14 | Supported | 0 |
+| Moon is Mantri of the year | Bearish | 0/1 (0% vs 52%) | 0/1 (0% vs 52%) | 4/6 (67% vs 50%) p = 0.348; Worked | +1.29% | 0.348 | 4/6 | Supported | 0 |
+| Moon-Venus mutual Vedha | Bearish | 7/13 (54% vs 52%) | 30/67 (45% vs 46%) | 149/325 (46% vs 46%) p = 0.606; Mixed | -0.33% | 0.606 | 10/26 | At chance | 17 |
+| Only Sun-Mercury or Moon-Mercury alone in a sign | Bullish | 1/5 (20% vs 48%) | 16/28 (57% vs 54%) | 98/173 (57% vs 54%) p = 0.232; Mixed | +0.73% | 0.232 | 14/26 | At chance | 10 |
+| Sun in Virgo, Libra or Pisces with or aspected by benefics | Bearish | 4/4 (100% vs 53%) | 14/32 (44% vs 46%) | 80/165 (48% vs 46%) p = 0.255; Mixed | -0.39% | 0.255 | 9/26 | At chance | 7 |
+| Shukla Paksha of 16 days or Krishna Paksha of 14 days | Bullish | 2/6 (33% vs 44%) | 18/34 (53% vs 53%) | 90/165 (55% vs 53%) p = 0.397; Mixed | +0.37% | 0.397 | 13/26 | At chance | 8 |
+| Venus-Mars or Sun-Mars together in any sign | Bullish | 6/9 (67% vs 47%) | 19/30 (63% vs 52%) | 75/145 (52% vs 54%) p = 0.74; Mixed | +0.20% | 0.74 | 11/21 | At chance | 6 |
+| Retrograde Mercury goes combust | Bullish | 0/4 (0% vs 45%) | 8/16 (50% vs 55%) | 44/80 (55% vs 54%) p = 0.464; Mixed | -0.04% | 0.464 | 13/26 | At chance | 3 |
+| Moon darshan on Friday or Saturday | Bullish | 2/4 (50% vs 50%) | 7/16 (44% vs 53%) | 40/79 (51% vs 53%) p = 0.733; Mixed | -0.35% | 0.733 | 9/26 | At chance | 5 |
 | Mercury turns direct from retrograde | Bullish | 2/4 (50% vs 48%) | 6/15 (40% vs 54%) | 35/74 (47% vs 54%) p = 0.888; Mixed | -0.18% | 0.888 | 9/26 | At chance | 3 |
-| Mercury in Aries or Virgo | Bearish | 1/2 (50% vs 57%) | 4/10 (40% vs 48%) | 27/56 (48% vs 47%) p = 0.452; Mixed | -0.39% | 0.452 | 7/26 | At chance | 3 |
-| Venus in Leo or Libra | Bearish | 2/2 (100% vs 58%) | 3/11 (27% vs 43%) | 22/54 (41% vs 46%) p = 0.82; Mixed | -1.22% | 0.82 | 6/26 | At chance | 3 |
-| Sun in Pushya or Dhanishta with no benefic in the same nakshatra | Bullish | 0/1 (0% vs 48%) | 3/9 (33% vs 54%) | 25/45 (56% vs 54%) p = 0.479; Mixed | +1.27% | 0.479 | 9/25 | At chance | 2 |
-| Mercury combust and retrograde does mutual Vedha with Moon | Bullish | 0/2 (0% vs 48%) | 2/9 (22% vs 51%) | 23/45 (51% vs 55%) p = 0.734; Mixed | -0.51% | 0.734 | 11/23 | At chance | 2 |
-| Sun in Pushya or Dhanishta without benefic planets | Bullish | 0/1 (0% vs 48%) | 2/8 (25% vs 54%) | 19/38 (50% vs 54%) p = 0.742; Mixed | +0.89% | 0.742 | 9/22 | At chance | 2 |
-| Amavasya on Monday | Bearish | – | 3/7 (43% vs 42%) | 17/38 (45% vs 45%) p = 0.555; Mixed | -0.61% | 0.555 | 8/22 | At chance | 2 |
-| Venus alone in Leo or Libra | Bearish | 2/2 (100% vs 53%) | 5/6 (83% vs 45%) | 16/38 (42% vs 46%) p = 0.73; Mixed | -1.68% | 0.73 | 8/22 | At chance | 1 |
-| Mercury & Jupiter both retrograde (even in different signs) | Bullish | 1/2 (50% vs 46%) | 4/6 (67% vs 56%) | 16/29 (55% vs 55%) p = 0.579; Mixed | +0.62% | 0.579 | 11/24 | At chance | 1 |
-| Sun & Moon together at Sankranti entering time | Bullish | 0/1 (0% vs 48%) | 2/3 (67% vs 51%) | 16/27 (59% vs 53%) p = 0.34; Mixed | +0.15% | 0.34 | 5/13 | At chance | 0 |
-| Venus in Virgo with malefic | Bullish | – | 4/5 (80% vs 55%) | 12/26 (46% vs 55%) p = 0.855; Mixed | -0.59% | 0.855 | 7/17 | At chance | 1 |
-| Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) | Bullish | 1/2 (50% vs 29%) | 4/6 (67% vs 61%) | 17/26 (65% vs 58%) p = 0.277; Mixed | +9.87% | 0.277 | 17/26 | At chance | 2 |
-| Jupiter does Vedha of Venus | Bullish | 1/1 (100% vs 48%) | 2/2 (100% vs 51%) | 10/18 (56% vs 52%) p = 0.485; Mixed | -0.46% | 0.485 | 9/15 | At chance | 1 |
-| Mercury & Venus both in Pisces | Bearish | – | 1/2 (50% vs 30%) | 9/17 (53% vs 45%) p = 0.329; Mixed | +0.76% | 0.329 | 9/17 | At chance | 1 |
-| Rahu and Mars in the same nakshatra | Bullish | 0/1 (0% vs 43%) | 2/3 (67% vs 48%) | 6/14 (43% vs 51%) p = 0.799; Mixed | -1.17% | 0.799 | 6/13 | At chance | 1 |
-| Rahu & Mars together in any sign | Bullish | 0/1 (0% vs 43%) | 1/3 (33% vs 52%) | 6/13 (46% vs 50%) p = 0.719; Mixed | +0.12% | 0.719 | 5/12 | At chance | 1 |
-| Mars in Aquarius | Bullish | 0/1 (0% vs 43%) | 1/3 (33% vs 52%) | 7/11 (64% vs 56%) p = 0.412; Mixed | +4.66% | 0.412 | 7/11 | At chance | 0 |
-| Sun in Leo with Mars or Jupiter retrograde | Bullish | – | 0/2 (0% vs 52%) | 7/11 (64% vs 57%) p = 0.458; Mixed | +2.26% | 0.458 | 6/9 | At chance | 0 |
-| Solar eclipse on a Wednesday | Bullish | 0/1 (0% vs 48%) | 0/3 (0% vs 52%) | 6/11 (55% vs 56%) p = 0.662; Mixed | +1.54% | 0.662 | 6/11 | At chance | 0 |
-| Mars in 4th pada of Ashlesha | Bearish | – | 0/2 (0% vs 46%) | 4/10 (40% vs 45%) p = 0.731; Mixed | -1.38% | 0.731 | 4/10 | At chance | 1 |
+| Mercury in Aries or Virgo | Bearish | 1/2 (50% vs 58%) | 4/10 (40% vs 48%) | 27/56 (48% vs 46%) p = 0.448; Mixed | -0.39% | 0.448 | 7/26 | At chance | 3 |
+| Venus in Leo or Libra | Bearish | 2/2 (100% vs 59%) | 3/11 (27% vs 43%) | 22/54 (41% vs 46%) p = 0.804; Mixed | -1.22% | 0.804 | 6/26 | At chance | 3 |
+| Sun in Pushya or Dhanishta with no benefic in the same nakshatra | Bullish | 0/1 (0% vs 48%) | 3/9 (33% vs 53%) | 25/45 (56% vs 54%) p = 0.459; Mixed | +1.27% | 0.459 | 9/25 | At chance | 2 |
+| Mercury combust and retrograde does mutual Vedha with Moon | Bullish | 0/2 (0% vs 48%) | 2/9 (22% vs 51%) | 23/45 (51% vs 55%) p = 0.731; Mixed | -0.51% | 0.731 | 11/23 | At chance | 2 |
+| Sun in Pushya or Dhanishta without benefic planets | Bullish | 0/1 (0% vs 48%) | 2/8 (25% vs 53%) | 19/38 (50% vs 54%) p = 0.728; Mixed | +0.89% | 0.728 | 9/22 | At chance | 2 |
+| Venus alone in Leo or Libra | Bearish | 2/2 (100% vs 54%) | 5/6 (83% vs 46%) | 16/38 (42% vs 46%) p = 0.734; Mixed | -1.68% | 0.734 | 8/22 | At chance | 1 |
+| Amavasya on Monday | Bearish | – | 2/7 (29% vs 45%) | 14/37 (38% vs 45%) p = 0.865; Mixed | -0.48% | 0.865 | 9/24 | At chance | 2 |
+| Mercury & Jupiter both retrograde (even in different signs) | Bullish | 1/2 (50% vs 47%) | 4/6 (67% vs 58%) | 16/29 (55% vs 56%) p = 0.622; Mixed | +0.62% | 0.622 | 11/24 | At chance | 1 |
+| Sun & Moon together at Sankranti entering time | Bullish | 0/1 (0% vs 48%) | 2/3 (67% vs 51%) | 16/27 (59% vs 53%) p = 0.343; Mixed | +0.15% | 0.343 | 5/13 | At chance | 0 |
+| Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6) | Bullish | 1/2 (50% vs 32%) | 4/6 (67% vs 61%) | 17/26 (65% vs 56%) p = 0.232; Mixed | +9.87% | 0.232 | 17/26 | At chance | 2 |
+| Jupiter does Vedha of Venus | Bullish | 1/1 (100% vs 49%) | 2/2 (100% vs 51%) | 10/18 (56% vs 52%) p = 0.487; Mixed | -0.46% | 0.487 | 9/15 | At chance | 1 |
+| Mercury & Venus both in Pisces | Bearish | – | 1/2 (50% vs 28%) | 9/17 (53% vs 45%) p = 0.324; Mixed | +0.76% | 0.324 | 9/17 | At chance | 1 |
+| Rahu and Mars in the same nakshatra | Bullish | 0/1 (0% vs 43%) | 2/3 (67% vs 50%) | 6/14 (43% vs 52%) p = 0.828; Mixed | -1.17% | 0.828 | 6/13 | At chance | 1 |
+| Rahu & Mars together in any sign | Bullish | 0/1 (0% vs 40%) | 1/3 (33% vs 50%) | 6/13 (46% vs 50%) p = 0.719; Mixed | +0.12% | 0.719 | 5/12 | At chance | 1 |
+| Mars in Aquarius | Bullish | 0/1 (0% vs 40%) | 1/3 (33% vs 50%) | 7/11 (64% vs 56%) p = 0.421; Mixed | +4.66% | 0.421 | 7/11 | At chance | 0 |
+| Sun in Leo with Mars or Jupiter retrograde | Bullish | – | 0/2 (0% vs 52%) | 7/11 (64% vs 57%) p = 0.463; Mixed | +2.26% | 0.463 | 6/9 | At chance | 0 |
+| Solar eclipse on a Wednesday | Bullish | 0/1 (0% vs 48%) | 0/3 (0% vs 52%) | 6/11 (55% vs 56%) p = 0.663; Mixed | +1.54% | 0.663 | 6/11 | At chance | 0 |
+| Mars in 4th pada of Ashlesha | Bearish | – | 0/2 (0% vs 42%) | 4/10 (40% vs 44%) p = 0.719; Mixed | -1.38% | 0.719 | 4/10 | At chance | 1 |
 | Sun & Venus alone in Cancer | Bullish | – | 1/3 (33% vs 51%) | 3/7 (43% vs 52%) p = 0.811; Mixed | -1.28% | 0.811 | 3/7 | Inconclusive | 0 |
 | Chaitra Shukla Pratipada on Wednesday | Bullish | – | 1/1 (100% vs 53%) | 3/5 (60% vs 54%) p = 0.572; Mixed | +0.10% | 0.572 | 3/5 | Inconclusive | 1 |
-| Mercury-Venus mutual Vedha | Bearish | – | – | 3/5 (60% vs 48%) p = 0.456; Mixed | -0.39% | 0.456 | 3/5 | Inconclusive | 0 |
-| Mercury alone in Aries or Virgo | Bearish | 1/1 (100% vs 52%) | 1/7 (14% vs 47%) | 11/33 (33% vs 45%) p = 0.94; Failed | -0.68% | 0.94 | 7/22 | Did not hold up | 2 |
+| Mercury-Venus mutual Vedha | Bearish | – | – | 3/5 (60% vs 47%) p = 0.435; Mixed | -0.39% | 0.435 | 3/5 | Inconclusive | 0 |
+| Mercury alone in Aries or Virgo | Bearish | 1/1 (100% vs 51%) | 1/7 (14% vs 47%) | 11/33 (33% vs 45%) p = 0.937; Failed | -0.68% | 0.937 | 7/22 | Did not hold up | 2 |
+| Venus in Virgo with malefic | Bullish | – | 4/5 (80% vs 57%) | 12/27 (44% vs 54%) p = 0.884; Failed | -0.79% | 0.884 | 7/17 | Did not hold up | 1 |
 | Saturn direct from retrograde | Bearish | 0/1 (0% vs 52%) | 1/4 (25% vs 49%) | 8/23 (35% vs 46%) p = 0.898; Failed | -1.49% | 0.898 | 8/23 | Did not hold up | 2 |
-| Jupiter turns direct from retrograde | Bullish | 0/1 (0% vs 48%) | 1/3 (33% vs 52%) | 9/21 (43% vs 54%) p = 0.899; Failed | -1.01% | 0.899 | 9/21 | Did not hold up | 1 |
-| Mercury does Vedha of Venus | Bullish | 1/1 (100% vs 48%) | 1/2 (50% vs 50%) | 8/18 (44% vs 54%) p = 0.858; Failed | -0.18% | 0.858 | 6/15 | Did not hold up | 1 |
-| Venus combust in West | Bullish | 0/1 (0% vs 43%) | 0/4 (0% vs 50%) | 5/13 (38% vs 54%) p = 0.923; Failed | -1.32% | 0.923 | 5/13 | Did not hold up | 0 |
+| Jupiter turns direct from retrograde | Bullish | 0/1 (0% vs 48%) | 1/3 (33% vs 52%) | 9/21 (43% vs 54%) p = 0.9; Failed | -1.01% | 0.9 | 9/21 | Did not hold up | 1 |
+| Mercury does Vedha of Venus | Bullish | 1/1 (100% vs 48%) | 1/2 (50% vs 50%) | 8/18 (44% vs 55%) p = 0.865; Failed | -0.18% | 0.865 | 6/15 | Did not hold up | 1 |
+| Venus combust in West | Bullish | 0/1 (0% vs 45%) | 0/4 (0% vs 51%) | 5/13 (38% vs 55%) p = 0.928; Failed | -1.32% | 0.928 | 5/13 | Did not hold up | 0 |
 | Moon eclipse on Sunday | Bearish | – | 0/3 (0% vs 44%) | 2/11 (18% vs 45%) p = 0.986; Failed | -1.87% | 0.986 | 1/9 | Did not hold up | 1 |
-| Mars rising (after combustion) | Bullish | 1/1 (100% vs 48%) | 1/1 (100% vs 48%) | 2/10 (20% vs 54%) p = 0.995; Failed | -3.43% | 0.995 | 2/10 | Did not hold up | 0 |
-| Mars in Gemini with any 2 other planets | Bearish | – | – | 1/7 (14% vs 48%) p = 0.989; Failed | -1.59% | 0.989 | 1/6 | Did not hold up | 0 |
-| Rahu does Vedha of Pushya | Bullish | 1/1 (100% vs 17%) | 1/1 (100% vs 16%) | 3/4 (75% vs 47%) p = 0.271; Worked | +5.54% | 0.271 | 3/4 | Too few to judge (3/4, leans right) | 0 |
+| Mars rising (after combustion) | Bullish | 1/1 (100% vs 48%) | 1/1 (100% vs 48%) | 2/10 (20% vs 55%) p = 0.995; Failed | -3.43% | 0.995 | 2/10 | Did not hold up | 0 |
+| Mars in Gemini with any 2 other planets | Bearish | – | – | 1/7 (14% vs 48%) p = 0.99; Failed | -1.59% | 0.99 | 1/6 | Did not hold up | 0 |
+| Rahu does Vedha of Pushya | Bullish | 1/1 (100% vs 27%) | 1/1 (100% vs 27%) | 3/4 (75% vs 47%) p = 0.275; Worked | +5.54% | 0.275 | 3/4 | Too few to judge (3/4, leans right) | 0 |
 | Cancer Sankranti on Saturday | Bearish | – | – | 1/3 (33% vs 45%) p = 0.833; Failed | -0.61% | 0.833 | 1/3 | Too few to judge (1/3, leans wrong) | 0 |
-| Venus retrograde in Taurus | Bullish | – | – | 1/3 (33% vs 59%) p = 0.931; Mixed | +0.86% | 0.931 | 1/3 | Too few to judge (1/3, leans wrong) | 0 |
+| Venus retrograde in Taurus | Bullish | – | – | 1/3 (33% vs 58%) p = 0.925; Mixed | +0.86% | 0.925 | 1/3 | Too few to judge (1/3, leans wrong) | 0 |
 | Retrograde Mars entering Taurus or Libra | Bullish | – | 0/1 (0% vs 48%) | 0/2 (0% vs 50%) p = 1.0; Failed | -2.25% | 1.0 | 0/2 | Too few to judge (0/2, leans wrong) | 0 |
-| Jupiter enters Scorpio | Bullish | – | – | 2/2 (100% vs 54%) p = 0.296; Worked | +2.11% | 0.296 | 2/2 | Too few to judge (2/2, leans right) | 0 |
-| Saturn in Aquarius or Aries | Bullish | – | 1/2 (50% vs 57%) | 1/2 (50% vs 57%) p = 0.815; Mixed | +12.71% | 0.815 | 1/2 | Too few to judge (1/2, even) | 1 |
-| Retrograde Mars with Ketu | Bearish | – | – | 1/2 (50% vs 63%) p = 0.86; Mixed | +4.09% | 0.86 | 1/2 | Too few to judge (1/2, even) | 1 |
+| Saturn in Aquarius or Aries | Bullish | – | 1/2 (50% vs 77%) | 1/2 (50% vs 77%) p = 0.947; Mixed | +12.71% | 0.947 | 1/2 | Too few to judge (1/2, even) | 1 |
+| Retrograde Mars with Ketu | Bearish | – | – | 1/2 (50% vs 63%) p = 0.862; Mixed | +4.09% | 0.862 | 1/2 | Too few to judge (1/2, even) | 1 |
 | Sun eclipse in Falgun or Jyeshtha on Tuesday | Bullish | 1/1 (100% vs 48%) | 1/1 (100% vs 48%) | 1/2 (50% vs 50%) p = 0.753; Mixed | +5.15% | 0.753 | 1/2 | Too few to judge (1/2, even) | 0 |
-| Rahu in Dhanishta (market and bullion risk) | Bearish | 1/1 (100% vs 83%) | 1/1 (100% vs 84%) | 2/2 (100% vs 69%) p = 0.47; Worked | +19.43% | 0.47 | 2/2 | Too few to judge (2/2, leans right) | 1 |
+| Rahu in Dhanishta (market and bullion risk) | Bearish | 1/1 (100% vs 83%) | 1/1 (100% vs 83%) | 2/2 (100% vs 77%) p = 0.6; Worked | +19.43% | 0.6 | 2/2 | Too few to judge (2/2, leans right) | 1 |
+| Jupiter enters Scorpio | Bullish | – | – | 0/1 (0% vs 56%) p = 1.0; Failed | -0.51% | 1.0 | 0/1 | Too few to judge (0/1, leans wrong) | 0 |
 | Rahu enters Gemini | Bearish | – | – | 0/1 (0% vs 44%) p = 1.0; Failed | -2.52% | 1.0 | 0/1 | Too few to judge (0/1, leans wrong) | 0 |
-| Saturn-Neptune conjunction | Bullish | 1/1 (100% vs 48%) | 1/1 (100% vs 48%) | 1/1 (100% vs 48%) p = 0.481; Worked | +12.16% | 0.481 | 1/1 | Too few to judge (1/1, leans right) | 0 |
+| Saturn-Neptune conjunction | Bullish | 1/1 (100% vs 48%) | 1/1 (100% vs 48%) | 1/1 (100% vs 48%) p = 0.483; Worked | +12.16% | 0.483 | 1/1 | Too few to judge (1/1, leans right) | 0 |
 | Mercury, Jupiter & Venus all retrograde in same sign | Bearish | – | – | – |  |  |  | Did not occur | 0 |
 | Jupiter in Capricorn & Saturn in Scorpio | Bearish | – | – | – |  |  |  | Did not occur | 0 |
 | Venus rises in West | Mixed | – | – | – |  |  |  | Not scored | 1 |
