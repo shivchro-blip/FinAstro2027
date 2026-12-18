@@ -2200,6 +2200,22 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
 - The model leans bullish on 67% of days by construction.
 - Use it as classical context, not as a timing tool.
 
+**Nakshatra and pada study (18 Dec 2026)** (`tools/nakshatra_pada_study.py`, `nakshatra_pada_study_ET.json`, `tests/test_nakshatra_pada_study.py`; hourly bars kept in `build/pdfref/backtest/*_hourly.csv`)
+- **Why:** the user asked, after a zig-zag week, for a deep look at nakshatra and pada changes ("we should fail and correct again"). Hypotheses were fixed in the tool's docstring before results were seen.
+- **Iteration 1 (106 tests, one BH family):** no test passes (lowest p 0.027, lowest q 0.9997).
+  - States per COMEX session, 2000–2026: Moon nakshatra, Moon pada, Moon navamsa sign, pada number, Sun nakshatra and Sun pada (season). No category split repeats: in-sample winners (for example Moon in Hasta 1, 67% up) do not carry from 2000–2013 to 2013–2026 (split-half rho −0.51 to +0.60, every permutation p ≥ 0.14).
+  - Change moments: Moon nakshatra changes (568 in hourly bars) and Moon pada changes (2,255), against the same hour of the week, show no reversal, direction, volatility or swing-point effect. The same holds on daily data for Sun nakshatra changes (702), Sun pada changes (2,771), and Mercury, Venus and Mars nakshatra changes (865, 734, 399).
+  - A majority pada of a 23-hour session is a weak measure (a pada lasts about 6 hours). The hourly event tests are the fair test for padas.
+- **Iteration 2 (refinements chosen on the first half, scored once on the second):** every pick failed out of sample.
+  - Gandanta crossings, the lord of the nakshatra entered, changes inside pit hours, nakshatra nature classes, and vargottama padas.
+  - Example: silver "entering a soft nakshatra" reversed 26.5% vs 49.5% in training (p 0.007), then 42.9% vs 48.9% on test (p 0.47).
+- **Iteration 3:**
+  - **Tara bala of the Moon from each gold karaka.** Taras from the Sun's nakshatra held in 2000–2013 on both metals: gold good 55.0% vs bad 51.3% up (p 0.024). They faded in 2013–2026: gold 52.9% vs 51.7% (p 0.27, q 0.40). Mars and Jupiter taras were at chance throughout.
+  - **5-minute bars (last 60 days):** at chance, except one uncorrected lead: silver fell in the 60 minutes after Moon pada changes (up 35.9% of 153 vs 45.3%, p 0.017).
+- **This week's zig-zag:** the tara from the Sun gives 3 of 5 sessions. Nothing studied explains it.
+- **A bug was found and fixed during the study:** a 46-sample session majority could tie and pick the earlier value. Sampling now uses 69 samples, so ties cannot occur; the verdicts did not change.
+- **Forward checks** were written down before later data existed (in the output's `forward_checks`): the silver 5-minute lead, around mid-February 2027, and the tara-from-Sun lead, on 2027 sessions. Neither is a rule.
+
 ## 8. Open items
 
 - **External forecasts are tracked in `tools/author_forecasts.py`**: the week of 23–27 Nov (check 28 Nov), the solar month to 18 Dec (check 19 Dec), and the Oct 2026 – Oct 2027 path.
@@ -2212,6 +2228,7 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
   - New rules to test (as outside forecasts): **sonimaharshi1999/JyotishTrader** (Hora, Rahu Kaal, Muhurta rules; hora and Rahu Kaal tested on 18 Dec 2026 on 13,745 GC=F hourly bars, Jul 2024 – Dec 2026, New York and Mumbai: at chance, BUY horas up 50.9–51.3% vs 51.3%, Rahu Kaal volatility 0.98–1.06× the same clock hour; `build/pdfref/gold_daytrade_check_2026-12-18_ET.json`; Muhurta scores not tested) and **rajmohan-mfos/Astro-app** (KP rules, Gann aspect calendar, Vikas and Saptarsh rules on Nifty and COMEX gold/silver; its own result: no edge, 0 of 31 rules survive Bonferroni).
   - Trading: Astro-app's price-only volatility model (recent high-low ranges, no astrology; about 60% right on wider/narrower sessions out of sample) is the one component anyone found to work.
   - Not used: financial-astrology-research/* (Western, out of scope), VedAstro.Python (needs their online API), ludmila-abd/astrology-vs-alpha (a teaching notebook). quant-trading-math was added on 12 Dec and removed on 13 Dec at the user's request.
+- **Forward checks from the nakshatra and pada study** (`tools/nakshatra_pada_study.py`, `forward_checks`): silver after Moon pada changes on 5-minute bars (about mid-February 2027, once 150 new changes have accumulated), and the Moon's tara from the Sun on 2027 sessions. Score each only on data after 18 Dec 2026.
 - 26-year backtests are done (`*_backtest_2000-11-20_to_2026-11-20_ET.*`). The astronomy layers for 2000–2024 are git-ignored and rebuilt on demand, which takes about 10 s per year.
 
 ## 9. Rebuild

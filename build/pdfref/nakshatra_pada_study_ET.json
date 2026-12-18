@@ -1,0 +1,6647 @@
+{
+ "made": "2026-12-18 15:15 ET",
+ "plan": "before any result was seen (iteration 1, primary tests):\n  States, daily (COMEX sessions 18:00-17:00 ET, settlement to settlement, 2000-11-20 onward; value held for most of\n  the session, 20-minute samples):\n    S1 Moon nakshatra (27)     S2 Moon pada (108)     S3 Moon navamsa sign (12)     S4 Moon pada number (1-4)\n    S5 Sun nakshatra (27)      S6 Sun pada (108)      (Sun states = calendar season; read as such)\n    For each: chi-square of up/down across categories, and split-half replication (does a category's excess up\n    share in 2000-11 to 2013-11 predict its excess in 2013-11 to 2026-12? Spearman rho, permutation p).\n  Change moments, hourly (Yahoo COMEX hourly bars, kept and extended in build/pdfref/backtest/*_hourly.csv):\n    E1 Moon nakshatra change   E2 Moon pada change\n    For h = 1, 2, 3, 6 hours: reversal share (sign of the h hours before the event bar vs the h hours after it),\n    post-event |move| and post-event up share, each against all bars of the same hour of the week; and swing\n    points (hourly close highest/lowest within +-6 bars) within one bar of a change.\n  Change moments, daily (2000-2026; entry = last close before the event, section 6):\n    E3 Sun nakshatra change  E4 Sun pada change  E5 Mercury, E6 Venus, E7 Mars nakshatra change\n    5-session reversal, 5-session |move| vs the year's normal, and daily swing points (+-5 sessions) within one\n    session of the event.\n  All iteration-1 p-values go into one Benjamini-Hochberg family.\nIteration 2 (refinements; chosen on the first half of each data set only, then scored once on the second half):\n    R1 gandanta Moon crossings (Revati/Ashwini, Ashlesha/Magha, Jyeshtha/Mula)   R2 lord of the nakshatra entered\n    (benefic Jupiter/Venus/Mercury/Moon vs malefic Saturn/Mars/Rahu/Ketu/Sun)   R3 changes inside the COMEX pit\n    hours (08:20-13:30 ET) vs outside   R4 nakshatra nature class (fixed, movable, fierce, mixed, swift, soft,\n    sharp)   R5 Moon in a vargottama pada.\nIteration 3 (fixed after iteration 2 failed; user's zig-zag idea):\n    T  Tara bala of the Moon counted from the nakshatra of each gold karaka (Sun, Mars, Jupiter; user's karaka notes):\n       tara = ((Moon nakshatra - karaka nakshatra) mod 27) mod 9 + 1; good 2, 4, 6, 8, 9; bad 3, 5, 7; 1 janma.\n       The tara steps about once a day, so good and bad sessions alternate. Claim tested: good -> up, bad -> down;\n       one test per karaka, trained 2000-2013 and confirmed 2013-2026 (the claim is classical, so both halves count).\n    F  Moon pada and nakshatra changes on 5-minute bars (Yahoo, last 60 days): reversal over 15, 30 and 60 minutes.",
+ "data": {
+  "gold": {
+   "daily": "2000-08-30 to 2026-12-17 (6601)",
+   "hourly": "2024-07-29 04:00 to 2026-12-18 19:00 UTC (13766)"
+  },
+  "silver": {
+   "daily": "2000-08-30 to 2026-12-17 (6602)",
+   "hourly": "2024-07-29 04:00 to 2026-12-18 19:00 UTC (13761)"
+  }
+ },
+ "events": {
+  "moon_nak": 9445,
+  "moon_pada": 37780,
+  "sun_nak": 707,
+  "sun_pada": 2826,
+  "mercury_nak": 873,
+  "venus_nak": 738,
+  "mars_nak": 403
+ },
+ "iteration1": [
+  {
+   "test": "S1 Moon nakshatra - gold",
+   "categories": 27,
+   "sessions": 6496,
+   "chi2": 15.4,
+   "p_chi2": 0.9487,
+   "split_half_rho": -0.156,
+   "p_rho": 0.7861,
+   "top3": [
+    [
+     "Uttara Bhadrapada",
+     {
+      "n": 233,
+      "up": 58.4,
+      "exp": 53.3,
+      "z": 1.57
+     }
+    ],
+    [
+     "Purva Ashadha",
+     {
+      "n": 232,
+      "up": 56.0,
+      "exp": 53.0,
+      "z": 0.92
+     }
+    ],
+    [
+     "Ardra",
+     {
+      "n": 241,
+      "up": 55.6,
+      "exp": 53.0,
+      "z": 0.81
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Purva Phalguni",
+     {
+      "n": 252,
+      "up": 49.6,
+      "exp": 52.9,
+      "z": -1.07
+     }
+    ],
+    [
+     "Jyeshtha",
+     {
+      "n": 238,
+      "up": 48.7,
+      "exp": 53.1,
+      "z": -1.34
+     }
+    ],
+    [
+     "Mrigashira",
+     {
+      "n": 234,
+      "up": 48.7,
+      "exp": 53.2,
+      "z": -1.38
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha": {
+     "n": 236,
+     "up": 55.5,
+     "exp": 53.0,
+     "z": 0.79
+    },
+    "Ardra": {
+     "n": 241,
+     "up": 55.6,
+     "exp": 53.0,
+     "z": 0.81
+    },
+    "Ashlesha": {
+     "n": 243,
+     "up": 54.7,
+     "exp": 52.9,
+     "z": 0.57
+    },
+    "Ashwini": {
+     "n": 239,
+     "up": 54.4,
+     "exp": 53.1,
+     "z": 0.4
+    },
+    "Bharani": {
+     "n": 242,
+     "up": 52.9,
+     "exp": 53.0,
+     "z": -0.04
+    },
+    "Chitra": {
+     "n": 236,
+     "up": 55.5,
+     "exp": 53.1,
+     "z": 0.75
+    },
+    "Dhanishta": {
+     "n": 245,
+     "up": 49.8,
+     "exp": 53.0,
+     "z": -1.01
+    },
+    "Hasta": {
+     "n": 244,
+     "up": 52.5,
+     "exp": 52.9,
+     "z": -0.15
+    },
+    "Jyeshtha": {
+     "n": 238,
+     "up": 48.7,
+     "exp": 53.1,
+     "z": -1.34
+    },
+    "Krittika": {
+     "n": 240,
+     "up": 51.7,
+     "exp": 53.0,
+     "z": -0.4
+    },
+    "Magha": {
+     "n": 237,
+     "up": 51.9,
+     "exp": 52.7,
+     "z": -0.25
+    },
+    "Mrigashira": {
+     "n": 234,
+     "up": 48.7,
+     "exp": 53.2,
+     "z": -1.38
+    },
+    "Mula": {
+     "n": 248,
+     "up": 55.6,
+     "exp": 53.2,
+     "z": 0.77
+    },
+    "Punarvasu": {
+     "n": 242,
+     "up": 51.2,
+     "exp": 53.1,
+     "z": -0.57
+    },
+    "Purva Ashadha": {
+     "n": 232,
+     "up": 56.0,
+     "exp": 53.0,
+     "z": 0.92
+    },
+    "Purva Bhadrapada": {
+     "n": 244,
+     "up": 55.7,
+     "exp": 53.2,
+     "z": 0.81
+    },
+    "Purva Phalguni": {
+     "n": 252,
+     "up": 49.6,
+     "exp": 52.9,
+     "z": -1.07
+    },
+    "Pushya": {
+     "n": 247,
+     "up": 50.2,
+     "exp": 53.0,
+     "z": -0.88
+    },
+    "Revati": {
+     "n": 249,
+     "up": 52.6,
+     "exp": 53.3,
+     "z": -0.23
+    },
+    "Rohini": {
+     "n": 248,
+     "up": 53.6,
+     "exp": 53.1,
+     "z": 0.17
+    },
+    "Shatabhisha": {
+     "n": 238,
+     "up": 51.7,
+     "exp": 53.2,
+     "z": -0.47
+    },
+    "Shravana": {
+     "n": 242,
+     "up": 51.7,
+     "exp": 53.3,
+     "z": -0.51
+    },
+    "Swati": {
+     "n": 238,
+     "up": 54.2,
+     "exp": 52.9,
+     "z": 0.42
+    },
+    "Uttara Ashadha": {
+     "n": 238,
+     "up": 51.7,
+     "exp": 53.2,
+     "z": -0.49
+    },
+    "Uttara Bhadrapada": {
+     "n": 233,
+     "up": 58.4,
+     "exp": 53.3,
+     "z": 1.57
+    },
+    "Uttara Phalguni": {
+     "n": 233,
+     "up": 54.5,
+     "exp": 53.2,
+     "z": 0.4
+    },
+    "Vishakha": {
+     "n": 237,
+     "up": 54.4,
+     "exp": 52.8,
+     "z": 0.49
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S2 Moon pada - gold",
+   "categories": 108,
+   "sessions": 6496,
+   "chi2": 129.8,
+   "p_chi2": 0.0659,
+   "split_half_rho": 0.107,
+   "p_rho": 0.1394,
+   "top3": [
+    [
+     "Hasta 1",
+     {
+      "n": 58,
+      "up": 67.2,
+      "exp": 53.3,
+      "z": 2.13
+     }
+    ],
+    [
+     "Purva Bhadrapada 4",
+     {
+      "n": 72,
+      "up": 65.3,
+      "exp": 53.0,
+      "z": 2.1
+     }
+    ],
+    [
+     "Rohini 1",
+     {
+      "n": 46,
+      "up": 67.4,
+      "exp": 52.6,
+      "z": 2.02
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Mrigashira 4",
+     {
+      "n": 64,
+      "up": 39.1,
+      "exp": 53.0,
+      "z": -2.25
+     }
+    ],
+    [
+     "Mrigashira 2",
+     {
+      "n": 58,
+      "up": 37.9,
+      "exp": 53.7,
+      "z": -2.41
+     }
+    ],
+    [
+     "Hasta 2",
+     {
+      "n": 57,
+      "up": 33.3,
+      "exp": 52.8,
+      "z": -2.95
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha 1": {
+     "n": 65,
+     "up": 53.8,
+     "exp": 53.1,
+     "z": 0.12
+    },
+    "Anuradha 2": {
+     "n": 56,
+     "up": 58.9,
+     "exp": 53.3,
+     "z": 0.85
+    },
+    "Anuradha 3": {
+     "n": 61,
+     "up": 59.0,
+     "exp": 52.9,
+     "z": 0.96
+    },
+    "Anuradha 4": {
+     "n": 52,
+     "up": 48.1,
+     "exp": 53.6,
+     "z": -0.8
+    },
+    "Ardra 1": {
+     "n": 67,
+     "up": 59.7,
+     "exp": 53.3,
+     "z": 1.05
+    },
+    "Ardra 2": {
+     "n": 61,
+     "up": 52.5,
+     "exp": 53.1,
+     "z": -0.09
+    },
+    "Ardra 3": {
+     "n": 59,
+     "up": 57.6,
+     "exp": 52.9,
+     "z": 0.74
+    },
+    "Ardra 4": {
+     "n": 58,
+     "up": 53.4,
+     "exp": 52.9,
+     "z": 0.08
+    },
+    "Ashlesha 1": {
+     "n": 59,
+     "up": 42.4,
+     "exp": 52.9,
+     "z": -1.62
+    },
+    "Ashlesha 2": {
+     "n": 63,
+     "up": 61.9,
+     "exp": 53.1,
+     "z": 1.41
+    },
+    "Ashlesha 3": {
+     "n": 63,
+     "up": 50.8,
+     "exp": 52.5,
+     "z": -0.27
+    },
+    "Ashlesha 4": {
+     "n": 59,
+     "up": 57.6,
+     "exp": 53.2,
+     "z": 0.68
+    },
+    "Ashwini 1": {
+     "n": 53,
+     "up": 66.0,
+     "exp": 53.4,
+     "z": 1.85
+    },
+    "Ashwini 2": {
+     "n": 57,
+     "up": 52.6,
+     "exp": 52.2,
+     "z": 0.06
+    },
+    "Ashwini 3": {
+     "n": 56,
+     "up": 57.1,
+     "exp": 54.0,
+     "z": 0.48
+    },
+    "Ashwini 4": {
+     "n": 68,
+     "up": 58.8,
+     "exp": 52.7,
+     "z": 1.01
+    },
+    "Bharani 1": {
+     "n": 65,
+     "up": 50.8,
+     "exp": 53.2,
+     "z": -0.4
+    },
+    "Bharani 2": {
+     "n": 62,
+     "up": 46.8,
+     "exp": 53.4,
+     "z": -1.04
+    },
+    "Bharani 3": {
+     "n": 54,
+     "up": 42.6,
+     "exp": 52.8,
+     "z": -1.51
+    },
+    "Bharani 4": {
+     "n": 71,
+     "up": 57.7,
+     "exp": 52.4,
+     "z": 0.9
+    },
+    "Chitra 1": {
+     "n": 61,
+     "up": 54.1,
+     "exp": 53.3,
+     "z": 0.12
+    },
+    "Chitra 2": {
+     "n": 60,
+     "up": 63.3,
+     "exp": 53.2,
+     "z": 1.57
+    },
+    "Chitra 3": {
+     "n": 56,
+     "up": 55.4,
+     "exp": 52.5,
+     "z": 0.43
+    },
+    "Chitra 4": {
+     "n": 65,
+     "up": 49.2,
+     "exp": 52.2,
+     "z": -0.48
+    },
+    "Dhanishta 1": {
+     "n": 69,
+     "up": 49.3,
+     "exp": 52.6,
+     "z": -0.55
+    },
+    "Dhanishta 2": {
+     "n": 55,
+     "up": 47.3,
+     "exp": 53.8,
+     "z": -0.97
+    },
+    "Dhanishta 3": {
+     "n": 63,
+     "up": 60.3,
+     "exp": 52.8,
+     "z": 1.2
+    },
+    "Dhanishta 4": {
+     "n": 61,
+     "up": 47.5,
+     "exp": 52.9,
+     "z": -0.84
+    },
+    "Hasta 1": {
+     "n": 58,
+     "up": 67.2,
+     "exp": 53.3,
+     "z": 2.13
+    },
+    "Hasta 2": {
+     "n": 57,
+     "up": 33.3,
+     "exp": 52.8,
+     "z": -2.95
+    },
+    "Hasta 3": {
+     "n": 65,
+     "up": 41.5,
+     "exp": 53.8,
+     "z": -1.98
+    },
+    "Hasta 4": {
+     "n": 49,
+     "up": 49.0,
+     "exp": 52.9,
+     "z": -0.55
+    },
+    "Jyeshtha 1": {
+     "n": 68,
+     "up": 45.6,
+     "exp": 52.4,
+     "z": -1.13
+    },
+    "Jyeshtha 2": {
+     "n": 53,
+     "up": 58.5,
+     "exp": 53.5,
+     "z": 0.73
+    },
+    "Jyeshtha 3": {
+     "n": 73,
+     "up": 56.2,
+     "exp": 52.9,
+     "z": 0.55
+    },
+    "Jyeshtha 4": {
+     "n": 51,
+     "up": 39.2,
+     "exp": 53.2,
+     "z": -2.01
+    },
+    "Krittika 1": {
+     "n": 54,
+     "up": 53.7,
+     "exp": 52.5,
+     "z": 0.18
+    },
+    "Krittika 2": {
+     "n": 60,
+     "up": 53.3,
+     "exp": 53.3,
+     "z": 0.0
+    },
+    "Krittika 3": {
+     "n": 66,
+     "up": 54.5,
+     "exp": 53.8,
+     "z": 0.12
+    },
+    "Krittika 4": {
+     "n": 65,
+     "up": 43.1,
+     "exp": 52.5,
+     "z": -1.53
+    },
+    "Magha 1": {
+     "n": 67,
+     "up": 62.7,
+     "exp": 52.7,
+     "z": 1.65
+    },
+    "Magha 2": {
+     "n": 56,
+     "up": 44.6,
+     "exp": 52.6,
+     "z": -1.19
+    },
+    "Magha 3": {
+     "n": 60,
+     "up": 50.0,
+     "exp": 52.8,
+     "z": -0.44
+    },
+    "Magha 4": {
+     "n": 62,
+     "up": 48.4,
+     "exp": 52.4,
+     "z": -0.64
+    },
+    "Mrigashira 1": {
+     "n": 62,
+     "up": 45.2,
+     "exp": 52.6,
+     "z": -1.18
+    },
+    "Mrigashira 2": {
+     "n": 58,
+     "up": 37.9,
+     "exp": 53.7,
+     "z": -2.41
+    },
+    "Mrigashira 3": {
+     "n": 54,
+     "up": 55.6,
+     "exp": 52.9,
+     "z": 0.4
+    },
+    "Mrigashira 4": {
+     "n": 64,
+     "up": 39.1,
+     "exp": 53.0,
+     "z": -2.25
+    },
+    "Mula 1": {
+     "n": 56,
+     "up": 48.2,
+     "exp": 52.6,
+     "z": -0.66
+    },
+    "Mula 2": {
+     "n": 67,
+     "up": 59.7,
+     "exp": 52.9,
+     "z": 1.11
+    },
+    "Mula 3": {
+     "n": 58,
+     "up": 55.2,
+     "exp": 53.6,
+     "z": 0.23
+    },
+    "Mula 4": {
+     "n": 53,
+     "up": 58.5,
+     "exp": 53.0,
+     "z": 0.81
+    },
+    "Punarvasu 1": {
+     "n": 67,
+     "up": 47.8,
+     "exp": 53.2,
+     "z": -0.89
+    },
+    "Punarvasu 2": {
+     "n": 52,
+     "up": 51.9,
+     "exp": 53.1,
+     "z": -0.18
+    },
+    "Punarvasu 3": {
+     "n": 58,
+     "up": 55.2,
+     "exp": 52.7,
+     "z": 0.37
+    },
+    "Punarvasu 4": {
+     "n": 67,
+     "up": 55.2,
+     "exp": 53.4,
+     "z": 0.3
+    },
+    "Purva Ashadha 1": {
+     "n": 70,
+     "up": 64.3,
+     "exp": 53.7,
+     "z": 1.79
+    },
+    "Purva Ashadha 2": {
+     "n": 62,
+     "up": 48.4,
+     "exp": 53.1,
+     "z": -0.75
+    },
+    "Purva Ashadha 3": {
+     "n": 52,
+     "up": 51.9,
+     "exp": 53.1,
+     "z": -0.18
+    },
+    "Purva Ashadha 4": {
+     "n": 54,
+     "up": 57.4,
+     "exp": 53.2,
+     "z": 0.62
+    },
+    "Purva Bhadrapada 1": {
+     "n": 55,
+     "up": 54.5,
+     "exp": 53.1,
+     "z": 0.22
+    },
+    "Purva Bhadrapada 2": {
+     "n": 64,
+     "up": 65.6,
+     "exp": 53.1,
+     "z": 2.01
+    },
+    "Purva Bhadrapada 3": {
+     "n": 54,
+     "up": 42.6,
+     "exp": 53.6,
+     "z": -1.63
+    },
+    "Purva Bhadrapada 4": {
+     "n": 72,
+     "up": 65.3,
+     "exp": 53.0,
+     "z": 2.1
+    },
+    "Purva Phalguni 1": {
+     "n": 65,
+     "up": 53.8,
+     "exp": 53.4,
+     "z": 0.08
+    },
+    "Purva Phalguni 2": {
+     "n": 58,
+     "up": 48.3,
+     "exp": 52.6,
+     "z": -0.66
+    },
+    "Purva Phalguni 3": {
+     "n": 56,
+     "up": 53.6,
+     "exp": 52.7,
+     "z": 0.13
+    },
+    "Purva Phalguni 4": {
+     "n": 68,
+     "up": 55.9,
+     "exp": 53.1,
+     "z": 0.45
+    },
+    "Pushya 1": {
+     "n": 62,
+     "up": 56.5,
+     "exp": 52.6,
+     "z": 0.61
+    },
+    "Pushya 2": {
+     "n": 59,
+     "up": 44.1,
+     "exp": 53.7,
+     "z": -1.49
+    },
+    "Pushya 3": {
+     "n": 57,
+     "up": 42.1,
+     "exp": 53.0,
+     "z": -1.66
+    },
+    "Pushya 4": {
+     "n": 57,
+     "up": 63.2,
+     "exp": 52.9,
+     "z": 1.56
+    },
+    "Revati 1": {
+     "n": 62,
+     "up": 51.6,
+     "exp": 53.9,
+     "z": -0.36
+    },
+    "Revati 2": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 52.6,
+     "z": -0.27
+    },
+    "Revati 3": {
+     "n": 63,
+     "up": 54.0,
+     "exp": 53.0,
+     "z": 0.16
+    },
+    "Revati 4": {
+     "n": 56,
+     "up": 44.6,
+     "exp": 53.7,
+     "z": -1.36
+    },
+    "Rohini 1": {
+     "n": 46,
+     "up": 67.4,
+     "exp": 52.6,
+     "z": 2.02
+    },
+    "Rohini 2": {
+     "n": 69,
+     "up": 49.3,
+     "exp": 53.4,
+     "z": -0.68
+    },
+    "Rohini 3": {
+     "n": 61,
+     "up": 62.3,
+     "exp": 53.0,
+     "z": 1.46
+    },
+    "Rohini 4": {
+     "n": 57,
+     "up": 56.1,
+     "exp": 53.3,
+     "z": 0.43
+    },
+    "Shatabhisha 1": {
+     "n": 55,
+     "up": 54.5,
+     "exp": 53.2,
+     "z": 0.21
+    },
+    "Shatabhisha 2": {
+     "n": 49,
+     "up": 55.1,
+     "exp": 53.5,
+     "z": 0.23
+    },
+    "Shatabhisha 3": {
+     "n": 73,
+     "up": 54.8,
+     "exp": 53.3,
+     "z": 0.26
+    },
+    "Shatabhisha 4": {
+     "n": 60,
+     "up": 56.7,
+     "exp": 53.3,
+     "z": 0.53
+    },
+    "Shravana 1": {
+     "n": 62,
+     "up": 61.3,
+     "exp": 53.3,
+     "z": 1.26
+    },
+    "Shravana 2": {
+     "n": 66,
+     "up": 39.4,
+     "exp": 52.8,
+     "z": -2.18
+    },
+    "Shravana 3": {
+     "n": 60,
+     "up": 58.3,
+     "exp": 53.7,
+     "z": 0.72
+    },
+    "Shravana 4": {
+     "n": 58,
+     "up": 50.0,
+     "exp": 53.4,
+     "z": -0.53
+    },
+    "Swati 1": {
+     "n": 60,
+     "up": 60.0,
+     "exp": 53.0,
+     "z": 1.09
+    },
+    "Swati 2": {
+     "n": 59,
+     "up": 61.0,
+     "exp": 53.3,
+     "z": 1.18
+    },
+    "Swati 3": {
+     "n": 57,
+     "up": 49.1,
+     "exp": 52.7,
+     "z": -0.54
+    },
+    "Swati 4": {
+     "n": 60,
+     "up": 61.7,
+     "exp": 52.1,
+     "z": 1.49
+    },
+    "Uttara Ashadha 1": {
+     "n": 66,
+     "up": 50.0,
+     "exp": 53.1,
+     "z": -0.5
+    },
+    "Uttara Ashadha 2": {
+     "n": 60,
+     "up": 40.0,
+     "exp": 53.2,
+     "z": -2.05
+    },
+    "Uttara Ashadha 3": {
+     "n": 61,
+     "up": 55.7,
+     "exp": 53.1,
+     "z": 0.41
+    },
+    "Uttara Ashadha 4": {
+     "n": 55,
+     "up": 47.3,
+     "exp": 53.6,
+     "z": -0.94
+    },
+    "Uttara Bhadrapada 1": {
+     "n": 53,
+     "up": 54.7,
+     "exp": 53.3,
+     "z": 0.21
+    },
+    "Uttara Bhadrapada 2": {
+     "n": 65,
+     "up": 60.0,
+     "exp": 53.6,
+     "z": 1.04
+    },
+    "Uttara Bhadrapada 3": {
+     "n": 54,
+     "up": 48.1,
+     "exp": 52.7,
+     "z": -0.67
+    },
+    "Uttara Bhadrapada 4": {
+     "n": 65,
+     "up": 52.3,
+     "exp": 53.7,
+     "z": -0.23
+    },
+    "Uttara Phalguni 1": {
+     "n": 66,
+     "up": 47.0,
+     "exp": 52.6,
+     "z": -0.93
+    },
+    "Uttara Phalguni 2": {
+     "n": 60,
+     "up": 53.3,
+     "exp": 52.8,
+     "z": 0.09
+    },
+    "Uttara Phalguni 3": {
+     "n": 57,
+     "up": 54.4,
+     "exp": 52.9,
+     "z": 0.23
+    },
+    "Uttara Phalguni 4": {
+     "n": 62,
+     "up": 62.9,
+     "exp": 53.7,
+     "z": 1.46
+    },
+    "Vishakha 1": {
+     "n": 61,
+     "up": 55.7,
+     "exp": 53.5,
+     "z": 0.35
+    },
+    "Vishakha 2": {
+     "n": 55,
+     "up": 45.5,
+     "exp": 53.2,
+     "z": -1.16
+    },
+    "Vishakha 3": {
+     "n": 56,
+     "up": 46.4,
+     "exp": 52.4,
+     "z": -0.9
+    },
+    "Vishakha 4": {
+     "n": 62,
+     "up": 59.7,
+     "exp": 52.3,
+     "z": 1.17
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S3 Moon navamsa sign - gold",
+   "categories": 12,
+   "sessions": 6496,
+   "chi2": 14.6,
+   "p_chi2": 0.2028,
+   "split_half_rho": -0.028,
+   "p_rho": 0.5432,
+   "top3": [
+    [
+     "0",
+     {
+      "n": 525,
+      "up": 58.7,
+      "exp": 53.1,
+      "z": 2.57
+     }
+    ],
+    [
+     "3",
+     {
+      "n": 548,
+      "up": 56.0,
+      "exp": 52.9,
+      "z": 1.45
+     }
+    ],
+    [
+     "10",
+     {
+      "n": 572,
+      "up": 54.2,
+      "exp": 53.0,
+      "z": 0.57
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "8",
+     {
+      "n": 557,
+      "up": 51.5,
+      "exp": 53.0,
+      "z": -0.69
+     }
+    ],
+    [
+     "5",
+     {
+      "n": 535,
+      "up": 50.7,
+      "exp": 53.4,
+      "z": -1.26
+     }
+    ],
+    [
+     "1",
+     {
+      "n": 543,
+      "up": 49.4,
+      "exp": 52.9,
+      "z": -1.67
+     }
+    ]
+   ],
+   "table": {
+    "0": {
+     "n": 525,
+     "up": 58.7,
+     "exp": 53.1,
+     "z": 2.57
+    },
+    "1": {
+     "n": 543,
+     "up": 49.4,
+     "exp": 52.9,
+     "z": -1.67
+    },
+    "10": {
+     "n": 572,
+     "up": 54.2,
+     "exp": 53.0,
+     "z": 0.57
+    },
+    "11": {
+     "n": 526,
+     "up": 52.1,
+     "exp": 53.1,
+     "z": -0.47
+    },
+    "2": {
+     "n": 528,
+     "up": 52.1,
+     "exp": 53.3,
+     "z": -0.56
+    },
+    "3": {
+     "n": 548,
+     "up": 56.0,
+     "exp": 52.9,
+     "z": 1.45
+    },
+    "4": {
+     "n": 572,
+     "up": 53.7,
+     "exp": 53.1,
+     "z": 0.28
+    },
+    "5": {
+     "n": 535,
+     "up": 50.7,
+     "exp": 53.4,
+     "z": -1.26
+    },
+    "6": {
+     "n": 507,
+     "up": 52.3,
+     "exp": 52.8,
+     "z": -0.25
+    },
+    "7": {
+     "n": 557,
+     "up": 52.2,
+     "exp": 53.0,
+     "z": -0.36
+    },
+    "8": {
+     "n": 557,
+     "up": 51.5,
+     "exp": 53.0,
+     "z": -0.69
+    },
+    "9": {
+     "n": 526,
+     "up": 54.0,
+     "exp": 53.1,
+     "z": 0.4
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S4 Moon pada number - gold",
+   "categories": 4,
+   "sessions": 6496,
+   "chi2": 3.5,
+   "p_chi2": 0.3151,
+   "split_half_rho": 0.0,
+   "p_rho": 0.5472,
+   "top3": [
+    [
+     "1",
+     {
+      "n": 1654,
+      "up": 54.5,
+      "exp": 53.1,
+      "z": 1.21
+     }
+    ],
+    [
+     "4",
+     {
+      "n": 1631,
+      "up": 53.5,
+      "exp": 53.0,
+      "z": 0.37
+     }
+    ],
+    [
+     "3",
+     {
+      "n": 1607,
+      "up": 52.9,
+      "exp": 53.0,
+      "z": -0.12
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "4",
+     {
+      "n": 1631,
+      "up": 53.5,
+      "exp": 53.0,
+      "z": 0.37
+     }
+    ],
+    [
+     "3",
+     {
+      "n": 1607,
+      "up": 52.9,
+      "exp": 53.0,
+      "z": -0.12
+     }
+    ],
+    [
+     "2",
+     {
+      "n": 1604,
+      "up": 51.3,
+      "exp": 53.1,
+      "z": -1.47
+     }
+    ]
+   ],
+   "table": {
+    "1": {
+     "n": 1654,
+     "up": 54.5,
+     "exp": 53.1,
+     "z": 1.21
+    },
+    "2": {
+     "n": 1604,
+     "up": 51.3,
+     "exp": 53.1,
+     "z": -1.47
+    },
+    "3": {
+     "n": 1607,
+     "up": 52.9,
+     "exp": 53.0,
+     "z": -0.12
+    },
+    "4": {
+     "n": 1631,
+     "up": 53.5,
+     "exp": 53.0,
+     "z": 0.37
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S5 Sun nakshatra (season) - gold",
+   "categories": 27,
+   "sessions": 6496,
+   "chi2": 23.1,
+   "p_chi2": 0.6303,
+   "split_half_rho": -0.23,
+   "p_rho": 0.8806,
+   "top3": [
+    [
+     "Mula",
+     {
+      "n": 217,
+      "up": 60.4,
+      "exp": 53.1,
+      "z": 2.17
+     }
+    ],
+    [
+     "Revati",
+     {
+      "n": 236,
+      "up": 59.7,
+      "exp": 53.0,
+      "z": 2.07
+     }
+    ],
+    [
+     "Purva Ashadha",
+     {
+      "n": 214,
+      "up": 58.4,
+      "exp": 53.1,
+      "z": 1.56
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Ardra",
+     {
+      "n": 235,
+      "up": 48.9,
+      "exp": 53.1,
+      "z": -1.28
+     }
+    ],
+    [
+     "Purva Phalguni",
+     {
+      "n": 226,
+      "up": 48.7,
+      "exp": 53.0,
+      "z": -1.32
+     }
+    ],
+    [
+     "Vishakha",
+     {
+      "n": 242,
+      "up": 47.9,
+      "exp": 53.1,
+      "z": -1.62
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha": {
+     "n": 219,
+     "up": 56.2,
+     "exp": 53.1,
+     "z": 0.9
+    },
+    "Ardra": {
+     "n": 235,
+     "up": 48.9,
+     "exp": 53.1,
+     "z": -1.28
+    },
+    "Ashlesha": {
+     "n": 259,
+     "up": 54.4,
+     "exp": 53.0,
+     "z": 0.45
+    },
+    "Ashwini": {
+     "n": 248,
+     "up": 54.4,
+     "exp": 53.0,
+     "z": 0.45
+    },
+    "Bharani": {
+     "n": 252,
+     "up": 52.8,
+     "exp": 53.0,
+     "z": -0.08
+    },
+    "Chitra": {
+     "n": 249,
+     "up": 52.2,
+     "exp": 53.1,
+     "z": -0.27
+    },
+    "Dhanishta": {
+     "n": 230,
+     "up": 54.8,
+     "exp": 52.9,
+     "z": 0.56
+    },
+    "Hasta": {
+     "n": 247,
+     "up": 51.8,
+     "exp": 53.1,
+     "z": -0.39
+    },
+    "Jyeshtha": {
+     "n": 248,
+     "up": 50.0,
+     "exp": 53.2,
+     "z": -1.03
+    },
+    "Krittika": {
+     "n": 251,
+     "up": 51.0,
+     "exp": 53.0,
+     "z": -0.65
+    },
+    "Magha": {
+     "n": 256,
+     "up": 50.4,
+     "exp": 53.1,
+     "z": -0.86
+    },
+    "Mrigashira": {
+     "n": 251,
+     "up": 55.4,
+     "exp": 53.0,
+     "z": 0.75
+    },
+    "Mula": {
+     "n": 217,
+     "up": 60.4,
+     "exp": 53.1,
+     "z": 2.17
+    },
+    "Punarvasu": {
+     "n": 253,
+     "up": 53.8,
+     "exp": 53.0,
+     "z": 0.24
+    },
+    "Purva Ashadha": {
+     "n": 214,
+     "up": 58.4,
+     "exp": 53.1,
+     "z": 1.56
+    },
+    "Purva Bhadrapada": {
+     "n": 244,
+     "up": 53.3,
+     "exp": 53.0,
+     "z": 0.07
+    },
+    "Purva Phalguni": {
+     "n": 226,
+     "up": 48.7,
+     "exp": 53.0,
+     "z": -1.32
+    },
+    "Pushya": {
+     "n": 257,
+     "up": 52.1,
+     "exp": 53.0,
+     "z": -0.29
+    },
+    "Revati": {
+     "n": 236,
+     "up": 59.7,
+     "exp": 53.0,
+     "z": 2.07
+    },
+    "Rohini": {
+     "n": 234,
+     "up": 51.7,
+     "exp": 53.1,
+     "z": -0.42
+    },
+    "Shatabhisha": {
+     "n": 229,
+     "up": 49.8,
+     "exp": 53.1,
+     "z": -1.01
+    },
+    "Shravana": {
+     "n": 242,
+     "up": 52.9,
+     "exp": 53.1,
+     "z": -0.07
+    },
+    "Swati": {
+     "n": 243,
+     "up": 53.5,
+     "exp": 53.0,
+     "z": 0.14
+    },
+    "Uttara Ashadha": {
+     "n": 217,
+     "up": 53.0,
+     "exp": 53.0,
+     "z": -0.01
+    },
+    "Uttara Bhadrapada": {
+     "n": 245,
+     "up": 52.7,
+     "exp": 53.1,
+     "z": -0.13
+    },
+    "Uttara Phalguni": {
+     "n": 252,
+     "up": 54.0,
+     "exp": 53.1,
+     "z": 0.28
+    },
+    "Vishakha": {
+     "n": 242,
+     "up": 47.9,
+     "exp": 53.1,
+     "z": -1.62
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S6 Sun pada (season) - gold",
+   "categories": 108,
+   "sessions": 6496,
+   "chi2": 93.8,
+   "p_chi2": 0.8158,
+   "split_half_rho": -0.13,
+   "p_rho": 0.8961,
+   "top3": [
+    [
+     "Mula 4",
+     {
+      "n": 49,
+      "up": 67.3,
+      "exp": 53.0,
+      "z": 2.02
+     }
+    ],
+    [
+     "Mula 3",
+     {
+      "n": 46,
+      "up": 67.4,
+      "exp": 53.0,
+      "z": 1.96
+     }
+    ],
+    [
+     "Revati 3",
+     {
+      "n": 61,
+      "up": 65.6,
+      "exp": 53.2,
+      "z": 1.95
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Vishakha 3",
+     {
+      "n": 62,
+      "up": 41.9,
+      "exp": 52.9,
+      "z": -1.74
+     }
+    ],
+    [
+     "Ardra 2",
+     {
+      "n": 64,
+      "up": 40.6,
+      "exp": 53.0,
+      "z": -1.99
+     }
+    ],
+    [
+     "Purva Phalguni 4",
+     {
+      "n": 62,
+      "up": 40.3,
+      "exp": 53.1,
+      "z": -2.03
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha 1": {
+     "n": 59,
+     "up": 64.4,
+     "exp": 53.1,
+     "z": 1.74
+    },
+    "Anuradha 2": {
+     "n": 47,
+     "up": 46.8,
+     "exp": 53.4,
+     "z": -0.91
+    },
+    "Anuradha 3": {
+     "n": 50,
+     "up": 58.0,
+     "exp": 52.9,
+     "z": 0.72
+    },
+    "Anuradha 4": {
+     "n": 63,
+     "up": 54.0,
+     "exp": 53.1,
+     "z": 0.14
+    },
+    "Ardra 1": {
+     "n": 64,
+     "up": 53.1,
+     "exp": 53.0,
+     "z": 0.01
+    },
+    "Ardra 2": {
+     "n": 64,
+     "up": 40.6,
+     "exp": 53.0,
+     "z": -1.99
+    },
+    "Ardra 3": {
+     "n": 64,
+     "up": 53.1,
+     "exp": 53.1,
+     "z": 0.01
+    },
+    "Ardra 4": {
+     "n": 43,
+     "up": 48.8,
+     "exp": 53.2,
+     "z": -0.58
+    },
+    "Ashlesha 1": {
+     "n": 65,
+     "up": 53.8,
+     "exp": 53.2,
+     "z": 0.1
+    },
+    "Ashlesha 2": {
+     "n": 64,
+     "up": 57.8,
+     "exp": 52.9,
+     "z": 0.8
+    },
+    "Ashlesha 3": {
+     "n": 64,
+     "up": 51.6,
+     "exp": 53.1,
+     "z": -0.25
+    },
+    "Ashlesha 4": {
+     "n": 66,
+     "up": 54.5,
+     "exp": 53.0,
+     "z": 0.26
+    },
+    "Ashwini 1": {
+     "n": 62,
+     "up": 54.8,
+     "exp": 53.2,
+     "z": 0.26
+    },
+    "Ashwini 2": {
+     "n": 59,
+     "up": 55.9,
+     "exp": 52.9,
+     "z": 0.47
+    },
+    "Ashwini 3": {
+     "n": 62,
+     "up": 46.8,
+     "exp": 53.1,
+     "z": -1.01
+    },
+    "Ashwini 4": {
+     "n": 65,
+     "up": 60.0,
+     "exp": 52.9,
+     "z": 1.15
+    },
+    "Bharani 1": {
+     "n": 61,
+     "up": 49.2,
+     "exp": 53.2,
+     "z": -0.63
+    },
+    "Bharani 2": {
+     "n": 64,
+     "up": 54.7,
+     "exp": 53.0,
+     "z": 0.28
+    },
+    "Bharani 3": {
+     "n": 61,
+     "up": 59.0,
+     "exp": 53.1,
+     "z": 0.92
+    },
+    "Bharani 4": {
+     "n": 66,
+     "up": 48.5,
+     "exp": 52.9,
+     "z": -0.72
+    },
+    "Chitra 1": {
+     "n": 60,
+     "up": 56.7,
+     "exp": 53.1,
+     "z": 0.56
+    },
+    "Chitra 2": {
+     "n": 64,
+     "up": 54.7,
+     "exp": 53.1,
+     "z": 0.25
+    },
+    "Chitra 3": {
+     "n": 63,
+     "up": 50.8,
+     "exp": 53.0,
+     "z": -0.34
+    },
+    "Chitra 4": {
+     "n": 62,
+     "up": 46.8,
+     "exp": 53.1,
+     "z": -1.01
+    },
+    "Dhanishta 1": {
+     "n": 61,
+     "up": 62.3,
+     "exp": 52.8,
+     "z": 1.49
+    },
+    "Dhanishta 2": {
+     "n": 60,
+     "up": 43.3,
+     "exp": 53.1,
+     "z": -1.52
+    },
+    "Dhanishta 3": {
+     "n": 59,
+     "up": 52.5,
+     "exp": 52.8,
+     "z": -0.04
+    },
+    "Dhanishta 4": {
+     "n": 50,
+     "up": 62.0,
+     "exp": 53.1,
+     "z": 1.26
+    },
+    "Hasta 1": {
+     "n": 61,
+     "up": 55.7,
+     "exp": 53.1,
+     "z": 0.42
+    },
+    "Hasta 2": {
+     "n": 64,
+     "up": 42.2,
+     "exp": 53.0,
+     "z": -1.74
+    },
+    "Hasta 3": {
+     "n": 59,
+     "up": 57.6,
+     "exp": 52.9,
+     "z": 0.72
+    },
+    "Hasta 4": {
+     "n": 63,
+     "up": 52.4,
+     "exp": 53.2,
+     "z": -0.14
+    },
+    "Jyeshtha 1": {
+     "n": 62,
+     "up": 48.4,
+     "exp": 53.3,
+     "z": -0.78
+    },
+    "Jyeshtha 2": {
+     "n": 61,
+     "up": 60.7,
+     "exp": 53.1,
+     "z": 1.18
+    },
+    "Jyeshtha 3": {
+     "n": 62,
+     "up": 46.8,
+     "exp": 53.3,
+     "z": -1.04
+    },
+    "Jyeshtha 4": {
+     "n": 63,
+     "up": 44.4,
+     "exp": 53.2,
+     "z": -1.4
+    },
+    "Krittika 1": {
+     "n": 62,
+     "up": 43.5,
+     "exp": 53.2,
+     "z": -1.53
+    },
+    "Krittika 2": {
+     "n": 65,
+     "up": 56.9,
+     "exp": 52.8,
+     "z": 0.67
+    },
+    "Krittika 3": {
+     "n": 63,
+     "up": 57.1,
+     "exp": 53.4,
+     "z": 0.6
+    },
+    "Krittika 4": {
+     "n": 61,
+     "up": 45.9,
+     "exp": 52.8,
+     "z": -1.08
+    },
+    "Magha 1": {
+     "n": 64,
+     "up": 51.6,
+     "exp": 53.1,
+     "z": -0.25
+    },
+    "Magha 2": {
+     "n": 64,
+     "up": 54.7,
+     "exp": 52.9,
+     "z": 0.29
+    },
+    "Magha 3": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 53.0,
+     "z": -0.34
+    },
+    "Magha 4": {
+     "n": 67,
+     "up": 44.8,
+     "exp": 53.2,
+     "z": -1.38
+    },
+    "Mrigashira 1": {
+     "n": 64,
+     "up": 50.0,
+     "exp": 53.0,
+     "z": -0.48
+    },
+    "Mrigashira 2": {
+     "n": 64,
+     "up": 60.9,
+     "exp": 53.0,
+     "z": 1.27
+    },
+    "Mrigashira 3": {
+     "n": 65,
+     "up": 56.9,
+     "exp": 53.0,
+     "z": 0.63
+    },
+    "Mrigashira 4": {
+     "n": 58,
+     "up": 53.4,
+     "exp": 53.1,
+     "z": 0.06
+    },
+    "Mula 1": {
+     "n": 61,
+     "up": 57.4,
+     "exp": 53.3,
+     "z": 0.64
+    },
+    "Mula 2": {
+     "n": 61,
+     "up": 52.5,
+     "exp": 52.9,
+     "z": -0.07
+    },
+    "Mula 3": {
+     "n": 46,
+     "up": 67.4,
+     "exp": 53.0,
+     "z": 1.96
+    },
+    "Mula 4": {
+     "n": 49,
+     "up": 67.3,
+     "exp": 53.0,
+     "z": 2.02
+    },
+    "Punarvasu 1": {
+     "n": 61,
+     "up": 57.4,
+     "exp": 53.0,
+     "z": 0.69
+    },
+    "Punarvasu 2": {
+     "n": 63,
+     "up": 55.6,
+     "exp": 53.0,
+     "z": 0.41
+    },
+    "Punarvasu 3": {
+     "n": 67,
+     "up": 49.3,
+     "exp": 53.1,
+     "z": -0.63
+    },
+    "Punarvasu 4": {
+     "n": 62,
+     "up": 53.2,
+     "exp": 53.0,
+     "z": 0.04
+    },
+    "Purva Ashadha 1": {
+     "n": 47,
+     "up": 63.8,
+     "exp": 53.3,
+     "z": 1.45
+    },
+    "Purva Ashadha 2": {
+     "n": 47,
+     "up": 66.0,
+     "exp": 52.9,
+     "z": 1.8
+    },
+    "Purva Ashadha 3": {
+     "n": 59,
+     "up": 44.1,
+     "exp": 53.2,
+     "z": -1.41
+    },
+    "Purva Ashadha 4": {
+     "n": 61,
+     "up": 62.3,
+     "exp": 53.0,
+     "z": 1.46
+    },
+    "Purva Bhadrapada 1": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 53.1,
+     "z": -0.36
+    },
+    "Purva Bhadrapada 2": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 52.9,
+     "z": -0.33
+    },
+    "Purva Bhadrapada 3": {
+     "n": 62,
+     "up": 58.1,
+     "exp": 53.2,
+     "z": 0.77
+    },
+    "Purva Bhadrapada 4": {
+     "n": 60,
+     "up": 53.3,
+     "exp": 53.0,
+     "z": 0.06
+    },
+    "Purva Phalguni 1": {
+     "n": 54,
+     "up": 55.6,
+     "exp": 53.0,
+     "z": 0.38
+    },
+    "Purva Phalguni 2": {
+     "n": 54,
+     "up": 48.1,
+     "exp": 52.9,
+     "z": -0.71
+    },
+    "Purva Phalguni 3": {
+     "n": 56,
+     "up": 51.8,
+     "exp": 53.1,
+     "z": -0.19
+    },
+    "Purva Phalguni 4": {
+     "n": 62,
+     "up": 40.3,
+     "exp": 53.1,
+     "z": -2.03
+    },
+    "Pushya 1": {
+     "n": 66,
+     "up": 47.0,
+     "exp": 53.0,
+     "z": -0.99
+    },
+    "Pushya 2": {
+     "n": 63,
+     "up": 49.2,
+     "exp": 52.9,
+     "z": -0.59
+    },
+    "Pushya 3": {
+     "n": 66,
+     "up": 56.1,
+     "exp": 53.2,
+     "z": 0.46
+    },
+    "Pushya 4": {
+     "n": 62,
+     "up": 56.5,
+     "exp": 52.9,
+     "z": 0.57
+    },
+    "Revati 1": {
+     "n": 58,
+     "up": 51.7,
+     "exp": 53.3,
+     "z": -0.23
+    },
+    "Revati 2": {
+     "n": 57,
+     "up": 61.4,
+     "exp": 52.9,
+     "z": 1.29
+    },
+    "Revati 3": {
+     "n": 61,
+     "up": 65.6,
+     "exp": 53.2,
+     "z": 1.95
+    },
+    "Revati 4": {
+     "n": 60,
+     "up": 60.0,
+     "exp": 52.8,
+     "z": 1.12
+    },
+    "Rohini 1": {
+     "n": 53,
+     "up": 52.8,
+     "exp": 53.2,
+     "z": -0.06
+    },
+    "Rohini 2": {
+     "n": 55,
+     "up": 56.4,
+     "exp": 53.2,
+     "z": 0.48
+    },
+    "Rohini 3": {
+     "n": 62,
+     "up": 50.0,
+     "exp": 52.9,
+     "z": -0.46
+    },
+    "Rohini 4": {
+     "n": 64,
+     "up": 48.4,
+     "exp": 53.1,
+     "z": -0.75
+    },
+    "Shatabhisha 1": {
+     "n": 50,
+     "up": 54.0,
+     "exp": 53.0,
+     "z": 0.14
+    },
+    "Shatabhisha 2": {
+     "n": 58,
+     "up": 50.0,
+     "exp": 53.2,
+     "z": -0.49
+    },
+    "Shatabhisha 3": {
+     "n": 61,
+     "up": 52.5,
+     "exp": 53.0,
+     "z": -0.08
+    },
+    "Shatabhisha 4": {
+     "n": 60,
+     "up": 43.3,
+     "exp": 53.2,
+     "z": -1.53
+    },
+    "Shravana 1": {
+     "n": 60,
+     "up": 53.3,
+     "exp": 52.9,
+     "z": 0.07
+    },
+    "Shravana 2": {
+     "n": 59,
+     "up": 49.2,
+     "exp": 53.3,
+     "z": -0.65
+    },
+    "Shravana 3": {
+     "n": 62,
+     "up": 58.1,
+     "exp": 52.9,
+     "z": 0.81
+    },
+    "Shravana 4": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 53.4,
+     "z": -0.4
+    },
+    "Swati 1": {
+     "n": 60,
+     "up": 65.0,
+     "exp": 52.9,
+     "z": 1.88
+    },
+    "Swati 2": {
+     "n": 64,
+     "up": 50.0,
+     "exp": 53.2,
+     "z": -0.51
+    },
+    "Swati 3": {
+     "n": 58,
+     "up": 50.0,
+     "exp": 52.9,
+     "z": -0.44
+    },
+    "Swati 4": {
+     "n": 61,
+     "up": 49.2,
+     "exp": 53.2,
+     "z": -0.63
+    },
+    "Uttara Ashadha 1": {
+     "n": 57,
+     "up": 59.6,
+     "exp": 53.0,
+     "z": 1.01
+    },
+    "Uttara Ashadha 2": {
+     "n": 56,
+     "up": 42.9,
+     "exp": 53.1,
+     "z": -1.54
+    },
+    "Uttara Ashadha 3": {
+     "n": 48,
+     "up": 58.3,
+     "exp": 53.1,
+     "z": 0.73
+    },
+    "Uttara Ashadha 4": {
+     "n": 56,
+     "up": 51.8,
+     "exp": 53.0,
+     "z": -0.18
+    },
+    "Uttara Bhadrapada 1": {
+     "n": 64,
+     "up": 57.8,
+     "exp": 53.1,
+     "z": 0.76
+    },
+    "Uttara Bhadrapada 2": {
+     "n": 61,
+     "up": 55.7,
+     "exp": 53.0,
+     "z": 0.44
+    },
+    "Uttara Bhadrapada 3": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 53.2,
+     "z": -0.38
+    },
+    "Uttara Bhadrapada 4": {
+     "n": 59,
+     "up": 45.8,
+     "exp": 53.0,
+     "z": -1.11
+    },
+    "Uttara Phalguni 1": {
+     "n": 62,
+     "up": 54.8,
+     "exp": 53.2,
+     "z": 0.26
+    },
+    "Uttara Phalguni 2": {
+     "n": 63,
+     "up": 57.1,
+     "exp": 52.9,
+     "z": 0.67
+    },
+    "Uttara Phalguni 3": {
+     "n": 61,
+     "up": 54.1,
+     "exp": 53.2,
+     "z": 0.14
+    },
+    "Uttara Phalguni 4": {
+     "n": 66,
+     "up": 50.0,
+     "exp": 53.0,
+     "z": -0.49
+    },
+    "Vishakha 1": {
+     "n": 61,
+     "up": 59.0,
+     "exp": 53.0,
+     "z": 0.94
+    },
+    "Vishakha 2": {
+     "n": 59,
+     "up": 47.5,
+     "exp": 53.4,
+     "z": -0.92
+    },
+    "Vishakha 3": {
+     "n": 62,
+     "up": 41.9,
+     "exp": 52.9,
+     "z": -1.74
+    },
+    "Vishakha 4": {
+     "n": 60,
+     "up": 43.3,
+     "exp": 53.1,
+     "z": -1.52
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "E3 Sun nakshatra change - gold",
+   "events": 702,
+   "reversal": 48.3,
+   "reversal_expected": 49.7,
+   "z_rev": -0.75,
+   "p_rev": 0.4555,
+   "vol_ratio": 1.021,
+   "z_vol": 0.68,
+   "p_vol": 0.4996,
+   "swing": {
+    "swings": 796,
+    "near_event": 33.7,
+    "bars_near_event": 32.1,
+    "z": 1.02,
+    "p": 0.3088,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E4 Sun pada change - gold",
+   "events": 2771,
+   "reversal": 50.6,
+   "reversal_expected": 49.7,
+   "z_rev": 0.95,
+   "p_rev": 0.3412,
+   "vol_ratio": 1.009,
+   "z_vol": 0.56,
+   "p_vol": 0.5746,
+   "swing": {
+    "swings": 796,
+    "near_event": 95.1,
+    "bars_near_event": 95.3,
+    "z": -0.35,
+    "p": 0.7301,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E5 Mercury nakshatra change - gold",
+   "events": 865,
+   "reversal": 48.7,
+   "reversal_expected": 49.6,
+   "z_rev": -0.57,
+   "p_rev": 0.5669,
+   "vol_ratio": 1.004,
+   "z_vol": 0.15,
+   "p_vol": 0.8798,
+   "swing": {
+    "swings": 796,
+    "near_event": 38.4,
+    "bars_near_event": 39.5,
+    "z": -0.66,
+    "p": 0.5117,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E6 Venus nakshatra change - gold",
+   "events": 734,
+   "reversal": 47.4,
+   "reversal_expected": 49.8,
+   "z_rev": -1.29,
+   "p_rev": 0.1978,
+   "vol_ratio": 1.014,
+   "z_vol": 0.42,
+   "p_vol": 0.6757,
+   "swing": {
+    "swings": 796,
+    "near_event": 32.0,
+    "bars_near_event": 33.5,
+    "z": -0.96,
+    "p": 0.3357,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E7 Mars nakshatra change - gold",
+   "events": 399,
+   "reversal": 52.6,
+   "reversal_expected": 49.5,
+   "z_rev": 1.27,
+   "p_rev": 0.204,
+   "vol_ratio": 0.924,
+   "z_vol": -1.89,
+   "p_vol": 0.0594,
+   "swing": {
+    "swings": 796,
+    "near_event": 18.7,
+    "bars_near_event": 18.3,
+    "z": 0.33,
+    "p": 0.7432,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E1 Moon nakshatra change (hourly) - gold",
+   "events_in_bars": 568,
+   "horizons": {
+    "1": {
+     "n": 510,
+     "reversal": 53.1,
+     "reversal_expected": 50.8,
+     "z_rev": 1.07,
+     "p_rev": 0.2865,
+     "up_after": 51.2,
+     "up_expected": 51.4,
+     "z_up": -0.11,
+     "p_up": 0.9099,
+     "vol_ratio": 0.985,
+     "z_vol": -0.34,
+     "p_vol": 0.732,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "2": {
+     "n": 474,
+     "reversal": 46.8,
+     "reversal_expected": 48.9,
+     "z_rev": -0.88,
+     "p_rev": 0.377,
+     "up_after": 52.5,
+     "up_expected": 52.5,
+     "z_up": 0.02,
+     "p_up": 0.9837,
+     "vol_ratio": 0.972,
+     "z_vol": -0.63,
+     "p_vol": 0.5292,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "3": {
+     "n": 412,
+     "reversal": 50.5,
+     "reversal_expected": 49.5,
+     "z_rev": 0.42,
+     "p_rev": 0.6737,
+     "up_after": 52.4,
+     "up_expected": 51.7,
+     "z_up": 0.3,
+     "p_up": 0.7666,
+     "vol_ratio": 0.925,
+     "z_vol": -1.53,
+     "p_vol": 0.1268,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "6": {
+     "n": 268,
+     "reversal": 48.1,
+     "reversal_expected": 47.5,
+     "z_rev": 0.22,
+     "p_rev": 0.8274,
+     "up_after": 53.7,
+     "up_expected": 51.8,
+     "z_up": 0.63,
+     "p_up": 0.5274,
+     "vol_ratio": 0.878,
+     "z_vol": -2.21,
+     "p_vol": 0.0274,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    }
+   },
+   "swing": {
+    "swings": 739,
+    "swings_near_event": 11.9,
+    "bars_near_event": 12.5,
+    "z": -0.48,
+    "p": 0.6342,
+    "q": 0.9997
+   }
+  },
+  {
+   "test": "E2 Moon pada change (hourly) - gold",
+   "events_in_bars": 2255,
+   "horizons": {
+    "1": {
+     "n": 2032,
+     "reversal": 51.2,
+     "reversal_expected": 50.5,
+     "z_rev": 0.66,
+     "p_rev": 0.5078,
+     "up_after": 52.8,
+     "up_expected": 51.2,
+     "z_up": 1.39,
+     "p_up": 0.1657,
+     "vol_ratio": 0.977,
+     "z_vol": -1.03,
+     "p_vol": 0.3043,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "2": {
+     "n": 1862,
+     "reversal": 50.2,
+     "reversal_expected": 48.8,
+     "z_rev": 1.15,
+     "p_rev": 0.2501,
+     "up_after": 52.7,
+     "up_expected": 52.4,
+     "z_up": 0.27,
+     "p_up": 0.7896,
+     "vol_ratio": 1.029,
+     "z_vol": 1.06,
+     "p_vol": 0.2874,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "3": {
+     "n": 1640,
+     "reversal": 50.0,
+     "reversal_expected": 49.3,
+     "z_rev": 0.61,
+     "p_rev": 0.5434,
+     "up_after": 52.6,
+     "up_expected": 51.9,
+     "z_up": 0.55,
+     "p_up": 0.5817,
+     "vol_ratio": 1.007,
+     "z_vol": 0.1,
+     "p_vol": 0.9228,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "6": {
+     "n": 1074,
+     "reversal": 48.0,
+     "reversal_expected": 47.4,
+     "z_rev": 0.39,
+     "p_rev": 0.6983,
+     "up_after": 52.2,
+     "up_expected": 52.3,
+     "z_up": -0.02,
+     "p_up": 0.9813,
+     "vol_ratio": 0.988,
+     "z_vol": -0.64,
+     "p_vol": 0.5234,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    }
+   },
+   "swing": {
+    "swings": 739,
+    "swings_near_event": 47.0,
+    "bars_near_event": 49.5,
+    "z": -1.45,
+    "p": 0.1461,
+    "q": 0.9997
+   }
+  },
+  {
+   "test": "S1 Moon nakshatra - silver",
+   "categories": 27,
+   "sessions": 6522,
+   "chi2": 27.0,
+   "p_chi2": 0.4089,
+   "split_half_rho": 0.106,
+   "p_rho": 0.2869,
+   "top3": [
+    [
+     "Uttara Bhadrapada",
+     {
+      "n": 230,
+      "up": 60.0,
+      "exp": 53.0,
+      "z": 2.14
+     }
+    ],
+    [
+     "Chitra",
+     {
+      "n": 236,
+      "up": 57.6,
+      "exp": 53.0,
+      "z": 1.42
+     }
+    ],
+    [
+     "Ardra",
+     {
+      "n": 242,
+      "up": 57.4,
+      "exp": 52.9,
+      "z": 1.41
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Mrigashira",
+     {
+      "n": 236,
+      "up": 48.7,
+      "exp": 53.1,
+      "z": -1.36
+     }
+    ],
+    [
+     "Pushya",
+     {
+      "n": 247,
+      "up": 47.4,
+      "exp": 52.9,
+      "z": -1.76
+     }
+    ],
+    [
+     "Jyeshtha",
+     {
+      "n": 241,
+      "up": 46.9,
+      "exp": 53.0,
+      "z": -1.91
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha": {
+     "n": 240,
+     "up": 54.6,
+     "exp": 52.9,
+     "z": 0.52
+    },
+    "Ardra": {
+     "n": 242,
+     "up": 57.4,
+     "exp": 52.9,
+     "z": 1.41
+    },
+    "Ashlesha": {
+     "n": 245,
+     "up": 51.0,
+     "exp": 52.9,
+     "z": -0.58
+    },
+    "Ashwini": {
+     "n": 240,
+     "up": 53.3,
+     "exp": 52.9,
+     "z": 0.14
+    },
+    "Bharani": {
+     "n": 242,
+     "up": 52.5,
+     "exp": 52.9,
+     "z": -0.14
+    },
+    "Chitra": {
+     "n": 236,
+     "up": 57.6,
+     "exp": 53.0,
+     "z": 1.42
+    },
+    "Dhanishta": {
+     "n": 247,
+     "up": 52.2,
+     "exp": 52.9,
+     "z": -0.21
+    },
+    "Hasta": {
+     "n": 244,
+     "up": 49.2,
+     "exp": 53.0,
+     "z": -1.19
+    },
+    "Jyeshtha": {
+     "n": 241,
+     "up": 46.9,
+     "exp": 53.0,
+     "z": -1.91
+    },
+    "Krittika": {
+     "n": 239,
+     "up": 49.0,
+     "exp": 52.8,
+     "z": -1.2
+    },
+    "Magha": {
+     "n": 239,
+     "up": 57.3,
+     "exp": 52.8,
+     "z": 1.39
+    },
+    "Mrigashira": {
+     "n": 236,
+     "up": 48.7,
+     "exp": 53.1,
+     "z": -1.36
+    },
+    "Mula": {
+     "n": 250,
+     "up": 54.4,
+     "exp": 53.0,
+     "z": 0.44
+    },
+    "Punarvasu": {
+     "n": 243,
+     "up": 50.6,
+     "exp": 53.1,
+     "z": -0.77
+    },
+    "Purva Ashadha": {
+     "n": 236,
+     "up": 54.7,
+     "exp": 52.8,
+     "z": 0.58
+    },
+    "Purva Bhadrapada": {
+     "n": 246,
+     "up": 56.9,
+     "exp": 52.9,
+     "z": 1.25
+    },
+    "Purva Phalguni": {
+     "n": 251,
+     "up": 50.2,
+     "exp": 53.1,
+     "z": -0.91
+    },
+    "Pushya": {
+     "n": 247,
+     "up": 47.4,
+     "exp": 52.9,
+     "z": -1.76
+    },
+    "Revati": {
+     "n": 249,
+     "up": 55.4,
+     "exp": 53.1,
+     "z": 0.74
+    },
+    "Rohini": {
+     "n": 249,
+     "up": 52.2,
+     "exp": 52.8,
+     "z": -0.2
+    },
+    "Shatabhisha": {
+     "n": 237,
+     "up": 53.2,
+     "exp": 53.0,
+     "z": 0.05
+    },
+    "Shravana": {
+     "n": 243,
+     "up": 54.7,
+     "exp": 53.0,
+     "z": 0.54
+    },
+    "Swati": {
+     "n": 240,
+     "up": 53.3,
+     "exp": 52.8,
+     "z": 0.15
+    },
+    "Uttara Ashadha": {
+     "n": 237,
+     "up": 51.5,
+     "exp": 53.1,
+     "z": -0.5
+    },
+    "Uttara Bhadrapada": {
+     "n": 230,
+     "up": 60.0,
+     "exp": 53.0,
+     "z": 2.14
+    },
+    "Uttara Phalguni": {
+     "n": 235,
+     "up": 53.6,
+     "exp": 53.2,
+     "z": 0.13
+    },
+    "Vishakha": {
+     "n": 238,
+     "up": 52.5,
+     "exp": 52.9,
+     "z": -0.1
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S2 Moon pada - silver",
+   "categories": 108,
+   "sessions": 6522,
+   "chi2": 94.3,
+   "p_chi2": 0.8057,
+   "split_half_rho": -0.073,
+   "p_rho": 0.7766,
+   "top3": [
+    [
+     "Ashlesha 4",
+     {
+      "n": 60,
+      "up": 66.7,
+      "exp": 53.2,
+      "z": 2.1
+     }
+    ],
+    [
+     "Purva Ashadha 1",
+     {
+      "n": 70,
+      "up": 64.3,
+      "exp": 53.5,
+      "z": 1.81
+     }
+    ],
+    [
+     "Purva Bhadrapada 4",
+     {
+      "n": 71,
+      "up": 63.4,
+      "exp": 52.7,
+      "z": 1.81
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Mrigashira 2",
+     {
+      "n": 59,
+      "up": 42.4,
+      "exp": 53.6,
+      "z": -1.74
+     }
+    ],
+    [
+     "Jyeshtha 4",
+     {
+      "n": 51,
+      "up": 39.2,
+      "exp": 52.5,
+      "z": -1.9
+     }
+    ],
+    [
+     "Hasta 2",
+     {
+      "n": 57,
+      "up": 33.3,
+      "exp": 53.0,
+      "z": -2.99
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha 1": {
+     "n": 67,
+     "up": 49.3,
+     "exp": 53.4,
+     "z": -0.68
+    },
+    "Anuradha 2": {
+     "n": 56,
+     "up": 60.7,
+     "exp": 53.4,
+     "z": 1.09
+    },
+    "Anuradha 3": {
+     "n": 62,
+     "up": 61.3,
+     "exp": 52.7,
+     "z": 1.36
+    },
+    "Anuradha 4": {
+     "n": 53,
+     "up": 47.2,
+     "exp": 53.1,
+     "z": -0.86
+    },
+    "Ardra 1": {
+     "n": 67,
+     "up": 55.2,
+     "exp": 53.6,
+     "z": 0.27
+    },
+    "Ardra 2": {
+     "n": 61,
+     "up": 45.9,
+     "exp": 52.7,
+     "z": -1.06
+    },
+    "Ardra 3": {
+     "n": 60,
+     "up": 61.7,
+     "exp": 52.9,
+     "z": 1.36
+    },
+    "Ardra 4": {
+     "n": 59,
+     "up": 54.2,
+     "exp": 53.2,
+     "z": 0.16
+    },
+    "Ashlesha 1": {
+     "n": 60,
+     "up": 46.7,
+     "exp": 52.4,
+     "z": -0.9
+    },
+    "Ashlesha 2": {
+     "n": 63,
+     "up": 52.4,
+     "exp": 53.4,
+     "z": -0.17
+    },
+    "Ashlesha 3": {
+     "n": 63,
+     "up": 47.6,
+     "exp": 52.9,
+     "z": -0.84
+    },
+    "Ashlesha 4": {
+     "n": 60,
+     "up": 66.7,
+     "exp": 53.2,
+     "z": 2.1
+    },
+    "Ashwini 1": {
+     "n": 53,
+     "up": 64.2,
+     "exp": 53.2,
+     "z": 1.61
+    },
+    "Ashwini 2": {
+     "n": 58,
+     "up": 50.0,
+     "exp": 52.5,
+     "z": -0.38
+    },
+    "Ashwini 3": {
+     "n": 57,
+     "up": 54.4,
+     "exp": 53.2,
+     "z": 0.19
+    },
+    "Ashwini 4": {
+     "n": 67,
+     "up": 56.7,
+     "exp": 52.6,
+     "z": 0.67
+    },
+    "Bharani 1": {
+     "n": 64,
+     "up": 54.7,
+     "exp": 53.1,
+     "z": 0.25
+    },
+    "Bharani 2": {
+     "n": 62,
+     "up": 50.0,
+     "exp": 52.7,
+     "z": -0.43
+    },
+    "Bharani 3": {
+     "n": 55,
+     "up": 43.6,
+     "exp": 52.8,
+     "z": -1.36
+    },
+    "Bharani 4": {
+     "n": 70,
+     "up": 62.9,
+     "exp": 52.7,
+     "z": 1.71
+    },
+    "Chitra 1": {
+     "n": 63,
+     "up": 46.0,
+     "exp": 53.1,
+     "z": -1.13
+    },
+    "Chitra 2": {
+     "n": 60,
+     "up": 60.0,
+     "exp": 53.0,
+     "z": 1.08
+    },
+    "Chitra 3": {
+     "n": 56,
+     "up": 58.9,
+     "exp": 52.6,
+     "z": 0.95
+    },
+    "Chitra 4": {
+     "n": 63,
+     "up": 50.8,
+     "exp": 52.5,
+     "z": -0.27
+    },
+    "Dhanishta 1": {
+     "n": 69,
+     "up": 50.7,
+     "exp": 52.8,
+     "z": -0.34
+    },
+    "Dhanishta 2": {
+     "n": 55,
+     "up": 63.6,
+     "exp": 53.4,
+     "z": 1.52
+    },
+    "Dhanishta 3": {
+     "n": 63,
+     "up": 47.6,
+     "exp": 52.8,
+     "z": -0.83
+    },
+    "Dhanishta 4": {
+     "n": 61,
+     "up": 57.4,
+     "exp": 52.8,
+     "z": 0.72
+    },
+    "Hasta 1": {
+     "n": 57,
+     "up": 59.6,
+     "exp": 53.1,
+     "z": 1.0
+    },
+    "Hasta 2": {
+     "n": 57,
+     "up": 33.3,
+     "exp": 53.0,
+     "z": -2.99
+    },
+    "Hasta 3": {
+     "n": 66,
+     "up": 48.5,
+     "exp": 53.5,
+     "z": -0.82
+    },
+    "Hasta 4": {
+     "n": 49,
+     "up": 53.1,
+     "exp": 53.0,
+     "z": 0.0
+    },
+    "Jyeshtha 1": {
+     "n": 68,
+     "up": 54.4,
+     "exp": 52.6,
+     "z": 0.3
+    },
+    "Jyeshtha 2": {
+     "n": 56,
+     "up": 46.4,
+     "exp": 53.1,
+     "z": -1.01
+    },
+    "Jyeshtha 3": {
+     "n": 73,
+     "up": 50.7,
+     "exp": 53.3,
+     "z": -0.44
+    },
+    "Jyeshtha 4": {
+     "n": 51,
+     "up": 39.2,
+     "exp": 52.5,
+     "z": -1.9
+    },
+    "Krittika 1": {
+     "n": 54,
+     "up": 44.4,
+     "exp": 52.3,
+     "z": -1.16
+    },
+    "Krittika 2": {
+     "n": 61,
+     "up": 47.5,
+     "exp": 52.7,
+     "z": -0.81
+    },
+    "Krittika 3": {
+     "n": 66,
+     "up": 50.0,
+     "exp": 53.6,
+     "z": -0.59
+    },
+    "Krittika 4": {
+     "n": 65,
+     "up": 46.2,
+     "exp": 52.9,
+     "z": -1.09
+    },
+    "Magha 1": {
+     "n": 66,
+     "up": 57.6,
+     "exp": 52.7,
+     "z": 0.79
+    },
+    "Magha 2": {
+     "n": 56,
+     "up": 51.8,
+     "exp": 52.7,
+     "z": -0.14
+    },
+    "Magha 3": {
+     "n": 62,
+     "up": 54.8,
+     "exp": 52.9,
+     "z": 0.3
+    },
+    "Magha 4": {
+     "n": 62,
+     "up": 50.0,
+     "exp": 52.3,
+     "z": -0.37
+    },
+    "Mrigashira 1": {
+     "n": 61,
+     "up": 44.3,
+     "exp": 52.6,
+     "z": -1.31
+    },
+    "Mrigashira 2": {
+     "n": 59,
+     "up": 42.4,
+     "exp": 53.6,
+     "z": -1.74
+    },
+    "Mrigashira 3": {
+     "n": 54,
+     "up": 57.4,
+     "exp": 52.4,
+     "z": 0.74
+    },
+    "Mrigashira 4": {
+     "n": 65,
+     "up": 52.3,
+     "exp": 53.1,
+     "z": -0.12
+    },
+    "Mula 1": {
+     "n": 57,
+     "up": 49.1,
+     "exp": 52.4,
+     "z": -0.49
+    },
+    "Mula 2": {
+     "n": 68,
+     "up": 55.9,
+     "exp": 53.0,
+     "z": 0.47
+    },
+    "Mula 3": {
+     "n": 59,
+     "up": 52.5,
+     "exp": 53.2,
+     "z": -0.09
+    },
+    "Mula 4": {
+     "n": 53,
+     "up": 60.4,
+     "exp": 53.0,
+     "z": 1.09
+    },
+    "Punarvasu 1": {
+     "n": 67,
+     "up": 46.3,
+     "exp": 53.0,
+     "z": -1.11
+    },
+    "Punarvasu 2": {
+     "n": 53,
+     "up": 52.8,
+     "exp": 53.2,
+     "z": -0.05
+    },
+    "Punarvasu 3": {
+     "n": 58,
+     "up": 50.0,
+     "exp": 52.8,
+     "z": -0.43
+    },
+    "Punarvasu 4": {
+     "n": 67,
+     "up": 49.3,
+     "exp": 53.1,
+     "z": -0.63
+    },
+    "Purva Ashadha 1": {
+     "n": 70,
+     "up": 64.3,
+     "exp": 53.5,
+     "z": 1.81
+    },
+    "Purva Ashadha 2": {
+     "n": 62,
+     "up": 48.4,
+     "exp": 52.5,
+     "z": -0.65
+    },
+    "Purva Ashadha 3": {
+     "n": 53,
+     "up": 50.9,
+     "exp": 53.3,
+     "z": -0.35
+    },
+    "Purva Ashadha 4": {
+     "n": 57,
+     "up": 54.4,
+     "exp": 52.7,
+     "z": 0.25
+    },
+    "Purva Bhadrapada 1": {
+     "n": 54,
+     "up": 59.3,
+     "exp": 52.9,
+     "z": 0.93
+    },
+    "Purva Bhadrapada 2": {
+     "n": 64,
+     "up": 59.4,
+     "exp": 53.0,
+     "z": 1.02
+    },
+    "Purva Bhadrapada 3": {
+     "n": 54,
+     "up": 48.1,
+     "exp": 53.6,
+     "z": -0.8
+    },
+    "Purva Bhadrapada 4": {
+     "n": 71,
+     "up": 63.4,
+     "exp": 52.7,
+     "z": 1.81
+    },
+    "Purva Phalguni 1": {
+     "n": 65,
+     "up": 52.3,
+     "exp": 53.3,
+     "z": -0.16
+    },
+    "Purva Phalguni 2": {
+     "n": 57,
+     "up": 52.6,
+     "exp": 52.8,
+     "z": -0.02
+    },
+    "Purva Phalguni 3": {
+     "n": 56,
+     "up": 53.6,
+     "exp": 53.1,
+     "z": 0.08
+    },
+    "Purva Phalguni 4": {
+     "n": 68,
+     "up": 55.9,
+     "exp": 53.0,
+     "z": 0.47
+    },
+    "Pushya 1": {
+     "n": 62,
+     "up": 51.6,
+     "exp": 52.4,
+     "z": -0.12
+    },
+    "Pushya 2": {
+     "n": 58,
+     "up": 46.6,
+     "exp": 53.8,
+     "z": -1.11
+    },
+    "Pushya 3": {
+     "n": 58,
+     "up": 48.3,
+     "exp": 53.1,
+     "z": -0.74
+    },
+    "Pushya 4": {
+     "n": 57,
+     "up": 49.1,
+     "exp": 52.7,
+     "z": -0.54
+    },
+    "Revati 1": {
+     "n": 62,
+     "up": 58.1,
+     "exp": 52.9,
+     "z": 0.82
+    },
+    "Revati 2": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 52.6,
+     "z": -0.28
+    },
+    "Revati 3": {
+     "n": 64,
+     "up": 56.2,
+     "exp": 52.8,
+     "z": 0.55
+    },
+    "Revati 4": {
+     "n": 56,
+     "up": 46.4,
+     "exp": 53.5,
+     "z": -1.07
+    },
+    "Rohini 1": {
+     "n": 46,
+     "up": 54.3,
+     "exp": 52.7,
+     "z": 0.22
+    },
+    "Rohini 2": {
+     "n": 69,
+     "up": 52.2,
+     "exp": 52.9,
+     "z": -0.12
+    },
+    "Rohini 3": {
+     "n": 61,
+     "up": 60.7,
+     "exp": 53.0,
+     "z": 1.2
+    },
+    "Rohini 4": {
+     "n": 58,
+     "up": 58.6,
+     "exp": 52.5,
+     "z": 0.93
+    },
+    "Shatabhisha 1": {
+     "n": 55,
+     "up": 61.8,
+     "exp": 52.9,
+     "z": 1.33
+    },
+    "Shatabhisha 2": {
+     "n": 50,
+     "up": 48.0,
+     "exp": 53.4,
+     "z": -0.77
+    },
+    "Shatabhisha 3": {
+     "n": 74,
+     "up": 52.7,
+     "exp": 52.8,
+     "z": -0.02
+    },
+    "Shatabhisha 4": {
+     "n": 61,
+     "up": 57.4,
+     "exp": 52.8,
+     "z": 0.71
+    },
+    "Shravana 1": {
+     "n": 62,
+     "up": 58.1,
+     "exp": 53.2,
+     "z": 0.77
+    },
+    "Shravana 2": {
+     "n": 66,
+     "up": 47.0,
+     "exp": 52.5,
+     "z": -0.89
+    },
+    "Shravana 3": {
+     "n": 60,
+     "up": 61.7,
+     "exp": 53.4,
+     "z": 1.29
+    },
+    "Shravana 4": {
+     "n": 59,
+     "up": 45.8,
+     "exp": 53.3,
+     "z": -1.16
+    },
+    "Swati 1": {
+     "n": 60,
+     "up": 58.3,
+     "exp": 52.7,
+     "z": 0.88
+    },
+    "Swati 2": {
+     "n": 60,
+     "up": 60.0,
+     "exp": 53.4,
+     "z": 1.03
+    },
+    "Swati 3": {
+     "n": 56,
+     "up": 42.9,
+     "exp": 52.5,
+     "z": -1.45
+    },
+    "Swati 4": {
+     "n": 61,
+     "up": 54.1,
+     "exp": 52.4,
+     "z": 0.27
+    },
+    "Uttara Ashadha 1": {
+     "n": 65,
+     "up": 53.8,
+     "exp": 52.7,
+     "z": 0.18
+    },
+    "Uttara Ashadha 2": {
+     "n": 60,
+     "up": 48.3,
+     "exp": 52.8,
+     "z": -0.69
+    },
+    "Uttara Ashadha 3": {
+     "n": 61,
+     "up": 45.9,
+     "exp": 52.7,
+     "z": -1.07
+    },
+    "Uttara Ashadha 4": {
+     "n": 55,
+     "up": 56.4,
+     "exp": 53.7,
+     "z": 0.4
+    },
+    "Uttara Bhadrapada 1": {
+     "n": 52,
+     "up": 59.6,
+     "exp": 52.9,
+     "z": 0.97
+    },
+    "Uttara Bhadrapada 2": {
+     "n": 65,
+     "up": 56.9,
+     "exp": 53.2,
+     "z": 0.6
+    },
+    "Uttara Bhadrapada 3": {
+     "n": 53,
+     "up": 56.6,
+     "exp": 52.5,
+     "z": 0.59
+    },
+    "Uttara Bhadrapada 4": {
+     "n": 64,
+     "up": 48.4,
+     "exp": 53.8,
+     "z": -0.86
+    },
+    "Uttara Phalguni 1": {
+     "n": 67,
+     "up": 49.3,
+     "exp": 53.0,
+     "z": -0.62
+    },
+    "Uttara Phalguni 2": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 52.6,
+     "z": -0.28
+    },
+    "Uttara Phalguni 3": {
+     "n": 58,
+     "up": 51.7,
+     "exp": 53.6,
+     "z": -0.29
+    },
+    "Uttara Phalguni 4": {
+     "n": 62,
+     "up": 58.1,
+     "exp": 53.3,
+     "z": 0.76
+    },
+    "Vishakha 1": {
+     "n": 61,
+     "up": 59.0,
+     "exp": 53.2,
+     "z": 0.91
+    },
+    "Vishakha 2": {
+     "n": 55,
+     "up": 45.5,
+     "exp": 53.2,
+     "z": -1.16
+    },
+    "Vishakha 3": {
+     "n": 56,
+     "up": 50.0,
+     "exp": 52.7,
+     "z": -0.4
+    },
+    "Vishakha 4": {
+     "n": 63,
+     "up": 60.3,
+     "exp": 52.5,
+     "z": 1.25
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S3 Moon navamsa sign - silver",
+   "categories": 12,
+   "sessions": 6522,
+   "chi2": 8.3,
+   "p_chi2": 0.6901,
+   "split_half_rho": -0.51,
+   "p_rho": 0.953,
+   "top3": [
+    [
+     "0",
+     {
+      "n": 523,
+      "up": 56.2,
+      "exp": 52.9,
+      "z": 1.5
+     }
+    ],
+    [
+     "3",
+     {
+      "n": 549,
+      "up": 55.4,
+      "exp": 52.8,
+      "z": 1.23
+     }
+    ],
+    [
+     "8",
+     {
+      "n": 558,
+      "up": 53.6,
+      "exp": 52.8,
+      "z": 0.37
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "10",
+     {
+      "n": 575,
+      "up": 51.1,
+      "exp": 53.0,
+      "z": -0.92
+     }
+    ],
+    [
+     "9",
+     {
+      "n": 533,
+      "up": 50.1,
+      "exp": 53.0,
+      "z": -1.33
+     }
+    ],
+    [
+     "1",
+     {
+      "n": 546,
+      "up": 50.0,
+      "exp": 52.9,
+      "z": -1.35
+     }
+    ]
+   ],
+   "table": {
+    "0": {
+     "n": 523,
+     "up": 56.2,
+     "exp": 52.9,
+     "z": 1.5
+    },
+    "1": {
+     "n": 546,
+     "up": 50.0,
+     "exp": 52.9,
+     "z": -1.35
+    },
+    "10": {
+     "n": 575,
+     "up": 51.1,
+     "exp": 53.0,
+     "z": -0.92
+    },
+    "11": {
+     "n": 530,
+     "up": 53.4,
+     "exp": 53.0,
+     "z": 0.16
+    },
+    "2": {
+     "n": 533,
+     "up": 53.5,
+     "exp": 53.1,
+     "z": 0.16
+    },
+    "3": {
+     "n": 549,
+     "up": 55.4,
+     "exp": 52.8,
+     "z": 1.23
+    },
+    "4": {
+     "n": 573,
+     "up": 52.5,
+     "exp": 53.0,
+     "z": -0.24
+    },
+    "5": {
+     "n": 534,
+     "up": 53.4,
+     "exp": 53.2,
+     "z": 0.09
+    },
+    "6": {
+     "n": 510,
+     "up": 53.1,
+     "exp": 52.8,
+     "z": 0.15
+    },
+    "7": {
+     "n": 558,
+     "up": 53.4,
+     "exp": 52.9,
+     "z": 0.22
+    },
+    "8": {
+     "n": 558,
+     "up": 53.6,
+     "exp": 52.8,
+     "z": 0.37
+    },
+    "9": {
+     "n": 533,
+     "up": 50.1,
+     "exp": 53.0,
+     "z": -1.33
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S4 Moon pada number - silver",
+   "categories": 4,
+   "sessions": 6522,
+   "chi2": 3.8,
+   "p_chi2": 0.2791,
+   "split_half_rho": 0.6,
+   "p_rho": 0.2064,
+   "top3": [
+    [
+     "4",
+     {
+      "n": 1637,
+      "up": 54.1,
+      "exp": 52.9,
+      "z": 0.93
+     }
+    ],
+    [
+     "1",
+     {
+      "n": 1654,
+      "up": 54.1,
+      "exp": 52.9,
+      "z": 0.92
+     }
+    ],
+    [
+     "3",
+     {
+      "n": 1618,
+      "up": 52.5,
+      "exp": 53.0,
+      "z": -0.37
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "1",
+     {
+      "n": 1654,
+      "up": 54.1,
+      "exp": 52.9,
+      "z": 0.92
+     }
+    ],
+    [
+     "3",
+     {
+      "n": 1618,
+      "up": 52.5,
+      "exp": 53.0,
+      "z": -0.37
+     }
+    ],
+    [
+     "2",
+     {
+      "n": 1613,
+      "up": 51.1,
+      "exp": 53.0,
+      "z": -1.5
+     }
+    ]
+   ],
+   "table": {
+    "1": {
+     "n": 1654,
+     "up": 54.1,
+     "exp": 52.9,
+     "z": 0.92
+    },
+    "2": {
+     "n": 1613,
+     "up": 51.1,
+     "exp": 53.0,
+     "z": -1.5
+    },
+    "3": {
+     "n": 1618,
+     "up": 52.5,
+     "exp": 53.0,
+     "z": -0.37
+    },
+    "4": {
+     "n": 1637,
+     "up": 54.1,
+     "exp": 52.9,
+     "z": 0.93
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S5 Sun nakshatra (season) - silver",
+   "categories": 27,
+   "sessions": 6522,
+   "chi2": 35.1,
+   "p_chi2": 0.1084,
+   "split_half_rho": 0.213,
+   "p_rho": 0.1384,
+   "top3": [
+    [
+     "Mula",
+     {
+      "n": 219,
+      "up": 63.9,
+      "exp": 52.8,
+      "z": 3.3
+     }
+    ],
+    [
+     "Revati",
+     {
+      "n": 237,
+      "up": 60.8,
+      "exp": 53.0,
+      "z": 2.41
+     }
+    ],
+    [
+     "Purva Ashadha",
+     {
+      "n": 215,
+      "up": 59.1,
+      "exp": 53.0,
+      "z": 1.78
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Bharani",
+     {
+      "n": 253,
+      "up": 49.0,
+      "exp": 53.0,
+      "z": -1.27
+     }
+    ],
+    [
+     "Swati",
+     {
+      "n": 242,
+      "up": 48.8,
+      "exp": 53.0,
+      "z": -1.34
+     }
+    ],
+    [
+     "Anuradha",
+     {
+      "n": 222,
+      "up": 47.7,
+      "exp": 52.5,
+      "z": -1.43
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha": {
+     "n": 222,
+     "up": 47.7,
+     "exp": 52.5,
+     "z": -1.43
+    },
+    "Ardra": {
+     "n": 238,
+     "up": 49.2,
+     "exp": 53.0,
+     "z": -1.2
+    },
+    "Ashlesha": {
+     "n": 259,
+     "up": 50.6,
+     "exp": 53.0,
+     "z": -0.78
+    },
+    "Ashwini": {
+     "n": 247,
+     "up": 52.2,
+     "exp": 53.0,
+     "z": -0.23
+    },
+    "Bharani": {
+     "n": 253,
+     "up": 49.0,
+     "exp": 53.0,
+     "z": -1.27
+    },
+    "Chitra": {
+     "n": 249,
+     "up": 54.6,
+     "exp": 53.0,
+     "z": 0.51
+    },
+    "Dhanishta": {
+     "n": 228,
+     "up": 56.6,
+     "exp": 52.9,
+     "z": 1.12
+    },
+    "Hasta": {
+     "n": 249,
+     "up": 50.2,
+     "exp": 53.0,
+     "z": -0.88
+    },
+    "Jyeshtha": {
+     "n": 250,
+     "up": 51.2,
+     "exp": 52.6,
+     "z": -0.44
+    },
+    "Krittika": {
+     "n": 250,
+     "up": 54.0,
+     "exp": 53.0,
+     "z": 0.32
+    },
+    "Magha": {
+     "n": 257,
+     "up": 52.9,
+     "exp": 53.0,
+     "z": -0.03
+    },
+    "Mrigashira": {
+     "n": 253,
+     "up": 51.0,
+     "exp": 53.0,
+     "z": -0.63
+    },
+    "Mula": {
+     "n": 219,
+     "up": 63.9,
+     "exp": 52.8,
+     "z": 3.3
+    },
+    "Punarvasu": {
+     "n": 253,
+     "up": 54.9,
+     "exp": 53.0,
+     "z": 0.63
+    },
+    "Purva Ashadha": {
+     "n": 215,
+     "up": 59.1,
+     "exp": 53.0,
+     "z": 1.78
+    },
+    "Purva Bhadrapada": {
+     "n": 246,
+     "up": 49.2,
+     "exp": 53.0,
+     "z": -1.21
+    },
+    "Purva Phalguni": {
+     "n": 225,
+     "up": 50.2,
+     "exp": 53.1,
+     "z": -0.86
+    },
+    "Pushya": {
+     "n": 259,
+     "up": 54.8,
+     "exp": 53.0,
+     "z": 0.6
+    },
+    "Revati": {
+     "n": 237,
+     "up": 60.8,
+     "exp": 53.0,
+     "z": 2.41
+    },
+    "Rohini": {
+     "n": 235,
+     "up": 55.3,
+     "exp": 53.0,
+     "z": 0.71
+    },
+    "Shatabhisha": {
+     "n": 233,
+     "up": 51.9,
+     "exp": 53.1,
+     "z": -0.35
+    },
+    "Shravana": {
+     "n": 242,
+     "up": 52.9,
+     "exp": 53.1,
+     "z": -0.07
+    },
+    "Swati": {
+     "n": 242,
+     "up": 48.8,
+     "exp": 53.0,
+     "z": -1.34
+    },
+    "Uttara Ashadha": {
+     "n": 216,
+     "up": 55.6,
+     "exp": 53.0,
+     "z": 0.77
+    },
+    "Uttara Bhadrapada": {
+     "n": 246,
+     "up": 53.3,
+     "exp": 53.0,
+     "z": 0.08
+    },
+    "Uttara Phalguni": {
+     "n": 254,
+     "up": 50.8,
+     "exp": 53.0,
+     "z": -0.71
+    },
+    "Vishakha": {
+     "n": 245,
+     "up": 51.4,
+     "exp": 53.0,
+     "z": -0.48
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "S6 Sun pada (season) - silver",
+   "categories": 108,
+   "sessions": 6522,
+   "chi2": 110.0,
+   "p_chi2": 0.4015,
+   "split_half_rho": 0.083,
+   "p_rho": 0.1894,
+   "top3": [
+    [
+     "Purva Ashadha 2",
+     {
+      "n": 47,
+      "up": 72.3,
+      "exp": 52.7,
+      "z": 2.7
+     }
+    ],
+    [
+     "Mula 4",
+     {
+      "n": 49,
+      "up": 71.4,
+      "exp": 52.8,
+      "z": 2.62
+     }
+    ],
+    [
+     "Mula 3",
+     {
+      "n": 47,
+      "up": 70.2,
+      "exp": 53.1,
+      "z": 2.35
+     }
+    ]
+   ],
+   "bottom3": [
+    [
+     "Uttara Phalguni 4",
+     {
+      "n": 66,
+      "up": 39.4,
+      "exp": 52.9,
+      "z": -2.21
+     }
+    ],
+    [
+     "Anuradha 1",
+     {
+      "n": 62,
+      "up": 38.7,
+      "exp": 52.7,
+      "z": -2.22
+     }
+    ],
+    [
+     "Ardra 2",
+     {
+      "n": 64,
+      "up": 37.5,
+      "exp": 52.7,
+      "z": -2.45
+     }
+    ]
+   ],
+   "table": {
+    "Anuradha 1": {
+     "n": 62,
+     "up": 38.7,
+     "exp": 52.7,
+     "z": -2.22
+    },
+    "Anuradha 2": {
+     "n": 47,
+     "up": 51.1,
+     "exp": 52.6,
+     "z": -0.22
+    },
+    "Anuradha 3": {
+     "n": 50,
+     "up": 46.0,
+     "exp": 52.1,
+     "z": -0.87
+    },
+    "Anuradha 4": {
+     "n": 63,
+     "up": 55.6,
+     "exp": 52.5,
+     "z": 0.48
+    },
+    "Ardra 1": {
+     "n": 66,
+     "up": 51.5,
+     "exp": 53.2,
+     "z": -0.28
+    },
+    "Ardra 2": {
+     "n": 64,
+     "up": 37.5,
+     "exp": 52.7,
+     "z": -2.45
+    },
+    "Ardra 3": {
+     "n": 65,
+     "up": 52.3,
+     "exp": 53.2,
+     "z": -0.15
+    },
+    "Ardra 4": {
+     "n": 43,
+     "up": 58.1,
+     "exp": 52.8,
+     "z": 0.7
+    },
+    "Ashlesha 1": {
+     "n": 65,
+     "up": 49.2,
+     "exp": 53.4,
+     "z": -0.68
+    },
+    "Ashlesha 2": {
+     "n": 64,
+     "up": 51.6,
+     "exp": 52.6,
+     "z": -0.17
+    },
+    "Ashlesha 3": {
+     "n": 64,
+     "up": 43.8,
+     "exp": 53.3,
+     "z": -1.54
+    },
+    "Ashlesha 4": {
+     "n": 66,
+     "up": 57.6,
+     "exp": 52.7,
+     "z": 0.8
+    },
+    "Ashwini 1": {
+     "n": 62,
+     "up": 56.5,
+     "exp": 53.2,
+     "z": 0.52
+    },
+    "Ashwini 2": {
+     "n": 59,
+     "up": 54.2,
+     "exp": 52.7,
+     "z": 0.24
+    },
+    "Ashwini 3": {
+     "n": 61,
+     "up": 52.5,
+     "exp": 53.4,
+     "z": -0.15
+    },
+    "Ashwini 4": {
+     "n": 65,
+     "up": 46.2,
+     "exp": 52.6,
+     "z": -1.04
+    },
+    "Bharani 1": {
+     "n": 61,
+     "up": 42.6,
+     "exp": 53.4,
+     "z": -1.69
+    },
+    "Bharani 2": {
+     "n": 65,
+     "up": 52.3,
+     "exp": 52.6,
+     "z": -0.06
+    },
+    "Bharani 3": {
+     "n": 61,
+     "up": 45.9,
+     "exp": 53.3,
+     "z": -1.17
+    },
+    "Bharani 4": {
+     "n": 66,
+     "up": 54.5,
+     "exp": 52.6,
+     "z": 0.31
+    },
+    "Chitra 1": {
+     "n": 60,
+     "up": 55.0,
+     "exp": 53.1,
+     "z": 0.3
+    },
+    "Chitra 2": {
+     "n": 64,
+     "up": 56.2,
+     "exp": 53.0,
+     "z": 0.52
+    },
+    "Chitra 3": {
+     "n": 63,
+     "up": 54.0,
+     "exp": 52.9,
+     "z": 0.18
+    },
+    "Chitra 4": {
+     "n": 62,
+     "up": 53.2,
+     "exp": 53.1,
+     "z": 0.03
+    },
+    "Dhanishta 1": {
+     "n": 61,
+     "up": 62.3,
+     "exp": 52.5,
+     "z": 1.53
+    },
+    "Dhanishta 2": {
+     "n": 59,
+     "up": 44.1,
+     "exp": 53.3,
+     "z": -1.43
+    },
+    "Dhanishta 3": {
+     "n": 58,
+     "up": 62.1,
+     "exp": 52.5,
+     "z": 1.46
+    },
+    "Dhanishta 4": {
+     "n": 50,
+     "up": 58.0,
+     "exp": 53.2,
+     "z": 0.68
+    },
+    "Hasta 1": {
+     "n": 61,
+     "up": 45.9,
+     "exp": 53.0,
+     "z": -1.12
+    },
+    "Hasta 2": {
+     "n": 62,
+     "up": 45.2,
+     "exp": 52.9,
+     "z": -1.22
+    },
+    "Hasta 3": {
+     "n": 63,
+     "up": 54.0,
+     "exp": 52.9,
+     "z": 0.17
+    },
+    "Hasta 4": {
+     "n": 63,
+     "up": 55.6,
+     "exp": 53.1,
+     "z": 0.39
+    },
+    "Jyeshtha 1": {
+     "n": 63,
+     "up": 47.6,
+     "exp": 52.7,
+     "z": -0.82
+    },
+    "Jyeshtha 2": {
+     "n": 61,
+     "up": 55.7,
+     "exp": 52.2,
+     "z": 0.55
+    },
+    "Jyeshtha 3": {
+     "n": 63,
+     "up": 50.8,
+     "exp": 52.9,
+     "z": -0.34
+    },
+    "Jyeshtha 4": {
+     "n": 63,
+     "up": 50.8,
+     "exp": 52.4,
+     "z": -0.26
+    },
+    "Krittika 1": {
+     "n": 62,
+     "up": 48.4,
+     "exp": 53.3,
+     "z": -0.77
+    },
+    "Krittika 2": {
+     "n": 63,
+     "up": 57.1,
+     "exp": 52.6,
+     "z": 0.73
+    },
+    "Krittika 3": {
+     "n": 64,
+     "up": 57.8,
+     "exp": 53.5,
+     "z": 0.7
+    },
+    "Krittika 4": {
+     "n": 61,
+     "up": 52.5,
+     "exp": 52.6,
+     "z": -0.03
+    },
+    "Magha 1": {
+     "n": 63,
+     "up": 52.4,
+     "exp": 53.3,
+     "z": -0.15
+    },
+    "Magha 2": {
+     "n": 66,
+     "up": 57.6,
+     "exp": 52.7,
+     "z": 0.8
+    },
+    "Magha 3": {
+     "n": 61,
+     "up": 55.7,
+     "exp": 53.1,
+     "z": 0.41
+    },
+    "Magha 4": {
+     "n": 67,
+     "up": 46.3,
+     "exp": 53.0,
+     "z": -1.11
+    },
+    "Mrigashira 1": {
+     "n": 65,
+     "up": 50.8,
+     "exp": 53.2,
+     "z": -0.4
+    },
+    "Mrigashira 2": {
+     "n": 64,
+     "up": 56.2,
+     "exp": 52.6,
+     "z": 0.58
+    },
+    "Mrigashira 3": {
+     "n": 65,
+     "up": 53.8,
+     "exp": 53.2,
+     "z": 0.1
+    },
+    "Mrigashira 4": {
+     "n": 59,
+     "up": 42.4,
+     "exp": 52.7,
+     "z": -1.6
+    },
+    "Mula 1": {
+     "n": 60,
+     "up": 56.7,
+     "exp": 53.0,
+     "z": 0.57
+    },
+    "Mula 2": {
+     "n": 63,
+     "up": 60.3,
+     "exp": 52.5,
+     "z": 1.25
+    },
+    "Mula 3": {
+     "n": 47,
+     "up": 70.2,
+     "exp": 53.1,
+     "z": 2.35
+    },
+    "Mula 4": {
+     "n": 49,
+     "up": 71.4,
+     "exp": 52.8,
+     "z": 2.62
+    },
+    "Punarvasu 1": {
+     "n": 61,
+     "up": 67.2,
+     "exp": 53.2,
+     "z": 2.21
+    },
+    "Punarvasu 2": {
+     "n": 63,
+     "up": 58.7,
+     "exp": 52.7,
+     "z": 0.96
+    },
+    "Punarvasu 3": {
+     "n": 67,
+     "up": 46.3,
+     "exp": 53.3,
+     "z": -1.15
+    },
+    "Punarvasu 4": {
+     "n": 62,
+     "up": 48.4,
+     "exp": 52.7,
+     "z": -0.68
+    },
+    "Purva Ashadha 1": {
+     "n": 47,
+     "up": 48.9,
+     "exp": 53.3,
+     "z": -0.61
+    },
+    "Purva Ashadha 2": {
+     "n": 47,
+     "up": 72.3,
+     "exp": 52.7,
+     "z": 2.7
+    },
+    "Purva Ashadha 3": {
+     "n": 60,
+     "up": 55.0,
+     "exp": 53.1,
+     "z": 0.3
+    },
+    "Purva Ashadha 4": {
+     "n": 61,
+     "up": 60.7,
+     "exp": 52.9,
+     "z": 1.22
+    },
+    "Purva Bhadrapada 1": {
+     "n": 62,
+     "up": 53.2,
+     "exp": 52.9,
+     "z": 0.05
+    },
+    "Purva Bhadrapada 2": {
+     "n": 62,
+     "up": 46.8,
+     "exp": 53.0,
+     "z": -0.98
+    },
+    "Purva Bhadrapada 3": {
+     "n": 63,
+     "up": 52.4,
+     "exp": 53.1,
+     "z": -0.11
+    },
+    "Purva Bhadrapada 4": {
+     "n": 59,
+     "up": 44.1,
+     "exp": 53.0,
+     "z": -1.39
+    },
+    "Purva Phalguni 1": {
+     "n": 53,
+     "up": 64.2,
+     "exp": 53.2,
+     "z": 1.6
+    },
+    "Purva Phalguni 2": {
+     "n": 55,
+     "up": 47.3,
+     "exp": 53.0,
+     "z": -0.86
+    },
+    "Purva Phalguni 3": {
+     "n": 56,
+     "up": 50.0,
+     "exp": 53.0,
+     "z": -0.45
+    },
+    "Purva Phalguni 4": {
+     "n": 61,
+     "up": 41.0,
+     "exp": 53.0,
+     "z": -1.89
+    },
+    "Pushya 1": {
+     "n": 66,
+     "up": 56.1,
+     "exp": 53.2,
+     "z": 0.47
+    },
+    "Pushya 2": {
+     "n": 63,
+     "up": 49.2,
+     "exp": 52.7,
+     "z": -0.55
+    },
+    "Pushya 3": {
+     "n": 66,
+     "up": 62.1,
+     "exp": 53.4,
+     "z": 1.43
+    },
+    "Pushya 4": {
+     "n": 64,
+     "up": 51.6,
+     "exp": 52.6,
+     "z": -0.16
+    },
+    "Revati 1": {
+     "n": 58,
+     "up": 50.0,
+     "exp": 53.2,
+     "z": -0.48
+    },
+    "Revati 2": {
+     "n": 57,
+     "up": 61.4,
+     "exp": 52.9,
+     "z": 1.29
+    },
+    "Revati 3": {
+     "n": 62,
+     "up": 64.5,
+     "exp": 53.1,
+     "z": 1.8
+    },
+    "Revati 4": {
+     "n": 60,
+     "up": 66.7,
+     "exp": 52.7,
+     "z": 2.18
+    },
+    "Rohini 1": {
+     "n": 54,
+     "up": 55.6,
+     "exp": 53.3,
+     "z": 0.34
+    },
+    "Rohini 2": {
+     "n": 55,
+     "up": 52.7,
+     "exp": 53.0,
+     "z": -0.03
+    },
+    "Rohini 3": {
+     "n": 62,
+     "up": 53.2,
+     "exp": 53.1,
+     "z": 0.02
+    },
+    "Rohini 4": {
+     "n": 64,
+     "up": 59.4,
+     "exp": 52.7,
+     "z": 1.07
+    },
+    "Shatabhisha 1": {
+     "n": 52,
+     "up": 51.9,
+     "exp": 53.0,
+     "z": -0.16
+    },
+    "Shatabhisha 2": {
+     "n": 59,
+     "up": 50.8,
+     "exp": 53.2,
+     "z": -0.37
+    },
+    "Shatabhisha 3": {
+     "n": 63,
+     "up": 50.8,
+     "exp": 52.8,
+     "z": -0.33
+    },
+    "Shatabhisha 4": {
+     "n": 59,
+     "up": 54.2,
+     "exp": 53.2,
+     "z": 0.17
+    },
+    "Shravana 1": {
+     "n": 60,
+     "up": 56.7,
+     "exp": 52.8,
+     "z": 0.61
+    },
+    "Shravana 2": {
+     "n": 59,
+     "up": 59.3,
+     "exp": 53.5,
+     "z": 0.9
+    },
+    "Shravana 3": {
+     "n": 62,
+     "up": 46.8,
+     "exp": 52.7,
+     "z": -0.93
+    },
+    "Shravana 4": {
+     "n": 61,
+     "up": 49.2,
+     "exp": 53.6,
+     "z": -0.69
+    },
+    "Swati 1": {
+     "n": 60,
+     "up": 48.3,
+     "exp": 52.9,
+     "z": -0.72
+    },
+    "Swati 2": {
+     "n": 62,
+     "up": 53.2,
+     "exp": 53.0,
+     "z": 0.03
+    },
+    "Swati 3": {
+     "n": 59,
+     "up": 44.1,
+     "exp": 52.9,
+     "z": -1.36
+    },
+    "Swati 4": {
+     "n": 61,
+     "up": 49.2,
+     "exp": 53.2,
+     "z": -0.64
+    },
+    "Uttara Ashadha 1": {
+     "n": 56,
+     "up": 55.4,
+     "exp": 53.0,
+     "z": 0.36
+    },
+    "Uttara Ashadha 2": {
+     "n": 56,
+     "up": 57.1,
+     "exp": 53.1,
+     "z": 0.61
+    },
+    "Uttara Ashadha 3": {
+     "n": 48,
+     "up": 52.1,
+     "exp": 52.8,
+     "z": -0.1
+    },
+    "Uttara Ashadha 4": {
+     "n": 56,
+     "up": 57.1,
+     "exp": 53.0,
+     "z": 0.63
+    },
+    "Uttara Bhadrapada 1": {
+     "n": 64,
+     "up": 45.3,
+     "exp": 52.9,
+     "z": -1.21
+    },
+    "Uttara Bhadrapada 2": {
+     "n": 61,
+     "up": 60.7,
+     "exp": 53.0,
+     "z": 1.2
+    },
+    "Uttara Bhadrapada 3": {
+     "n": 61,
+     "up": 55.7,
+     "exp": 53.0,
+     "z": 0.42
+    },
+    "Uttara Bhadrapada 4": {
+     "n": 60,
+     "up": 51.7,
+     "exp": 53.1,
+     "z": -0.22
+    },
+    "Uttara Phalguni 1": {
+     "n": 63,
+     "up": 58.7,
+     "exp": 53.2,
+     "z": 0.89
+    },
+    "Uttara Phalguni 2": {
+     "n": 64,
+     "up": 53.1,
+     "exp": 52.7,
+     "z": 0.06
+    },
+    "Uttara Phalguni 3": {
+     "n": 61,
+     "up": 52.5,
+     "exp": 53.2,
+     "z": -0.12
+    },
+    "Uttara Phalguni 4": {
+     "n": 66,
+     "up": 39.4,
+     "exp": 52.9,
+     "z": -2.21
+    },
+    "Vishakha 1": {
+     "n": 61,
+     "up": 52.5,
+     "exp": 52.8,
+     "z": -0.05
+    },
+    "Vishakha 2": {
+     "n": 61,
+     "up": 50.8,
+     "exp": 53.4,
+     "z": -0.41
+    },
+    "Vishakha 3": {
+     "n": 63,
+     "up": 55.6,
+     "exp": 52.6,
+     "z": 0.48
+    },
+    "Vishakha 4": {
+     "n": 60,
+     "up": 46.7,
+     "exp": 53.1,
+     "z": -1.0
+    }
+   },
+   "q_chi2": 0.9997,
+   "q_rho": 0.9997
+  },
+  {
+   "test": "E3 Sun nakshatra change - silver",
+   "events": 704,
+   "reversal": 48.9,
+   "reversal_expected": 50.0,
+   "z_rev": -0.59,
+   "p_rev": 0.5528,
+   "vol_ratio": 0.995,
+   "z_vol": -0.16,
+   "p_vol": 0.8745,
+   "swing": {
+    "swings": 805,
+    "near_event": 31.3,
+    "bars_near_event": 32.1,
+    "z": -0.51,
+    "p": 0.6129,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E4 Sun pada change - silver",
+   "events": 2773,
+   "reversal": 49.4,
+   "reversal_expected": 50.0,
+   "z_rev": -0.65,
+   "p_rev": 0.5135,
+   "vol_ratio": 1.0,
+   "z_vol": -0.01,
+   "p_vol": 0.9945,
+   "swing": {
+    "swings": 805,
+    "near_event": 95.3,
+    "bars_near_event": 95.3,
+    "z": -0.09,
+    "p": 0.9275,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E5 Mercury nakshatra change - silver",
+   "events": 864,
+   "reversal": 50.9,
+   "reversal_expected": 50.1,
+   "z_rev": 0.5,
+   "p_rev": 0.6185,
+   "vol_ratio": 1.014,
+   "z_vol": 0.46,
+   "p_vol": 0.6462,
+   "swing": {
+    "swings": 805,
+    "near_event": 39.5,
+    "bars_near_event": 39.5,
+    "z": 0.0,
+    "p": 0.9997,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E6 Venus nakshatra change - silver",
+   "events": 737,
+   "reversal": 49.8,
+   "reversal_expected": 50.2,
+   "z_rev": -0.24,
+   "p_rev": 0.8094,
+   "vol_ratio": 1.026,
+   "z_vol": 0.73,
+   "p_vol": 0.4671,
+   "swing": {
+    "swings": 805,
+    "near_event": 34.7,
+    "bars_near_event": 33.5,
+    "z": 0.72,
+    "p": 0.4734,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E7 Mars nakshatra change - silver",
+   "events": 400,
+   "reversal": 49.5,
+   "reversal_expected": 49.8,
+   "z_rev": -0.1,
+   "p_rev": 0.9192,
+   "vol_ratio": 0.921,
+   "z_vol": -1.88,
+   "p_vol": 0.0601,
+   "swing": {
+    "swings": 805,
+    "near_event": 17.3,
+    "bars_near_event": 18.3,
+    "z": -0.81,
+    "p": 0.4208,
+    "q": 0.9997
+   },
+   "q_rev": 0.9997,
+   "q_vol": 0.9997
+  },
+  {
+   "test": "E1 Moon nakshatra change (hourly) - silver",
+   "events_in_bars": 568,
+   "horizons": {
+    "1": {
+     "n": 496,
+     "reversal": 50.8,
+     "reversal_expected": 49.8,
+     "z_rev": 0.45,
+     "p_rev": 0.6528,
+     "up_after": 50.4,
+     "up_expected": 51.8,
+     "z_up": -0.62,
+     "p_up": 0.5368,
+     "vol_ratio": 1.041,
+     "z_vol": 0.76,
+     "p_vol": 0.4481,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "2": {
+     "n": 468,
+     "reversal": 47.2,
+     "reversal_expected": 49.4,
+     "z_rev": -0.94,
+     "p_rev": 0.3461,
+     "up_after": 50.4,
+     "up_expected": 51.7,
+     "z_up": -0.56,
+     "p_up": 0.5749,
+     "vol_ratio": 0.976,
+     "z_vol": -0.48,
+     "p_vol": 0.6334,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "3": {
+     "n": 409,
+     "reversal": 50.1,
+     "reversal_expected": 49.7,
+     "z_rev": 0.19,
+     "p_rev": 0.8485,
+     "up_after": 50.9,
+     "up_expected": 51.1,
+     "z_up": -0.1,
+     "p_up": 0.9183,
+     "vol_ratio": 0.933,
+     "z_vol": -1.42,
+     "p_vol": 0.1558,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "6": {
+     "n": 265,
+     "reversal": 47.9,
+     "reversal_expected": 48.3,
+     "z_rev": -0.11,
+     "p_rev": 0.9108,
+     "up_after": 50.2,
+     "up_expected": 50.0,
+     "z_up": 0.07,
+     "p_up": 0.9402,
+     "vol_ratio": 0.923,
+     "z_vol": -1.68,
+     "p_vol": 0.0932,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    }
+   },
+   "swing": {
+    "swings": 774,
+    "swings_near_event": 11.5,
+    "bars_near_event": 12.5,
+    "z": -0.88,
+    "p": 0.3776,
+    "q": 0.9997
+   }
+  },
+  {
+   "test": "E2 Moon pada change (hourly) - silver",
+   "events_in_bars": 2256,
+   "horizons": {
+    "1": {
+     "n": 1980,
+     "reversal": 50.4,
+     "reversal_expected": 50.0,
+     "z_rev": 0.31,
+     "p_rev": 0.7534,
+     "up_after": 51.3,
+     "up_expected": 51.5,
+     "z_up": -0.19,
+     "p_up": 0.8488,
+     "vol_ratio": 1.002,
+     "z_vol": 0.06,
+     "p_vol": 0.9494,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "2": {
+     "n": 1845,
+     "reversal": 50.5,
+     "reversal_expected": 49.5,
+     "z_rev": 0.86,
+     "p_rev": 0.3894,
+     "up_after": 51.3,
+     "up_expected": 51.4,
+     "z_up": -0.11,
+     "p_up": 0.9163,
+     "vol_ratio": 1.016,
+     "z_vol": 0.57,
+     "p_vol": 0.5661,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "3": {
+     "n": 1622,
+     "reversal": 49.8,
+     "reversal_expected": 49.8,
+     "z_rev": -0.02,
+     "p_rev": 0.9819,
+     "up_after": 52.7,
+     "up_expected": 51.0,
+     "z_up": 1.37,
+     "p_up": 0.1722,
+     "vol_ratio": 1.018,
+     "z_vol": 0.53,
+     "p_vol": 0.593,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    },
+    "6": {
+     "n": 1062,
+     "reversal": 47.8,
+     "reversal_expected": 49.1,
+     "z_rev": -0.86,
+     "p_rev": 0.3925,
+     "up_after": 50.7,
+     "up_expected": 50.1,
+     "z_up": 0.34,
+     "p_up": 0.7356,
+     "vol_ratio": 1.014,
+     "z_vol": 0.28,
+     "p_vol": 0.7777,
+     "q_rev": 0.9997,
+     "q_up": 0.9997,
+     "q_vol": 0.9997
+    }
+   },
+   "swing": {
+    "swings": 774,
+    "swings_near_event": 45.9,
+    "bars_near_event": 49.5,
+    "z": -2.16,
+    "p": 0.0305,
+    "q": 0.9997
+   }
+  }
+ ],
+ "iteration2": [
+  {
+   "market": "gold",
+   "data": "hourly",
+   "refinement": "R4 entering a mixed nakshatra",
+   "horizon_h": 1,
+   "metric": "vol",
+   "candidates_tried": 144,
+   "train": {
+    "first": "2024-07-29",
+    "last": "2025-10-06",
+    "n": 17,
+    "reversal": 35.3,
+    "reversal_expected": 49.5,
+    "z_rev": -1.18,
+    "p_rev": 0.2364,
+    "up_after": 35.3,
+    "up_expected": 53.3,
+    "z_up": -1.5,
+    "p_up": 0.1325,
+    "vol_ratio": 0.515,
+    "z_vol": -3.97,
+    "p_vol": 0.0001
+   },
+   "test": {
+    "first": "2025-10-06",
+    "last": "2026-12-18",
+    "n": 20,
+    "reversal": 25.0,
+    "reversal_expected": 53.7,
+    "z_rev": -2.6,
+    "p_rev": 0.0092,
+    "up_after": 40.0,
+    "up_expected": 53.8,
+    "z_up": -1.25,
+    "p_up": 0.2103,
+    "vol_ratio": 0.825,
+    "z_vol": -1.05,
+    "p_vol": 0.2943
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "gold",
+   "data": "hourly",
+   "refinement": "R3 change in pit hours 08:20-13:30 ET",
+   "horizon_h": 6,
+   "metric": "vol",
+   "candidates_tried": 144,
+   "train": {
+    "first": "2024-07-29",
+    "last": "2025-10-06",
+    "n": 28,
+    "reversal": 50.0,
+    "reversal_expected": 49.2,
+    "z_rev": 0.08,
+    "p_rev": 0.934,
+    "up_after": 60.7,
+    "up_expected": 57.1,
+    "z_up": 0.39,
+    "p_up": 0.6981,
+    "vol_ratio": 0.697,
+    "z_vol": -3.01,
+    "p_vol": 0.0026
+   },
+   "test": {
+    "first": "2025-10-06",
+    "last": "2026-12-18",
+    "n": 33,
+    "reversal": 51.5,
+    "reversal_expected": 51.1,
+    "z_rev": 0.05,
+    "p_rev": 0.9603,
+    "up_after": 39.4,
+    "up_expected": 48.3,
+    "z_up": -1.02,
+    "p_up": 0.3056,
+    "vol_ratio": 0.948,
+    "z_vol": -0.25,
+    "p_vol": 0.802
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "gold",
+   "data": "hourly",
+   "refinement": "R4 entering a mixed nakshatra",
+   "horizon_h": 6,
+   "metric": "vol",
+   "candidates_tried": 144,
+   "train": {
+    "first": "2024-07-29",
+    "last": "2025-10-06",
+    "n": 9,
+    "reversal": 55.6,
+    "reversal_expected": 47.9,
+    "z_rev": 0.46,
+    "p_rev": 0.6449,
+    "up_after": 66.7,
+    "up_expected": 57.1,
+    "z_up": 0.59,
+    "p_up": 0.5555,
+    "vol_ratio": 0.558,
+    "z_vol": -2.74,
+    "p_vol": 0.0062
+   },
+   "test": {
+    "first": "2025-10-06",
+    "last": "2026-12-18",
+    "n": 12,
+    "reversal": 66.7,
+    "reversal_expected": 46.1,
+    "z_rev": 1.44,
+    "p_rev": 0.149,
+    "up_after": 50.0,
+    "up_expected": 50.6,
+    "z_up": -0.04,
+    "p_up": 0.967,
+    "vol_ratio": 1.129,
+    "z_vol": 0.75,
+    "p_vol": 0.4559
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "gold",
+   "data": "daily",
+   "refinement": "R2 Moon nakshatra lord benefic/malefic",
+   "picked_on_train": "benefic",
+   "train": {
+    "n": 1444,
+    "up": 54.5,
+    "exp": 53.8,
+    "z": 0.56
+   },
+   "test": {
+    "n": 1469,
+    "up": 51.1,
+    "exp": 52.4,
+    "z": -0.95
+   },
+   "test_p_one_sided": 0.8289,
+   "held": false,
+   "all_train": {
+    "benefic": {
+     "n": 1444,
+     "up": 54.5,
+     "exp": 53.8,
+     "z": 0.56
+    },
+    "malefic": {
+     "n": 1779,
+     "up": 53.2,
+     "exp": 53.8,
+     "z": -0.5
+    }
+   },
+   "all_test": {
+    "benefic": {
+     "n": 1469,
+     "up": 51.1,
+     "exp": 52.4,
+     "z": -0.95
+    },
+    "malefic": {
+     "n": 1804,
+     "up": 53.4,
+     "exp": 52.4,
+     "z": 0.86
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "gold",
+   "data": "daily",
+   "refinement": "R2 Moon nakshatra lord",
+   "picked_on_train": "Mercury",
+   "train": {
+    "n": 363,
+    "up": 57.3,
+    "exp": 53.8,
+    "z": 1.33
+   },
+   "test": {
+    "n": 367,
+    "up": 46.9,
+    "exp": 52.4,
+    "z": -2.13
+   },
+   "test_p_one_sided": 0.9834,
+   "held": false,
+   "all_train": {
+    "Jupiter": {
+     "n": 365,
+     "up": 54.5,
+     "exp": 53.7,
+     "z": 0.31
+    },
+    "Ketu": {
+     "n": 363,
+     "up": 54.0,
+     "exp": 53.7,
+     "z": 0.12
+    },
+    "Mars": {
+     "n": 357,
+     "up": 51.3,
+     "exp": 53.8,
+     "z": -0.96
+    },
+    "Mercury": {
+     "n": 363,
+     "up": 57.3,
+     "exp": 53.8,
+     "z": 1.33
+    },
+    "Moon": {
+     "n": 364,
+     "up": 51.4,
+     "exp": 53.8,
+     "z": -0.93
+    },
+    "Rahu": {
+     "n": 349,
+     "up": 53.0,
+     "exp": 53.8,
+     "z": -0.3
+    },
+    "Saturn": {
+     "n": 353,
+     "up": 56.4,
+     "exp": 53.8,
+     "z": 0.99
+    },
+    "Sun": {
+     "n": 357,
+     "up": 51.3,
+     "exp": 53.8,
+     "z": -0.98
+    },
+    "Venus": {
+     "n": 352,
+     "up": 54.8,
+     "exp": 53.7,
+     "z": 0.41
+    }
+   },
+   "all_test": {
+    "Jupiter": {
+     "n": 358,
+     "up": 53.1,
+     "exp": 52.3,
+     "z": 0.29
+    },
+    "Ketu": {
+     "n": 361,
+     "up": 54.0,
+     "exp": 52.3,
+     "z": 0.64
+    },
+    "Mars": {
+     "n": 358,
+     "up": 51.4,
+     "exp": 52.4,
+     "z": -0.38
+    },
+    "Mercury": {
+     "n": 367,
+     "up": 46.9,
+     "exp": 52.4,
+     "z": -2.13
+    },
+    "Moon": {
+     "n": 370,
+     "up": 53.8,
+     "exp": 52.4,
+     "z": 0.53
+    },
+    "Rahu": {
+     "n": 368,
+     "up": 54.6,
+     "exp": 52.3,
+     "z": 0.9
+    },
+    "Saturn": {
+     "n": 363,
+     "up": 52.9,
+     "exp": 52.4,
+     "z": 0.19
+    },
+    "Sun": {
+     "n": 354,
+     "up": 54.0,
+     "exp": 52.4,
+     "z": 0.57
+    },
+    "Venus": {
+     "n": 374,
+     "up": 50.8,
+     "exp": 52.3,
+     "z": -0.59
+    }
+   },
+   "test_q": 0.9834
+  },
+  {
+   "market": "gold",
+   "data": "daily",
+   "refinement": "R4 Moon nakshatra nature",
+   "picked_on_train": "movable",
+   "train": {
+    "n": 604,
+    "up": 50.3,
+    "exp": 53.8,
+    "z": -1.71
+   },
+   "test": {
+    "n": 601,
+    "up": 53.1,
+    "exp": 52.4,
+    "z": 0.35
+   },
+   "test_p_one_sided": 0.6368,
+   "held": false,
+   "all_train": {
+    "fierce": {
+     "n": 598,
+     "up": 56.0,
+     "exp": 53.7,
+     "z": 1.15
+    },
+    "fixed": {
+     "n": 475,
+     "up": 54.1,
+     "exp": 53.9,
+     "z": 0.09
+    },
+    "mixed": {
+     "n": 233,
+     "up": 49.4,
+     "exp": 53.6,
+     "z": -1.32
+    },
+    "movable": {
+     "n": 604,
+     "up": 50.3,
+     "exp": 53.8,
+     "z": -1.71
+    },
+    "sharp": {
+     "n": 477,
+     "up": 55.3,
+     "exp": 53.8,
+     "z": 0.68
+    },
+    "soft": {
+     "n": 485,
+     "up": 55.3,
+     "exp": 53.8,
+     "z": 0.65
+    },
+    "swift": {
+     "n": 351,
+     "up": 54.1,
+     "exp": 53.7,
+     "z": 0.16
+    }
+   },
+   "all_test": {
+    "fierce": {
+     "n": 609,
+     "up": 50.4,
+     "exp": 52.3,
+     "z": -0.93
+    },
+    "fixed": {
+     "n": 477,
+     "up": 54.9,
+     "exp": 52.5,
+     "z": 1.06
+    },
+    "mixed": {
+     "n": 244,
+     "up": 56.6,
+     "exp": 52.2,
+     "z": 1.37
+    },
+    "movable": {
+     "n": 601,
+     "up": 53.1,
+     "exp": 52.4,
+     "z": 0.35
+    },
+    "sharp": {
+     "n": 493,
+     "up": 52.1,
+     "exp": 52.3,
+     "z": -0.08
+    },
+    "soft": {
+     "n": 470,
+     "up": 50.9,
+     "exp": 52.5,
+     "z": -0.71
+    },
+    "swift": {
+     "n": 379,
+     "up": 50.7,
+     "exp": 52.4,
+     "z": -0.67
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "gold",
+   "data": "daily",
+   "refinement": "R5 Moon vargottama pada",
+   "picked_on_train": "vargottama",
+   "train": {
+    "n": 368,
+    "up": 53.8,
+    "exp": 53.8,
+    "z": -0.01
+   },
+   "test": {
+    "n": 367,
+    "up": 52.0,
+    "exp": 52.6,
+    "z": -0.23
+   },
+   "test_p_one_sided": 0.409,
+   "held": false,
+   "all_train": {
+    "not": {
+     "n": 2855,
+     "up": 53.8,
+     "exp": 53.8,
+     "z": 0.0
+    },
+    "vargottama": {
+     "n": 368,
+     "up": 53.8,
+     "exp": 53.8,
+     "z": -0.01
+    }
+   },
+   "all_test": {
+    "not": {
+     "n": 2906,
+     "up": 52.4,
+     "exp": 52.3,
+     "z": 0.08
+    },
+    "vargottama": {
+     "n": 367,
+     "up": 52.0,
+     "exp": 52.6,
+     "z": -0.23
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "gold",
+   "data": "daily",
+   "refinement": "R1 Moon in a gandanta pada (last of Revati/Ashlesha/Jyeshtha or first of Ashwini/Magha/Mula)",
+   "picked_on_train": "gandanta",
+   "train": {
+    "n": 170,
+    "up": 55.3,
+    "exp": 53.7,
+    "z": 0.42
+   },
+   "test": {
+    "n": 172,
+    "up": 51.7,
+    "exp": 52.5,
+    "z": -0.21
+   },
+   "test_p_one_sided": 0.5832,
+   "held": false,
+   "all_train": {
+    "gandanta": {
+     "n": 170,
+     "up": 55.3,
+     "exp": 53.7,
+     "z": 0.42
+    },
+    "not": {
+     "n": 3053,
+     "up": 53.7,
+     "exp": 53.8,
+     "z": -0.1
+    }
+   },
+   "all_test": {
+    "gandanta": {
+     "n": 172,
+     "up": 51.7,
+     "exp": 52.5,
+     "z": -0.21
+    },
+    "not": {
+     "n": 3101,
+     "up": 52.4,
+     "exp": 52.4,
+     "z": 0.05
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "hourly",
+   "refinement": "R4 entering a soft nakshatra",
+   "horizon_h": 2,
+   "metric": "rev",
+   "candidates_tried": 144,
+   "train": {
+    "first": "2024-07-29",
+    "last": "2025-10-06",
+    "n": 34,
+    "reversal": 26.5,
+    "reversal_expected": 49.5,
+    "z_rev": -2.71,
+    "p_rev": 0.0068,
+    "up_after": 58.8,
+    "up_expected": 52.6,
+    "z_up": 0.73,
+    "p_up": 0.4634,
+    "vol_ratio": 0.988,
+    "z_vol": -0.07,
+    "p_vol": 0.942
+   },
+   "test": {
+    "first": "2025-10-06",
+    "last": "2026-12-18",
+    "n": 35,
+    "reversal": 42.9,
+    "reversal_expected": 48.9,
+    "z_rev": -0.72,
+    "p_rev": 0.469,
+    "up_after": 54.3,
+    "up_expected": 49.8,
+    "z_up": 0.54,
+    "p_up": 0.5915,
+    "vol_ratio": 1.021,
+    "z_vol": 0.12,
+    "p_vol": 0.9062
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "hourly",
+   "refinement": "R4 entering a swift nakshatra",
+   "horizon_h": 3,
+   "metric": "vol",
+   "candidates_tried": 144,
+   "train": {
+    "first": "2024-07-29",
+    "last": "2025-10-06",
+    "n": 22,
+    "reversal": 50.0,
+    "reversal_expected": 49.6,
+    "z_rev": 0.04,
+    "p_rev": 0.9689,
+    "up_after": 54.5,
+    "up_expected": 54.1,
+    "z_up": 0.04,
+    "p_up": 0.9695,
+    "vol_ratio": 0.601,
+    "z_vol": -2.65,
+    "p_vol": 0.0079
+   },
+   "test": {
+    "first": "2025-10-06",
+    "last": "2026-12-18",
+    "n": 22,
+    "reversal": 50.0,
+    "reversal_expected": 53.2,
+    "z_rev": -0.3,
+    "p_rev": 0.7617,
+    "up_after": 50.0,
+    "up_expected": 48.7,
+    "z_up": 0.12,
+    "p_up": 0.9015,
+    "vol_ratio": 1.176,
+    "z_vol": 0.69,
+    "p_vol": 0.49
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "hourly",
+   "refinement": "R3 change outside pit hours",
+   "horizon_h": 1,
+   "metric": "vol",
+   "candidates_tried": 144,
+   "train": {
+    "first": "2024-07-29",
+    "last": "2025-10-06",
+    "n": 192,
+    "reversal": 51.6,
+    "reversal_expected": 48.3,
+    "z_rev": 0.91,
+    "p_rev": 0.3654,
+    "up_after": 53.1,
+    "up_expected": 53.3,
+    "z_up": -0.05,
+    "p_up": 0.9584,
+    "vol_ratio": 1.356,
+    "z_vol": 2.35,
+    "p_vol": 0.0189
+   },
+   "test": {
+    "first": "2025-10-06",
+    "last": "2026-12-18",
+    "n": 182,
+    "reversal": 50.0,
+    "reversal_expected": 50.5,
+    "z_rev": -0.13,
+    "p_rev": 0.8999,
+    "up_after": 49.5,
+    "up_expected": 50.5,
+    "z_up": -0.28,
+    "p_up": 0.7802,
+    "vol_ratio": 0.945,
+    "z_vol": -0.91,
+    "p_vol": 0.362
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "daily",
+   "refinement": "R2 Moon nakshatra lord benefic/malefic",
+   "picked_on_train": "benefic",
+   "train": {
+    "n": 1453,
+    "up": 53.5,
+    "exp": 54.3,
+    "z": -0.58
+   },
+   "test": {
+    "n": 1474,
+    "up": 50.9,
+    "exp": 51.6,
+    "z": -0.51
+   },
+   "test_p_one_sided": 0.305,
+   "held": false,
+   "all_train": {
+    "benefic": {
+     "n": 1453,
+     "up": 53.5,
+     "exp": 54.3,
+     "z": -0.58
+    },
+    "malefic": {
+     "n": 1789,
+     "up": 54.9,
+     "exp": 54.3,
+     "z": 0.52
+    }
+   },
+   "all_test": {
+    "benefic": {
+     "n": 1474,
+     "up": 50.9,
+     "exp": 51.6,
+     "z": -0.51
+    },
+    "malefic": {
+     "n": 1806,
+     "up": 52.2,
+     "exp": 51.7,
+     "z": 0.46
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "daily",
+   "refinement": "R2 Moon nakshatra lord",
+   "picked_on_train": "Moon",
+   "train": {
+    "n": 366,
+    "up": 49.7,
+    "exp": 54.3,
+    "z": -1.76
+   },
+   "test": {
+    "n": 370,
+    "up": 54.3,
+    "exp": 51.6,
+    "z": 1.05
+   },
+   "test_p_one_sided": 0.8531,
+   "held": false,
+   "all_train": {
+    "Jupiter": {
+     "n": 369,
+     "up": 55.6,
+     "exp": 54.3,
+     "z": 0.5
+    },
+    "Ketu": {
+     "n": 366,
+     "up": 57.7,
+     "exp": 54.1,
+     "z": 1.35
+    },
+    "Mars": {
+     "n": 362,
+     "up": 52.8,
+     "exp": 54.3,
+     "z": -0.58
+    },
+    "Mercury": {
+     "n": 362,
+     "up": 53.3,
+     "exp": 54.4,
+     "z": -0.41
+    },
+    "Moon": {
+     "n": 366,
+     "up": 49.7,
+     "exp": 54.3,
+     "z": -1.76
+    },
+    "Rahu": {
+     "n": 351,
+     "up": 56.7,
+     "exp": 54.3,
+     "z": 0.89
+    },
+    "Saturn": {
+     "n": 353,
+     "up": 57.2,
+     "exp": 54.3,
+     "z": 1.11
+    },
+    "Sun": {
+     "n": 357,
+     "up": 50.1,
+     "exp": 54.3,
+     "z": -1.6
+    },
+    "Venus": {
+     "n": 356,
+     "up": 55.6,
+     "exp": 54.3,
+     "z": 0.51
+    }
+   },
+   "all_test": {
+    "Jupiter": {
+     "n": 358,
+     "up": 51.1,
+     "exp": 51.6,
+     "z": -0.18
+    },
+    "Ketu": {
+     "n": 363,
+     "up": 52.3,
+     "exp": 51.7,
+     "z": 0.25
+    },
+    "Mars": {
+     "n": 357,
+     "up": 52.9,
+     "exp": 51.7,
+     "z": 0.46
+    },
+    "Mercury": {
+     "n": 373,
+     "up": 49.1,
+     "exp": 51.6,
+     "z": -1.0
+    },
+    "Moon": {
+     "n": 370,
+     "up": 54.3,
+     "exp": 51.6,
+     "z": 1.05
+    },
+    "Rahu": {
+     "n": 368,
+     "up": 52.7,
+     "exp": 51.6,
+     "z": 0.44
+    },
+    "Saturn": {
+     "n": 364,
+     "up": 50.5,
+     "exp": 51.7,
+     "z": -0.42
+    },
+    "Sun": {
+     "n": 354,
+     "up": 52.5,
+     "exp": 51.7,
+     "z": 0.31
+    },
+    "Venus": {
+     "n": 373,
+     "up": 49.3,
+     "exp": 51.6,
+     "z": -0.89
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "daily",
+   "refinement": "R4 Moon nakshatra nature",
+   "picked_on_train": "fierce",
+   "train": {
+    "n": 605,
+    "up": 58.3,
+    "exp": 54.2,
+    "z": 2.05
+   },
+   "test": {
+    "n": 609,
+    "up": 50.2,
+    "exp": 51.6,
+    "z": -0.68
+   },
+   "test_p_one_sided": 0.7517,
+   "held": false,
+   "all_train": {
+    "fierce": {
+     "n": 605,
+     "up": 58.3,
+     "exp": 54.2,
+     "z": 2.05
+    },
+    "fixed": {
+     "n": 475,
+     "up": 53.7,
+     "exp": 54.4,
+     "z": -0.3
+    },
+    "mixed": {
+     "n": 234,
+     "up": 50.0,
+     "exp": 54.1,
+     "z": -1.28
+    },
+    "movable": {
+     "n": 607,
+     "up": 51.9,
+     "exp": 54.3,
+     "z": -1.17
+    },
+    "sharp": {
+     "n": 480,
+     "up": 54.4,
+     "exp": 54.4,
+     "z": 0.0
+    },
+    "soft": {
+     "n": 490,
+     "up": 57.1,
+     "exp": 54.3,
+     "z": 1.26
+    },
+    "swift": {
+     "n": 351,
+     "up": 51.0,
+     "exp": 54.3,
+     "z": -1.24
+    }
+   },
+   "all_test": {
+    "fierce": {
+     "n": 609,
+     "up": 50.2,
+     "exp": 51.6,
+     "z": -0.68
+    },
+    "fixed": {
+     "n": 476,
+     "up": 54.8,
+     "exp": 51.7,
+     "z": 1.38
+    },
+    "mixed": {
+     "n": 243,
+     "up": 51.4,
+     "exp": 51.6,
+     "z": -0.05
+    },
+    "movable": {
+     "n": 603,
+     "up": 53.7,
+     "exp": 51.7,
+     "z": 1.02
+    },
+    "sharp": {
+     "n": 498,
+     "up": 50.6,
+     "exp": 51.6,
+     "z": -0.44
+    },
+    "soft": {
+     "n": 471,
+     "up": 51.0,
+     "exp": 51.7,
+     "z": -0.33
+    },
+    "swift": {
+     "n": 380,
+     "up": 48.9,
+     "exp": 51.7,
+     "z": -1.07
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "daily",
+   "refinement": "R5 Moon vargottama pada",
+   "picked_on_train": "vargottama",
+   "train": {
+    "n": 369,
+    "up": 54.7,
+    "exp": 54.2,
+    "z": 0.21
+   },
+   "test": {
+    "n": 367,
+    "up": 51.0,
+    "exp": 51.7,
+    "z": -0.3
+   },
+   "test_p_one_sided": 0.6179,
+   "held": false,
+   "all_train": {
+    "not": {
+     "n": 2873,
+     "up": 54.2,
+     "exp": 54.3,
+     "z": -0.07
+    },
+    "vargottama": {
+     "n": 369,
+     "up": 54.7,
+     "exp": 54.2,
+     "z": 0.21
+    }
+   },
+   "all_test": {
+    "not": {
+     "n": 2913,
+     "up": 51.7,
+     "exp": 51.6,
+     "z": 0.11
+    },
+    "vargottama": {
+     "n": 367,
+     "up": 51.0,
+     "exp": 51.7,
+     "z": -0.3
+    }
+   },
+   "test_q": 0.91
+  },
+  {
+   "market": "silver",
+   "data": "daily",
+   "refinement": "R1 Moon in a gandanta pada (last of Revati/Ashlesha/Jyeshtha or first of Ashwini/Magha/Mula)",
+   "picked_on_train": "gandanta",
+   "train": {
+    "n": 171,
+    "up": 57.9,
+    "exp": 54.1,
+    "z": 1.01
+   },
+   "test": {
+    "n": 172,
+    "up": 50.6,
+    "exp": 51.7,
+    "z": -0.31
+   },
+   "test_p_one_sided": 0.6217,
+   "held": false,
+   "all_train": {
+    "gandanta": {
+     "n": 171,
+     "up": 57.9,
+     "exp": 54.1,
+     "z": 1.01
+    },
+    "not": {
+     "n": 3071,
+     "up": 54.1,
+     "exp": 54.3,
+     "z": -0.24
+    }
+   },
+   "all_test": {
+    "gandanta": {
+     "n": 172,
+     "up": 50.6,
+     "exp": 51.7,
+     "z": -0.31
+    },
+    "not": {
+     "n": 3108,
+     "up": 51.7,
+     "exp": 51.6,
+     "z": 0.07
+    }
+   },
+   "test_q": 0.91
+  }
+ ],
+ "iteration1_family": {
+  "tests": 106,
+  "min_p": 0.0274,
+  "min_q": 0.9997,
+  "passing_q05": []
+ },
+ "iteration3": {
+  "tara": [
+   {
+    "market": "gold",
+    "karaka": "Sun",
+    "2000-2013 (train)": {
+     "good_n": 1795,
+     "good_up": 55.0,
+     "bad_n": 1079,
+     "bad_up": 51.3,
+     "z": 1.97,
+     "p_one_sided": 0.0242,
+     "calls_right": 52.7,
+     "chance": 51.0
+    },
+    "2013-2026 (test)": {
+     "good_n": 1831,
+     "good_up": 52.9,
+     "bad_n": 1101,
+     "bad_up": 51.7,
+     "z": 0.62,
+     "p_one_sided": 0.2666,
+     "calls_right": 51.2,
+     "chance": 50.5
+    },
+    "all": {
+     "good_n": 3626,
+     "good_up": 53.9,
+     "bad_n": 2180,
+     "bad_up": 51.5,
+     "z": 1.83,
+     "p_one_sided": 0.0336,
+     "calls_right": 51.9,
+     "chance": 50.7
+    },
+    "by_tara": {
+     "1 Janma": {
+      "n": 690,
+      "up": 53.5,
+      "exp": 53.1
+     },
+     "2 Sampat": {
+      "n": 745,
+      "up": 53.0,
+      "exp": 53.1
+     },
+     "3 Vipat": {
+      "n": 724,
+      "up": 51.0,
+      "exp": 53.0
+     },
+     "4 Kshema": {
+      "n": 717,
+      "up": 50.9,
+      "exp": 53.0
+     },
+     "5 Pratyak": {
+      "n": 735,
+      "up": 48.7,
+      "exp": 53.1
+     },
+     "6 Sadhaka": {
+      "n": 715,
+      "up": 57.1,
+      "exp": 53.1
+     },
+     "7 Vadha": {
+      "n": 721,
+      "up": 54.8,
+      "exp": 53.1
+     },
+     "8 Mitra": {
+      "n": 709,
+      "up": 58.0,
+      "exp": 53.0
+     },
+     "9 Parama mitra": {
+      "n": 740,
+      "up": 50.9,
+      "exp": 53.0
+     }
+    },
+    "test_q": 0.3999
+   },
+   {
+    "market": "gold",
+    "karaka": "Mars",
+    "2000-2013 (train)": {
+     "good_n": 1786,
+     "good_up": 53.8,
+     "bad_n": 1075,
+     "bad_up": 54.8,
+     "z": -0.51,
+     "p_one_sided": 0.6954,
+     "calls_right": 50.6,
+     "chance": 50.9
+    },
+    "2013-2026 (test)": {
+     "good_n": 1803,
+     "good_up": 53.2,
+     "bad_n": 1103,
+     "bad_up": 51.5,
+     "z": 0.92,
+     "p_one_sided": 0.1798,
+     "calls_right": 51.4,
+     "chance": 50.6
+    },
+    "all": {
+     "good_n": 3589,
+     "good_up": 53.5,
+     "bad_n": 2178,
+     "bad_up": 53.1,
+     "z": 0.3,
+     "p_one_sided": 0.3832,
+     "calls_right": 51.0,
+     "chance": 50.7
+    },
+    "by_tara": {
+     "1 Janma": {
+      "n": 729,
+      "up": 50.6,
+      "exp": 53.0
+     },
+     "2 Sampat": {
+      "n": 711,
+      "up": 57.7,
+      "exp": 53.0
+     },
+     "3 Vipat": {
+      "n": 718,
+      "up": 56.0,
+      "exp": 53.1
+     },
+     "4 Kshema": {
+      "n": 730,
+      "up": 54.9,
+      "exp": 53.0
+     },
+     "5 Pratyak": {
+      "n": 725,
+      "up": 53.7,
+      "exp": 53.2
+     },
+     "6 Sadhaka": {
+      "n": 701,
+      "up": 54.1,
+      "exp": 53.0
+     },
+     "7 Vadha": {
+      "n": 735,
+      "up": 49.8,
+      "exp": 53.1
+     },
+     "8 Mitra": {
+      "n": 724,
+      "up": 48.9,
+      "exp": 53.1
+     },
+     "9 Parama mitra": {
+      "n": 723,
+      "up": 52.1,
+      "exp": 53.2
+     }
+    },
+    "test_q": 0.3596
+   },
+   {
+    "market": "gold",
+    "karaka": "Jupiter",
+    "2000-2013 (train)": {
+     "good_n": 1786,
+     "good_up": 54.6,
+     "bad_n": 1069,
+     "bad_up": 53.9,
+     "z": 0.37,
+     "p_one_sided": 0.3564,
+     "calls_right": 51.4,
+     "chance": 50.9
+    },
+    "2013-2026 (test)": {
+     "good_n": 1824,
+     "good_up": 53.1,
+     "bad_n": 1081,
+     "bad_up": 51.1,
+     "z": 1.05,
+     "p_one_sided": 0.1477,
+     "calls_right": 51.5,
+     "chance": 50.6
+    },
+    "all": {
+     "good_n": 3610,
+     "good_up": 53.8,
+     "bad_n": 2150,
+     "bad_up": 52.5,
+     "z": 1.0,
+     "p_one_sided": 0.1589,
+     "calls_right": 51.5,
+     "chance": 50.8
+    },
+    "by_tara": {
+     "1 Janma": {
+      "n": 736,
+      "up": 51.1,
+      "exp": 53.0
+     },
+     "2 Sampat": {
+      "n": 723,
+      "up": 52.3,
+      "exp": 53.0
+     },
+     "3 Vipat": {
+      "n": 711,
+      "up": 52.7,
+      "exp": 53.0
+     },
+     "4 Kshema": {
+      "n": 710,
+      "up": 52.5,
+      "exp": 53.1
+     },
+     "5 Pratyak": {
+      "n": 728,
+      "up": 53.7,
+      "exp": 53.0
+     },
+     "6 Sadhaka": {
+      "n": 735,
+      "up": 55.0,
+      "exp": 53.1
+     },
+     "7 Vadha": {
+      "n": 711,
+      "up": 50.9,
+      "exp": 53.2
+     },
+     "8 Mitra": {
+      "n": 737,
+      "up": 52.5,
+      "exp": 53.1
+     },
+     "9 Parama mitra": {
+      "n": 705,
+      "up": 56.9,
+      "exp": 53.1
+     }
+    },
+    "test_q": 0.3596
+   },
+   {
+    "market": "silver",
+    "karaka": "Sun",
+    "2000-2013 (train)": {
+     "good_n": 1804,
+     "good_up": 55.2,
+     "bad_n": 1088,
+     "bad_up": 52.0,
+     "z": 1.67,
+     "p_one_sided": 0.0478,
+     "calls_right": 52.5,
+     "chance": 51.1
+    },
+    "2013-2026 (test)": {
+     "good_n": 1834,
+     "good_up": 51.7,
+     "bad_n": 1104,
+     "bad_up": 51.5,
+     "z": 0.11,
+     "p_one_sided": 0.4571,
+     "calls_right": 50.5,
+     "chance": 50.4
+    },
+    "all": {
+     "good_n": 3638,
+     "good_up": 53.5,
+     "bad_n": 2192,
+     "bad_up": 51.8,
+     "z": 1.25,
+     "p_one_sided": 0.106,
+     "calls_right": 51.5,
+     "chance": 50.7
+    },
+    "by_tara": {
+     "1 Janma": {
+      "n": 692,
+      "up": 54.0,
+      "exp": 53.1
+     },
+     "2 Sampat": {
+      "n": 746,
+      "up": 54.7,
+      "exp": 53.1
+     },
+     "3 Vipat": {
+      "n": 728,
+      "up": 51.2,
+      "exp": 52.8
+     },
+     "4 Kshema": {
+      "n": 725,
+      "up": 50.9,
+      "exp": 52.9
+     },
+     "5 Pratyak": {
+      "n": 737,
+      "up": 50.1,
+      "exp": 53.0
+     },
+     "6 Sadhaka": {
+      "n": 715,
+      "up": 56.6,
+      "exp": 53.0
+     },
+     "7 Vadha": {
+      "n": 727,
+      "up": 54.1,
+      "exp": 53.0
+     },
+     "8 Mitra": {
+      "n": 713,
+      "up": 55.5,
+      "exp": 52.9
+     },
+     "9 Parama mitra": {
+      "n": 739,
+      "up": 49.7,
+      "exp": 52.9
+     }
+    },
+    "test_q": 0.5485
+   },
+   {
+    "market": "silver",
+    "karaka": "Mars",
+    "2000-2013 (train)": {
+     "good_n": 1796,
+     "good_up": 53.6,
+     "bad_n": 1083,
+     "bad_up": 55.6,
+     "z": -1.06,
+     "p_one_sided": 0.8544,
+     "calls_right": 50.1,
+     "chance": 51.1
+    },
+    "2013-2026 (test)": {
+     "good_n": 1808,
+     "good_up": 52.2,
+     "bad_n": 1103,
+     "bad_up": 52.8,
+     "z": -0.29,
+     "p_one_sided": 0.614,
+     "calls_right": 50.3,
+     "chance": 50.4
+    },
+    "all": {
+     "good_n": 3604,
+     "good_up": 52.9,
+     "bad_n": 2186,
+     "bad_up": 54.2,
+     "z": -0.94,
+     "p_one_sided": 0.8275,
+     "calls_right": 50.2,
+     "chance": 50.7
+    },
+    "by_tara": {
+     "1 Janma": {
+      "n": 732,
+      "up": 49.7,
+      "exp": 52.9
+     },
+     "2 Sampat": {
+      "n": 714,
+      "up": 55.5,
+      "exp": 53.0
+     },
+     "3 Vipat": {
+      "n": 721,
+      "up": 55.5,
+      "exp": 53.0
+     },
+     "4 Kshema": {
+      "n": 733,
+      "up": 52.8,
+      "exp": 52.8
+     },
+     "5 Pratyak": {
+      "n": 729,
+      "up": 55.1,
+      "exp": 53.0
+     },
+     "6 Sadhaka": {
+      "n": 705,
+      "up": 53.6,
+      "exp": 52.9
+     },
+     "7 Vadha": {
+      "n": 736,
+      "up": 51.9,
+      "exp": 52.9
+     },
+     "8 Mitra": {
+      "n": 724,
+      "up": 51.1,
+      "exp": 53.0
+     },
+     "9 Parama mitra": {
+      "n": 728,
+      "up": 51.5,
+      "exp": 53.1
+     }
+    },
+    "test_q": 0.614
+   },
+   {
+    "market": "silver",
+    "karaka": "Jupiter",
+    "2000-2013 (train)": {
+     "good_n": 1794,
+     "good_up": 54.9,
+     "bad_n": 1079,
+     "bad_up": 54.8,
+     "z": 0.07,
+     "p_one_sided": 0.4725,
+     "calls_right": 51.3,
+     "chance": 51.1
+    },
+    "2013-2026 (test)": {
+     "good_n": 1826,
+     "good_up": 52.6,
+     "bad_n": 1085,
+     "bad_up": 50.4,
+     "z": 1.13,
+     "p_one_sided": 0.1298,
+     "calls_right": 51.5,
+     "chance": 50.4
+    },
+    "all": {
+     "good_n": 3620,
+     "good_up": 53.7,
+     "bad_n": 2164,
+     "bad_up": 52.6,
+     "z": 0.84,
+     "p_one_sided": 0.1999,
+     "calls_right": 51.4,
+     "chance": 50.8
+    },
+    "by_tara": {
+     "1 Janma": {
+      "n": 738,
+      "up": 50.3,
+      "exp": 52.9
+     },
+     "2 Sampat": {
+      "n": 728,
+      "up": 51.2,
+      "exp": 52.9
+     },
+     "3 Vipat": {
+      "n": 717,
+      "up": 52.3,
+      "exp": 52.9
+     },
+     "4 Kshema": {
+      "n": 708,
+      "up": 52.7,
+      "exp": 53.0
+     },
+     "5 Pratyak": {
+      "n": 732,
+      "up": 54.0,
+      "exp": 52.9
+     },
+     "6 Sadhaka": {
+      "n": 734,
+      "up": 53.0,
+      "exp": 53.0
+     },
+     "7 Vadha": {
+      "n": 715,
+      "up": 51.5,
+      "exp": 53.0
+     },
+     "8 Mitra": {
+      "n": 738,
+      "up": 53.9,
+      "exp": 52.9
+     },
+     "9 Parama mitra": {
+      "n": 712,
+      "up": 57.9,
+      "exp": 53.0
+     }
+    },
+    "test_q": 0.3596
+   }
+  ],
+  "five_minute": [
+   {
+    "test": "Moon pada change - gold (5-min bars, h in 5-min steps)",
+    "events_in_bars": 177,
+    "horizons": {
+     "3": {
+      "n": 170,
+      "reversal": 50.6,
+      "reversal_expected": 50.4,
+      "z_rev": 0.04,
+      "p_rev": 0.967,
+      "up_after": 47.1,
+      "up_expected": 48.2,
+      "z_up": -0.31,
+      "p_up": 0.7569,
+      "vol_ratio": 0.941,
+      "z_vol": -0.78,
+      "p_vol": 0.4365
+     },
+     "6": {
+      "n": 165,
+      "reversal": 53.9,
+      "reversal_expected": 50.1,
+      "z_rev": 1.01,
+      "p_rev": 0.3138,
+      "up_after": 44.8,
+      "up_expected": 47.9,
+      "z_up": -0.81,
+      "p_up": 0.4208,
+      "vol_ratio": 0.908,
+      "z_vol": -1.39,
+      "p_vol": 0.1639
+     },
+     "12": {
+      "n": 155,
+      "reversal": 47.1,
+      "reversal_expected": 50.0,
+      "z_rev": -0.73,
+      "p_rev": 0.4669,
+      "up_after": 40.6,
+      "up_expected": 46.2,
+      "z_up": -1.43,
+      "p_up": 0.1515,
+      "vol_ratio": 0.99,
+      "z_vol": -0.13,
+      "p_vol": 0.8979
+     }
+    },
+    "swing": {
+     "swings": 680,
+     "swings_near_event": 3.5,
+     "bars_near_event": 3.8,
+     "z": -0.43,
+     "p": 0.6693
+    },
+    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13519)"
+   },
+   {
+    "test": "Moon nakshatra change - gold (5-min bars, h in 5-min steps)",
+    "events_in_bars": 43,
+    "horizons": {
+     "3": {
+      "n": 41,
+      "reversal": 36.6,
+      "reversal_expected": 49.0,
+      "z_rev": -1.6,
+      "p_rev": 0.109,
+      "up_after": 46.3,
+      "up_expected": 48.2,
+      "z_up": -0.24,
+      "p_up": 0.811,
+      "vol_ratio": 1.179,
+      "z_vol": 0.92,
+      "p_vol": 0.3569
+     },
+     "6": {
+      "n": 40,
+      "reversal": 37.5,
+      "reversal_expected": 48.6,
+      "z_rev": -1.41,
+      "p_rev": 0.1575,
+      "up_after": 40.0,
+      "up_expected": 48.6,
+      "z_up": -1.11,
+      "p_up": 0.2663,
+      "vol_ratio": 0.962,
+      "z_vol": -0.28,
+      "p_vol": 0.7809
+     },
+     "12": {
+      "n": 38,
+      "reversal": 42.1,
+      "reversal_expected": 48.2,
+      "z_rev": -0.76,
+      "p_rev": 0.4453,
+      "up_after": 39.5,
+      "up_expected": 47.2,
+      "z_up": -0.98,
+      "p_up": 0.3285,
+      "vol_ratio": 1.044,
+      "z_vol": 0.23,
+      "p_vol": 0.8163
+     }
+    },
+    "swing": {
+     "swings": 680,
+     "swings_near_event": 0.6,
+     "bars_near_event": 0.9,
+     "z": -0.98,
+     "p": 0.3276
+    },
+    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13519)"
+   },
+   {
+    "test": "Moon pada change - silver (5-min bars, h in 5-min steps)",
+    "events_in_bars": 177,
+    "horizons": {
+     "3": {
+      "n": 169,
+      "reversal": 53.8,
+      "reversal_expected": 51.6,
+      "z_rev": 0.59,
+      "p_rev": 0.5565,
+      "up_after": 45.0,
+      "up_expected": 47.4,
+      "z_up": -0.63,
+      "p_up": 0.5302,
+      "vol_ratio": 1.011,
+      "z_vol": 0.16,
+      "p_vol": 0.8764
+     },
+     "6": {
+      "n": 160,
+      "reversal": 55.0,
+      "reversal_expected": 51.1,
+      "z_rev": 1.0,
+      "p_rev": 0.3188,
+      "up_after": 42.5,
+      "up_expected": 47.6,
+      "z_up": -1.32,
+      "p_up": 0.1864,
+      "vol_ratio": 0.993,
+      "z_vol": -0.1,
+      "p_vol": 0.9177
+     },
+     "12": {
+      "n": 153,
+      "reversal": 51.6,
+      "reversal_expected": 50.0,
+      "z_rev": 0.4,
+      "p_rev": 0.6887,
+      "up_after": 35.9,
+      "up_expected": 45.3,
+      "z_up": -2.39,
+      "p_up": 0.0167,
+      "vol_ratio": 1.094,
+      "z_vol": 1.17,
+      "p_vol": 0.2421
+     }
+    },
+    "swing": {
+     "swings": 717,
+     "swings_near_event": 5.0,
+     "bars_near_event": 3.8,
+     "z": 1.69,
+     "p": 0.0905
+    },
+    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13515)"
+   },
+   {
+    "test": "Moon nakshatra change - silver (5-min bars, h in 5-min steps)",
+    "events_in_bars": 43,
+    "horizons": {
+     "3": {
+      "n": 41,
+      "reversal": 46.3,
+      "reversal_expected": 49.9,
+      "z_rev": -0.46,
+      "p_rev": 0.6444,
+      "up_after": 39.0,
+      "up_expected": 47.1,
+      "z_up": -1.04,
+      "p_up": 0.2978,
+      "vol_ratio": 1.118,
+      "z_vol": 0.71,
+      "p_vol": 0.4752
+     },
+     "6": {
+      "n": 39,
+      "reversal": 53.8,
+      "reversal_expected": 49.8,
+      "z_rev": 0.51,
+      "p_rev": 0.6089,
+      "up_after": 33.3,
+      "up_expected": 47.3,
+      "z_up": -1.77,
+      "p_up": 0.0768,
+      "vol_ratio": 0.891,
+      "z_vol": -0.85,
+      "p_vol": 0.3957
+     },
+     "12": {
+      "n": 38,
+      "reversal": 55.3,
+      "reversal_expected": 48.4,
+      "z_rev": 0.86,
+      "p_rev": 0.3917,
+      "up_after": 28.9,
+      "up_expected": 45.3,
+      "z_up": -2.08,
+      "p_up": 0.0374,
+      "vol_ratio": 1.176,
+      "z_vol": 1.05,
+      "p_vol": 0.2946
+     }
+    },
+    "swing": {
+     "swings": 717,
+     "swings_near_event": 1.3,
+     "bars_near_event": 0.9,
+     "z": 0.9,
+     "p": 0.3707
+    },
+    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13515)"
+   }
+  ],
+  "this_week": {
+   "2026-12-14": {
+    "Sun": "5 Pratyak",
+    "Mars": "4 Kshema",
+    "Jupiter": "4 Kshema",
+    "Moon nakshatra": "Shravana"
+   },
+   "2026-12-15": {
+    "Sun": "7 Vadha",
+    "Mars": "6 Sadhaka",
+    "Jupiter": "6 Sadhaka",
+    "Moon nakshatra": "Shatabhisha"
+   },
+   "2026-12-16": {
+    "Sun": "7 Vadha",
+    "Mars": "7 Vadha",
+    "Jupiter": "7 Vadha",
+    "Moon nakshatra": "Purva Bhadrapada"
+   },
+   "2026-12-17": {
+    "Sun": "8 Mitra",
+    "Mars": "8 Mitra",
+    "Jupiter": "8 Mitra",
+    "Moon nakshatra": "Uttara Bhadrapada"
+   },
+   "2026-12-18": {
+    "Sun": "8 Mitra",
+    "Mars": "8 Mitra",
+    "Jupiter": "8 Mitra",
+    "Moon nakshatra": "Uttara Bhadrapada"
+   }
+  }
+ },
+ "forward_checks": [
+  {
+   "lead": "Silver falls in the 60 minutes after a Moon pada change (5-minute bars)",
+   "seen": "9 Oct - 18 Dec 2026: up 35.9% of 153 changes vs 45.3% for the same hours (p 0.017, one of 36 five-minute tests, not corrected)",
+   "check": "bars from 19 Dec 2026 onward, once at least 150 new changes are in market hours (about mid-February 2027)",
+   "passes_if": "up share at least 5 points below the same-hour rate with one-sided p < 0.05"
+  },
+  {
+   "lead": "Moon's tara counted from the Sun's nakshatra: good taras (2, 4, 6, 8, 9) rise more often than bad ones (3, 5, 7)",
+   "seen": "gold 55.0% vs 51.3% in 2000-2013 (p 0.024), then 52.9% vs 51.7% in 2013-2026 (p 0.27); silver the same shape",
+   "check": "COMEX sessions from 19 Dec 2026 to 18 Dec 2027",
+   "passes_if": "good minus bad at least 3 points on gold with one-sided p < 0.05"
+  }
+ ]
+}

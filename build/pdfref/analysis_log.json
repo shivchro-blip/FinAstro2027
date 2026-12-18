@@ -1585,6 +1585,20 @@
    "files": [
     "build/pdfref/zigzag_week_check_2026-12-18_ET.json"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "Nakshatra and pada study: Moon, Sun and fast-planet nakshatra/pada states and change moments on gold and silver (three iterations)",
+   "analysis": "New tool tools/nakshatra_pada_study.py with hypotheses fixed in its docstring. Iteration 1: Moon/Sun nakshatra, pada, navamsa and pada-number states on 6,496 gold and 6,522 silver sessions (chi-square, split-half replication); Moon nakshatra and pada change moments on 13,766 hourly bars (reversal, direction, volatility vs the same hour of the week; swing points); Sun nakshatra and pada, Mercury, Venus and Mars nakshatra changes on daily data. Iteration 2: refinements picked on the first half, scored on the second. Iteration 3: Moon tara from Sun, Mars and Jupiter nakshatras; Moon pada and nakshatra changes on 5-minute bars (60 days).",
+   "result": "Nothing holds. Iteration 1: 106 tests, lowest q 0.9997, no split-half replication. Iteration 2: all 16 picks failed on the hold-out half (e.g. silver soft-nakshatra reversal 26.5% -> 42.9% vs 49%). Iteration 3: tara from the Sun good vs bad 55.0/51.3% (gold, 2000-2013, p 0.024) faded to 52.9/51.7% (2013-2026, p 0.27); Mars and Jupiter taras at chance; 5-minute tests at chance except one uncorrected silver lead (up 35.9% vs 45.3% in the hour after Moon pada changes, p 0.017). Both leads are written down as forward checks. Bug found and fixed (tied session majority); verdicts unchanged.",
+   "files": [
+    "tools/nakshatra_pada_study.py",
+    "build/pdfref/nakshatra_pada_study_ET.json",
+    "tests/test_nakshatra_pada_study.py",
+    "build/pdfref/backtest/gold_GC_F_hourly.csv",
+    "build/pdfref/backtest/silver_SI_F_hourly.csv"
+   ]
   }
  ]
 }

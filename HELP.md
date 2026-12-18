@@ -101,6 +101,7 @@ python -m pytest -q tests/
 | `python tools/gold_tracker.py --metal silver` | Silver tracker (`build/pdfref/SILVER_TRACKER.md`) |
 | `python tools/gold_signal_table.py 2026-11-22 2027-12-31` | Rebuild the gold call windows that `next_calls.py` reads |
 | `python tools/miss_tracker.py` | Where the calls went wrong: every miss and the planetary states behind it, tested since 2000 (calendar section *Where the calls went wrong*) |
+| `python tools/nakshatra_pada_study.py [--no-fetch]` | Nakshatra and pada study: Moon/Sun nakshatra and pada states and change moments, tara bala, on daily, hourly and 5-minute gold and silver; also keeps the hourly price files (`build/pdfref/nakshatra_pada_study_ET.json`) |
 | `python -m nitya_yoga configs` | Nitya Yoga engine; see `nitya_yoga/documentation/README.md` |
 
 ## Where things are explained
