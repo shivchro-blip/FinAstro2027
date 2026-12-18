@@ -1557,6 +1557,16 @@
     "build/pdfref/december_postmortem_ET.json",
     "build/pdfref/miss_tracker_ET.json"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "Gold day-trade check for Fri 18 Dec: Moon, Sun, hora and Rahu Kaal",
+   "analysis": "Today's Moon and Sun states (Moon in Pisces with Saturn, aspected by Mars, Uttara Bhadrapada then Revati; Sun in Sagittarius, Mula, aspected by Jupiter and Saturn; Sun-Moon kendra; Shukla Navami then Dashami; yoga Vyatipata then Variyana; Friday; exact Moon-Saturn conjunction and Sun-Jupiter trine in the session) tested on 6,544 COMEX sessions 2000-2026, BH over 17 factors. Outside day-trade rules from a web search and JyotishTrader (hora: Jupiter/Venus/Mercury buy, Saturn/Mars sell; Rahu Kaal: avoid) tested on 13,745 GC=F hourly bars (Jul 2024 - Dec 2026), New York and Mumbai, equal and traditional horas; Rahu Kaal also against the same clock hour.",
+   "result": "No factor passes correction. Strongest: Sun in Sagittarius 290/488 up (59.4% vs 53.1%, p 0.005, q 0.08, both halves; the mid-Dec to mid-Jan season), Sun in Mula 60.4% vs 53.1% (q 0.21), Friday 55.9% vs 53.1% (q 0.21); every Moon factor at chance (49-58%, p >= 0.23). Sun-Jupiter exact trine: 19/45 up (42%), volatility 0.98x normal, so the web claim that Sun-Jupiter aspects bring big gold moves fails. Hora: BUY horas up 50.9-51.3% vs 51.3%, SELL horas right 48.2-49.4% vs 48.7% (|z| <= 0.9). Rahu Kaal: raw volatility differences (0.89x to 1.16x) vanish against the same clock hour (0.98-1.06x, |z| <= 1.4). JyotishTrader's Rahu Kaal table differs from the traditional one for Thu, Fri and Sat. Session so far: -2.0% at 09:25 ET against a Bullish Low label.",
+   "files": [
+    "build/pdfref/gold_daytrade_check_2026-12-18_ET.json"
+   ]
   }
  ]
 }
