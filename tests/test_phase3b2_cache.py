@@ -27,6 +27,20 @@ def test_cache_identity_rejects_missing_or_changed_inputs(tmp_path):
         C.require_compatible(cache,tmp_path,paths)
 
 
+def test_cache_identity_rejects_a_different_swiss_library(tmp_path, monkeypatch):
+    """Closure audit: the sidecar hashed requirements.txt (a version floor) but not the installed
+    pyswisseph, so a cache built by another library version still verified."""
+    import swisseph
+    (tmp_path/"source.py").write_text("alpha",encoding="utf-8")
+    cache=tmp_path/"events.json.gz"
+    cache.write_bytes(b"deterministic content")
+    paths=("source.py",)
+    C.write_manifest(cache,tmp_path,paths)
+    assert C.compatible(cache,tmp_path,paths)[0]
+    monkeypatch.setattr(swisseph, "version", swisseph.version + "-other")
+    assert not C.compatible(cache,tmp_path,paths)[0]
+
+
 def test_missing_astro_input_is_explicit(tmp_path):
     (tmp_path/"events.gz").write_bytes(b"foo")
     with pytest.raises(FileNotFoundError,match="Required cache input"):

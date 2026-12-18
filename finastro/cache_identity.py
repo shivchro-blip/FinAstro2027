@@ -10,7 +10,7 @@ import tempfile
 import json
 from pathlib import Path
 
-SCHEMA="scientific-cache-v2"
+SCHEMA="scientific-cache-v3"  # v3: the installed Swiss Ephemeris library version is part of the identity
 SOURCES=(
     "config/conventions.yaml",
     "finastro/ephe_manifest.py",
@@ -36,6 +36,13 @@ def sha(path: Path) -> str:
     return h.hexdigest()
 
 
+def backend_identity() -> dict:
+    """The calculation library actually installed. requirements.txt only sets a floor
+    (pyswisseph>=...), so its bytes do not identify the backend that built a cache."""
+    import swisseph
+    return {"swisseph": swisseph.version}
+
+
 def source_signature(root: Path, paths=None) -> dict:
     """Digest every upstream generator and astronomy layer by actual bytes."""
     root=Path(root)
@@ -47,8 +54,9 @@ def source_signature(root: Path, paths=None) -> dict:
         if not f.is_file():
             raise FileNotFoundError(f"Required cache input missing: {relative}; regenerate astronomy first")
         hashes[relative]=sha(f)
-    encoded=json.dumps({"schema":SCHEMA,"inputs":hashes},sort_keys=True,separators=(",",":"))
-    return {"schema":SCHEMA,"input_digest":hashlib.sha256(encoded.encode()).hexdigest(),"inputs":hashes}
+    backend=backend_identity()
+    encoded=json.dumps({"schema":SCHEMA,"backend":backend,"inputs":hashes},sort_keys=True,separators=(",",":"))
+    return {"schema":SCHEMA,"backend":backend,"input_digest":hashlib.sha256(encoded.encode()).hexdigest(),"inputs":hashes}
 
 
 def manifest_for(cache_file: Path, root: Path, paths=None) -> dict:

@@ -188,16 +188,31 @@ def from_jd(j):
 
 
 def build_chart(when, lat, lon, ayanamsa=swe.SIDM_LAHIRI, tz=None):
+    """Chart for BPHS Shadbala. Planet and nutation calls go through
+    ``ephem.calc_ut_checked``, so a Swiss path changed in-process after
+    initialization raises instead of silently returning Moshier positions;
+    those checked calls precede, and so guard, the houses and sunrise calls,
+    which report no backend. A non-default ``ayanamsa`` (the Raman test chart)
+    is put back to the project's mode on return, so it never leaks into later
+    calculations in the same process."""
     E.init()
     swe.set_sid_mode(ayanamsa)
+    try:
+        return _build_chart(when, lat, lon, tz)
+    finally:
+        if ayanamsa != E.SIDM[E.CONF["ayanamsha"]]:
+            swe.set_sid_mode(E.SIDM[E.CONF["ayanamsha"]])
+
+
+def _build_chart(when, lat, lon, tz):
     jd = jd_of(when)
     c = Chart(when.astimezone(dt.timezone.utc), lat, lon)
     for p in PLANETS:
-        x, _ = swe.calc_ut(jd, SWE_ID[p], swe.FLG_SWIEPH | swe.FLG_SIDEREAL | swe.FLG_SPEED)
+        x, _ = E.calc_ut_checked(jd, SWE_ID[p], swe.FLG_SWIEPH | swe.FLG_SIDEREAL | swe.FLG_SPEED)
         c.sid[p], c.lat_ecl[p], c.speed[p] = x[0], x[1], x[3]
-        y, _ = swe.calc_ut(jd, SWE_ID[p], swe.FLG_SWIEPH | swe.FLG_SPEED)
+        y, _ = E.calc_ut_checked(jd, SWE_ID[p], swe.FLG_SWIEPH | swe.FLG_SPEED)
         c.trop[p] = y[0]
-        z, _ = swe.calc_ut(jd, SWE_ID[p], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)
+        z, _ = E.calc_ut_checked(jd, SWE_ID[p], swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)
         c.decl[p] = z[1]
     cusps, ascmc = swe.houses_ex(jd, lat, lon, b"O", swe.FLG_SIDEREAL)      # Porphyry = Sripati bhava madhyas
     c.asc, c.mc, c.cusps = ascmc[0], ascmc[1], tuple(cusps[:12])
@@ -210,7 +225,7 @@ def build_chart(when, lat, lon, ayanamsa=swe.SIDM_LAHIRI, tz=None):
         rs = nxt
     ss = swe.rise_trans(rs, swe.SUN, swe.CALC_SET | swe.BIT_HINDU_RISING, geo)[1][0]
     c.sunrise, c.sunset, c.next_sunrise = from_jd(rs), from_jd(ss), from_jd(nxt)
-    ra = swe.calc_ut(jd, swe.SUN, swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][0]
+    ra = E.calc_ut_checked(jd, swe.SUN, swe.FLG_SWIEPH | swe.FLG_EQUATORIAL)[0][0]
     lst = (swe.sidtime(jd) * 15 + lon) % 360
     ha = norm(lst - ra)                                  # 0 at local apparent noon
     c.lat_hours = (ha / 15 + 12) % 24
@@ -314,7 +329,7 @@ def kala(c, conv, sth, dg):
         out[p]["masa"] = 30.0 if p == masa else 0.0
         out[p]["dina"] = 45.0 if p == dina else 0.0
         out[p]["hora"] = 60.0 if p == hora else 0.0
-    eps = swe.calc_ut(jd_of(c.when), swe.ECL_NUT)[0][0]
+    eps = E.calc_ut_checked(jd_of(c.when), swe.ECL_NUT, swe.FLG_SWIEPH | swe.FLG_SPEED)[0][0]
     for p in PLANETS:
         k = math.degrees(math.asin(math.sin(math.radians(eps)) * math.sin(math.radians(c.trop[p]))))   # kranti of the ecliptic degree
         if p == "Mercury":
