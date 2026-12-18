@@ -1525,6 +1525,16 @@
     "gold_trading/README.md",
     "CLAUDE.md"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "Zero-error guardrails: Gate 8 re-check of the 17-18 Dec gold and silver calls",
+   "analysis": "Every sign change and station 1 Dec 2026 - 31 Jan 2027 recomputed twice (Swiss Ephemeris; astropy minus the Swiss Lahiri ayanamsa; agreement within 7 s) and set against CME session times (18:00-17:00 ET), holidays (pandas_market_calendars; CME's own site refuses automated access), the FOMC calendar, Yahoo COMEX quotes of 17 Dec and the trading test's sizing rule.",
+   "result": "Two earlier answers corrected. Gold: the Moderate condition (K-B1 + Mercury with the Sun) starts Mon 21 Dec 21:09:42 ET, inside the session dated Tue 22 Dec, not in the session dated 21 Dec; it ends with the session dated Fri 8 Jan (close 17:00 ET). The table labels ET dates, so the tested method enters one session early whenever a sign change falls 17:00-24:00 ET; not changed (needs approval and a trading-test rerun). Size 10.29 oz per $100k at 3,725.1 (was 10.4 at 3,689.6). Silver: Bullish High runs 14 Dec - 13 Jan (said 15-31 Dec); not tradeable, confidence Low. Jobs-report date and CME expiry dates unverified (official sites refuse automated access).",
+   "files": [
+    "build/pdfref/gate8_recheck_2026-12-18_ET.json"
+   ]
   }
  ]
 }
