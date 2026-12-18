@@ -1,5 +1,5 @@
 {
- "made": "2026-12-17T09:43-05:00",
+ "made": "2026-12-18T00:58-05:00",
  "markets": {},
  "table": [
   {
@@ -144,6 +144,18 @@
    "close": 6974.08,
    "move": 1.17,
    "range": 1.56,
+   "result": null
+  },
+  {
+   "market": "spx",
+   "date": "2026-12-17",
+   "label": "No signal",
+   "why": "no tested rule active",
+   "up1": 52.5,
+   "base1": 54.3,
+   "close": 7196.6,
+   "move": 3.19,
+   "range": 2.05,
    "result": null
   },
   {
@@ -447,6 +459,18 @@
    "result": "wrong"
   },
   {
+   "market": "gold",
+   "date": "2026-12-17",
+   "label": "Bullish Low",
+   "why": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "up1": 51.4,
+   "base1": 52.6,
+   "close": 3734.6,
+   "move": 2.63,
+   "range": 1.87,
+   "result": "right"
+  },
+  {
    "market": "silver",
    "date": "2026-12-01",
    "label": "No signal",
@@ -589,6 +613,18 @@
    "move": -3.63,
    "range": 0.52,
    "result": "wrong"
+  },
+  {
+   "market": "silver",
+   "date": "2026-12-17",
+   "label": "Bullish High",
+   "why": "Retrograde Mercury or Jupiter; Jupiter retrograde; Jupiter aspects the Sun; Saturn aspects the Sun; Neptune stations direct",
+   "up1": 52.8,
+   "base1": 52.2,
+   "close": 43.32,
+   "move": 4.69,
+   "range": 0.0,
+   "result": "right"
   }
  ],
  "rule": {

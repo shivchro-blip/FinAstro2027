@@ -1,6 +1,6 @@
 {
- "start": "2026-10-18",
- "end": "2026-12-17",
+ "start": "2026-10-19",
+ "end": "2026-12-18",
  "markets": {
   "gold": {
    "name": "Gold",
@@ -352,7 +352,7 @@
      "sig": "Bullish",
      "st": "Moderate",
      "r1": -0.06,
-     "r5": -1.59,
+     "r5": -0.3,
      "vol": false,
      "big": false
     },
@@ -361,7 +361,7 @@
      "sig": "Bullish",
      "st": "Moderate",
      "r1": -1.45,
-     "r5": null,
+     "r5": -1.4,
      "vol": false,
      "big": false
     },
@@ -387,7 +387,16 @@
      "date": "2026-12-17",
      "sig": "Bullish",
      "st": "Low",
-     "r1": 1.3,
+     "r1": 2.63,
+     "r5": null,
+     "vol": false,
+     "big": true
+    },
+    {
+     "date": "2026-12-18",
+     "sig": "Bullish",
+     "st": "Low",
+     "r1": -1.16,
      "r5": null,
      "vol": false,
      "big": false
@@ -409,17 +418,17 @@
      "up1": 0
     },
     "Bullish Low": {
-     "days": 22,
-     "avg1": -0.15,
-     "right1": 41,
+     "days": 23,
+     "avg1": -0.13,
+     "right1": 39,
      "right5": 35,
-     "up1": 41
+     "up1": 39
     },
     "Bullish Moderate": {
      "days": 12,
      "avg1": 0.13,
      "right1": 67,
-     "right5": 40,
+     "right5": 36,
      "up1": 67
     },
     "No signal": {
@@ -437,13 +446,13 @@
      "up1": 0
     }
    },
-   "up_share": 47,
-   "move": -11.8,
+   "up_share": 45,
+   "move": -11.7,
    "vol": {
     "days": 0,
     "big": 0,
-    "other_days": 43,
-    "other_big": 12
+    "other_days": 44,
+    "other_big": 13
    }
   },
   "silver": {
@@ -796,7 +805,7 @@
      "sig": "No signal",
      "st": "",
      "r1": -1.39,
-     "r5": -1.15,
+     "r5": -1.32,
      "vol": false,
      "big": false
     },
@@ -805,7 +814,7 @@
      "sig": "Bullish",
      "st": "High",
      "r1": -3.61,
-     "r5": null,
+     "r5": -0.95,
      "vol": false,
      "big": true
     },
@@ -831,19 +840,28 @@
      "date": "2026-12-17",
      "sig": "Bullish",
      "st": "High",
-     "r1": 4.88,
+     "r1": 4.69,
      "r5": null,
      "vol": false,
      "big": true
+    },
+    {
+     "date": "2026-12-18",
+     "sig": "Bullish",
+     "st": "High",
+     "r1": -1.02,
+     "r5": null,
+     "vol": false,
+     "big": false
     }
    ],
    "summary": {
     "Bullish High": {
-     "days": 19,
-     "avg1": -0.42,
-     "right1": 47,
-     "right5": 27,
-     "up1": 47
+     "days": 20,
+     "avg1": -0.46,
+     "right1": 45,
+     "right5": 25,
+     "up1": 45
     },
     "No signal": {
      "days": 24,
@@ -853,12 +871,12 @@
      "up1": 33
     }
    },
-   "up_share": 40,
-   "move": -23.9,
+   "up_share": 39,
+   "move": -24.8,
    "vol": {
     "days": 0,
     "big": 0,
-    "other_days": 43,
+    "other_days": 44,
     "other_big": 14
    }
   },
@@ -1212,7 +1230,7 @@
      "sig": "No signal",
      "st": "",
      "r1": 0.28,
-     "r5": null,
+     "r5": 2.13,
      "vol": false,
      "big": false
     },
@@ -1242,6 +1260,15 @@
      "r5": null,
      "vol": false,
      "big": false
+    },
+    {
+     "date": "2026-12-17",
+     "sig": "No signal",
+     "st": "",
+     "r1": 3.19,
+     "r5": null,
+     "vol": false,
+     "big": true
     }
    ],
    "summary": {
@@ -1274,20 +1301,20 @@
      "up1": 50
     },
     "No signal": {
-     "days": 19,
-     "avg1": 0.04,
+     "days": 20,
+     "avg1": 0.2,
      "right1": null,
      "right5": null,
-     "up1": 58
+     "up1": 60
     }
    },
-   "up_share": 48,
-   "move": -8.9,
+   "up_share": 49,
+   "move": -6.0,
    "vol": {
     "days": 20,
     "big": 2,
-    "other_days": 22,
-    "other_big": 4
+    "other_days": 23,
+    "other_big": 5
    }
   },
   "sensex": {
@@ -1631,7 +1658,7 @@
      "sig": "No signal",
      "st": "",
      "r1": -0.0,
-     "r5": null,
+     "r5": -1.29,
      "vol": false,
      "big": false
     },
@@ -1655,6 +1682,15 @@
     },
     {
      "date": "2026-12-17",
+     "sig": "No signal",
+     "st": "",
+     "r1": -0.01,
+     "r5": null,
+     "vol": false,
+     "big": false
+    },
+    {
+     "date": "2026-12-18",
      "sig": "No signal",
      "st": "",
      "r1": -0.01,
@@ -1693,19 +1729,19 @@
      "up1": 50
     },
     "No signal": {
-     "days": 20,
-     "avg1": 0.25,
+     "days": 21,
+     "avg1": 0.24,
      "right1": null,
      "right5": null,
-     "up1": 50
+     "up1": 48
     }
    },
-   "up_share": 54,
+   "up_share": 52,
    "move": 11.8,
    "vol": {
     "days": 18,
     "big": 2,
-    "other_days": 23,
+    "other_days": 24,
     "other_big": 1
    }
   }

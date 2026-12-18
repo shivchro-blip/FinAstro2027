@@ -960,7 +960,7 @@
   "months": 322
  },
  "last_year": {
-  "last_close": "2026-12-16",
+  "last_close": "2026-12-17",
   "models": {
    "A": {
     "rows": [
@@ -1052,7 +1052,7 @@
       "start": "19 Nov 2026",
       "call": "Bearish",
       "net": -4,
-      "ret": -4.77,
+      "ret": -1.73,
       "partial": true
      }
     ],
@@ -1151,7 +1151,7 @@
       "start": "22 Nov 2026",
       "call": "Bearish",
       "net": -2,
-      "ret": 0.92,
+      "ret": 4.14,
       "partial": true
      }
     ],
@@ -1251,13 +1251,20 @@
       "call": "Bearish",
       "net": -5,
       "ret": -7.77,
+      "partial": false
+     },
+     {
+      "start": "17 Dec 2026",
+      "call": "Bullish",
+      "net": 2,
+      "ret": 3.19,
       "partial": true
      }
     ],
-    "months": 12,
+    "months": 13,
     "up": 7,
-    "calls": 6,
-    "right": 3
+    "calls": 7,
+    "right": 4
    },
    "D": {
     "rows": [
@@ -1349,7 +1356,7 @@
       "start": "20 Nov 2026",
       "call": "Bearish",
       "net": -4,
-      "ret": -2.81,
+      "ret": 0.29,
       "partial": true
      }
     ],
@@ -1449,7 +1456,7 @@
      "start": "19 Nov 2026 10:10",
      "asc": "Capricorn 10\u00b001'",
      "reading": "Weak, moderated",
-     "ret": -4.77,
+     "ret": -1.73,
      "partial": true
     }
    ],
@@ -1466,16 +1473,16 @@
     ],
     "Bearish": [
      95,
-     188,
+     189,
      90,
      185
     ]
    },
    "base": [
-    138,
-    269,
-    135,
-    265
+    139,
+    270,
+    136,
+    266
    ]
   }
  },
@@ -2219,13 +2226,13 @@
    ],
    "reading": "Weak, moderated",
    "lean": -1,
-   "ret": -4.77,
-   "first": 1.06,
-   "second": -5.77,
+   "ret": -1.73,
+   "first": 1.12,
+   "second": -2.83,
    "worst": -5.87,
    "best": 1.12,
-   "big": 4,
-   "sessions": 19,
+   "big": 5,
+   "sessions": 20,
    "right": true,
    "partial": true,
    "alt": {

@@ -1,5 +1,5 @@
 {
- "made": "2026-12-17 09:36 ET",
+ "made": "2026-12-18 00:37 ET",
  "month": "2027-06",
  "name": "June 2027",
  "start": "2027-06-01",
@@ -1104,23 +1104,23 @@
       "all windows": {
        "windows": 308,
        "big": 176,
-       "exp": 173.9,
+       "exp": 174.2,
        "lift": 1.01,
-       "p": 0.4455
+       "p": 0.4553
       },
       "with a benefic aspect": {
        "windows": 149,
        "big": 50,
-       "exp": 67.1,
+       "exp": 67.3,
        "lift": 0.74,
-       "p": 0.9873
+       "p": 0.9879
       },
       "without a benefic aspect": {
        "windows": 159,
        "big": 126,
-       "exp": 106.7,
+       "exp": 106.9,
        "lift": 1.18,
-       "p": 0.0373
+       "p": 0.0386
       }
      },
      "cases": [
@@ -1137,9 +1137,9 @@
        "volatility": {
         "windows": 159,
         "big": 126,
-        "exp": 106.7,
+        "exp": 106.9,
         "lift": 1.18,
-        "p": 0.0373,
+        "p": 0.0386,
         "ok": true
        }
       }
@@ -1639,7 +1639,7 @@
  },
  "frozen": {
   "path": "june_2027_calls_ET.json",
-  "frozen_at": "2026-12-17 09:36 ET",
+  "frozen_at": "2026-12-18 00:37 ET",
   "rewritten": true,
   "sessions": {
    "spx": 21,
@@ -1675,7 +1675,7 @@
      "topic": "Mercury in Paap Kartari (B116, 2026 document)",
      "why": null,
      "call": "27 May \u2013 23 Jun, bearish; no benefic aspects Mercury, so B116 reads it as a negative event",
-     "worth": "as a bearish rule overall 41% vs 39% (p 0.2194; halves 45% vs 41% and 37% vs 36%), not supported. Windows without a benefic aspect: bearish right 40% vs 39% (p 0.4115); big days 126 vs 106.7 expected (\u00d71.18, p 0.0373). The 2000\u20132026 record is a source rule's, not chosen from data, but it is not a walk-forward test",
+     "worth": "as a bearish rule overall 41% vs 39% (p 0.2194; halves 45% vs 41% and 37% vs 36%), not supported. Windows without a benefic aspect: bearish right 40% vs 39% (p 0.4115); big days 126 vs 106.9 expected (\u00d71.18, p 0.0386). The 2000\u20132026 record is a source rule's, not chosen from data, but it is not a walk-forward test",
      "level": "none"
     },
     {
