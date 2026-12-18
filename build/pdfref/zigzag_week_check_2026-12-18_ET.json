@@ -1,0 +1,427 @@
+{
+ "week": {
+  "2026-12-14": {
+   "gold": -1.45,
+   "silver": -3.61,
+   "f": {
+    "Moon nakshatra": "Shravana",
+    "Moon nakshatra parity": "odd",
+    "Moon nakshatra lord": "Moon",
+    "Moon nakshatra gana": "D",
+    "Tithi": "Shukla 4",
+    "Tithi parity": "odd",
+    "Tithi class": "Rikta",
+    "Karana": "Vanija",
+    "Nitya yoga": 13,
+    "Moon sign": "Capricorn",
+    "Moon sign element": "earth",
+    "Moon sign parity": "even",
+    "Moon sign lord": "Saturn",
+    "Sun-Moon sign distance": 3,
+    "Moon with/aspected by Mars": false,
+    "Moon with/aspected by Saturn": false,
+    "Moon with/aspected by Jupiter": false,
+    "Weekday lord": "Moon"
+   }
+  },
+  "2026-12-15": {
+   "gold": 1.31,
+   "silver": 2.89,
+   "f": {
+    "Moon nakshatra": "Shatabhisha",
+    "Moon nakshatra parity": "even",
+    "Moon nakshatra lord": "Rahu",
+    "Moon nakshatra gana": "R",
+    "Tithi": "Shukla 6",
+    "Tithi parity": "even",
+    "Tithi class": "Nanda",
+    "Karana": "Taitila",
+    "Nitya yoga": 15,
+    "Moon sign": "Aquarius",
+    "Moon sign element": "air",
+    "Moon sign parity": "odd",
+    "Moon sign lord": "Saturn",
+    "Sun-Moon sign distance": 4,
+    "Moon with/aspected by Mars": true,
+    "Moon with/aspected by Saturn": false,
+    "Moon with/aspected by Jupiter": true,
+    "Weekday lord": "Mars"
+   }
+  },
+  "2026-12-16": {
+   "gold": -2.66,
+   "silver": -3.63,
+   "f": {
+    "Moon nakshatra": "PurvaBhadrapada",
+    "Moon nakshatra parity": "odd",
+    "Moon nakshatra lord": "Jupiter",
+    "Moon nakshatra gana": "M",
+    "Tithi": "Shukla 7",
+    "Tithi parity": "odd",
+    "Tithi class": "Bhadra",
+    "Karana": "Vanija",
+    "Nitya yoga": 16,
+    "Moon sign": "Aquarius",
+    "Moon sign element": "air",
+    "Moon sign parity": "odd",
+    "Moon sign lord": "Saturn",
+    "Sun-Moon sign distance": 3,
+    "Moon with/aspected by Mars": true,
+    "Moon with/aspected by Saturn": false,
+    "Moon with/aspected by Jupiter": true,
+    "Weekday lord": "Mercury"
+   }
+  },
+  "2026-12-17": {
+   "gold": 2.63,
+   "silver": 4.69,
+   "f": {
+    "Moon nakshatra": "UttaraBhadrapada",
+    "Moon nakshatra parity": "even",
+    "Moon nakshatra lord": "Saturn",
+    "Moon nakshatra gana": "M",
+    "Tithi": "Shukla 8",
+    "Tithi parity": "even",
+    "Tithi class": "Jaya",
+    "Karana": "Bava",
+    "Nitya yoga": 17,
+    "Moon sign": "Pisces",
+    "Moon sign element": "water",
+    "Moon sign parity": "even",
+    "Moon sign lord": "Jupiter",
+    "Sun-Moon sign distance": 4,
+    "Moon with/aspected by Mars": true,
+    "Moon with/aspected by Saturn": true,
+    "Moon with/aspected by Jupiter": false,
+    "Weekday lord": "Jupiter"
+   }
+  },
+  "2026-12-18": {
+   "gold": -1.72,
+   "silver": -0.64,
+   "f": {
+    "Moon nakshatra": "UttaraBhadrapada",
+    "Moon nakshatra parity": "even",
+    "Moon nakshatra lord": "Saturn",
+    "Moon nakshatra gana": "M",
+    "Tithi": "Shukla 9",
+    "Tithi parity": "odd",
+    "Tithi class": "Rikta",
+    "Karana": "Kaulava",
+    "Nitya yoga": 18,
+    "Moon sign": "Pisces",
+    "Moon sign element": "water",
+    "Moon sign parity": "even",
+    "Moon sign lord": "Jupiter",
+    "Sun-Moon sign distance": 4,
+    "Moon with/aspected by Mars": true,
+    "Moon with/aspected by Saturn": true,
+    "Moon with/aspected by Jupiter": false,
+    "Weekday lord": "Venus"
+   }
+  }
+ },
+ "tests": [
+  {
+   "factor": "Tithi",
+   "market": "gold",
+   "up_values": [
+    "Shukla 6",
+    "Shukla 8"
+   ],
+   "down_values": [
+    "Shukla 4",
+    "Shukla 7",
+    "Shukla 9"
+   ],
+   "n_up": 442,
+   "up_share_up_values": 56.8,
+   "n_down": 647,
+   "up_share_down_values": 51.5,
+   "diff": 5.3,
+   "z": 1.73,
+   "p": 0.042,
+   "q": 0.504
+  },
+  {
+   "factor": "Tithi class",
+   "market": "gold",
+   "up_values": [
+    "Jaya",
+    "Nanda"
+   ],
+   "down_values": [
+    "Bhadra",
+    "Rikta"
+   ],
+   "n_up": 2581,
+   "up_share_up_values": 54.4,
+   "n_down": 2590,
+   "up_share_down_values": 52.9,
+   "diff": 1.5,
+   "z": 1.11,
+   "p": 0.1333,
+   "q": 0.546
+  },
+  {
+   "factor": "Karana",
+   "market": "silver",
+   "up_values": [
+    "Bava",
+    "Taitila"
+   ],
+   "down_values": [
+    "Kaulava",
+    "Vanija"
+   ],
+   "n_up": 1713,
+   "up_share_up_values": 54.1,
+   "n_down": 1728,
+   "up_share_down_values": 52.3,
+   "diff": 1.8,
+   "z": 1.06,
+   "p": 0.1449,
+   "q": 0.546
+  },
+  {
+   "factor": "Tithi",
+   "market": "silver",
+   "up_values": [
+    "Shukla 6",
+    "Shukla 8"
+   ],
+   "down_values": [
+    "Shukla 4",
+    "Shukla 7",
+    "Shukla 9"
+   ],
+   "n_up": 445,
+   "up_share_up_values": 55.1,
+   "n_down": 650,
+   "up_share_down_values": 52.5,
+   "diff": 2.6,
+   "z": 0.85,
+   "p": 0.1989,
+   "q": 0.546
+  },
+  {
+   "factor": "Tithi class",
+   "market": "silver",
+   "up_values": [
+    "Jaya",
+    "Nanda"
+   ],
+   "down_values": [
+    "Bhadra",
+    "Rikta"
+   ],
+   "n_up": 2592,
+   "up_share_up_values": 54.0,
+   "n_down": 2603,
+   "up_share_down_values": 52.9,
+   "diff": 1.0,
+   "z": 0.75,
+   "p": 0.2273,
+   "q": 0.546
+  },
+  {
+   "factor": "Tithi parity",
+   "market": "silver",
+   "up_values": [
+    "even"
+   ],
+   "down_values": [
+    "odd"
+   ],
+   "n_up": 3268,
+   "up_share_up_values": 53.3,
+   "n_down": 3250,
+   "up_share_down_values": 52.6,
+   "diff": 0.6,
+   "z": 0.51,
+   "p": 0.3058,
+   "q": 0.612
+  },
+  {
+   "factor": "Nitya yoga",
+   "market": "silver",
+   "up_values": [
+    "15",
+    "17"
+   ],
+   "down_values": [
+    "13",
+    "16",
+    "18"
+   ],
+   "n_up": 479,
+   "up_share_up_values": 53.2,
+   "n_down": 713,
+   "up_share_down_values": 53.7,
+   "diff": -0.5,
+   "z": -0.16,
+   "p": 0.5648,
+   "q": 0.823
+  },
+  {
+   "factor": "Karana",
+   "market": "gold",
+   "up_values": [
+    "Bava",
+    "Taitila"
+   ],
+   "down_values": [
+    "Kaulava",
+    "Vanija"
+   ],
+   "n_up": 1705,
+   "up_share_up_values": 52.4,
+   "n_down": 1722,
+   "up_share_down_values": 52.9,
+   "diff": -0.5,
+   "z": -0.31,
+   "p": 0.6216,
+   "q": 0.823
+  },
+  {
+   "factor": "Nitya yoga",
+   "market": "gold",
+   "up_values": [
+    "15",
+    "17"
+   ],
+   "down_values": [
+    "13",
+    "16",
+    "18"
+   ],
+   "n_up": 476,
+   "up_share_up_values": 52.5,
+   "n_down": 712,
+   "up_share_down_values": 53.5,
+   "diff": -1.0,
+   "z": -0.34,
+   "p": 0.6312,
+   "q": 0.823
+  },
+  {
+   "factor": "Weekday lord",
+   "market": "silver",
+   "up_values": [
+    "Jupiter",
+    "Mars"
+   ],
+   "down_values": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "n_up": 2654,
+   "up_share_up_values": 52.6,
+   "n_down": 3864,
+   "up_share_down_values": 53.2,
+   "diff": -0.6,
+   "z": -0.48,
+   "p": 0.6859,
+   "q": 0.823
+  },
+  {
+   "factor": "Tithi parity",
+   "market": "gold",
+   "up_values": [
+    "even"
+   ],
+   "down_values": [
+    "odd"
+   ],
+   "n_up": 3252,
+   "up_share_up_values": 52.6,
+   "n_down": 3240,
+   "up_share_down_values": 53.5,
+   "diff": -0.9,
+   "z": -0.73,
+   "p": 0.7674,
+   "q": 0.837
+  },
+  {
+   "factor": "Weekday lord",
+   "market": "gold",
+   "up_values": [
+    "Jupiter",
+    "Mars"
+   ],
+   "down_values": [
+    "Mercury",
+    "Moon",
+    "Venus"
+   ],
+   "n_up": 2652,
+   "up_share_up_values": 51.2,
+   "n_down": 3840,
+   "up_share_down_values": 54.3,
+   "diff": -3.1,
+   "z": -2.44,
+   "p": 0.9927,
+   "q": 0.993
+  }
+ ],
+ "price_only": {
+  "gold": {
+   "lag1_autocorr": -0.017,
+   "alternation_share": 52.3,
+   "after_k_alternations": {
+    "1": [
+     3397,
+     52.1
+    ],
+    "2": [
+     1769,
+     51.5
+    ],
+    "3": [
+     911,
+     53.0
+    ],
+    "4": [
+     483,
+     53.4
+    ],
+    "5": [
+     258,
+     54.7
+    ]
+   },
+   "zigzag5_per_year": 18.5,
+   "sessions": 6492
+  },
+  "silver": {
+   "lag1_autocorr": -0.038,
+   "alternation_share": 52.7,
+   "after_k_alternations": {
+    "1": [
+     3436,
+     53.1
+    ],
+    "2": [
+     1824,
+     53.4
+    ],
+    "3": [
+     974,
+     54.1
+    ],
+    "4": [
+     527,
+     53.5
+    ],
+    "5": [
+     282,
+     53.5
+    ]
+   },
+   "zigzag5_per_year": 20.2,
+   "sessions": 6518
+  }
+ },
+ "factors_tried": 18
+}

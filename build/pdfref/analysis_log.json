@@ -1575,6 +1575,16 @@
    "analysis": "Its 45 dates x 4 markets (label, strength, five-session rise probability, closed flag) compared with the 2026 calendar JSON and january_2027_calls_ET.json on main (b737a42) and on the session branch; weekdays and holiday flags checked.",
    "result": "0 differences in 180 labels, in the five-session rise figures, or in closed days, against both versions (the branch re-froze January at 18 Dec 00:37 ET with identical values). Points it leaves out or words differently: gold's Moderate start in the session dated 22 Dec (21 Dec is Low by session times) and in mid-session on 14 Jan (10:40 ET); silver labels failed the trading test; the five-session figures sit near each market's base (gold 55.3%, silver 52.4%, S&P 58.9%, Sensex 56.0%) and the model is at chance out of sample; January's file can still change until 31 Dec, so 'frozen 17 Dec' is not final; 24 Dec early close not shown; CME may run a shortened Globex session on 18 Jan counted to 19 Jan's trade date (unverified).",
    "files": []
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "Zig-zag week (gold and silver down, up, down, up, down 14-18 Dec): is a fast-moving factor behind it?",
+   "analysis": "18 fast-changing factors per COMEX session (value held for most of the session): Moon nakshatra, parity, lord, gana; tithi, parity, class; karana; nitya yoga; weekday lord; Moon sign, element, parity, lord; Sun-Moon sign distance; Moon with or aspected by Mars, Saturn, Jupiter. Factors whose values split this week's up days from its down days were tested on 2000-11-20 to 2026-12-11 sessions (up share for the up-day values vs the down-day values, BH). Price-only: lag-1 autocorrelation and how often a zig-zag continues. 18 Dec provisional (14:52 ET).",
+   "result": "6 of 18 factors split the week. Tithi parity matched exactly (even tithi up, odd down; Shukla 4, 6, 7, 8, 9) but has no edge since 2000: gold up 52.6% on even vs 53.5% on odd, silver 53.3% vs 52.6%. Best fit, the five specific tithis: gold 56.8% vs 51.5% (p 0.04, q 0.50). Weekday split runs the other way in history (Tue/Thu 51.2% vs Mon/Wed/Fri 54.3%). Karana, nitya yoga, tithi class: at chance. Moon-sign factors and planetary aspects to the Moon change every 2-2.5 days, the Sun about 1 degree a day, so they cannot flip daily. Price only: lag-1 autocorrelation -0.017 (gold), -0.038 (silver); after four alternations the next session alternates 53.4% (gold) and 53.5% (silver); five-session zig-zags happen about 18-20 times a year. Verdict: chance.",
+   "files": [
+    "build/pdfref/zigzag_week_check_2026-12-18_ET.json"
+   ]
   }
  ]
 }
