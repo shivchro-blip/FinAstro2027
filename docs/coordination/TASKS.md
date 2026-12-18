@@ -14,3 +14,6 @@ Original 500/7018 independent reconciliation, D9 full intervals and K-B2, 354 am
 Full integration/frozen compatibility; Phase 3C protocol only; final evidence and independent review.
 ## Guardrails
 PR 98 draft, no merge without explicit approval, no main changes, force push, production refit/optimization, frozen forecast/archive changes or Phase 3C outcome research. Work owns STATUS; Chat owns TASKS, REVIEW, ACCEPTANCE. Preserve concurrent changes and batch updates.
+
+## Work note — 18 Dec 2026 (not a reviewer task assignment)
+B2-EVIDENCE-11 and the carried-forward items were reported in STATUS through B2-EVIDENCE-18. The closure audit addressed the outstanding gates that Work can address; see `docs/Phase3B2_Closure.md`. Remaining for the reviewer: independent acceptance (M2). Remaining for the owner: required checks (K1) and merging `phase3b2/closure-audit`.

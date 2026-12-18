@@ -42,3 +42,6 @@ Baseline historical capture execution PASS (artifact exists); content count/hash
 
 ## Review update — 6782ba3
 D9 start verification workflow execution PASS (49892956584); scoped scientific start evidence reported by Work, independent reviewer replay pending. Durable calendar ledger artifact exists; full reconciliation and interval correctness BLOCKED. No final gate or merge approval.
+
+## Work note — closure audit, 18 Dec 2026 (implementation self-assessment, NOT a reviewer decision)
+Written by Work, the agent that implemented Phase 3B.2; no separate reviewer took part. Earlier reviewer entries above are unchanged. For the reviewer: PR #98 and PR #99 are merged (main `d99018e`). The self-assessed final matrix is `docs/Phase3B2_Closure.md` §9. It contains no FAIL; A4 and E2 are ACCEPTED BY DECISION; K1 is an owner decision (main is unprotected); M2 stays BLOCKED until a reviewer updates this file. Corrections are on the unmerged branch `phase3b2/closure-audit`.

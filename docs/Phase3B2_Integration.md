@@ -68,3 +68,10 @@ The controlled measurement remains the single-process detector profile of 16 Dec
 ## Final code revision (f053e89), 17 Dec 2026
 
 Full refresh of a disposable clone at f053e894474534748507e2a5aeb11a5e8fc47e09: 80/80 production steps completed unaided in 8,495 s wall (baseline 5,253 s); the test step failed only on the three known pins (326 passed, 3 failed); `publish_reports.py` and `check_phase2c_integration.py` then ran with rc 0 (ICS events 2,298). Against the candidate refresh: market events (161,502) and label history byte-identical, 2027 call files unchanged, 19 other files differ only through the direct-caller fix, live quotes, stamps, cache sidecars and code. Only `build/pdfref/` and `reports/` tracked files change. Details: `phase3b2_final_refresh.json` and Report §4.
+
+## Closure update — 18 Dec 2026
+Controlled benchmark, `phase3b2_closure_benchmark.json`: identical inputs, alternating fresh processes, 3 runs.
+- One detector year: median 58.6 s → 122.5 s (2.09×), peak memory 406 → 525 MB.
+- `backtest_gold.py --years 5`: 36.4 s → 71.9 s (1.98×), peak memory 434 → 676 MB.
+
+The profile attributes the difference to competing-edge detection and 1-s refinement; no optimisation applied. Post-merge refresh (PR #99): 84 steps, 6,731 s, rc 0. Protected outputs after PR #99 are covered in [Phase 3B.2 closure audit](Phase3B2_Closure.md) §5.

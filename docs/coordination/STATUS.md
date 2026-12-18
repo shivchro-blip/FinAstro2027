@@ -104,3 +104,32 @@ Dependency mapping: direct inspection of both historical JSON arrays confirms ze
 
 ## B2-EVIDENCE-17 — post-merge refresh decided
 2026-12-17 UTC. User decision ("Refresh after merge"): once PR #98 is merged, run `tools/refresh_all.py` on main before 31 Dec 2026 so the open 2027 call files are rebuilt from the merged code before January's calls freeze; frozen files are never rewritten. Not executed: the merge itself still needs explicit user approval, and M2 (independent review) and K1 (CI gating) remain BLOCKED. PR #98 remains draft.
+
+## B2-EVIDENCE-18 — merges, post-merge refresh and closure audit
+2026-12-17/18 UTC, local containers (the first was replaced mid-audit; its uncommitted work was redone and pushed).
+
+Merges and main:
+- PR #98 merged as `4250967` (user-approved, 17 Dec 12:56 UTC).
+- The post-merge refresh (user decision B2-EVIDENCE-17) ran on merged main: 84 steps, rc 0, 6,731 s. It merged as PR #99, `d99018e`, which is the current main.
+- Tests on main: 332 passed, 1 skipped, locally in a fresh worktree; the CI regression on the tree-identical PR #99 head gave the same.
+
+Closure audit on branch `phase3b2/closure-audit` (`8a0e001`, `cdc57f8`, `15b3d28` plus documentation), not merged:
+- D-1: shadbala/bs41 checked Swiss calls; outputs bit-identical.
+- D-2: Swiss library version in cache identity.
+- D-3: calendar verdict cache provenance; output byte-identical.
+- Closure-branch tests: 336 passed, 1 skipped (4 new tests, 1 extended).
+
+Evidence:
+- `Phase3B2_Closure.md`;
+- `phase3b2_closure_screens.json`, `phase3b2_closure_protected.json`, `phase3b2_closure_benchmark.json`;
+- `FinAstro_Phase3B2_Evidence.zip`, `FinAstro_Phase3B2_Report.docx` and `.pdf`.
+
+Corrections to earlier claims:
+- "0 signal/strength changes" holds against a baseline rebuild; against the 29 Nov committed call files there are 308, all from rules added before Phase 3B.2.
+- The "`int_*.sha256` in evidence ZIP" were never committed and are lost.
+- The analysis log gained 2 entries in PR #99, the user's 15 Dec analyses.
+
+Open:
+- M2: independent review.
+- K1: main has no branch protection or required checks; owner decision.
+- R-1 to R-8 in the closure document.
