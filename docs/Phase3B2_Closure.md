@@ -7,7 +7,7 @@
 | Audit dates | 17–18 Dec 2026, two local containers (4 vCPU), not CI |
 | Latest main | `d99018e47a6556d8458b9678a4b6a4eb1c2fa1f6` (PR #99 merge, 17 Dec 14:56 UTC); tree `b5c0ab42…`, identical to PR #99 head `7428d46` |
 | Merge history | PR #98 → `4250967` (17 Dec 12:56 UTC, merge commit of `f1da86b`); PR #99 → `d99018e` |
-| Corrections | branch `phase3b2/closure-audit` (from `d99018e`): `8a0e001`, `cdc57f8`, `15b3d28` and this documentation commit; **not merged** |
+| Corrections | branch `phase3b2/closure-audit` (from `d99018e`): `8a0e001`, `cdc57f8`, `170efec`, `15b3d28`, `3445f11`; **not merged** |
 | Environment | Python 3.13.18, pyswisseph 2.10.03, astropy 8.0.3, pinned `sepl_18` / `semo_18` / `seas_18` (hashes verified) |
 
 Machine-readable evidence from this audit:

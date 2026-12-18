@@ -113,7 +113,7 @@ Merges and main:
 - The post-merge refresh (user decision B2-EVIDENCE-17) ran on merged main: 84 steps, rc 0, 6,731 s. It merged as PR #99, `d99018e`, which is the current main.
 - Tests on main: 332 passed, 1 skipped, locally in a fresh worktree; the CI regression on the tree-identical PR #99 head gave the same.
 
-Closure audit on branch `phase3b2/closure-audit` (`8a0e001`, `cdc57f8`, `15b3d28` plus documentation), not merged:
+Closure audit on branch `phase3b2/closure-audit` (`8a0e001`, `cdc57f8`, `170efec`, `15b3d28`, `3445f11` and a deliverables refresh), not merged:
 - D-1: shadbala/bs41 checked Swiss calls; outputs bit-identical.
 - D-2: Swiss library version in cache identity.
 - D-3: calendar verdict cache provenance; output byte-identical.
