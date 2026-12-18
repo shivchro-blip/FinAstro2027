@@ -1,0 +1,1851 @@
+{
+ "built": "2026-12-18 01:50 UTC",
+ "events": [
+  {
+   "kind": "lunation",
+   "body": "Moon",
+   "event": "First quarter",
+   "pass2": "2026-12-17 05:42:36",
+   "diff_s": -3.1,
+   "utc": "Thu 17 Dec 05:42:40",
+   "et": "Thu 17 Dec 00:42:40",
+   "ct": "Wed 16 Dec 23:42",
+   "ist": "Thu 17 Dec 11:12"
+  },
+  {
+   "kind": "ingress",
+   "body": "Mercury",
+   "event": "enters Sagittarius",
+   "pass2": "2026-12-22 02:09:36",
+   "diff_s": -5.8,
+   "utc": "Tue 22 Dec 02:09:42",
+   "et": "Mon 21 Dec 21:09:42",
+   "ct": "Mon 21 Dec 20:09",
+   "ist": "Tue 22 Dec 07:39"
+  },
+  {
+   "kind": "lunation",
+   "body": "Moon",
+   "event": "Full moon",
+   "pass2": "2026-12-24 01:28:24",
+   "diff_s": 10.1,
+   "utc": "Thu 24 Dec 01:28:14",
+   "et": "Wed 23 Dec 20:28:14",
+   "ct": "Wed 23 Dec 19:28",
+   "ist": "Thu 24 Dec 06:58"
+  },
+  {
+   "kind": "lunation",
+   "body": "Moon",
+   "event": "Last quarter",
+   "pass2": "2026-12-30 18:59:33",
+   "diff_s": 3.8,
+   "utc": "Wed 30 Dec 18:59:30",
+   "et": "Wed 30 Dec 13:59:30",
+   "ct": "Wed 30 Dec 12:59",
+   "ist": "Thu 31 Dec 00:29"
+  },
+  {
+   "kind": "ingress",
+   "body": "Venus",
+   "event": "enters Scorpio",
+   "pass2": "2027-01-01 17:52:41",
+   "diff_s": -11.7,
+   "utc": "Fri 01 Jan 17:52:53",
+   "et": "Fri 01 Jan 12:52:53",
+   "ct": "Fri 01 Jan 11:52",
+   "ist": "Fri 01 Jan 23:22"
+  },
+  {
+   "kind": "lunation",
+   "body": "Moon",
+   "event": "New moon",
+   "pass2": "2027-01-07 20:24:14",
+   "diff_s": -8.4,
+   "utc": "Thu 07 Jan 20:24:23",
+   "et": "Thu 07 Jan 15:24:23",
+   "ct": "Thu 07 Jan 14:24",
+   "ist": "Fri 08 Jan 01:54"
+  },
+  {
+   "kind": "ingress",
+   "body": "Mercury",
+   "event": "enters Capricorn",
+   "pass2": "2027-01-09 19:07:22",
+   "diff_s": -0.8,
+   "utc": "Sat 09 Jan 19:07:23",
+   "et": "Sat 09 Jan 14:07:23",
+   "ct": "Sat 09 Jan 13:07",
+   "ist": "Sun 10 Jan 00:37"
+  },
+  {
+   "kind": "station",
+   "body": "Mars",
+   "event": "stations retrograde",
+   "pass2": "2027-01-10 12:52:41",
+   "diff_s": -105.5,
+   "utc": "Sun 10 Jan 12:54:27",
+   "et": "Sun 10 Jan 07:54:27",
+   "ct": "Sun 10 Jan 06:54",
+   "ist": "Sun 10 Jan 18:24"
+  },
+  {
+   "kind": "ingress",
+   "body": "Sun",
+   "event": "enters Capricorn",
+   "pass2": "2027-01-14 15:40:25",
+   "diff_s": 0.2,
+   "utc": "Thu 14 Jan 15:40:25",
+   "et": "Thu 14 Jan 10:40:25",
+   "ct": "Thu 14 Jan 09:40",
+   "ist": "Thu 14 Jan 21:10"
+  },
+  {
+   "kind": "lunation",
+   "body": "Moon",
+   "event": "First quarter",
+   "pass2": "2027-01-15 20:34:32",
+   "diff_s": 1.8,
+   "utc": "Fri 15 Jan 20:34:31",
+   "et": "Fri 15 Jan 15:34:31",
+   "ct": "Fri 15 Jan 14:34",
+   "ist": "Sat 16 Jan 02:04"
+  },
+  {
+   "kind": "lunation",
+   "body": "Moon",
+   "event": "Full moon",
+   "pass2": "2027-01-22 12:17:16",
+   "diff_s": -6.4,
+   "utc": "Fri 22 Jan 12:17:23",
+   "et": "Fri 22 Jan 07:17:23",
+   "ct": "Fri 22 Jan 06:17",
+   "ist": "Fri 22 Jan 17:47"
+  },
+  {
+   "kind": "ingress",
+   "body": "Jupiter",
+   "event": "enters Cancer (retrograde)",
+   "pass2": "2027-01-24 18:27:21",
+   "diff_s": -5646.7,
+   "utc": "Sun 24 Jan 20:01:28",
+   "et": "Sun 24 Jan 15:01:28",
+   "ct": "Sun 24 Jan 14:01",
+   "ist": "Mon 25 Jan 01:31"
+  },
+  {
+   "kind": "nakshatra",
+   "body": "Jupiter",
+   "event": "enters Ashlesha",
+   "pass2": "2027-01-24 18:27:21",
+   "diff_s": -5646.7,
+   "utc": "Sun 24 Jan 20:01:28",
+   "et": "Sun 24 Jan 15:01:28",
+   "ct": "Sun 24 Jan 14:01",
+   "ist": "Mon 25 Jan 01:31"
+  },
+  {
+   "kind": "ingress",
+   "body": "Mercury",
+   "event": "enters Aquarius",
+   "pass2": "2027-01-27 22:04:06",
+   "diff_s": 2.1,
+   "utc": "Wed 27 Jan 22:04:04",
+   "et": "Wed 27 Jan 17:04:04",
+   "ct": "Wed 27 Jan 16:04",
+   "ist": "Thu 28 Jan 03:34"
+  },
+  {
+   "kind": "lunation",
+   "body": "Moon",
+   "event": "Last quarter",
+   "pass2": "2027-01-29 10:55:26",
+   "diff_s": -1.5,
+   "utc": "Fri 29 Jan 10:55:28",
+   "et": "Fri 29 Jan 05:55:28",
+   "ct": "Fri 29 Jan 04:55",
+   "ist": "Fri 29 Jan 16:25"
+  },
+  {
+   "kind": "ingress",
+   "body": "Venus",
+   "event": "enters Sagittarius",
+   "pass2": "2027-01-29 13:11:46",
+   "diff_s": -5.4,
+   "utc": "Fri 29 Jan 13:11:52",
+   "et": "Fri 29 Jan 08:11:52",
+   "ct": "Fri 29 Jan 07:11",
+   "ist": "Fri 29 Jan 18:41"
+  }
+ ],
+ "sessions": [
+  {
+   "date": "2026-12-18",
+   "open": {
+    "utc": "Thu 17 Dec 23:00:00",
+    "et": "Thu 17 Dec 18:00:00",
+    "ct": "Thu 17 Dec 17:00",
+    "ist": "Fri 18 Dec 04:30"
+   },
+   "close": {
+    "utc": "Fri 18 Dec 22:00:00",
+    "et": "Fri 18 Dec 17:00:00",
+    "ct": "Fri 18 Dec 16:00",
+    "ist": "Sat 19 Dec 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Low",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Low",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2026-12-21",
+   "open": {
+    "utc": "Sun 20 Dec 23:00:00",
+    "et": "Sun 20 Dec 18:00:00",
+    "ct": "Sun 20 Dec 17:00",
+    "ist": "Mon 21 Dec 04:30"
+   },
+   "close": {
+    "utc": "Mon 21 Dec 22:00:00",
+    "et": "Mon 21 Dec 17:00:00",
+    "ct": "Mon 21 Dec 16:00",
+    "ist": "Tue 22 Dec 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Low",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign"
+     ],
+     "changes": [],
+     "mismatch": true,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2026-12-22",
+   "open": {
+    "utc": "Mon 21 Dec 23:00:00",
+    "et": "Mon 21 Dec 18:00:00",
+    "ct": "Mon 21 Dec 17:00",
+    "ist": "Tue 22 Dec 04:30"
+   },
+   "close": {
+    "utc": "Tue 22 Dec 22:00:00",
+    "et": "Tue 22 Dec 17:00:00",
+    "ct": "Tue 22 Dec 16:00",
+    "ist": "Wed 23 Dec 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [
+      "U2 Mercury with the Sun starts Mon 21:09:43 ET"
+     ],
+     "mismatch": true,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Mercury",
+     "event": "enters Sagittarius",
+     "utc": "Tue 22 Dec 02:09:42",
+     "et": "Mon 21 Dec 21:09:42",
+     "ct": "Mon 21 Dec 20:09",
+     "ist": "Tue 22 Dec 07:39",
+     "pass2": "2026-12-22 02:09:36",
+     "diff_s": -5.8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "open": {
+    "utc": "Tue 22 Dec 23:00:00",
+    "et": "Tue 22 Dec 18:00:00",
+    "ct": "Tue 22 Dec 17:00",
+    "ist": "Wed 23 Dec 04:30"
+   },
+   "close": {
+    "utc": "Wed 23 Dec 22:00:00",
+    "et": "Wed 23 Dec 17:00:00",
+    "ct": "Wed 23 Dec 16:00",
+    "ist": "Thu 24 Dec 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2026-12-24",
+   "open": {
+    "utc": "Wed 23 Dec 23:00:00",
+    "et": "Wed 23 Dec 18:00:00",
+    "ct": "Wed 23 Dec 17:00",
+    "ist": "Thu 24 Dec 04:30"
+   },
+   "close": {
+    "utc": "Thu 24 Dec 18:45:00",
+    "et": "Thu 24 Dec 13:45:00",
+    "ct": "Thu 24 Dec 12:45",
+    "ist": "Fri 25 Dec 00:15"
+   },
+   "early": true,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Moon",
+     "event": "Full moon",
+     "utc": "Thu 24 Dec 01:28:14",
+     "et": "Wed 23 Dec 20:28:14",
+     "ct": "Wed 23 Dec 19:28",
+     "ist": "Thu 24 Dec 06:58",
+     "pass2": "2026-12-24 01:28:24",
+     "diff_s": 10.1
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "open": {
+    "utc": "Sun 27 Dec 23:00:00",
+    "et": "Sun 27 Dec 18:00:00",
+    "ct": "Sun 27 Dec 17:00",
+    "ist": "Mon 28 Dec 04:30"
+   },
+   "close": {
+    "utc": "Mon 28 Dec 22:00:00",
+    "et": "Mon 28 Dec 17:00:00",
+    "ct": "Mon 28 Dec 16:00",
+    "ist": "Tue 29 Dec 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2026-12-29",
+   "open": {
+    "utc": "Mon 28 Dec 23:00:00",
+    "et": "Mon 28 Dec 18:00:00",
+    "ct": "Mon 28 Dec 17:00",
+    "ist": "Tue 29 Dec 04:30"
+   },
+   "close": {
+    "utc": "Tue 29 Dec 22:00:00",
+    "et": "Tue 29 Dec 17:00:00",
+    "ct": "Tue 29 Dec 16:00",
+    "ist": "Wed 30 Dec 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)",
+      "trigger day: Lunation day: last quarter (\u00b11 day)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)",
+      "trigger day: Lunation day: last quarter (\u00b11 day)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2026-12-30",
+   "open": {
+    "utc": "Tue 29 Dec 23:00:00",
+    "et": "Tue 29 Dec 18:00:00",
+    "ct": "Tue 29 Dec 17:00",
+    "ist": "Wed 30 Dec 04:30"
+   },
+   "close": {
+    "utc": "Wed 30 Dec 22:00:00",
+    "et": "Wed 30 Dec 17:00:00",
+    "ct": "Wed 30 Dec 16:00",
+    "ist": "Thu 31 Dec 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)",
+      "trigger day: Lunation day: last quarter (\u00b11 day)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)",
+      "trigger day: Lunation day: last quarter (\u00b11 day)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Moon",
+     "event": "Last quarter",
+     "utc": "Wed 30 Dec 18:59:30",
+     "et": "Wed 30 Dec 13:59:30",
+     "ct": "Wed 30 Dec 12:59",
+     "ist": "Thu 31 Dec 00:29",
+     "pass2": "2026-12-30 18:59:33",
+     "diff_s": 3.8
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "open": {
+    "utc": "Wed 30 Dec 23:00:00",
+    "et": "Wed 30 Dec 18:00:00",
+    "ct": "Wed 30 Dec 17:00",
+    "ist": "Thu 31 Dec 04:30"
+   },
+   "close": {
+    "utc": "Thu 31 Dec 22:00:00",
+    "et": "Thu 31 Dec 17:00:00",
+    "ct": "Thu 31 Dec 16:00",
+    "ist": "Fri 01 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)",
+      "trigger day: Lunation day: last quarter (\u00b11 day)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)",
+      "trigger day: Lunation day: last quarter (\u00b11 day)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-04",
+   "open": {
+    "utc": "Sun 03 Jan 23:00:00",
+    "et": "Sun 03 Jan 18:00:00",
+    "ct": "Sun 03 Jan 17:00",
+    "ist": "Mon 04 Jan 04:30"
+   },
+   "close": {
+    "utc": "Mon 04 Jan 22:00:00",
+    "et": "Mon 04 Jan 17:00:00",
+    "ct": "Mon 04 Jan 16:00",
+    "ist": "Tue 05 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [
+    {
+     "body": "Venus",
+     "event": "enters Scorpio",
+     "utc": "Fri 01 Jan 17:52:53",
+     "et": "Fri 01 Jan 12:52:53",
+     "ct": "Fri 01 Jan 11:52",
+     "ist": "Fri 01 Jan 23:22",
+     "pass2": "2027-01-01 17:52:41",
+     "diff_s": -11.7
+    }
+   ],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-05",
+   "open": {
+    "utc": "Mon 04 Jan 23:00:00",
+    "et": "Mon 04 Jan 18:00:00",
+    "ct": "Mon 04 Jan 17:00",
+    "ist": "Tue 05 Jan 04:30"
+   },
+   "close": {
+    "utc": "Tue 05 Jan 22:00:00",
+    "et": "Tue 05 Jan 17:00:00",
+    "ct": "Tue 05 Jan 16:00",
+    "ist": "Wed 06 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-06",
+   "open": {
+    "utc": "Tue 05 Jan 23:00:00",
+    "et": "Tue 05 Jan 18:00:00",
+    "ct": "Tue 05 Jan 17:00",
+    "ist": "Wed 06 Jan 04:30"
+   },
+   "close": {
+    "utc": "Wed 06 Jan 22:00:00",
+    "et": "Wed 06 Jan 17:00:00",
+    "ct": "Wed 06 Jan 16:00",
+    "ist": "Thu 07 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-07",
+   "open": {
+    "utc": "Wed 06 Jan 23:00:00",
+    "et": "Wed 06 Jan 18:00:00",
+    "ct": "Wed 06 Jan 17:00",
+    "ist": "Thu 07 Jan 04:30"
+   },
+   "close": {
+    "utc": "Thu 07 Jan 22:00:00",
+    "et": "Thu 07 Jan 17:00:00",
+    "ct": "Thu 07 Jan 16:00",
+    "ist": "Fri 08 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Moon",
+     "event": "New moon",
+     "utc": "Thu 07 Jan 20:24:23",
+     "et": "Thu 07 Jan 15:24:23",
+     "ct": "Thu 07 Jan 14:24",
+     "ist": "Fri 08 Jan 01:54",
+     "pass2": "2027-01-07 20:24:14",
+     "diff_s": -8.4
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "open": {
+    "utc": "Thu 07 Jan 23:00:00",
+    "et": "Thu 07 Jan 18:00:00",
+    "ct": "Thu 07 Jan 17:00",
+    "ist": "Fri 08 Jan 04:30"
+   },
+   "close": {
+    "utc": "Fri 08 Jan 22:00:00",
+    "et": "Fri 08 Jan 17:00:00",
+    "ct": "Fri 08 Jan 16:00",
+    "ist": "Sat 09 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-11",
+   "open": {
+    "utc": "Sun 10 Jan 23:00:00",
+    "et": "Sun 10 Jan 18:00:00",
+    "ct": "Sun 10 Jan 17:00",
+    "ist": "Mon 11 Jan 04:30"
+   },
+   "close": {
+    "utc": "Mon 11 Jan 22:00:00",
+    "et": "Mon 11 Jan 17:00:00",
+    "ct": "Mon 11 Jan 16:00",
+    "ist": "Tue 12 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Low",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Low",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [
+    {
+     "body": "Mercury",
+     "event": "enters Capricorn",
+     "utc": "Sat 09 Jan 19:07:23",
+     "et": "Sat 09 Jan 14:07:23",
+     "ct": "Sat 09 Jan 13:07",
+     "ist": "Sun 10 Jan 00:37",
+     "pass2": "2027-01-09 19:07:22",
+     "diff_s": -0.8
+    },
+    {
+     "body": "Mars",
+     "event": "stations retrograde",
+     "utc": "Sun 10 Jan 12:54:27",
+     "et": "Sun 10 Jan 07:54:27",
+     "ct": "Sun 10 Jan 06:54",
+     "ist": "Sun 10 Jan 18:24",
+     "pass2": "2027-01-10 12:52:41",
+     "diff_s": -105.5
+    }
+   ],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-12",
+   "open": {
+    "utc": "Mon 11 Jan 23:00:00",
+    "et": "Mon 11 Jan 18:00:00",
+    "ct": "Mon 11 Jan 17:00",
+    "ist": "Tue 12 Jan 04:30"
+   },
+   "close": {
+    "utc": "Tue 12 Jan 22:00:00",
+    "et": "Tue 12 Jan 17:00:00",
+    "ct": "Tue 12 Jan 16:00",
+    "ist": "Wed 13 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Low",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Low",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-13",
+   "open": {
+    "utc": "Tue 12 Jan 23:00:00",
+    "et": "Tue 12 Jan 18:00:00",
+    "ct": "Tue 12 Jan 17:00",
+    "ist": "Wed 13 Jan 04:30"
+   },
+   "close": {
+    "utc": "Wed 13 Jan 22:00:00",
+    "et": "Wed 13 Jan 17:00:00",
+    "ct": "Wed 13 Jan 16:00",
+    "ist": "Thu 14 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Low",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Low",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-14",
+   "open": {
+    "utc": "Wed 13 Jan 23:00:00",
+    "et": "Wed 13 Jan 18:00:00",
+    "ct": "Wed 13 Jan 17:00",
+    "ist": "Thu 14 Jan 04:30"
+   },
+   "close": {
+    "utc": "Thu 14 Jan 22:00:00",
+    "et": "Thu 14 Jan 17:00:00",
+    "ct": "Thu 14 Jan 16:00",
+    "ist": "Fri 15 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [
+      "K-B1 karaka in good sign ends Thu 10:40:26 ET",
+      "K-B1 karaka in good sign starts Thu 10:40:26 ET",
+      "U2 Mercury with the Sun starts Thu 10:40:26 ET"
+     ],
+     "mismatch": true,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "49/92 = 53% vs base 51%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Sun",
+     "event": "enters Capricorn",
+     "utc": "Thu 14 Jan 15:40:25",
+     "et": "Thu 14 Jan 10:40:25",
+     "ct": "Thu 14 Jan 09:40",
+     "ist": "Thu 14 Jan 21:10",
+     "pass2": "2027-01-14 15:40:25",
+     "diff_s": 0.2
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "open": {
+    "utc": "Thu 14 Jan 23:00:00",
+    "et": "Thu 14 Jan 18:00:00",
+    "ct": "Thu 14 Jan 17:00",
+    "ist": "Fri 15 Jan 04:30"
+   },
+   "close": {
+    "utc": "Fri 15 Jan 22:00:00",
+    "et": "Fri 15 Jan 17:00:00",
+    "ct": "Fri 15 Jan 16:00",
+    "ist": "Sat 16 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "49/92 = 53% vs base 51%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Moon",
+     "event": "First quarter",
+     "utc": "Fri 15 Jan 20:34:31",
+     "et": "Fri 15 Jan 15:34:31",
+     "ct": "Fri 15 Jan 14:34",
+     "ist": "Sat 16 Jan 02:04",
+     "pass2": "2027-01-15 20:34:32",
+     "diff_s": 1.8
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "open": {
+    "utc": "Sun 17 Jan 23:00:00",
+    "et": "Sun 17 Jan 18:00:00",
+    "ct": "Sun 17 Jan 17:00",
+    "ist": "Mon 18 Jan 04:30"
+   },
+   "close": {
+    "utc": "Mon 18 Jan 19:30:00",
+    "et": "Mon 18 Jan 14:30:00",
+    "ct": "Mon 18 Jan 13:30",
+    "ist": "Tue 19 Jan 01:00"
+   },
+   "early": true,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "49/92 = 53% vs base 51%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-19",
+   "open": {
+    "utc": "Mon 18 Jan 23:00:00",
+    "et": "Mon 18 Jan 18:00:00",
+    "ct": "Mon 18 Jan 17:00",
+    "ist": "Tue 19 Jan 04:30"
+   },
+   "close": {
+    "utc": "Tue 19 Jan 22:00:00",
+    "et": "Tue 19 Jan 17:00:00",
+    "ct": "Tue 19 Jan 16:00",
+    "ist": "Wed 20 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "49/92 = 53% vs base 51%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-20",
+   "open": {
+    "utc": "Tue 19 Jan 23:00:00",
+    "et": "Tue 19 Jan 18:00:00",
+    "ct": "Tue 19 Jan 17:00",
+    "ist": "Wed 20 Jan 04:30"
+   },
+   "close": {
+    "utc": "Wed 20 Jan 22:00:00",
+    "et": "Wed 20 Jan 17:00:00",
+    "ct": "Wed 20 Jan 16:00",
+    "ist": "Thu 21 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "49/92 = 53% vs base 51%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-21",
+   "open": {
+    "utc": "Wed 20 Jan 23:00:00",
+    "et": "Wed 20 Jan 18:00:00",
+    "ct": "Wed 20 Jan 17:00",
+    "ist": "Thu 21 Jan 04:30"
+   },
+   "close": {
+    "utc": "Thu 21 Jan 22:00:00",
+    "et": "Thu 21 Jan 17:00:00",
+    "ct": "Thu 21 Jan 16:00",
+    "ist": "Fri 22 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "49/92 = 53% vs base 51%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-22",
+   "open": {
+    "utc": "Thu 21 Jan 23:00:00",
+    "et": "Thu 21 Jan 18:00:00",
+    "ct": "Thu 21 Jan 17:00",
+    "ist": "Fri 22 Jan 04:30"
+   },
+   "close": {
+    "utc": "Fri 22 Jan 22:00:00",
+    "et": "Fri 22 Jan 17:00:00",
+    "ct": "Fri 22 Jan 16:00",
+    "ist": "Sat 23 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)",
+      "trigger day: Moon opposite Rahu (= Moon with Ketu), Moon opposite Sun"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign",
+      "U2 Mercury with the Sun",
+      "watch (either way)",
+      "trigger day: Moon opposite Rahu (= Moon with Ketu), Moon opposite Sun"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "49/92 = 53% vs base 51%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Moon",
+     "event": "Full moon",
+     "utc": "Fri 22 Jan 12:17:23",
+     "et": "Fri 22 Jan 07:17:23",
+     "ct": "Fri 22 Jan 06:17",
+     "ist": "Fri 22 Jan 17:47",
+     "pass2": "2027-01-22 12:17:16",
+     "diff_s": -6.4
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "open": {
+    "utc": "Sun 24 Jan 23:00:00",
+    "et": "Sun 24 Jan 18:00:00",
+    "ct": "Sun 24 Jan 17:00",
+    "ist": "Mon 25 Jan 04:30"
+   },
+   "close": {
+    "utc": "Mon 25 Jan 22:00:00",
+    "et": "Mon 25 Jan 17:00:00",
+    "ct": "Mon 25 Jan 16:00",
+    "ist": "Tue 26 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "U2 Mercury with the Sun",
+      "K-B1 karaka in good sign",
+      "watch (either way)"
+     ],
+     "why_close": [
+      "U2 Mercury with the Sun",
+      "K-B1 karaka in good sign",
+      "watch (either way)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [
+    {
+     "body": "Jupiter",
+     "event": "enters Cancer (retrograde)",
+     "utc": "Sun 24 Jan 20:01:28",
+     "et": "Sun 24 Jan 15:01:28",
+     "ct": "Sun 24 Jan 14:01",
+     "ist": "Mon 25 Jan 01:31",
+     "pass2": "2027-01-24 18:27:21",
+     "diff_s": -5646.7
+    },
+    {
+     "body": "Jupiter",
+     "event": "enters Ashlesha",
+     "utc": "Sun 24 Jan 20:01:28",
+     "et": "Sun 24 Jan 15:01:28",
+     "ct": "Sun 24 Jan 14:01",
+     "ist": "Mon 25 Jan 01:31",
+     "pass2": "2027-01-24 18:27:21",
+     "diff_s": -5646.7
+    }
+   ],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-26",
+   "open": {
+    "utc": "Mon 25 Jan 23:00:00",
+    "et": "Mon 25 Jan 18:00:00",
+    "ct": "Mon 25 Jan 17:00",
+    "ist": "Tue 26 Jan 04:30"
+   },
+   "close": {
+    "utc": "Tue 26 Jan 22:00:00",
+    "et": "Tue 26 Jan 17:00:00",
+    "ct": "Tue 26 Jan 16:00",
+    "ist": "Wed 27 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "U2 Mercury with the Sun",
+      "K-B1 karaka in good sign",
+      "watch (either way)"
+     ],
+     "why_close": [
+      "U2 Mercury with the Sun",
+      "K-B1 karaka in good sign",
+      "watch (either way)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-27",
+   "open": {
+    "utc": "Tue 26 Jan 23:00:00",
+    "et": "Tue 26 Jan 18:00:00",
+    "ct": "Tue 26 Jan 17:00",
+    "ist": "Wed 27 Jan 04:30"
+   },
+   "close": {
+    "utc": "Wed 27 Jan 22:00:00",
+    "et": "Wed 27 Jan 17:00:00",
+    "ct": "Wed 27 Jan 16:00",
+    "ist": "Thu 28 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Moderate",
+     "at_open": "Bullish Moderate",
+     "at_close": "Bullish Moderate",
+     "why_open": [
+      "U2 Mercury with the Sun",
+      "K-B1 karaka in good sign",
+      "watch (either way)"
+     ],
+     "why_close": [
+      "U2 Mercury with the Sun",
+      "K-B1 karaka in good sign",
+      "watch (either way)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "94/174 = 54% vs base 53%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-28",
+   "open": {
+    "utc": "Wed 27 Jan 23:00:00",
+    "et": "Wed 27 Jan 18:00:00",
+    "ct": "Wed 27 Jan 17:00",
+    "ist": "Thu 28 Jan 04:30"
+   },
+   "close": {
+    "utc": "Thu 28 Jan 22:00:00",
+    "et": "Thu 28 Jan 17:00:00",
+    "ct": "Thu 28 Jan 16:00",
+    "ist": "Fri 29 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Low",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Low",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [
+    {
+     "body": "Mercury",
+     "event": "enters Aquarius",
+     "utc": "Wed 27 Jan 22:04:04",
+     "et": "Wed 27 Jan 17:04:04",
+     "ct": "Wed 27 Jan 16:04",
+     "ist": "Thu 28 Jan 03:34",
+     "pass2": "2027-01-27 22:04:06",
+     "diff_s": 2.1
+    }
+   ],
+   "events_inside": []
+  },
+  {
+   "date": "2027-01-29",
+   "open": {
+    "utc": "Thu 28 Jan 23:00:00",
+    "et": "Thu 28 Jan 18:00:00",
+    "ct": "Thu 28 Jan 17:00",
+    "ist": "Fri 29 Jan 04:30"
+   },
+   "close": {
+    "utc": "Fri 29 Jan 22:00:00",
+    "et": "Fri 29 Jan 17:00:00",
+    "ct": "Fri 29 Jan 16:00",
+    "ist": "Sat 30 Jan 03:30"
+   },
+   "early": false,
+   "metals": {
+    "gold": {
+     "table": "Bullish Low",
+     "at_open": "Bullish Low",
+     "at_close": "Bullish Low",
+     "why_open": [
+      "K-B1 karaka in good sign"
+     ],
+     "why_close": [
+      "K-B1 karaka in good sign"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "116/227 = 51% vs base 54%"
+    },
+    "silver": {
+     "table": "Bullish High",
+     "at_open": "Bullish High",
+     "at_close": "Bullish High",
+     "why_open": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "why_close": [
+      "Retrograde Mercury or Jupiter",
+      "watch (up)"
+     ],
+     "changes": [],
+     "mismatch": false,
+     "walk_forward": "39/59 = 66% vs base 50%"
+    }
+   },
+   "events_closed_before": [],
+   "events_inside": [
+    {
+     "body": "Moon",
+     "event": "Last quarter",
+     "utc": "Fri 29 Jan 10:55:28",
+     "et": "Fri 29 Jan 05:55:28",
+     "ct": "Fri 29 Jan 04:55",
+     "ist": "Fri 29 Jan 16:25",
+     "pass2": "2027-01-29 10:55:26",
+     "diff_s": -1.5
+    },
+    {
+     "body": "Venus",
+     "event": "enters Sagittarius",
+     "utc": "Fri 29 Jan 13:11:52",
+     "et": "Fri 29 Jan 08:11:52",
+     "ct": "Fri 29 Jan 07:11",
+     "ist": "Fri 29 Jan 18:41",
+     "pass2": "2027-01-29 13:11:46",
+     "diff_s": -5.4
+    }
+   ]
+  }
+ ]
+}

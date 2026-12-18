@@ -1535,6 +1535,16 @@
    "files": [
     "build/pdfref/gate8_recheck_2026-12-18_ET.json"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "Session calendar 18 Dec 2026 - 30 Jan 2027, gold and silver, under the zero-error guardrails",
+   "analysis": "The table's point rules re-scored at each CME session's real open and close (pandas_market_calendars CMEGlobex_Gold; CME's own site refuses automated access), using the exact best-rule windows; every ingress, station, nakshatra change and lunation computed twice (Swiss Ephemeris; astropy minus the Swiss Lahiri ayanamsa); FOMC dates from federalreserve.gov.",
+   "result": "Gold Moderate windows: Mon 21 Dec 21:09:42 ET to Fri 8 Jan 17:00 ET, and Thu 14 Jan 10:40:25 ET to Wed 27 Jan 17:00 ET (Mercury enters Aquarius 17:04:04 ET, inside the daily break; pass 2 17:04:06). The table starts both one session early (session-date offset). Gold Low on 18 Dec, 21 Dec, 11-13 Jan, 28-29 Jan. Silver High to 13 Jan, Moderate 14-22 Jan, High from 25 Jan; not tradeable. FOMC 26-27 Jan falls in window 2; February gold first notice (expected 29 Jan) unverified, so window 2 belongs in the April contract. Passes agree within 12 s except Jupiter into Cancer (1.6 h; both on Sun 24 Jan with the market closed) and Mars's station (106 s). Confidence Low throughout.",
+   "files": [
+    "build/pdfref/session_calendar_2026-12-18_to_2027-01-30_ET.json"
+   ]
   }
  ]
 }
