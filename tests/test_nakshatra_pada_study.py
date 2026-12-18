@@ -59,3 +59,18 @@ def test_session_samples_are_odd():
 def test_bh_monotone():
     q = nps.bh([0.01, 0.04, 0.03, 0.5])
     assert q[0] <= q[2] <= q[1] <= q[3] and max(q) <= 1
+
+
+def test_silver_focus_nakshatra_sets():
+    lords = {i: nps.LORDS[i % 9] for i in range(27)}
+    assert {i for i in range(27) if lords[i] == "Moon"} == nps.MOON_OWN == {3, 12, 21}
+    assert {i for i in range(27) if lords[i] == "Jupiter"} == nps.JUP_OWN == {6, 15, 24}
+    cancer = [p for p in range(108) if int(p * nps.PADA // 30) == 3]           # padas 27-35: Punarvasu 4, Pushya, Ashlesha
+    assert cancer == list(range(27, 36))
+
+
+def test_tail_consistency_null_counts():
+    flat = {nk: {"2000-2013": dict(n=120, up=50.0, expected=50.0), "2013-2026": dict(n=120, up=50.0, expected=50.0)} for nk in nps.NAKS}
+    r = nps.tail_consistency({"silver": flat}, sims=4000)["silver"]
+    assert r["consistent"] == 0 and r["p"] == 1.0
+    assert 2.0 < r["expected_by_chance"] < 5.0          # about 27 * 2 * P(|dev| >= 3 pts)^2

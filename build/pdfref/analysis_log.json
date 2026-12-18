@@ -1599,6 +1599,19 @@
     "build/pdfref/backtest/gold_GC_F_hourly.csv",
     "build/pdfref/backtest/silver_SI_F_hourly.csv"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "Nakshatra study, silver on its own: Moon in its own, Cancer and Jupiter nakshatras, tara from Jupiter, hourly entries, silver's 27-nakshatra table by half",
+   "analysis": "silver_focus() added to tools/nakshatra_pada_study.py with checks V1-V5 fixed before the run (from TA rulership tables: silver = Moon, Jupiter, Cancer; research only, not rules), on 6,522 silver sessions 2000-2026 (gold shown alongside) and 2024-2026 hourly bars; split at 20 Nov 2013; BH on the test-half p values. V6 guard: how many nakshatras sit >= 3 points from base on the same side in both halves, against a binomial null.",
+   "result": "At chance. V1 own nakshatras 49.7% vs 54.3% then 54.3% vs 51.6% (sign flips); V2 Cancer below base both halves (48.4% vs 51.6% recent); V3 Jupiter nakshatras at base; V4 tara from Jupiter good 52.6% vs bad 50.4% recent (p 0.13); lowest test-half q 0.29. V5 hourly entries at chance on silver. Table: 14 of 27 same side (chance); six >= 3 points same side both halves (Uttara Bhadrapada, Chitra up; Pushya, Jyeshtha, Mrigashira, Hasta down) vs 3.5 expected, p 0.13; gold 2 (p 0.89). Hasta and Pushya point against the rulership idea. The six are registered as a forward check, judged Dec 2028.",
+   "files": [
+    "tools/nakshatra_pada_study.py",
+    "build/pdfref/nakshatra_pada_study_ET.json",
+    "tests/test_nakshatra_pada_study.py",
+    "PROJECT_KNOWLEDGE.md"
+   ]
   }
  ]
 }

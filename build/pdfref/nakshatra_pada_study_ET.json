@@ -1,6 +1,6 @@
 {
- "made": "2026-12-18 15:15 ET",
- "plan": "before any result was seen (iteration 1, primary tests):\n  States, daily (COMEX sessions 18:00-17:00 ET, settlement to settlement, 2000-11-20 onward; value held for most of\n  the session, 20-minute samples):\n    S1 Moon nakshatra (27)     S2 Moon pada (108)     S3 Moon navamsa sign (12)     S4 Moon pada number (1-4)\n    S5 Sun nakshatra (27)      S6 Sun pada (108)      (Sun states = calendar season; read as such)\n    For each: chi-square of up/down across categories, and split-half replication (does a category's excess up\n    share in 2000-11 to 2013-11 predict its excess in 2013-11 to 2026-12? Spearman rho, permutation p).\n  Change moments, hourly (Yahoo COMEX hourly bars, kept and extended in build/pdfref/backtest/*_hourly.csv):\n    E1 Moon nakshatra change   E2 Moon pada change\n    For h = 1, 2, 3, 6 hours: reversal share (sign of the h hours before the event bar vs the h hours after it),\n    post-event |move| and post-event up share, each against all bars of the same hour of the week; and swing\n    points (hourly close highest/lowest within +-6 bars) within one bar of a change.\n  Change moments, daily (2000-2026; entry = last close before the event, section 6):\n    E3 Sun nakshatra change  E4 Sun pada change  E5 Mercury, E6 Venus, E7 Mars nakshatra change\n    5-session reversal, 5-session |move| vs the year's normal, and daily swing points (+-5 sessions) within one\n    session of the event.\n  All iteration-1 p-values go into one Benjamini-Hochberg family.\nIteration 2 (refinements; chosen on the first half of each data set only, then scored once on the second half):\n    R1 gandanta Moon crossings (Revati/Ashwini, Ashlesha/Magha, Jyeshtha/Mula)   R2 lord of the nakshatra entered\n    (benefic Jupiter/Venus/Mercury/Moon vs malefic Saturn/Mars/Rahu/Ketu/Sun)   R3 changes inside the COMEX pit\n    hours (08:20-13:30 ET) vs outside   R4 nakshatra nature class (fixed, movable, fierce, mixed, swift, soft,\n    sharp)   R5 Moon in a vargottama pada.\nIteration 3 (fixed after iteration 2 failed; user's zig-zag idea):\n    T  Tara bala of the Moon counted from the nakshatra of each gold karaka (Sun, Mars, Jupiter; user's karaka notes):\n       tara = ((Moon nakshatra - karaka nakshatra) mod 27) mod 9 + 1; good 2, 4, 6, 8, 9; bad 3, 5, 7; 1 janma.\n       The tara steps about once a day, so good and bad sessions alternate. Claim tested: good -> up, bad -> down;\n       one test per karaka, trained 2000-2013 and confirmed 2013-2026 (the claim is classical, so both halves count).\n    F  Moon pada and nakshatra changes on 5-minute bars (Yahoo, last 60 days): reversal over 15, 30 and 60 minutes.",
+ "made": "2026-12-18 16:23 ET",
+ "plan": "before any result was seen (iteration 1, primary tests):\n  States, daily (COMEX sessions 18:00-17:00 ET, settlement to settlement, 2000-11-20 onward; value held for most of\n  the session, 20-minute samples):\n    S1 Moon nakshatra (27)     S2 Moon pada (108)     S3 Moon navamsa sign (12)     S4 Moon pada number (1-4)\n    S5 Sun nakshatra (27)      S6 Sun pada (108)      (Sun states = calendar season; read as such)\n    For each: chi-square of up/down across categories, and split-half replication (does a category's excess up\n    share in 2000-11 to 2013-11 predict its excess in 2013-11 to 2026-12? Spearman rho, permutation p).\n  Change moments, hourly (Yahoo COMEX hourly bars, kept and extended in build/pdfref/backtest/*_hourly.csv):\n    E1 Moon nakshatra change   E2 Moon pada change\n    For h = 1, 2, 3, 6 hours: reversal share (sign of the h hours before the event bar vs the h hours after it),\n    post-event |move| and post-event up share, each against all bars of the same hour of the week; and swing\n    points (hourly close highest/lowest within +-6 bars) within one bar of a change.\n  Change moments, daily (2000-2026; entry = last close before the event, section 6):\n    E3 Sun nakshatra change  E4 Sun pada change  E5 Mercury, E6 Venus, E7 Mars nakshatra change\n    5-session reversal, 5-session |move| vs the year's normal, and daily swing points (+-5 sessions) within one\n    session of the event.\n  All iteration-1 p-values go into one Benjamini-Hochberg family.\nIteration 2 (refinements; chosen on the first half of each data set only, then scored once on the second half):\n    R1 gandanta Moon crossings (Revati/Ashwini, Ashlesha/Magha, Jyeshtha/Mula)   R2 lord of the nakshatra entered\n    (benefic Jupiter/Venus/Mercury/Moon vs malefic Saturn/Mars/Rahu/Ketu/Sun)   R3 changes inside the COMEX pit\n    hours (08:20-13:30 ET) vs outside   R4 nakshatra nature class (fixed, movable, fierce, mixed, swift, soft,\n    sharp)   R5 Moon in a vargottama pada.\nIteration 3 (fixed after iteration 2 failed; user's zig-zag idea):\n    T  Tara bala of the Moon counted from the nakshatra of each gold karaka (Sun, Mars, Jupiter; user's karaka notes):\n       tara = ((Moon nakshatra - karaka nakshatra) mod 27) mod 9 + 1; good 2, 4, 6, 8, 9; bad 3, 5, 7; 1 janma.\n       The tara steps about once a day, so good and bad sessions alternate. Claim tested: good -> up, bad -> down;\n       one test per karaka, trained 2000-2013 and confirmed 2013-2026 (the claim is classical, so both halves count).\n    F  Moon pada and nakshatra changes on 5-minute bars (Yahoo, last 60 days): reversal over 15, 30 and 60 minutes.\nSilver focus (user, 18 Dec 2026: \"check the same nakshatra pattern for silver separately\"; fixed before running):\n    Silver's rulers in TA pp.31-39 are the Moon and Jupiter, its sign Cancer. These are rulership tables, not dated\n    rules (catalogue entry: not applied as rules), so the hypotheses below are derived and stay research only:\n    V1 Moon in its own nakshatras (Rohini, Hasta, Shravana) -> silver up\n    V2 Moon in Cancer (Punarvasu 4, Pushya, Ashlesha) -> silver up\n    V3 Moon in Jupiter's nakshatras (Punarvasu, Vishakha, Purva Bhadrapada) -> silver up\n    V4 Moon's tara from Jupiter's nakshatra: good -> up, bad -> down\n    V5 hourly: silver up in the 1, 2, 3 and 6 hours after the Moon enters a V1 or V3 nakshatra\n    V6 (guard, added after seeing the table): count nakshatras >= 3 points from base on the same side in\n       both halves, against a binomial null\n    plus silver's 27-nakshatra table with both halves. Gold is shown beside each for comparison only.",
  "data": {
   "gold": {
    "daily": "2000-08-30 to 2026-12-17 (6601)",
@@ -6381,11 +6381,11 @@
       "reversal": 50.6,
       "reversal_expected": 50.4,
       "z_rev": 0.04,
-      "p_rev": 0.967,
+      "p_rev": 0.9659,
       "up_after": 47.1,
       "up_expected": 48.2,
       "z_up": -0.31,
-      "p_up": 0.7569,
+      "p_up": 0.7558,
       "vol_ratio": 0.941,
       "z_vol": -0.78,
       "p_vol": 0.4365
@@ -6393,40 +6393,40 @@
      "6": {
       "n": 165,
       "reversal": 53.9,
-      "reversal_expected": 50.1,
+      "reversal_expected": 50.0,
       "z_rev": 1.01,
-      "p_rev": 0.3138,
+      "p_rev": 0.3134,
       "up_after": 44.8,
       "up_expected": 47.9,
       "z_up": -0.81,
-      "p_up": 0.4208,
+      "p_up": 0.4197,
       "vol_ratio": 0.908,
       "z_vol": -1.39,
-      "p_vol": 0.1639
+      "p_vol": 0.1644
      },
      "12": {
       "n": 155,
       "reversal": 47.1,
       "reversal_expected": 50.0,
       "z_rev": -0.73,
-      "p_rev": 0.4669,
+      "p_rev": 0.4656,
       "up_after": 40.6,
       "up_expected": 46.2,
-      "z_up": -1.43,
-      "p_up": 0.1515,
+      "z_up": -1.44,
+      "p_up": 0.1509,
       "vol_ratio": 0.99,
       "z_vol": -0.13,
-      "p_vol": 0.8979
+      "p_vol": 0.8989
      }
     },
     "swing": {
-     "swings": 680,
+     "swings": 681,
      "swings_near_event": 3.5,
      "bars_near_event": 3.8,
      "z": -0.43,
-     "p": 0.6693
+     "p": 0.6678
     },
-    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13519)"
+    "bars": "2026-10-09 04:00 to 2026-12-18 21:13 UTC (13532)"
    },
    {
     "test": "Moon nakshatra change - gold (5-min bars, h in 5-min steps)",
@@ -6476,13 +6476,13 @@
      }
     },
     "swing": {
-     "swings": 680,
+     "swings": 681,
      "swings_near_event": 0.6,
      "bars_near_event": 0.9,
      "z": -0.98,
-     "p": 0.3276
+     "p": 0.3272
     },
-    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13519)"
+    "bars": "2026-10-09 04:00 to 2026-12-18 21:13 UTC (13532)"
    },
    {
     "test": "Moon pada change - silver (5-min bars, h in 5-min steps)",
@@ -6493,52 +6493,52 @@
       "reversal": 53.8,
       "reversal_expected": 51.6,
       "z_rev": 0.59,
-      "p_rev": 0.5565,
+      "p_rev": 0.556,
       "up_after": 45.0,
       "up_expected": 47.4,
       "z_up": -0.63,
-      "p_up": 0.5302,
+      "p_up": 0.5296,
       "vol_ratio": 1.011,
       "z_vol": 0.16,
-      "p_vol": 0.8764
+      "p_vol": 0.876
      },
      "6": {
       "n": 160,
       "reversal": 55.0,
       "reversal_expected": 51.1,
       "z_rev": 1.0,
-      "p_rev": 0.3188,
+      "p_rev": 0.3193,
       "up_after": 42.5,
-      "up_expected": 47.6,
+      "up_expected": 47.7,
       "z_up": -1.32,
-      "p_up": 0.1864,
+      "p_up": 0.1858,
       "vol_ratio": 0.993,
       "z_vol": -0.1,
-      "p_vol": 0.9177
+      "p_vol": 0.9186
      },
      "12": {
       "n": 153,
       "reversal": 51.6,
       "reversal_expected": 50.0,
       "z_rev": 0.4,
-      "p_rev": 0.6887,
+      "p_rev": 0.6889,
       "up_after": 35.9,
-      "up_expected": 45.3,
-      "z_up": -2.39,
-      "p_up": 0.0167,
+      "up_expected": 45.4,
+      "z_up": -2.4,
+      "p_up": 0.0166,
       "vol_ratio": 1.094,
       "z_vol": 1.17,
-      "p_vol": 0.2421
+      "p_vol": 0.2415
      }
     },
     "swing": {
-     "swings": 717,
+     "swings": 719,
      "swings_near_event": 5.0,
      "bars_near_event": 3.8,
-     "z": 1.69,
-     "p": 0.0905
+     "z": 1.68,
+     "p": 0.0926
     },
-    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13515)"
+    "bars": "2026-10-09 04:00 to 2026-12-18 21:13 UTC (13528)"
    },
    {
     "test": "Moon nakshatra change - silver (5-min bars, h in 5-min steps)",
@@ -6588,13 +6588,13 @@
      }
     },
     "swing": {
-     "swings": 717,
+     "swings": 719,
      "swings_near_event": 1.3,
      "bars_near_event": 0.9,
-     "z": 0.9,
-     "p": 0.3707
+     "z": 0.89,
+     "p": 0.3735
     },
-    "bars": "2026-10-09 04:00 to 2026-12-18 20:05 UTC (13515)"
+    "bars": "2026-10-09 04:00 to 2026-12-18 21:13 UTC (13528)"
    }
   ],
   "this_week": {
@@ -6642,6 +6642,1251 @@
    "seen": "gold 55.0% vs 51.3% in 2000-2013 (p 0.024), then 52.9% vs 51.7% in 2013-2026 (p 0.27); silver the same shape",
    "check": "COMEX sessions from 19 Dec 2026 to 18 Dec 2027",
    "passes_if": "good minus bad at least 3 points on gold with one-sided p < 0.05"
+  },
+  {
+   "lead": "Silver by Moon nakshatra: Uttara Bhadrapada and Chitra sessions up more often; Pushya, Jyeshtha, Mrigashira and Hasta less often",
+   "seen": "the six nakshatras at least 3 points from base on the same side in both 2000-2013 and 2013-2026; 6 found vs 3.5 by chance (p 0.13), so not significant",
+   "check": "COMEX silver sessions from 19 Dec 2026 onward; about 55 such sessions a year, so judge after two years (Dec 2028)",
+   "passes_if": "the two 'up' nakshatras beat base and the four 'down' ones fall below it, pooled, each side with one-sided p < 0.05"
   }
- ]
+ ],
+ "silver_focus": {
+  "note": "Derived from TA rulership tables (silver: Moon, Jupiter; Cancer), not from dated rules; research only.",
+  "states": [
+   {
+    "test": "V1 Moon in its own nakshatras (Rohini, Hasta, Shravana)",
+    "silver 2000-2013": {
+     "n": 366,
+     "up": 49.7,
+     "expected": 54.3,
+     "z": -1.76,
+     "p_up": 0.9605
+    },
+    "silver 2013-2026": {
+     "n": 370,
+     "up": 54.3,
+     "expected": 51.6,
+     "z": 1.05,
+     "p_up": 0.1458
+    },
+    "silver all": {
+     "n": 736,
+     "up": 52.0,
+     "expected": 52.9,
+     "z": -0.49,
+     "p_up": 0.6865
+    },
+    "gold 2000-2013": {
+     "n": 364,
+     "up": 51.4,
+     "expected": 53.8,
+     "z": -0.93,
+     "p_up": 0.8238
+    },
+    "gold 2013-2026": {
+     "n": 370,
+     "up": 53.8,
+     "expected": 52.4,
+     "z": 0.53,
+     "p_up": 0.2992
+    },
+    "gold all": {
+     "n": 734,
+     "up": 52.6,
+     "expected": 53.1,
+     "z": -0.28,
+     "p_up": 0.6103
+    },
+    "silver_test_half_q": 0.2916
+   },
+   {
+    "test": "V2 Moon in Cancer (Punarvasu 4, Pushya, Ashlesha)",
+    "silver 2000-2013": {
+     "n": 269,
+     "up": 53.5,
+     "expected": 54.4,
+     "z": -0.3,
+     "p_up": 0.6169
+    },
+    "silver 2013-2026": {
+     "n": 279,
+     "up": 48.4,
+     "expected": 51.6,
+     "z": -1.08,
+     "p_up": 0.8602
+    },
+    "silver all": {
+     "n": 548,
+     "up": 50.9,
+     "expected": 53.0,
+     "z": -0.98,
+     "p_up": 0.8368
+    },
+    "gold 2000-2013": {
+     "n": 271,
+     "up": 53.9,
+     "expected": 53.7,
+     "z": 0.04,
+     "p_up": 0.4823
+    },
+    "gold 2013-2026": {
+     "n": 275,
+     "up": 51.6,
+     "expected": 52.3,
+     "z": -0.23,
+     "p_up": 0.5917
+    },
+    "gold all": {
+     "n": 546,
+     "up": 52.7,
+     "expected": 53.0,
+     "z": -0.13,
+     "p_up": 0.5531
+    },
+    "silver_test_half_q": 0.8602
+   },
+   {
+    "test": "V3 Moon in Jupiter's nakshatras (Punarvasu, Vishakha, Purva Bhadrapada)",
+    "silver 2000-2013": {
+     "n": 369,
+     "up": 55.6,
+     "expected": 54.3,
+     "z": 0.5,
+     "p_up": 0.3093
+    },
+    "silver 2013-2026": {
+     "n": 358,
+     "up": 51.1,
+     "expected": 51.6,
+     "z": -0.18,
+     "p_up": 0.5732
+    },
+    "silver all": {
+     "n": 727,
+     "up": 53.4,
+     "expected": 53.0,
+     "z": 0.22,
+     "p_up": 0.4113
+    },
+    "gold 2000-2013": {
+     "n": 365,
+     "up": 54.5,
+     "expected": 53.7,
+     "z": 0.31,
+     "p_up": 0.3795
+    },
+    "gold 2013-2026": {
+     "n": 358,
+     "up": 53.1,
+     "expected": 52.3,
+     "z": 0.29,
+     "p_up": 0.3854
+    },
+    "gold all": {
+     "n": 723,
+     "up": 53.8,
+     "expected": 53.0,
+     "z": 0.42,
+     "p_up": 0.3362
+    },
+    "silver_test_half_q": 0.7643
+   }
+  ],
+  "tara_from_jupiter": {
+   "test": "V4 Moon's tara from Jupiter's nakshatra (good up, bad down)",
+   "silver 2000-2013": {
+    "good_n": 1794,
+    "good_up": 54.9,
+    "bad_n": 1079,
+    "bad_up": 54.8,
+    "z": 0.07,
+    "p_one_sided": 0.4725
+   },
+   "silver 2013-2026": {
+    "good_n": 1826,
+    "good_up": 52.6,
+    "bad_n": 1085,
+    "bad_up": 50.4,
+    "z": 1.13,
+    "p_one_sided": 0.1298
+   },
+   "silver all": {
+    "good_n": 3620,
+    "good_up": 53.7,
+    "bad_n": 2164,
+    "bad_up": 52.6,
+    "z": 0.84,
+    "p_one_sided": 0.1999
+   },
+   "gold 2000-2013": {
+    "good_n": 1786,
+    "good_up": 54.6,
+    "bad_n": 1069,
+    "bad_up": 53.9,
+    "z": 0.37,
+    "p_one_sided": 0.3564
+   },
+   "gold 2013-2026": {
+    "good_n": 1824,
+    "good_up": 53.1,
+    "bad_n": 1081,
+    "bad_up": 51.1,
+    "z": 1.05,
+    "p_one_sided": 0.1477
+   },
+   "gold all": {
+    "good_n": 3610,
+    "good_up": 53.8,
+    "bad_n": 2150,
+    "bad_up": 52.5,
+    "z": 1.0,
+    "p_one_sided": 0.1589
+   },
+   "silver_test_half_q": 0.2916
+  },
+  "hourly": [
+   {
+    "test": "V5 Moon enters its own nakshatra - silver",
+    "events_in_bars": 62,
+    "horizons": {
+     "1": {
+      "n": 55,
+      "reversal": 50.9,
+      "reversal_expected": 49.7,
+      "z_rev": 0.18,
+      "p_rev": 0.8557,
+      "up_after": 50.9,
+      "up_expected": 51.1,
+      "z_up": -0.03,
+      "p_up": 0.9796,
+      "vol_ratio": 0.972,
+      "z_vol": -0.22,
+      "p_vol": 0.8292
+     },
+     "2": {
+      "n": 53,
+      "reversal": 56.6,
+      "reversal_expected": 49.1,
+      "z_rev": 1.1,
+      "p_rev": 0.2722,
+      "up_after": 49.1,
+      "up_expected": 51.7,
+      "z_up": -0.39,
+      "p_up": 0.6939,
+      "vol_ratio": 0.853,
+      "z_vol": -1.01,
+      "p_vol": 0.3123
+     },
+     "3": {
+      "n": 46,
+      "reversal": 47.8,
+      "reversal_expected": 49.1,
+      "z_rev": -0.17,
+      "p_rev": 0.8655,
+      "up_after": 43.5,
+      "up_expected": 50.1,
+      "z_up": -0.91,
+      "p_up": 0.3647,
+      "vol_ratio": 0.937,
+      "z_vol": -0.37,
+      "p_vol": 0.7109
+     },
+     "6": {
+      "n": 30,
+      "reversal": 40.0,
+      "reversal_expected": 45.7,
+      "z_rev": -0.65,
+      "p_rev": 0.5156,
+      "up_after": 50.0,
+      "up_expected": 46.0,
+      "z_up": 0.46,
+      "p_up": 0.6486,
+      "vol_ratio": 0.794,
+      "z_vol": -2.58,
+      "p_vol": 0.0098
+     }
+    },
+    "swing": {
+     "swings": 774,
+     "swings_near_event": 1.6,
+     "bars_near_event": 1.5,
+     "z": 0.23,
+     "p": 0.8205
+    }
+   },
+   {
+    "test": "V5 Moon enters its own nakshatra - gold",
+    "events_in_bars": 62,
+    "horizons": {
+     "1": {
+      "n": 56,
+      "reversal": 50.0,
+      "reversal_expected": 52.0,
+      "z_rev": -0.3,
+      "p_rev": 0.7631,
+      "up_after": 60.7,
+      "up_expected": 51.0,
+      "z_up": 1.46,
+      "p_up": 0.1436,
+      "vol_ratio": 0.99,
+      "z_vol": -0.09,
+      "p_vol": 0.9245
+     },
+     "2": {
+      "n": 52,
+      "reversal": 53.8,
+      "reversal_expected": 48.6,
+      "z_rev": 0.76,
+      "p_rev": 0.4455,
+      "up_after": 50.0,
+      "up_expected": 52.3,
+      "z_up": -0.34,
+      "p_up": 0.7335,
+      "vol_ratio": 0.95,
+      "z_vol": -0.32,
+      "p_vol": 0.7476
+     },
+     "3": {
+      "n": 46,
+      "reversal": 58.7,
+      "reversal_expected": 50.3,
+      "z_rev": 1.16,
+      "p_rev": 0.2464,
+      "up_after": 52.2,
+      "up_expected": 50.6,
+      "z_up": 0.22,
+      "p_up": 0.8251,
+      "vol_ratio": 1.175,
+      "z_vol": 0.84,
+      "p_vol": 0.401
+     },
+     "6": {
+      "n": 29,
+      "reversal": 48.3,
+      "reversal_expected": 46.5,
+      "z_rev": 0.19,
+      "p_rev": 0.8483,
+      "up_after": 69.0,
+      "up_expected": 50.7,
+      "z_up": 2.0,
+      "p_up": 0.0451,
+      "vol_ratio": 0.769,
+      "z_vol": -1.18,
+      "p_vol": 0.2395
+     }
+    },
+    "swing": {
+     "swings": 739,
+     "swings_near_event": 1.4,
+     "bars_near_event": 1.4,
+     "z": -0.12,
+     "p": 0.9009
+    }
+   },
+   {
+    "test": "V5 Moon enters a Jupiter nakshatra - silver",
+    "events_in_bars": 61,
+    "horizons": {
+     "1": {
+      "n": 56,
+      "reversal": 60.7,
+      "reversal_expected": 49.3,
+      "z_rev": 1.71,
+      "p_rev": 0.0872,
+      "up_after": 48.2,
+      "up_expected": 52.7,
+      "z_up": -0.67,
+      "p_up": 0.5048,
+      "vol_ratio": 0.771,
+      "z_vol": -2.62,
+      "p_vol": 0.0087
+     },
+     "2": {
+      "n": 48,
+      "reversal": 47.9,
+      "reversal_expected": 49.6,
+      "z_rev": -0.24,
+      "p_rev": 0.8125,
+      "up_after": 43.8,
+      "up_expected": 52.7,
+      "z_up": -1.25,
+      "p_up": 0.2108,
+      "vol_ratio": 0.818,
+      "z_vol": -1.65,
+      "p_vol": 0.0989
+     },
+     "3": {
+      "n": 42,
+      "reversal": 47.6,
+      "reversal_expected": 49.6,
+      "z_rev": -0.26,
+      "p_rev": 0.7946,
+      "up_after": 52.4,
+      "up_expected": 52.7,
+      "z_up": -0.04,
+      "p_up": 0.967,
+      "vol_ratio": 0.781,
+      "z_vol": -2.34,
+      "p_vol": 0.0192
+     },
+     "6": {
+      "n": 31,
+      "reversal": 67.7,
+      "reversal_expected": 48.8,
+      "z_rev": 2.12,
+      "p_rev": 0.0344,
+      "up_after": 48.4,
+      "up_expected": 51.2,
+      "z_up": -0.31,
+      "p_up": 0.7566,
+      "vol_ratio": 0.655,
+      "z_vol": -3.52,
+      "p_vol": 0.0004
+     }
+    },
+    "swing": {
+     "swings": 774,
+     "swings_near_event": 1.6,
+     "bars_near_event": 1.4,
+     "z": 0.31,
+     "p": 0.7596
+    }
+   },
+   {
+    "test": "V5 Moon enters a Jupiter nakshatra - gold",
+    "events_in_bars": 61,
+    "horizons": {
+     "1": {
+      "n": 58,
+      "reversal": 51.7,
+      "reversal_expected": 49.8,
+      "z_rev": 0.29,
+      "p_rev": 0.769,
+      "up_after": 37.9,
+      "up_expected": 51.9,
+      "z_up": -2.13,
+      "p_up": 0.0329,
+      "vol_ratio": 0.72,
+      "z_vol": -3.58,
+      "p_vol": 0.0003
+     },
+     "2": {
+      "n": 51,
+      "reversal": 52.9,
+      "reversal_expected": 48.5,
+      "z_rev": 0.64,
+      "p_rev": 0.5195,
+      "up_after": 47.1,
+      "up_expected": 53.5,
+      "z_up": -0.93,
+      "p_up": 0.3526,
+      "vol_ratio": 0.751,
+      "z_vol": -2.96,
+      "p_vol": 0.003
+     },
+     "3": {
+      "n": 42,
+      "reversal": 54.8,
+      "reversal_expected": 49.2,
+      "z_rev": 0.73,
+      "p_rev": 0.4664,
+      "up_after": 45.2,
+      "up_expected": 52.2,
+      "z_up": -0.91,
+      "p_up": 0.3652,
+      "vol_ratio": 0.721,
+      "z_vol": -3.26,
+      "p_vol": 0.0011
+     },
+     "6": {
+      "n": 31,
+      "reversal": 54.8,
+      "reversal_expected": 48.6,
+      "z_rev": 0.7,
+      "p_rev": 0.4864,
+      "up_after": 51.6,
+      "up_expected": 53.4,
+      "z_up": -0.2,
+      "p_up": 0.8377,
+      "vol_ratio": 0.876,
+      "z_vol": -1.14,
+      "p_vol": 0.2557
+     }
+    },
+    "swing": {
+     "swings": 739,
+     "swings_near_event": 1.5,
+     "bars_near_event": 1.4,
+     "z": 0.17,
+     "p": 0.8657
+    }
+   }
+  ],
+  "nakshatra_table": {
+   "silver": {
+    "Ashwini": {
+     "2000-2013": {
+      "n": 120,
+      "up": 53.3,
+      "expected": 54.0
+     },
+     "2013-2026": {
+      "n": 120,
+      "up": 53.3,
+      "expected": 51.8
+     },
+     "same_side_both_halves": false
+    },
+    "Bharani": {
+     "2000-2013": {
+      "n": 122,
+      "up": 51.6,
+      "expected": 54.2
+     },
+     "2013-2026": {
+      "n": 120,
+      "up": 53.3,
+      "expected": 51.6
+     },
+     "same_side_both_halves": false
+    },
+    "Krittika": {
+     "2000-2013": {
+      "n": 122,
+      "up": 46.7,
+      "expected": 54.0
+     },
+     "2013-2026": {
+      "n": 117,
+      "up": 51.3,
+      "expected": 51.6
+     },
+     "same_side_both_halves": true
+    },
+    "Rohini": {
+     "2000-2013": {
+      "n": 125,
+      "up": 48.0,
+      "expected": 54.1
+     },
+     "2013-2026": {
+      "n": 124,
+      "up": 56.5,
+      "expected": 51.5
+     },
+     "same_side_both_halves": false
+    },
+    "Mrigashira": {
+     "2000-2013": {
+      "n": 121,
+      "up": 50.4,
+      "expected": 54.3
+     },
+     "2013-2026": {
+      "n": 115,
+      "up": 47.0,
+      "expected": 51.9
+     },
+     "same_side_both_halves": true
+    },
+    "Ardra": {
+     "2000-2013": {
+      "n": 120,
+      "up": 61.7,
+      "expected": 54.4
+     },
+     "2013-2026": {
+      "n": 122,
+      "up": 53.3,
+      "expected": 51.5
+     },
+     "same_side_both_halves": true
+    },
+    "Punarvasu": {
+     "2000-2013": {
+      "n": 128,
+      "up": 51.6,
+      "expected": 54.4
+     },
+     "2013-2026": {
+      "n": 115,
+      "up": 49.6,
+      "expected": 51.7
+     },
+     "same_side_both_halves": true
+    },
+    "Pushya": {
+     "2000-2013": {
+      "n": 114,
+      "up": 49.1,
+      "expected": 54.4
+     },
+     "2013-2026": {
+      "n": 133,
+      "up": 45.9,
+      "expected": 51.7
+     },
+     "same_side_both_halves": true
+    },
+    "Ashlesha": {
+     "2000-2013": {
+      "n": 117,
+      "up": 52.1,
+      "expected": 54.3
+     },
+     "2013-2026": {
+      "n": 128,
+      "up": 50.0,
+      "expected": 51.5
+     },
+     "same_side_both_halves": true
+    },
+    "Magha": {
+     "2000-2013": {
+      "n": 120,
+      "up": 63.3,
+      "expected": 54.1
+     },
+     "2013-2026": {
+      "n": 119,
+      "up": 51.3,
+      "expected": 51.6
+     },
+     "same_side_both_halves": false
+    },
+    "Purva Phalguni": {
+     "2000-2013": {
+      "n": 121,
+      "up": 56.2,
+      "expected": 54.5
+     },
+     "2013-2026": {
+      "n": 130,
+      "up": 44.6,
+      "expected": 51.8
+     },
+     "same_side_both_halves": false
+    },
+    "Uttara Phalguni": {
+     "2000-2013": {
+      "n": 116,
+      "up": 51.7,
+      "expected": 54.5
+     },
+     "2013-2026": {
+      "n": 119,
+      "up": 55.5,
+      "expected": 51.9
+     },
+     "same_side_both_halves": false
+    },
+    "Hasta": {
+     "2000-2013": {
+      "n": 117,
+      "up": 50.4,
+      "expected": 54.5
+     },
+     "2013-2026": {
+      "n": 127,
+      "up": 48.0,
+      "expected": 51.5
+     },
+     "same_side_both_halves": true
+    },
+    "Chitra": {
+     "2000-2013": {
+      "n": 117,
+      "up": 59.0,
+      "expected": 54.5
+     },
+     "2013-2026": {
+      "n": 119,
+      "up": 56.3,
+      "expected": 51.6
+     },
+     "same_side_both_halves": true
+    },
+    "Swati": {
+     "2000-2013": {
+      "n": 111,
+      "up": 50.5,
+      "expected": 54.4
+     },
+     "2013-2026": {
+      "n": 129,
+      "up": 55.8,
+      "expected": 51.5
+     },
+     "same_side_both_halves": false
+    },
+    "Vishakha": {
+     "2000-2013": {
+      "n": 112,
+      "up": 53.6,
+      "expected": 54.3
+     },
+     "2013-2026": {
+      "n": 126,
+      "up": 51.6,
+      "expected": 51.6
+     },
+     "same_side_both_halves": true
+    },
+    "Anuradha": {
+     "2000-2013": {
+      "n": 124,
+      "up": 58.9,
+      "expected": 54.1
+     },
+     "2013-2026": {
+      "n": 116,
+      "up": 50.0,
+      "expected": 51.6
+     },
+     "same_side_both_halves": false
+    },
+    "Jyeshtha": {
+     "2000-2013": {
+      "n": 117,
+      "up": 47.0,
+      "expected": 54.4
+     },
+     "2013-2026": {
+      "n": 124,
+      "up": 46.8,
+      "expected": 51.7
+     },
+     "same_side_both_halves": true
+    },
+    "Mula": {
+     "2000-2013": {
+      "n": 126,
+      "up": 56.3,
+      "expected": 54.3
+     },
+     "2013-2026": {
+      "n": 124,
+      "up": 52.4,
+      "expected": 51.7
+     },
+     "same_side_both_halves": true
+    },
+    "Purva Ashadha": {
+     "2000-2013": {
+      "n": 113,
+      "up": 59.3,
+      "expected": 54.2
+     },
+     "2013-2026": {
+      "n": 123,
+      "up": 50.4,
+      "expected": 51.5
+     },
+     "same_side_both_halves": false
+    },
+    "Uttara Ashadha": {
+     "2000-2013": {
+      "n": 119,
+      "up": 52.1,
+      "expected": 54.5
+     },
+     "2013-2026": {
+      "n": 118,
+      "up": 50.8,
+      "expected": 51.7
+     },
+     "same_side_both_halves": true
+    },
+    "Shravana": {
+     "2000-2013": {
+      "n": 124,
+      "up": 50.8,
+      "expected": 54.2
+     },
+     "2013-2026": {
+      "n": 119,
+      "up": 58.8,
+      "expected": 51.7
+     },
+     "same_side_both_halves": false
+    },
+    "Dhanishta": {
+     "2000-2013": {
+      "n": 124,
+      "up": 49.2,
+      "expected": 54.1
+     },
+     "2013-2026": {
+      "n": 123,
+      "up": 55.3,
+      "expected": 51.7
+     },
+     "same_side_both_halves": false
+    },
+    "Shatabhisha": {
+     "2000-2013": {
+      "n": 120,
+      "up": 57.5,
+      "expected": 54.2
+     },
+     "2013-2026": {
+      "n": 117,
+      "up": 48.7,
+      "expected": 51.8
+     },
+     "same_side_both_halves": false
+    },
+    "Purva Bhadrapada": {
+     "2000-2013": {
+      "n": 129,
+      "up": 61.2,
+      "expected": 54.2
+     },
+     "2013-2026": {
+      "n": 117,
+      "up": 52.1,
+      "expected": 51.6
+     },
+     "same_side_both_halves": true
+    },
+    "Uttara Bhadrapada": {
+     "2000-2013": {
+      "n": 115,
+      "up": 63.5,
+      "expected": 54.4
+     },
+     "2013-2026": {
+      "n": 115,
+      "up": 56.5,
+      "expected": 51.6
+     },
+     "same_side_both_halves": true
+    },
+    "Revati": {
+     "2000-2013": {
+      "n": 128,
+      "up": 60.2,
+      "expected": 54.4
+     },
+     "2013-2026": {
+      "n": 121,
+      "up": 50.4,
+      "expected": 51.7
+     },
+     "same_side_both_halves": false
+    }
+   },
+   "gold": {
+    "Ashwini": {
+     "2000-2013": {
+      "n": 120,
+      "up": 54.2,
+      "expected": 53.6
+     },
+     "2013-2026": {
+      "n": 119,
+      "up": 54.6,
+      "expected": 52.6
+     },
+     "same_side_both_halves": true
+    },
+    "Bharani": {
+     "2000-2013": {
+      "n": 122,
+      "up": 53.3,
+      "expected": 53.8
+     },
+     "2013-2026": {
+      "n": 120,
+      "up": 52.5,
+      "expected": 52.3
+     },
+     "same_side_both_halves": false
+    },
+    "Krittika": {
+     "2000-2013": {
+      "n": 122,
+      "up": 47.5,
+      "expected": 53.6
+     },
+     "2013-2026": {
+      "n": 118,
+      "up": 55.9,
+      "expected": 52.3
+     },
+     "same_side_both_halves": false
+    },
+    "Rohini": {
+     "2000-2013": {
+      "n": 124,
+      "up": 49.2,
+      "expected": 53.7
+     },
+     "2013-2026": {
+      "n": 124,
+      "up": 58.1,
+      "expected": 52.4
+     },
+     "same_side_both_halves": false
+    },
+    "Mrigashira": {
+     "2000-2013": {
+      "n": 119,
+      "up": 49.6,
+      "expected": 53.9
+     },
+     "2013-2026": {
+      "n": 115,
+      "up": 47.8,
+      "expected": 52.4
+     },
+     "same_side_both_halves": true
+    },
+    "Ardra": {
+     "2000-2013": {
+      "n": 119,
+      "up": 53.8,
+      "expected": 53.7
+     },
+     "2013-2026": {
+      "n": 122,
+      "up": 57.4,
+      "expected": 52.3
+     },
+     "same_side_both_halves": true
+    },
+    "Punarvasu": {
+     "2000-2013": {
+      "n": 127,
+      "up": 49.6,
+      "expected": 53.7
+     },
+     "2013-2026": {
+      "n": 115,
+      "up": 53.0,
+      "expected": 52.4
+     },
+     "same_side_both_halves": false
+    },
+    "Pushya": {
+     "2000-2013": {
+      "n": 115,
+      "up": 52.2,
+      "expected": 53.8
+     },
+     "2013-2026": {
+      "n": 132,
+      "up": 48.5,
+      "expected": 52.3
+     },
+     "same_side_both_halves": true
+    },
+    "Ashlesha": {
+     "2000-2013": {
+      "n": 119,
+      "up": 57.1,
+      "expected": 53.6
+     },
+     "2013-2026": {
+      "n": 124,
+      "up": 52.4,
+      "expected": 52.2
+     },
+     "same_side_both_halves": true
+    },
+    "Magha": {
+     "2000-2013": {
+      "n": 119,
+      "up": 52.9,
+      "expected": 53.4
+     },
+     "2013-2026": {
+      "n": 118,
+      "up": 50.8,
+      "expected": 52.0
+     },
+     "same_side_both_halves": true
+    },
+    "Purva Phalguni": {
+     "2000-2013": {
+      "n": 121,
+      "up": 53.7,
+      "expected": 53.6
+     },
+     "2013-2026": {
+      "n": 131,
+      "up": 45.8,
+      "expected": 52.3
+     },
+     "same_side_both_halves": false
+    },
+    "Uttara Phalguni": {
+     "2000-2013": {
+      "n": 115,
+      "up": 53.9,
+      "expected": 53.8
+     },
+     "2013-2026": {
+      "n": 118,
+      "up": 55.1,
+      "expected": 52.7
+     },
+     "same_side_both_halves": true
+    },
+    "Hasta": {
+     "2000-2013": {
+      "n": 116,
+      "up": 56.0,
+      "expected": 53.7
+     },
+     "2013-2026": {
+      "n": 128,
+      "up": 49.2,
+      "expected": 52.2
+     },
+     "same_side_both_halves": false
+    },
+    "Chitra": {
+     "2000-2013": {
+      "n": 115,
+      "up": 56.5,
+      "expected": 53.7
+     },
+     "2013-2026": {
+      "n": 121,
+      "up": 54.5,
+      "expected": 52.5
+     },
+     "same_side_both_halves": true
+    },
+    "Swati": {
+     "2000-2013": {
+      "n": 109,
+      "up": 53.2,
+      "expected": 53.8
+     },
+     "2013-2026": {
+      "n": 129,
+      "up": 55.0,
+      "expected": 52.1
+     },
+     "same_side_both_halves": false
+    },
+    "Vishakha": {
+     "2000-2013": {
+      "n": 111,
+      "up": 51.4,
+      "expected": 53.7
+     },
+     "2013-2026": {
+      "n": 126,
+      "up": 57.1,
+      "expected": 52.1
+     },
+     "same_side_both_halves": false
+    },
+    "Anuradha": {
+     "2000-2013": {
+      "n": 122,
+      "up": 55.7,
+      "expected": 53.6
+     },
+     "2013-2026": {
+      "n": 114,
+      "up": 55.3,
+      "expected": 52.3
+     },
+     "same_side_both_halves": true
+    },
+    "Jyeshtha": {
+     "2000-2013": {
+      "n": 115,
+      "up": 55.7,
+      "expected": 53.8
+     },
+     "2013-2026": {
+      "n": 123,
+      "up": 42.3,
+      "expected": 52.3
+     },
+     "same_side_both_halves": false
+    },
+    "Mula": {
+     "2000-2013": {
+      "n": 124,
+      "up": 54.8,
+      "expected": 54.0
+     },
+     "2013-2026": {
+      "n": 124,
+      "up": 56.5,
+      "expected": 52.4
+     },
+     "same_side_both_halves": true
+    },
+    "Purva Ashadha": {
+     "2000-2013": {
+      "n": 109,
+      "up": 57.8,
+      "expected": 53.8
+     },
+     "2013-2026": {
+      "n": 123,
+      "up": 54.5,
+      "expected": 52.4
+     },
+     "same_side_both_halves": true
+    },
+    "Uttara Ashadha": {
+     "2000-2013": {
+      "n": 120,
+      "up": 52.5,
+      "expected": 54.1
+     },
+     "2013-2026": {
+      "n": 118,
+      "up": 50.8,
+      "expected": 52.4
+     },
+     "same_side_both_halves": true
+    },
+    "Shravana": {
+     "2000-2013": {
+      "n": 124,
+      "up": 49.2,
+      "expected": 53.9
+     },
+     "2013-2026": {
+      "n": 118,
+      "up": 54.2,
+      "expected": 52.6
+     },
+     "same_side_both_halves": false
+    },
+    "Dhanishta": {
+     "2000-2013": {
+      "n": 123,
+      "up": 48.0,
+      "expected": 53.7
+     },
+     "2013-2026": {
+      "n": 122,
+      "up": 51.6,
+      "expected": 52.3
+     },
+     "same_side_both_halves": true
+    },
+    "Shatabhisha": {
+     "2000-2013": {
+      "n": 121,
+      "up": 52.1,
+      "expected": 53.9
+     },
+     "2013-2026": {
+      "n": 117,
+      "up": 51.3,
+      "expected": 52.5
+     },
+     "same_side_both_halves": true
+    },
+    "Purva Bhadrapada": {
+     "2000-2013": {
+      "n": 127,
+      "up": 62.2,
+      "expected": 53.8
+     },
+     "2013-2026": {
+      "n": 117,
+      "up": 48.7,
+      "expected": 52.4
+     },
+     "same_side_both_halves": false
+    },
+    "Uttara Bhadrapada": {
+     "2000-2013": {
+      "n": 116,
+      "up": 61.2,
+      "expected": 54.0
+     },
+     "2013-2026": {
+      "n": 117,
+      "up": 55.6,
+      "expected": 52.6
+     },
+     "same_side_both_halves": true
+    },
+    "Revati": {
+     "2000-2013": {
+      "n": 129,
+      "up": 58.9,
+      "expected": 54.0
+     },
+     "2013-2026": {
+      "n": 120,
+      "up": 45.8,
+      "expected": 52.7
+     },
+     "same_side_both_halves": false
+    }
+   }
+  },
+  "tail_consistency": {
+   "silver": {
+    "gap_points": 3.0,
+    "consistent": 6,
+    "expected_by_chance": 3.5,
+    "p": 0.131,
+    "nakshatras": [
+     {
+      "nakshatra": "Mrigashira",
+      "first": -3.9,
+      "second": -4.9
+     },
+     {
+      "nakshatra": "Pushya",
+      "first": -5.3,
+      "second": -5.8
+     },
+     {
+      "nakshatra": "Hasta",
+      "first": -4.1,
+      "second": -3.5
+     },
+     {
+      "nakshatra": "Chitra",
+      "first": 4.5,
+      "second": 4.7
+     },
+     {
+      "nakshatra": "Jyeshtha",
+      "first": -7.4,
+      "second": -4.9
+     },
+     {
+      "nakshatra": "Uttara Bhadrapada",
+      "first": 9.1,
+      "second": 4.9
+     }
+    ]
+   },
+   "gold": {
+    "gap_points": 3.0,
+    "consistent": 2,
+    "expected_by_chance": 3.5,
+    "p": 0.886,
+    "nakshatras": [
+     {
+      "nakshatra": "Mrigashira",
+      "first": -4.3,
+      "second": -4.6
+     },
+     {
+      "nakshatra": "Uttara Bhadrapada",
+      "first": 7.2,
+      "second": 3.0
+     }
+    ]
+   }
+  }
+ }
 }

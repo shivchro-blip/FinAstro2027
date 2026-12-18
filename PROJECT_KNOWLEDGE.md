@@ -2215,6 +2215,16 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
 - **This week's zig-zag:** the tara from the Sun gives 3 of 5 sessions. Nothing studied explains it.
 - **A bug was found and fixed during the study:** a 46-sample session majority could tie and pick the earlier value. Sampling now uses 69 samples, so ties cannot occur; the verdicts did not change.
 - **Forward checks** were written down before later data existed (in the output's `forward_checks`): the silver 5-minute lead, around mid-February 2027, and the tara-from-Sun lead, on 2027 sessions. Neither is a rule.
+- **Silver on its own (user, 18 Dec 2026: "check the same nakshatra pattern for silver separately"; `silver_focus` in the output).** Silver-specific checks V1–V5 were taken from the TA rulership tables (silver: Moon, Jupiter, Cancer) for research only, not as rules, and were fixed before the run. All are at chance; the lowest test-half q is 0.29.
+  - V1 Moon in its own nakshatras (Rohini, Hasta, Shravana): silver up 49.7% vs 54.3% in 2000–2013, then 54.3% vs 51.6% in 2013–2026. The sign flips.
+  - V2 Moon in Cancer: 53.5% vs 54.4%, then 48.4% vs 51.6%. Below base, the opposite of the idea.
+  - V3 Moon in Jupiter's nakshatras: 55.6% vs 54.3%, then 51.1% vs 51.6%.
+  - V4 Moon's tara from Jupiter's nakshatra: good 52.6% vs bad 50.4% in 2013–2026 (p 0.13).
+  - V5 hourly, Moon entering its own or Jupiter's nakshatras (about 60 entries): silver at chance at 1–6 hours. Gold showed two uncorrected blips (p 0.03 and 0.045) among 16 hourly tests.
+  - **Silver's 27-nakshatra table by half:** 14 of 27 stay on the same side, which is chance. Six are at least 3 points from base, on the same side, in both halves: Uttara Bhadrapada (+9.1, +4.9) and Chitra (+4.5, +4.7) above; Pushya, Jyeshtha, Mrigashira and Hasta below.
+    - A binomial null expects 3.5 such nakshatras (p 0.13), so this is not significant. Gold has 2 (p 0.89).
+    - Hasta (a Moon nakshatra) and Pushya (Cancer) fall on the down side, against the rulership idea.
+    - The six are registered as a third forward check, to judge in Dec 2028 (about 55 such sessions a year).
 
 ## 8. Open items
 
@@ -2228,7 +2238,7 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
   - New rules to test (as outside forecasts): **sonimaharshi1999/JyotishTrader** (Hora, Rahu Kaal, Muhurta rules; hora and Rahu Kaal tested on 18 Dec 2026 on 13,745 GC=F hourly bars, Jul 2024 – Dec 2026, New York and Mumbai: at chance, BUY horas up 50.9–51.3% vs 51.3%, Rahu Kaal volatility 0.98–1.06× the same clock hour; `build/pdfref/gold_daytrade_check_2026-12-18_ET.json`; Muhurta scores not tested) and **rajmohan-mfos/Astro-app** (KP rules, Gann aspect calendar, Vikas and Saptarsh rules on Nifty and COMEX gold/silver; its own result: no edge, 0 of 31 rules survive Bonferroni).
   - Trading: Astro-app's price-only volatility model (recent high-low ranges, no astrology; about 60% right on wider/narrower sessions out of sample) is the one component anyone found to work.
   - Not used: financial-astrology-research/* (Western, out of scope), VedAstro.Python (needs their online API), ludmila-abd/astrology-vs-alpha (a teaching notebook). quant-trading-math was added on 12 Dec and removed on 13 Dec at the user's request.
-- **Forward checks from the nakshatra and pada study** (`tools/nakshatra_pada_study.py`, `forward_checks`): silver after Moon pada changes on 5-minute bars (about mid-February 2027, once 150 new changes have accumulated), and the Moon's tara from the Sun on 2027 sessions. Score each only on data after 18 Dec 2026.
+- **Forward checks from the nakshatra and pada study** (`tools/nakshatra_pada_study.py`, `forward_checks`): silver after Moon pada changes on 5-minute bars (about mid-February 2027, once 150 new changes have accumulated), the Moon's tara from the Sun on 2027 sessions, and silver's six same-side nakshatras (judge in Dec 2028). Score each only on data after 18 Dec 2026.
 - 26-year backtests are done (`*_backtest_2000-11-20_to_2026-11-20_ET.*`). The astronomy layers for 2000–2024 are git-ignored and rebuilt on demand, which takes about 10 s per year.
 
 ## 9. Rebuild

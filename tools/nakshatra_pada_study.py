@@ -33,6 +33,17 @@ Iteration 3 (fixed after iteration 2 failed; user's zig-zag idea):
        The tara steps about once a day, so good and bad sessions alternate. Claim tested: good -> up, bad -> down;
        one test per karaka, trained 2000-2013 and confirmed 2013-2026 (the claim is classical, so both halves count).
     F  Moon pada and nakshatra changes on 5-minute bars (Yahoo, last 60 days): reversal over 15, 30 and 60 minutes.
+Silver focus (user, 18 Dec 2026: "check the same nakshatra pattern for silver separately"; fixed before running):
+    Silver's rulers in TA pp.31-39 are the Moon and Jupiter, its sign Cancer. These are rulership tables, not dated
+    rules (catalogue entry: not applied as rules), so the hypotheses below are derived and stay research only:
+    V1 Moon in its own nakshatras (Rohini, Hasta, Shravana) -> silver up
+    V2 Moon in Cancer (Punarvasu 4, Pushya, Ashlesha) -> silver up
+    V3 Moon in Jupiter's nakshatras (Punarvasu, Vishakha, Purva Bhadrapada) -> silver up
+    V4 Moon's tara from Jupiter's nakshatra: good -> up, bad -> down
+    V5 hourly: silver up in the 1, 2, 3 and 6 hours after the Moon enters a V1 or V3 nakshatra
+    V6 (guard, added after seeing the table): count nakshatras >= 3 points from base on the same side in
+       both halves, against a binomial null
+    plus silver's 27-nakshatra table with both halves. Gold is shown beside each for comparison only.
 Sidereal Lahiri (Swiss Ephemeris, pinned files), geocentric apparent. Market prices and astrology only.
 Writes build/pdfref/nakshatra_pada_study_ET.json.
 """
@@ -542,6 +553,7 @@ def main():
         r["test_q"] = round(q, 4)
     res["iteration3"] = iteration3(rows, ev, t0)
     res["forward_checks"] = FORWARD
+    res["silver_focus"] = silver_focus(rows, ev, hourly)
     OUT.write_text(json.dumps(res, indent=1, default=str) + "\n")
     print("written", OUT.relative_to(ROOT), f"{time.time() - t0:.0f}s")
 
@@ -556,7 +568,94 @@ FORWARD = [
          seen="gold 55.0% vs 51.3% in 2000-2013 (p 0.024), then 52.9% vs 51.7% in 2013-2026 (p 0.27); silver the same shape",
          check="COMEX sessions from 19 Dec 2026 to 18 Dec 2027",
          passes_if="good minus bad at least 3 points on gold with one-sided p < 0.05"),
+    dict(lead="Silver by Moon nakshatra: Uttara Bhadrapada and Chitra sessions up more often; Pushya, Jyeshtha, Mrigashira and Hasta less often",
+         seen="the six nakshatras at least 3 points from base on the same side in both 2000-2013 and 2013-2026; 6 found vs 3.5 by chance (p 0.13), so not significant",
+         check="COMEX silver sessions from 19 Dec 2026 onward; about 55 such sessions a year, so judge after two years (Dec 2028)",
+         passes_if="the two 'up' nakshatras beat base and the four 'down' ones fall below it, pooled, each side with one-sided p < 0.05"),
 ]
+
+
+MOON_OWN = {3, 12, 21}
+JUP_OWN = {6, 15, 24}
+
+
+def silver_focus(rows, ev, hourly):
+    """Silver-specific nakshatra checks (V1-V5) and silver's per-nakshatra table by half."""
+    out = dict(note="Derived from TA rulership tables (silver: Moon, Jupiter; Cancer), not from dated rules; research only.",
+               states=[], tara_from_jupiter=None, hourly=[], nakshatra_table={})
+    jup = {}
+    for m in SYMS:
+        for r in rows[m]:
+            if r["date"] not in jup:
+                jup[r["date"]] = int(lon(jd(dt.datetime.combine(r["date"], dt.time(4, 30), NY).astimezone(UTC)), swe.JUPITER) // NAK)
+    preds = {"V1 Moon in its own nakshatras (Rohini, Hasta, Shravana)": lambda st: st["moon_nak"] in MOON_OWN,
+             "V2 Moon in Cancer (Punarvasu 4, Pushya, Ashlesha)": lambda st: 27 <= st["moon_pada"] <= 35,
+             "V3 Moon in Jupiter's nakshatras (Punarvasu, Vishakha, Purva Bhadrapada)": lambda st: st["moon_nak"] in JUP_OWN}
+    halves = (("2000-2013", lambda d: d < SPLIT_DAILY), ("2013-2026", lambda d: d >= SPLIT_DAILY), ("all", lambda d: True))
+    for name, f in preds.items():
+        row = dict(test=name)
+        for m in ("silver", "gold"):
+            for hn, cond in halves:
+                x = [r for r in rows[m] if cond(r["date"]) and f(r["st"])]
+                k = sum(r["up"] for r in x)
+                e = sum(r["base"] for r in x)
+                v = sum(r["base"] * (1 - r["base"]) for r in x)
+                z = (k - e) / math.sqrt(v)
+                row[f"{m} {hn}"] = dict(n=len(x), up=round(100 * k / len(x), 1), expected=round(100 * e / len(x), 1),
+                                        z=round(z, 2), p_up=round(0.5 * math.erfc(z / math.sqrt(2)), 4))
+        out["states"].append(row)
+    row = dict(test="V4 Moon's tara from Jupiter's nakshatra (good up, bad down)")
+    for m in ("silver", "gold"):
+        for hn, cond in halves:
+            g = [r for r in rows[m] if cond(r["date"]) and tara(r["st"]["moon_nak"], jup[r["date"]]) in GOOD]
+            b = [r for r in rows[m] if cond(r["date"]) and tara(r["st"]["moon_nak"], jup[r["date"]]) in BAD]
+            kg, kb = sum(r["up"] for r in g), sum(r["up"] for r in b)
+            z, _ = two_prop(kg, len(g), kb, len(b))
+            row[f"{m} {hn}"] = dict(good_n=len(g), good_up=round(100 * kg / len(g), 1), bad_n=len(b), bad_up=round(100 * kb / len(b), 1),
+                                    z=round(z, 2), p_one_sided=round(0.5 * math.erfc(z / math.sqrt(2)), 4))
+    out["tara_from_jupiter"] = row
+    ps = [r["silver 2013-2026"]["p_up"] for r in out["states"]] + [row["silver 2013-2026"]["p_one_sided"]]
+    for r, q in zip(out["states"] + [row], bh(ps)):
+        r["silver_test_half_q"] = round(q, 4)
+    for name, sel in (("V5 Moon enters its own nakshatra", lambda e: e["to"] in MOON_OWN),
+                      ("V5 Moon enters a Jupiter nakshatra", lambda e: e["to"] in JUP_OWN)):
+        for m in ("silver", "gold"):
+            out["hourly"].append(hourly_event_study(hourly[m], ev["moon_nak"], f"{name} - {m}", sel=sel))
+    for m in ("silver", "gold"):
+        tab = {}
+        for i, nk in enumerate(NAKS):
+            cell = {}
+            for hn, cond in halves[:2]:
+                x = [r for r in rows[m] if cond(r["date"]) and r["st"]["moon_nak"] == i]
+                k = sum(r["up"] for r in x)
+                e = sum(r["base"] for r in x)
+                cell[hn] = dict(n=len(x), up=round(100 * k / len(x), 1), expected=round(100 * e / len(x), 1))
+            cell["same_side_both_halves"] = (cell["2000-2013"]["up"] > cell["2000-2013"]["expected"]) == (cell["2013-2026"]["up"] > cell["2013-2026"]["expected"])
+            tab[nk] = cell
+        out["nakshatra_table"][m] = tab
+    out["tail_consistency"] = tail_consistency(out["nakshatra_table"])
+    return out
+
+
+def tail_consistency(tables, gap=3.0, sims=20000, seed=7):
+    """Nakshatras at least `gap` points from base on the same side in both halves, versus a binomial null
+    (each nakshatra-half drawn at its own expected rate). Guards against reading the table's tails as a pattern."""
+    import numpy as np
+    rng = np.random.default_rng(seed)
+    out = {}
+    for m, tab in tables.items():
+        hits, null = [], np.zeros(sims)
+        for nk, c in tab.items():
+            a, b = c["2000-2013"], c["2013-2026"]
+            da, db = a["up"] - a["expected"], b["up"] - b["expected"]
+            if abs(da) >= gap and abs(db) >= gap and (da > 0) == (db > 0):
+                hits.append(dict(nakshatra=nk, first=round(da, 1), second=round(db, 1)))
+            xa = rng.binomial(a["n"], a["expected"] / 100, sims) / a["n"] * 100 - a["expected"]
+            xb = rng.binomial(b["n"], b["expected"] / 100, sims) / b["n"] * 100 - b["expected"]
+            null += (np.abs(xa) >= gap) & (np.abs(xb) >= gap) & (np.sign(xa) == np.sign(xb))
+        out[m] = dict(gap_points=gap, consistent=len(hits), expected_by_chance=round(float(null.mean()), 1),
+                      p=round(float((null >= len(hits)).mean()), 3), nakshatras=hits)
+    return out
 
 
 def tara(moon_nak, ref_nak):
