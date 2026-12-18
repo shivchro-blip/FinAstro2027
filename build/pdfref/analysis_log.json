@@ -1612,6 +1612,18 @@
     "tests/test_nakshatra_pada_study.py",
     "PROJECT_KNOWLEDGE.md"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "One-week aspect scan, 14-18 Dec 2026 (gold and silver both down-up-down-up-down), to narrow candidates before a long backtest",
+   "analysis": "New tool tools/week_aspect_scan.py. 92 features per COMEX session: degree aspects 0/30/45/60/90/120/135/150/180 between Sun-Pluto and the mean nodes (orb 8 with the Moon, 3 otherwise; 'in orb' and 'exact in session'), Vedic whole-sign graha drishti and yuti; plus 35 grouped counts of exact aspects (Moon hard/soft/minor/major to benefics, malefics, outer planets; all; non-Moon). Session closes from Yahoo 60m bars at 17:00 ET (Friday provisional, 16:00 bar unfinished). Chance yardstick: how many features fit each of the week's other 28 up/down patterns.",
+   "result": "No single aspect, drishti or yuti matches the week (0 of 78 changing features; other patterns average 5.6). Whole-sign drishti changes only every 2-3 days, so it cannot alternate daily. Six grouped counts separate up from down days (Moon minor aspects 0/3/0/3/2; Moon aspects to outer planets 1/3/1/3/0; all minor, soft and major counts) against 4.6 for other patterns (max 10): chance. These six, with tithi parity, are the shortlist for a long run; nothing is narrowed by evidence. Session-close moves (gold -1.53/+1.04/-1.30/+1.03/-1.24%) differ in size from the earlier daily-close scoring (Wed -2.66%, Thu +2.63%) but agree on direction.",
+   "files": [
+    "tools/week_aspect_scan.py",
+    "build/pdfref/week_aspects_2026-12-14_to_18_ET.json",
+    "HELP.md"
+   ]
   }
  ]
 }

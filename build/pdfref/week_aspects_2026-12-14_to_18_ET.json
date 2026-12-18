@@ -1,0 +1,1411 @@
+{
+ "made": "2026-12-18 16:40 ET",
+ "sessions": [
+  "2026-12-14",
+  "2026-12-15",
+  "2026-12-16",
+  "2026-12-17",
+  "2026-12-18"
+ ],
+ "moves": {
+  "gold": {
+   "2026-12-14": -1.53,
+   "2026-12-15": 1.04,
+   "2026-12-16": -1.3,
+   "2026-12-17": 1.03,
+   "2026-12-18": -1.21
+  },
+  "silver": {
+   "2026-12-14": -3.78,
+   "2026-12-15": 2.2,
+   "2026-12-16": -0.94,
+   "2026-12-17": 2.49,
+   "2026-12-18": -1.46
+  }
+ },
+ "both_metals_same_direction": true,
+ "target_pattern_up": "01010",
+ "features_total": 92,
+ "features_changing": 78,
+ "perfect_matches": [],
+ "one_off": [
+  {
+   "feature": "Sun-Moon square (orb 8)",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Sun-Moon square exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 00:42:40 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Sun-Rahu sextile exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 11:26:49 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Sun-Ketu trine exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 11:26:49 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Venus trine exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 16:32:29 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Venus sesquiquadrate (orb 8)",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Venus sesquiquadrate exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Wed 16 Dec 23:33:33 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Mars opposition (orb 8)",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Mars opposition exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 12:48:55 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Jupiter quincunx (orb 8)",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Jupiter quincunx exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 03:55:53 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Saturn semi-sextile exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 15:17:40 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Rahu semi-sextile (orb 8)",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Rahu semi-sextile exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Wed 16 Dec 21:34:29 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Ketu quincunx (orb 8)",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Ketu quincunx exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Wed 16 Dec 21:34:29 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Uranus sextile (orb 8)",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Uranus sextile exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 14:46:00 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Uranus square (orb 8)",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Uranus square exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 05:18:04 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Neptune conjunction (orb 8)",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Neptune conjunction exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 12:35:40 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Neptune semi-sextile (orb 8)",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Neptune semi-sextile exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 02:47:50 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Pluto semi-sextile (orb 8)",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Pluto semi-sextile exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 07:18:31 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Pluto sextile exact in session",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 16:56:02 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Venus-Saturn quincunx exact in session",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Mon 14 Dec 21:57:58 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  }
+ ],
+ "null_matches_other_patterns": {
+  "mean": 5.6,
+  "max": 17,
+  "min": 0,
+  "n_patterns": 28
+ },
+ "constant_all_week": [
+  "Jupiter+Mars same sign (yuti)",
+  "Mars drishti on Mercury (whole sign)",
+  "Mars drishti on Saturn (whole sign)",
+  "Mars-Saturn quincunx (orb 3)",
+  "Neptune-Pluto sextile (orb 3)",
+  "Rahu drishti on Ketu (whole sign)",
+  "Saturn-Ketu sesquiquadrate (orb 3)",
+  "Saturn-Rahu semi-square (orb 3)",
+  "Sun-Ketu trine (orb 3)",
+  "Sun-Rahu sextile (orb 3)",
+  "Sun-Venus semi-square (orb 3)",
+  "Uranus-Neptune sextile (orb 3)",
+  "Uranus-Pluto trine (orb 3)",
+  "Venus-Saturn quincunx (orb 3)"
+ ],
+ "all": [
+  {
+   "feature": "Sun-Moon sextile (orb 8)",
+   "kind": "degree",
+   "pattern": "10000",
+   "times": null
+  },
+  {
+   "feature": "Sun-Moon sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "10000",
+   "times": {
+    "2026-12-14": [
+     "Mon 14 Dec 08:46:33 ET"
+    ],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Sun-Moon square (orb 8)",
+   "kind": "degree",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Sun-Moon square exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 00:42:40 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Sun-Venus semi-square (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Sun-Venus semi-square exact in session",
+   "kind": "degree-exact",
+   "pattern": "10000",
+   "times": {
+    "2026-12-14": [
+     "Sun 13 Dec 23:11:08 ET"
+    ],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Sun-Jupiter trine (orb 3)",
+   "kind": "degree",
+   "pattern": "00111",
+   "times": null
+  },
+  {
+   "feature": "Sun-Jupiter trine exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Fri 18 Dec 16:21:16 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Sun-Rahu sextile (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Sun-Rahu sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 11:26:49 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Sun-Ketu trine (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Sun-Ketu trine exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 11:26:49 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Mercury square (orb 8)",
+   "kind": "degree",
+   "pattern": "00100",
+   "times": null
+  },
+  {
+   "feature": "Moon-Mercury square exact in session",
+   "kind": "degree-exact",
+   "pattern": "00100",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [
+     "Wed 16 Dec 05:57:12 ET"
+    ],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Mercury trine (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Venus trine (orb 8)",
+   "kind": "degree",
+   "pattern": "01100",
+   "times": null
+  },
+  {
+   "feature": "Moon-Venus trine exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 16:32:29 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Venus sesquiquadrate (orb 8)",
+   "kind": "degree",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Venus sesquiquadrate exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Wed 16 Dec 23:33:33 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Venus quincunx (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Venus quincunx exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Fri 18 Dec 05:23:26 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Moon-Mars quincunx (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Mars quincunx exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Thu 17 Dec 23:07:39 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Moon-Mars opposition (orb 8)",
+   "kind": "degree",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Mars opposition exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 12:48:55 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Jupiter sesquiquadrate (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Jupiter sesquiquadrate exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Fri 18 Dec 07:37:06 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Moon-Jupiter quincunx (orb 8)",
+   "kind": "degree",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Jupiter quincunx exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 03:55:53 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Jupiter opposition (orb 8)",
+   "kind": "degree",
+   "pattern": "11000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Saturn conjunction (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Saturn conjunction exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Fri 18 Dec 00:20:19 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Moon-Saturn semi-sextile (orb 8)",
+   "kind": "degree",
+   "pattern": "01100",
+   "times": null
+  },
+  {
+   "feature": "Moon-Saturn semi-sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 15:17:40 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Saturn semi-square (orb 8)",
+   "kind": "degree",
+   "pattern": "10000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Saturn semi-square exact in session",
+   "kind": "degree-exact",
+   "pattern": "10000",
+   "times": {
+    "2026-12-14": [
+     "Mon 14 Dec 09:30:34 ET"
+    ],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Rahu conjunction (orb 8)",
+   "kind": "degree",
+   "pattern": "10000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Rahu conjunction exact in session",
+   "kind": "degree-exact",
+   "pattern": "10000",
+   "times": {
+    "2026-12-14": [
+     "Mon 14 Dec 11:08:56 ET"
+    ],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Rahu semi-sextile (orb 8)",
+   "kind": "degree",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Rahu semi-sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Wed 16 Dec 21:34:29 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Rahu semi-square (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Rahu semi-square exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Fri 18 Dec 01:25:19 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Moon-Ketu sesquiquadrate (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Ketu sesquiquadrate exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Fri 18 Dec 01:25:19 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Moon-Ketu quincunx (orb 8)",
+   "kind": "degree",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Ketu quincunx exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Wed 16 Dec 21:34:29 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Ketu opposition (orb 8)",
+   "kind": "degree",
+   "pattern": "10000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Ketu opposition exact in session",
+   "kind": "degree-exact",
+   "pattern": "10000",
+   "times": {
+    "2026-12-14": [
+     "Mon 14 Dec 11:08:56 ET"
+    ],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Uranus semi-square (orb 8)",
+   "kind": "degree",
+   "pattern": "00001",
+   "times": null
+  },
+  {
+   "feature": "Moon-Uranus sextile (orb 8)",
+   "kind": "degree",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Uranus sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 14:46:00 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Uranus square (orb 8)",
+   "kind": "degree",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Uranus square exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 05:18:04 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Neptune conjunction (orb 8)",
+   "kind": "degree",
+   "pattern": "00010",
+   "times": null
+  },
+  {
+   "feature": "Moon-Neptune conjunction exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 12:35:40 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Neptune semi-sextile (orb 8)",
+   "kind": "degree",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Neptune semi-sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 02:47:50 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Neptune semi-square (orb 8)",
+   "kind": "degree",
+   "pattern": "10000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Neptune semi-square exact in session",
+   "kind": "degree-exact",
+   "pattern": "10000",
+   "times": {
+    "2026-12-14": [
+     "Sun 13 Dec 20:46:46 ET"
+    ],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Pluto semi-sextile (orb 8)",
+   "kind": "degree",
+   "pattern": "01000",
+   "times": null
+  },
+  {
+   "feature": "Moon-Pluto semi-sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Tue 15 Dec 07:18:31 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Pluto semi-square (orb 8)",
+   "kind": "degree",
+   "pattern": "00100",
+   "times": null
+  },
+  {
+   "feature": "Moon-Pluto semi-square exact in session",
+   "kind": "degree-exact",
+   "pattern": "00100",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [
+     "Wed 16 Dec 12:35:30 ET"
+    ],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Moon-Pluto sextile (orb 8)",
+   "kind": "degree",
+   "pattern": "00011",
+   "times": null
+  },
+  {
+   "feature": "Moon-Pluto sextile exact in session",
+   "kind": "degree-exact",
+   "pattern": "00010",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [
+     "Thu 17 Dec 16:56:02 ET"
+    ],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Mercury-Pluto semi-square (orb 3)",
+   "kind": "degree",
+   "pattern": "00011",
+   "times": null
+  },
+  {
+   "feature": "Mercury-Pluto semi-square exact in session",
+   "kind": "degree-exact",
+   "pattern": "00001",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": [
+     "Fri 18 Dec 12:07:06 ET"
+    ]
+   }
+  },
+  {
+   "feature": "Venus-Mars sextile (orb 3)",
+   "kind": "degree",
+   "pattern": "11110",
+   "times": null
+  },
+  {
+   "feature": "Venus-Saturn quincunx (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Venus-Saturn quincunx exact in session",
+   "kind": "degree-exact",
+   "pattern": "01000",
+   "times": {
+    "2026-12-14": [],
+    "2026-12-15": [
+     "Mon 14 Dec 21:57:58 ET"
+    ],
+    "2026-12-16": [],
+    "2026-12-17": [],
+    "2026-12-18": []
+   }
+  },
+  {
+   "feature": "Mars-Saturn quincunx (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Mars-Pluto quincunx (orb 3)",
+   "kind": "degree",
+   "pattern": "11100",
+   "times": null
+  },
+  {
+   "feature": "Saturn-Rahu semi-square (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Saturn-Ketu sesquiquadrate (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Uranus-Neptune sextile (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Uranus-Pluto trine (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Neptune-Pluto sextile (orb 3)",
+   "kind": "degree",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Moon drishti on Mars (whole sign)",
+   "kind": "drishti",
+   "pattern": "01100",
+   "times": null
+  },
+  {
+   "feature": "Moon drishti on Jupiter (whole sign)",
+   "kind": "drishti",
+   "pattern": "01100",
+   "times": null
+  },
+  {
+   "feature": "Moon drishti on Ketu (whole sign)",
+   "kind": "drishti",
+   "pattern": "10000",
+   "times": null
+  },
+  {
+   "feature": "Moon+Saturn same sign (yuti)",
+   "kind": "yuti",
+   "pattern": "00011",
+   "times": null
+  },
+  {
+   "feature": "Moon+Rahu same sign (yuti)",
+   "kind": "yuti",
+   "pattern": "10000",
+   "times": null
+  },
+  {
+   "feature": "Mercury+Sun same sign (yuti)",
+   "kind": "yuti",
+   "pattern": "11000",
+   "times": null
+  },
+  {
+   "feature": "Mars drishti on Sun (whole sign)",
+   "kind": "drishti",
+   "pattern": "11000",
+   "times": null
+  },
+  {
+   "feature": "Mars drishti on Moon (whole sign)",
+   "kind": "drishti",
+   "pattern": "01111",
+   "times": null
+  },
+  {
+   "feature": "Mars drishti on Mercury (whole sign)",
+   "kind": "drishti",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Mars drishti on Saturn (whole sign)",
+   "kind": "drishti",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Jupiter drishti on Sun (whole sign)",
+   "kind": "drishti",
+   "pattern": "00111",
+   "times": null
+  },
+  {
+   "feature": "Jupiter drishti on Moon (whole sign)",
+   "kind": "drishti",
+   "pattern": "01100",
+   "times": null
+  },
+  {
+   "feature": "Jupiter+Mars same sign (yuti)",
+   "kind": "yuti",
+   "pattern": "11111",
+   "times": null
+  },
+  {
+   "feature": "Saturn drishti on Sun (whole sign)",
+   "kind": "drishti",
+   "pattern": "00111",
+   "times": null
+  },
+  {
+   "feature": "Rahu drishti on Ketu (whole sign)",
+   "kind": "drishti",
+   "pattern": "11111",
+   "times": null
+  }
+ ],
+ "grouped_counts": {
+  "groups": {
+   "Moon hard aspects to benefics": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "Moon hard aspects to malefics": [
+    3,
+    1,
+    0,
+    1,
+    3
+   ],
+   "Moon hard aspects to outer planets": [
+    1,
+    1,
+    1,
+    1,
+    0
+   ],
+   "Moon hard aspects to grahas and nodes": [
+    3,
+    1,
+    1,
+    2,
+    4
+   ],
+   "Moon hard aspects to all bodies": [
+    4,
+    2,
+    2,
+    3,
+    4
+   ],
+   "all hard aspects": [
+    5,
+    2,
+    2,
+    3,
+    5
+   ],
+   "non-Moon hard aspects": [
+    1,
+    0,
+    0,
+    0,
+    1
+   ],
+   "Moon soft aspects to benefics": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "Moon soft aspects to malefics": [
+    1,
+    0,
+    0,
+    0,
+    0
+   ],
+   "Moon soft aspects to outer planets": [
+    0,
+    0,
+    0,
+    2,
+    0
+   ],
+   "Moon soft aspects to grahas and nodes": [
+    1,
+    1,
+    0,
+    0,
+    0
+   ],
+   "Moon soft aspects to all bodies": [
+    1,
+    1,
+    0,
+    2,
+    0
+   ],
+   "all soft aspects": [
+    1,
+    3,
+    0,
+    2,
+    1
+   ],
+   "non-Moon soft aspects": [
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "Moon minor aspects to benefics": [
+    0,
+    0,
+    0,
+    1,
+    1
+   ],
+   "Moon minor aspects to malefics": [
+    0,
+    1,
+    0,
+    2,
+    1
+   ],
+   "Moon minor aspects to outer planets": [
+    0,
+    2,
+    0,
+    0,
+    0
+   ],
+   "Moon minor aspects to grahas and nodes": [
+    0,
+    1,
+    0,
+    3,
+    2
+   ],
+   "Moon minor aspects to all bodies": [
+    0,
+    3,
+    0,
+    3,
+    2
+   ],
+   "all minor aspects": [
+    0,
+    4,
+    0,
+    3,
+    2
+   ],
+   "non-Moon minor aspects": [
+    0,
+    1,
+    0,
+    0,
+    0
+   ],
+   "Moon major aspects to benefics": [
+    0,
+    1,
+    1,
+    0,
+    0
+   ],
+   "Moon major aspects to malefics": [
+    3,
+    1,
+    0,
+    1,
+    1
+   ],
+   "Moon major aspects to outer planets": [
+    0,
+    1,
+    0,
+    3,
+    0
+   ],
+   "Moon major aspects to grahas and nodes": [
+    3,
+    2,
+    1,
+    1,
+    1
+   ],
+   "Moon major aspects to all bodies": [
+    3,
+    3,
+    1,
+    4,
+    1
+   ],
+   "all major aspects": [
+    3,
+    5,
+    1,
+    4,
+    2
+   ],
+   "non-Moon major aspects": [
+    0,
+    2,
+    0,
+    0,
+    1
+   ],
+   "Moon any aspects to benefics": [
+    0,
+    1,
+    1,
+    2,
+    2
+   ],
+   "Moon any aspects to malefics": [
+    4,
+    2,
+    0,
+    3,
+    4
+   ],
+   "Moon any aspects to outer planets": [
+    1,
+    3,
+    1,
+    3,
+    0
+   ],
+   "Moon any aspects to grahas and nodes": [
+    4,
+    3,
+    1,
+    5,
+    6
+   ],
+   "Moon any aspects to all bodies": [
+    5,
+    6,
+    2,
+    8,
+    6
+   ],
+   "all any aspects": [
+    6,
+    9,
+    2,
+    8,
+    8
+   ],
+   "non-Moon any aspects": [
+    1,
+    3,
+    0,
+    0,
+    2
+   ]
+  },
+  "separating": [
+   "all soft aspects",
+   "Moon minor aspects to all bodies",
+   "all minor aspects",
+   "Moon major aspects to outer planets",
+   "all major aspects",
+   "Moon any aspects to outer planets"
+  ],
+  "other_patterns": {
+   "mean": 4.6,
+   "max": 10,
+   "n_patterns": 28
+  }
+ }
+}
