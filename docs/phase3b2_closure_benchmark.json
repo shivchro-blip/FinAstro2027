@@ -1,0 +1,398 @@
+{
+ "tool": "closure controlled benchmark",
+ "date": "2026-12-18",
+ "machine": {
+  "python": "3.13.18",
+  "cpu": 4,
+  "uname": "Linux-6.18.44-fc-v2771-x86_64-with-glibc2.39",
+  "load": [
+   2.04931640625,
+   1.40966796875,
+   0.6796875
+  ]
+ },
+ "python_env": "isolated venv: pyswisseph 2.10.03",
+ "revisions": {
+  "base": "78a23a3 (pre-phase)",
+  "main": "d99018e"
+ },
+ "conditions": "identical inputs in both trees: astronomy layers 1999-2027 (sha256 of concatenation 5aa90ccc9cff...), pinned ephe files, the same price CSVs (main's copied into the base tree); fresh process per run; base/main alternating; 3 repetitions; PYTHONHASHSEED=0, TZ=UTC; no other load (load average ~1.0 = the run itself)",
+ "workloads": {
+  "detector_year_2020": "one market_events chunk: general rule set, 20 Nov 2020 - 20 Nov 2021, grid Jun 2019 - Jun 2022",
+  "backtest_gold_5y": "python tools/backtest_gold.py --years 5 (writes into its own disposable tree)"
+ },
+ "results": {
+  "detector_year_2020": {
+   "base": {
+    "wall_s": [
+     70.46,
+     58.58,
+     55.65
+    ],
+    "cpu_s": [
+     70.16,
+     58.26,
+     55.44
+    ],
+    "maxrss_mb": [
+     406.4,
+     406.4,
+     406.5
+    ],
+    "median_wall_s": 58.58,
+    "rc": [
+     0,
+     0,
+     0
+    ],
+    "outputs_identical_across_reps": true,
+    "output": "{\"events\": 6266, \"wall\": 69.06, \"cpu\": 68.77, \"maxrss_mb\": 406.4, \"digest\": \"ea259c80715b179f\"}",
+    "events_and_digest": [
+     [
+      6266,
+      "ea259c80715b179f"
+     ]
+    ]
+   },
+   "main": {
+    "wall_s": [
+     134.07,
+     122.51,
+     115.98
+    ],
+    "cpu_s": [
+     133.47,
+     122.04,
+     115.82
+    ],
+    "maxrss_mb": [
+     525.2,
+     525.2,
+     525.2
+    ],
+    "median_wall_s": 122.51,
+    "rc": [
+     0,
+     0,
+     0
+    ],
+    "outputs_identical_across_reps": true,
+    "output": "{\"events\": 6276, \"wall\": 132.49, \"cpu\": 131.89, \"maxrss_mb\": 525.2, \"digest\": \"8ef5d7cb41541d85\"}",
+    "events_and_digest": [
+     [
+      6276,
+      "8ef5d7cb41541d85"
+     ]
+    ]
+   },
+   "ratio_median_wall": 2.09,
+   "note": "base and main events differ by design (6,266 vs 6,276: the Phase 3B.2 boundary fixes); each is identical across its 3 runs"
+  },
+  "backtest_gold_5y": {
+   "base": {
+    "wall_s": [
+     36.35,
+     36.39,
+     36.29
+    ],
+    "cpu_s": [
+     36.26,
+     36.3,
+     36.12
+    ],
+    "maxrss_mb": [
+     434.3,
+     434.2,
+     434.4
+    ],
+    "median_wall_s": 36.35,
+    "rc": [
+     0,
+     0,
+     0
+    ],
+    "outputs_identical_across_reps": true,
+    "output": "net corr 0.015 0.024 {'net > 0 (more bullish rules active)': {'days': 951, 'avg1': 0.074, 'avg5': 0.3, 'up1': 53.9, 'up5': 57.2}, 'net = 0': {'days': 93, 'avg1': 0.149, 'avg5': 0.851, 'up1': 58.1, 'up"
+   },
+   "main": {
+    "wall_s": [
+     71.92,
+     72.62,
+     70.47
+    ],
+    "cpu_s": [
+     71.69,
+     72.43,
+     70.33
+    ],
+    "maxrss_mb": [
+     676.0,
+     676.0,
+     676.0
+    ],
+    "median_wall_s": 71.92,
+    "rc": [
+     0,
+     0,
+     0
+    ],
+    "outputs_identical_across_reps": true,
+    "output": "net corr 0.015 0.024 {'net > 0 (more bullish rules active)': {'days': 951, 'avg1': 0.074, 'avg5': 0.3, 'up1': 53.9, 'up5': 57.2}, 'net = 0': {'days': 93, 'avg1': 0.149, 'avg5': 0.851, 'up1': 58.1, 'up"
+   },
+   "ratio_median_wall": 1.98,
+   "note": "printed summary identical across all 6 runs (base and main)"
+  }
+ },
+ "profile_note": "cProfile, one run per tree (profiling inflates times ~2.3x). Extra time on main is in competing-edge detection (competing_edges, _primitive_state: new), 1-second refinement (_refine 10 -> 32 s), primitive evaluation during sampling (_samples 5 -> 95 s; +12% samples, +44% positions) and catalogue predicate re-evaluation; ephem.init re-entry is called about twice per Swiss call (~10 s of 283 s profiled, ~3.5%): recorded, not optimised.",
+ "profile_top": {
+  "base": [
+   {
+    "fn": "finastro/pdfref/engine.py:value_windows",
+    "calls": 1694,
+    "tottime": 24.49,
+    "cumtime": 155.01
+   },
+   {
+    "fn": "finastro/pdfref/detect.py:run",
+    "calls": 1614,
+    "tottime": 0.22,
+    "cumtime": 153.52
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:spans",
+    "calls": 1659,
+    "tottime": 0.02,
+    "cumtime": 153.17
+   },
+   {
+    "fn": "finastro/pdfref/detect.py:pred",
+    "calls": 27303432,
+    "tottime": 11.36,
+    "cumtime": 67.27
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:sign_dist",
+    "calls": 50479440,
+    "tottime": 30.38,
+    "cumtime": 56.05
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:sign_i",
+    "calls": 133486193,
+    "tottime": 32.04,
+    "cumtime": 32.04
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:snapshot",
+    "calls": 77303,
+    "tottime": 1.18,
+    "cumtime": 13.26
+   },
+   {
+    "fn": "finastro/ephem.py:position",
+    "calls": 1008765,
+    "tottime": 2.08,
+    "cumtime": 12.22
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:_refine",
+    "calls": 92284,
+    "tottime": 1.32,
+    "cumtime": 10.15
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:run",
+    "calls": 45,
+    "tottime": 0.0,
+    "cumtime": 9.83
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:p",
+    "calls": 1243794,
+    "tottime": 1.32,
+    "cumtime": 8.61
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:<lambda>",
+    "calls": 5164917,
+    "tottime": 4.18,
+    "cumtime": 8.09
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:vedha_of",
+    "calls": 1488798,
+    "tottime": 2.99,
+    "cumtime": 6.62
+   },
+   {
+    "fn": "~:<built-in method swisseph.calc_ut>",
+    "calls": 1627191,
+    "tottime": 6.53,
+    "cumtime": 6.53
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:sign",
+    "calls": 16007307,
+    "tottime": 3.17,
+    "cumtime": 6.41
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:p",
+    "calls": 1706649,
+    "tottime": 2.57,
+    "cumtime": 5.68
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:_samples",
+    "calls": 45739694,
+    "tottime": 4.91,
+    "cumtime": 4.91
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:p",
+    "calls": 821685,
+    "tottime": 2.34,
+    "cumtime": 4.16
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:nav_i",
+    "calls": 11551186,
+    "tottime": 3.98,
+    "cumtime": 3.98
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:p",
+    "calls": 165933,
+    "tottime": 1.33,
+    "cumtime": 3.62
+   }
+  ],
+  "main": [
+   {
+    "fn": "finastro/pdfref/engine.py:value_windows",
+    "calls": 1694,
+    "tottime": 26.38,
+    "cumtime": 278.09
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:spans",
+    "calls": 1659,
+    "tottime": 0.03,
+    "cumtime": 274.53
+   },
+   {
+    "fn": "finastro/pdfref/detect.py:run",
+    "calls": 1614,
+    "tottime": 0.23,
+    "cumtime": 273.02
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:_samples",
+    "calls": 51473884,
+    "tottime": 53.76,
+    "cumtime": 95.01
+   },
+   {
+    "fn": "finastro/pdfref/detect.py:pred",
+    "calls": 30653616,
+    "tottime": 15.5,
+    "cumtime": 86.78
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:sign_dist",
+    "calls": 56698059,
+    "tottime": 40.85,
+    "cumtime": 71.44
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:sign_i",
+    "calls": 152784764,
+    "tottime": 39.51,
+    "cumtime": 39.51
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:_refine",
+    "calls": 98219,
+    "tottime": 1.94,
+    "cumtime": 31.99
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:competing_edges",
+    "calls": 1694,
+    "tottime": 0.51,
+    "cumtime": 31.74
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:snapshot",
+    "calls": 112756,
+    "tottime": 1.89,
+    "cumtime": 30.98
+   },
+   {
+    "fn": "finastro/ephem.py:position",
+    "calls": 1444356,
+    "tottime": 4.44,
+    "cumtime": 28.95
+   },
+   {
+    "fn": "finastro/ephem.py:calc_ut_checked",
+    "calls": 2346404,
+    "tottime": 1.41,
+    "cumtime": 15.32
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:run",
+    "calls": 45,
+    "tottime": 0.0,
+    "cumtime": 12.92
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:_primitive_state",
+    "calls": 121937,
+    "tottime": 3.11,
+    "cumtime": 12.76
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:<lambda>",
+    "calls": 5767464,
+    "tottime": 5.57,
+    "cumtime": 10.18
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:p",
+    "calls": 1396917,
+    "tottime": 1.47,
+    "cumtime": 10.02
+   },
+   {
+    "fn": "finastro/ephem.py:init",
+    "calls": 4805564,
+    "tottime": 1.74,
+    "cumtime": 9.75
+   },
+   {
+    "fn": "~:<built-in method swisseph.calc_ut>",
+    "calls": 2346408,
+    "tottime": 9.48,
+    "cumtime": 9.48
+   },
+   {
+    "fn": "finastro/pdfref/engine.py:sign",
+    "calls": 17939388,
+    "tottime": 3.5,
+    "cumtime": 7.87
+   },
+   {
+    "fn": "finastro/pdfref/catalogue.py:vedha_of",
+    "calls": 1672044,
+    "tottime": 3.59,
+    "cumtime": 7.85
+   }
+  ]
+ },
+ "scripts": {
+  "detector_year.py": "a2d813aca4a4b39e06d7d7def4eebd7d6be798c125eebe2ebfbf3ed3b413a95d",
+  "run.py": "a27bc2781d9943a2e3a48054575603bb244b06e3eb4212a5e0345822389c5b4a",
+  "prof_detector.py": "fd7e9da07a22f3ca3a45ca19c01c3ad3e1687254fe67d36a94d98a57aa3b7716"
+ }
+}

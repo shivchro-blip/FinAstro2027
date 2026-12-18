@@ -67,6 +67,8 @@ for f in sorted(glob.glob(str(ROOT / "build" / "astronomy_*.json"))):
     for r in json.load(open(f))["records"]:
         recs.setdefault(r["id"], r)
 report["layer_records"] = len(recs)
+report["layer_years"] = sorted(int(Path(f).stem.split("_")[1]) for f in glob.glob(str(ROOT / "build" / "astronomy_*.json")) if Path(f).stem.split("_")[1].isdigit())
+# Only 2025-2027 are tracked; build the rest first with tools/build_year.py <year> (about 12 s each) for the full range.
 EPS = 30.0
 def t_of(r): return dt.datetime.fromisoformat(r["time"]["t_start_utc"].replace("Z", "+00:00"))
 def jd(t): return swe.julday(t.year, t.month, t.day, t.hour + t.minute / 60 + t.second / 3600)
@@ -149,7 +151,8 @@ report["screens"]["combustion kalamsha on record days (Mumbai)"] = dict(n=len(ro
     note="1 deg of kalamsha = 4 min; thresholds are calibrated to 1-2 day precision (config combustion.precision_days)",
     worst=sorted(rows, key=lambda x: -abs(x["diff_deg"]))[:3])
 print("combustion", report["screens"]["combustion kalamsha on record days (Mumbai)"], flush=True)
-report["scope"] = ("Bounded screen of the committed astronomy layers 1999-2027 (records de-duplicated by id). Aspects are whole-sign "
+report["scope"] = (f"Bounded screen of the astronomy layers {report['layer_years'][0]}-{report['layer_years'][-1]} (records de-duplicated by id; "
+                   "2025-2027 tracked, earlier years rebuilt locally). Aspects are whole-sign "
                    "drishti, a function of sign indices, so they inherit the sign-ingress results; exact-degree, latitude and "
                    "station tolerances are not re-derived here.")
 OUT.write_text(json.dumps(report, indent=1) + "\n")

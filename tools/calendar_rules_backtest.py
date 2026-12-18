@@ -36,12 +36,28 @@ from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "build" / "pdfref"
+sys.path.insert(0, str(ROOT))
+from finastro.cache_identity import compatible, require_compatible, write_json_cache  # noqa: E402
 CACHE = OUT / "backtest" / "calendar_verdicts"
 YEARS = range(2000, 2027)
 P0, P1 = dt.date(2000, 11, 20), dt.date(2026, 11, 20)
 SPLIT = dt.date(2013, 11, 20)
 INSTR = {"SPX": "spx", "NIFTY": "sensex", "GC": "gold", "SI": "silver"}
 TH = {"spx": 2.0, "sensex": 2.0, "gold": 2.0, "silver": 3.5}
+
+
+def cache_inputs(year):
+    """Everything a year's verdict cache is built from: the generator, the finastro package and its
+    rule modules, the conventions, the pinned-requirements file and that year's astronomy layer (the
+    installed Swiss library version is added by cache_identity). Reused only when all match."""
+    rel = ["tools/calendar_rules_backtest.py", "config/conventions.yaml", "requirements.txt", f"build/astronomy_{year}.json"]
+    rel += [str(p.relative_to(ROOT)) for p in (ROOT / "finastro").glob("*.py")]
+    rel += [str(p.relative_to(ROOT)) for p in (ROOT / "finastro" / "rules").glob("*.py")]
+    return tuple(sorted(rel))
+
+
+def cache_valid(year):
+    return compatible(CACHE / f"{year}.json.gz", ROOT, cache_inputs(year))
 
 
 def gen(year):
@@ -54,9 +70,7 @@ def gen(year):
     v = build_verdicts(Sky.load(ROOT / "build" / f"astronomy_{year}.json"))
     rows = [dict(rule_id=x.rule_id, instrument=x.instrument, date=x.civil_date.isoformat(), verdict=x.verdict_text,
                  provenance=x.provenance, significance=x.significance) for x in v if x.instrument in INSTR]
-    CACHE.mkdir(parents=True, exist_ok=True)
-    with gzip.open(CACHE / f"{year}.json.gz", "wt", encoding="utf-8") as f:
-        json.dump(rows, f)
+    write_json_cache(CACHE / f"{year}.json.gz", rows, ROOT, cache_inputs(year))   # atomic, with provenance sidecar
     print(year, len(rows))
 
 
@@ -95,8 +109,11 @@ def main():
         gen(int(sys.argv[sys.argv.index("--gen") + 1]))
         return
     for y in YEARS:
-        if not (CACHE / f"{y}.json.gz").exists():
+        valid, why = cache_valid(y)
+        if not valid:                      # missing, legacy (no sidecar), stale or damaged: rebuild, never reuse
+            print(y, "verdict cache rebuilt:", why, flush=True)
             subprocess.run([sys.executable, __file__, "--gen", str(y)], cwd=ROOT, check=True)
+        require_compatible(CACHE / f"{y}.json.gz", ROOT, cache_inputs(y))
     spec = importlib.util.spec_from_file_location("bm", ROOT / "tools" / "backtest_market.py")
     BM = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(BM)

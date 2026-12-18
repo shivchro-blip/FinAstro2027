@@ -71,3 +71,27 @@ def test_staging_missing_prerequisites(tmp_path):
     from tools.phase3b2_prerequisites import verify
     with pytest.raises(RuntimeError, match="Missing historical prerequisites:.*market_events"):
         verify(tmp_path, "candidate")
+
+
+def test_calendar_verdict_cache_is_reused_only_with_matching_provenance(tmp_path, monkeypatch):
+    """Closure audit: calendar_verdicts/<year>.json.gz was reused whenever the file existed, so a
+    cache built before a rule change was scored silently. It now needs a matching sidecar."""
+    import importlib.util, swisseph
+    root = Path(__file__).resolve().parents[1]
+    spec = importlib.util.spec_from_file_location("crb_cache_test", root / "tools" / "calendar_rules_backtest.py")
+    CRB = importlib.util.module_from_spec(spec); spec.loader.exec_module(CRB)
+    monkeypatch.setattr(CRB, "CACHE", tmp_path)
+    year = 2026
+    legacy = tmp_path / f"{year}.json.gz"
+    import gzip
+    with gzip.open(legacy, "wt", encoding="utf-8") as f:
+        json.dump([{"rule_id": "stale"}], f)
+    assert not CRB.cache_valid(year)[0]                          # legacy file, no sidecar
+    C.write_json_cache(legacy, [{"rule_id": "fresh"}], root, CRB.cache_inputs(year))
+    assert CRB.cache_valid(year) == (True, "verified")
+    assert f"build/astronomy_{year}.json" in CRB.cache_inputs(year) and "finastro/verdicts.py" in CRB.cache_inputs(year)
+    monkeypatch.setattr(swisseph, "version", swisseph.version + "-other")
+    assert not CRB.cache_valid(year)[0]                          # another Swiss library
+    monkeypatch.undo(); monkeypatch.setattr(CRB, "CACHE", tmp_path)
+    legacy.write_bytes(legacy.read_bytes()[:-3])                 # damaged cache
+    assert not CRB.cache_valid(year)[0]
