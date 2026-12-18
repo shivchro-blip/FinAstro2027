@@ -1,0 +1,215 @@
+{
+ "tool": "tools/phase3b2_closure_screens.py",
+ "swisseph": "2.10.03",
+ "screens": {
+  "shadbala_bs41_backend": {
+   "days": 10227,
+   "swiss_calls": 470442,
+   "non_file_results": 0,
+   "seconds": 8.6,
+   "fault_injection": "RuntimeError: Swiss Ephemeris backend fallback at JD=2461410.0, body=0: requested=65794, actual=65860"
+  },
+  "Jupiter sign_ingress": {
+   "n": 8,
+   "max_abs_s": 5645.2,
+   "p95_abs_s": 5297.43,
+   "median_abs_s": 3468.29,
+   "within_1s": 0,
+   "within_30s": 0,
+   "max_abs_arcsec": 27.87,
+   "note": "plan94"
+  },
+  "Jupiter nakshatra_ingress": {
+   "n": 10,
+   "max_abs_s": 5645.2,
+   "p95_abs_s": 4906.76,
+   "median_abs_s": 2047.53,
+   "within_1s": 0,
+   "within_30s": 0,
+   "max_abs_arcsec": 27.87,
+   "note": "plan94"
+  },
+  "Saturn sign_ingress": {
+   "n": 3,
+   "max_abs_s": 12501.2,
+   "p95_abs_s": 11911.38,
+   "median_abs_s": 6602.99,
+   "within_1s": 0,
+   "within_30s": 0,
+   "max_abs_arcsec": 41.46,
+   "note": "plan94"
+  },
+  "Saturn nakshatra_ingress": {
+   "n": 9,
+   "max_abs_s": 12501.2,
+   "p95_abs_s": 10865.09,
+   "median_abs_s": 4363.8,
+   "within_1s": 0,
+   "within_30s": 0,
+   "max_abs_arcsec": 41.46,
+   "note": "plan94"
+  },
+  "Uranus sign_ingress": {
+   "n": 2,
+   "max_abs_s": 4021.6,
+   "p95_abs_s": 4012.52,
+   "median_abs_s": 3930.79,
+   "within_1s": 0,
+   "within_30s": 0,
+   "max_abs_arcsec": 6.1,
+   "note": "plan94 accuracy is a few arcseconds; at outer-planet speeds 1 arcsec is minutes to hours, so seconds are not meaningful"
+  },
+  "Uranus nakshatra_ingress": {
+   "n": 3,
+   "max_abs_s": 3113.7,
+   "p95_abs_s": 3071.39,
+   "median_abs_s": 2690.54,
+   "within_1s": 0,
+   "within_30s": 0,
+   "max_abs_arcsec": 5.24,
+   "note": "plan94 accuracy is a few arcseconds; at outer-planet speeds 1 arcsec is minutes to hours, so seconds are not meaningful"
+  },
+  "Neptune sign_ingress": {
+   "n": 0
+  },
+  "Neptune nakshatra_ingress": {
+   "n": 1,
+   "max_abs_s": 2950.51,
+   "p95_abs_s": 2950.51,
+   "median_abs_s": 2950.51,
+   "within_1s": 0,
+   "within_30s": 0,
+   "max_abs_arcsec": 2.58,
+   "note": "plan94 accuracy is a few arcseconds; at outer-planet speeds 1 arcsec is minutes to hours, so seconds are not meaningful"
+  },
+  "Pluto ingresses": {
+   "n": 13,
+   "status": "not independently checked: Pluto is outside plan94 and no JPL kernel is reachable here"
+  },
+  "Sun sign ingress (Sankranti)": {
+   "n": 38,
+   "max_abs_s": 4.82,
+   "p95_abs_s": 1.53,
+   "median_abs_s": 0.54,
+   "within_1s": 33,
+   "within_30s": 38,
+   "max_abs_arcsec": 0.2
+  },
+  "Moon sign ingress": {
+   "n": 508,
+   "max_abs_s": 17.11,
+   "p95_abs_s": 9.34,
+   "median_abs_s": 3.01,
+   "within_1s": 94,
+   "within_30s": 508,
+   "max_abs_arcsec": 9.96
+  },
+  "Moon nakshatra ingress": {
+   "n": 1143,
+   "max_abs_s": 17.08,
+   "p95_abs_s": 9.33,
+   "median_abs_s": 2.95,
+   "within_1s": 200,
+   "within_30s": 1143,
+   "max_abs_arcsec": 9.86
+  },
+  "tithi ingress": {
+   "n": 1175,
+   "max_abs_s": 19.53,
+   "p95_abs_s": 9.94,
+   "median_abs_s": 3.24,
+   "within_1s": 195,
+   "within_30s": 1175,
+   "max_abs_arcsec": 10.36
+  },
+  "karana ingress": {
+   "n": 2350,
+   "max_abs_s": 19.53,
+   "p95_abs_s": 9.95,
+   "median_abs_s": 3.22,
+   "within_1s": 396,
+   "within_30s": 2350,
+   "max_abs_arcsec": 10.36
+  },
+  "yoga ingress": {
+   "n": 1229,
+   "max_abs_s": 16.09,
+   "p95_abs_s": 8.52,
+   "median_abs_s": 2.81,
+   "within_1s": 243,
+   "within_30s": 1229,
+   "max_abs_arcsec": 10.05
+  },
+  "sunrise mumbai": {
+   "n": 1157,
+   "max_abs_s": 0.8,
+   "p95_abs_s": 0.6,
+   "median_abs_s": 0.25,
+   "within_1s": 1157,
+   "within_30s": 1157,
+   "max_abs_alt_arcsec": 10.34,
+   "convention": "disc centre, no refraction (finastro/panchang.py); layer times are whole seconds"
+  },
+  "sunrise new_york": {
+   "n": 1157,
+   "max_abs_s": 0.78,
+   "p95_abs_s": 0.61,
+   "median_abs_s": 0.25,
+   "within_1s": 1157,
+   "within_30s": 1157,
+   "max_abs_alt_arcsec": 8.31,
+   "convention": "disc centre, no refraction (finastro/panchang.py); layer times are whole seconds"
+  },
+  "sunset mumbai": {
+   "n": 1157,
+   "max_abs_s": 0.78,
+   "p95_abs_s": 0.6,
+   "median_abs_s": 0.26,
+   "within_1s": 1157,
+   "within_30s": 1157,
+   "max_abs_alt_arcsec": 10.69,
+   "convention": "disc centre, no refraction (finastro/panchang.py); layer times are whole seconds"
+  },
+  "sunset new_york": {
+   "n": 1157,
+   "max_abs_s": 0.8,
+   "p95_abs_s": 0.58,
+   "median_abs_s": 0.25,
+   "within_1s": 1157,
+   "within_30s": 1157,
+   "max_abs_alt_arcsec": 8.76,
+   "convention": "disc centre, no refraction (finastro/panchang.py); layer times are whole seconds"
+  },
+  "combustion kalamsha on record days (Mumbai)": {
+   "n": 64,
+   "max_abs_diff_deg": 0.0065,
+   "note": "1 deg of kalamsha = 4 min; thresholds are calibrated to 1-2 day precision (config combustion.precision_days)",
+   "worst": [
+    {
+     "id": "combustion:saturn-sun:20270427T183000Z:rise",
+     "day": "2027-04-28",
+     "swiss": 12.7198,
+     "independent": 12.7134,
+     "diff_deg": -0.0065
+    },
+    {
+     "id": "combustion:saturn-sun:20270323T183000Z:combust",
+     "day": "2027-03-24",
+     "swiss": 13.0377,
+     "independent": 13.0441,
+     "diff_deg": 0.0064
+    },
+    {
+     "id": "combustion:saturn-sun:20250225T183000Z:combust",
+     "day": "2025-02-26",
+     "swiss": 13.087,
+     "independent": 13.0811,
+     "diff_deg": -0.006
+    }
+   ]
+  }
+ },
+ "independent_ephemeris": "astropy 8.0.3 builtin (ERFA epv00 / moon98 / plan94), offline IERS",
+ "layer_records": 18335,
+ "scope": "Bounded screen of the committed astronomy layers 1999-2027 (records de-duplicated by id). Aspects are whole-sign drishti, a function of sign indices, so they inherit the sign-ingress results; exact-degree, latitude and station tolerances are not re-derived here."
+}
