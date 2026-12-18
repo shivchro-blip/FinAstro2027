@@ -1567,6 +1567,14 @@
    "files": [
     "build/pdfref/gold_daytrade_check_2026-12-18_ET.json"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "Outside compilation checked: another model's calendar 18 Dec 2026 - 31 Jan 2027 (HTML shared by the user)",
+   "analysis": "Its 45 dates x 4 markets (label, strength, five-session rise probability, closed flag) compared with the 2026 calendar JSON and january_2027_calls_ET.json on main (b737a42) and on the session branch; weekdays and holiday flags checked.",
+   "result": "0 differences in 180 labels, in the five-session rise figures, or in closed days, against both versions (the branch re-froze January at 18 Dec 00:37 ET with identical values). Points it leaves out or words differently: gold's Moderate start in the session dated 22 Dec (21 Dec is Low by session times) and in mid-session on 14 Jan (10:40 ET); silver labels failed the trading test; the five-session figures sit near each market's base (gold 55.3%, silver 52.4%, S&P 58.9%, Sensex 56.0%) and the model is at chance out of sample; January's file can still change until 31 Dec, so 'frozen 17 Dec' is not final; 24 Dec early close not shown; CME may run a shortened Globex session on 18 Jan counted to 19 Jan's trade date (unverified).",
+   "files": []
   }
  ]
 }
