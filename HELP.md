@@ -103,6 +103,7 @@ python -m pytest -q tests/
 | `python tools/miss_tracker.py` | Where the calls went wrong: every miss and the planetary states behind it, tested since 2000 (calendar section *Where the calls went wrong*) |
 | `python tools/nakshatra_pada_study.py [--no-fetch]` | Nakshatra and pada study: Moon/Sun nakshatra and pada states and change moments, tara bala, on daily, hourly and 5-minute gold and silver; also keeps the hourly price files (`build/pdfref/nakshatra_pada_study_ET.json`) |
 | `python tools/week_aspect_scan.py [out.json]` | One-week aspect scan (14–18 Dec 2026): every degree aspect, graha drishti and yuti per COMEX session against gold and silver moves, with a check of how many features match the week's other possible up/down patterns; for narrowing only (`build/pdfref/week_aspects_2026-12-14_to_18_ET.json`) |
+| `python tools/aspect_shortlist_26y.py` | The week scan's shortlist (six aspect counts and tithi parity) tested on every gold and silver session Nov 2000 – 11 Dec 2026, by half, with BH (`build/pdfref/aspect_shortlist_26y_ET.json`) |
 | `python -m nitya_yoga configs` | Nitya Yoga engine; see `nitya_yoga/documentation/README.md` |
 
 ## Where things are explained

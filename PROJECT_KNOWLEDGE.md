@@ -2226,6 +2226,14 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
     - Hasta (a Moon nakshatra) and Pushya (Cancer) fall on the down side, against the rulership idea.
     - The six are registered as a third forward check, to judge in Dec 2028 (about 55 such sessions a year).
 
+**One-week aspect scan and its 26-year test (18 Dec 2026)** (`tools/week_aspect_scan.py`, `tools/aspect_shortlist_26y.py`, `week_aspects_2026-12-14_to_18_ET.json`, `aspect_shortlist_26y_ET.json`)
+- **Why:** the user asked for every aspect checked on the week of 14–18 Dec 2026 (gold and silver both down, up, down, up, down), to narrow candidates before a long run.
+- **The week:** none of 92 features (every aspect angle from 0 to 180° in 30°/45° steps, graha drishti, yuti) matches the week; other up/down patterns of the week are matched by 5.6 on average. Six grouped counts of exact aspects separate the days, against 4.6 for the other patterns (chance).
+- **26 years (6,500 sessions per metal, Nov 2000 – 11 Dec 2026; the selection week excluded):** the six counts and tithi parity were tested with thresholds fixed from the week. Nothing passes; every BH q is 0.97.
+  - The week's best splitters point the wrong way over 26 years. Three or more Moon minor aspects (30°/150°) in a session: gold up 51.3% vs base 53.2%, silver 50.7% vs 53.2%. Three or more minor aspects of any planet: gold 51.7% vs 53.2%, silver 51.8% vs 53.1%.
+  - Moon aspects to Uranus, Neptune or Pluto: at base. Soft aspects: gold +0.9 points (p 0.15). Tithi parity: −0.3 and +0.6 points.
+- **Post hoc, not a finding:** sessions with exactly two Moon minor aspects rose 55.6% (gold) and 56.7% (silver) against about 53%, above base in both halves on both metals (p 0.005–0.23). It was noticed among 78 count-level cells, and 1 and 3 both sit below base, so there is no dose-response. It is registered as a forward check only.
+
 ## 8. Open items
 
 - **External forecasts are tracked in `tools/author_forecasts.py`**: the week of 23–27 Nov (check 28 Nov), the solar month to 18 Dec (check 19 Dec), and the Oct 2026 – Oct 2027 path.
@@ -2238,7 +2246,7 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
   - New rules to test (as outside forecasts): **sonimaharshi1999/JyotishTrader** (Hora, Rahu Kaal, Muhurta rules; hora and Rahu Kaal tested on 18 Dec 2026 on 13,745 GC=F hourly bars, Jul 2024 – Dec 2026, New York and Mumbai: at chance, BUY horas up 50.9–51.3% vs 51.3%, Rahu Kaal volatility 0.98–1.06× the same clock hour; `build/pdfref/gold_daytrade_check_2026-12-18_ET.json`; Muhurta scores not tested) and **rajmohan-mfos/Astro-app** (KP rules, Gann aspect calendar, Vikas and Saptarsh rules on Nifty and COMEX gold/silver; its own result: no edge, 0 of 31 rules survive Bonferroni).
   - Trading: Astro-app's price-only volatility model (recent high-low ranges, no astrology; about 60% right on wider/narrower sessions out of sample) is the one component anyone found to work.
   - Not used: financial-astrology-research/* (Western, out of scope), VedAstro.Python (needs their online API), ludmila-abd/astrology-vs-alpha (a teaching notebook). quant-trading-math was added on 12 Dec and removed on 13 Dec at the user's request.
-- **Forward checks from the nakshatra and pada study** (`tools/nakshatra_pada_study.py`, `forward_checks`): silver after Moon pada changes on 5-minute bars (about mid-February 2027, once 150 new changes have accumulated), the Moon's tara from the Sun on 2027 sessions, and silver's six same-side nakshatras (judge in Dec 2028). Score each only on data after 18 Dec 2026.
+- **Forward checks from the nakshatra and pada study** (`tools/nakshatra_pada_study.py`, `forward_checks`): silver after Moon pada changes on 5-minute bars (about mid-February 2027, once 150 new changes have accumulated), the Moon's tara from the Sun on 2027 sessions, silver's six same-side nakshatras (judge in Dec 2028), and sessions with exactly two Moon minor aspects (`tools/aspect_shortlist_26y.py`, about 23% of sessions; judge on sessions from 14 Dec 2026, in Dec 2028). Score each only on data after 18 Dec 2026.
 - 26-year backtests are done (`*_backtest_2000-11-20_to_2026-11-20_ET.*`). The astronomy layers for 2000–2024 are git-ignored and rebuilt on demand, which takes about 10 s per year.
 
 ## 9. Rebuild

@@ -1624,6 +1624,20 @@
     "build/pdfref/week_aspects_2026-12-14_to_18_ET.json",
     "HELP.md"
    ]
+  },
+  {
+   "date": "2026-12-18",
+   "pr": "-",
+   "topic": "26-year test of the one-week aspect shortlist (six exact-aspect counts and tithi parity) on gold and silver",
+   "analysis": "New tool tools/aspect_shortlist_26y.py. Rules fixed from the 14-18 Dec 2026 week before running (threshold one above the week's highest down-day count; even tithi -> up). Every COMEX session 20 Nov 2000 - 11 Dec 2026 (selection week excluded), about 6,500 per metal; exact aspects found on a 20-minute grid as in the week scan (test checks the week counts reproduce). Up share vs the Nov-Nov year base, split at 20 Nov 2013, BH over 14 tests; also calls right (on->up, off->down) vs chance and a dose-response table.",
+   "result": "No rule passes; every q 0.967. The week's splitters go the wrong way: 3+ Moon minor aspects gold 51.3% vs 53.2%, silver 50.7% vs 53.2%; 3+ minor aspects gold 51.7% vs 53.2%. Outer-planet Moon aspects at base; soft aspects gold +0.9 pts (p 0.15); tithi parity -0.3 / +0.6 pts. Post hoc: exactly two Moon minor aspects 55.6% gold, 56.7% silver vs about 53%, above base in both halves (p 0.005-0.23), noticed among 78 cells with no dose-response; registered as a forward check, not a rule.",
+   "files": [
+    "tools/aspect_shortlist_26y.py",
+    "build/pdfref/aspect_shortlist_26y_ET.json",
+    "tests/test_aspect_shortlist_26y.py",
+    "PROJECT_KNOWLEDGE.md",
+    "HELP.md"
+   ]
   }
  ]
 }
