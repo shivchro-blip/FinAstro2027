@@ -1,0 +1,501 @@
+{
+ "tool": "closure audit (git comparison)",
+ "revisions": {
+  "pre_phase": "78a23a3",
+  "pr98_merge": "4250967",
+  "main": "d99018e"
+ },
+ "comparisons": {
+  "78a23a3..d99018e": {
+   "frozen_and_research_docs": {
+    "changed": 30,
+    "by_status": {
+     "A": 30
+    },
+    "modified": []
+   },
+   "ephemeris": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "gold_trading": {
+    "changed": 1,
+    "by_status": {
+     "M": 1
+    },
+    "modified": [
+     "gold_trading/README.md"
+    ]
+   },
+   "nitya_yoga": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "data": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "reference_materials": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "config": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "prices": {
+    "changed": 8,
+    "by_status": {
+     "M": 8
+    },
+    "modified": [
+     "build/pdfref/backtest/gold_GC_F_daily.csv",
+     "build/pdfref/backtest/gold_GC_F_daily_2000.csv",
+     "build/pdfref/backtest/nasdaq_IXIC_daily_2000.csv",
+     "build/pdfref/backtest/sensex_BSESN_daily_2000.csv",
+     "build/pdfref/backtest/silver_SI_F_daily.csv",
+     "build/pdfref/backtest/silver_SI_F_daily_2000.csv",
+     "build/pdfref/backtest/spx_GSPC_daily_1928.csv",
+     "build/pdfref/backtest/spx_GSPC_daily_2000.csv"
+    ]
+   },
+   "analysis_log": {
+    "changed": 1,
+    "by_status": {
+     "M": 1
+    },
+    "modified": [
+     "build/pdfref/analysis_log.json"
+    ]
+   },
+   "call_files_2027": {
+    "changed": 12,
+    "by_status": {
+     "M": 12
+    },
+    "modified": [
+     "build/pdfref/april_2027_calls_ET.json",
+     "build/pdfref/august_2027_calls_ET.json",
+     "build/pdfref/december_2027_calls_ET.json",
+     "build/pdfref/february_2027_calls_ET.json",
+     "build/pdfref/january_2027_calls_ET.json",
+     "build/pdfref/july_2027_calls_ET.json",
+     "build/pdfref/june_2027_calls_ET.json",
+     "build/pdfref/march_2027_calls_ET.json",
+     "build/pdfref/may_2027_calls_ET.json",
+     "build/pdfref/november_2027_calls_ET.json",
+     "build/pdfref/october_2027_calls_ET.json",
+     "build/pdfref/september_2027_calls_ET.json"
+    ]
+   },
+   "reports": {
+    "changed": 3,
+    "by_status": {
+     "M": 3
+    },
+    "modified": [
+     "reports/calendar_2026-11-24_to_2026-12-31_ET.html",
+     "reports/calendar_2027_NY_master.html",
+     "reports/calendar_2027_NY_master.ics"
+    ]
+   },
+   "finastro": {
+    "changed": 4,
+    "by_status": {
+     "A": 2,
+     "M": 2
+    },
+    "modified": [
+     "finastro/ephem.py",
+     "finastro/pdfref/engine.py"
+    ]
+   },
+   "tools": {
+    "changed": 42,
+    "by_status": {
+     "M": 22,
+     "A": 20
+    },
+    "modified": [
+     "tools/author_forecasts.py",
+     "tools/backtest_market.py",
+     "tools/calendar_2026.py",
+     "tools/combined_probability.py",
+     "tools/dasha_combinations.py",
+     "tools/dasha_transits.py",
+     "tools/doc_dec2026_check.py",
+     "tools/fast_trigger_analysis.py",
+     "tools/fetch_ephe.py",
+     "tools/forward_daybyday.py",
+     "tools/global_predictions.py",
+     "tools/jupiter_saturn_gold.py"
+    ]
+   },
+   "tests": {
+    "changed": 20,
+    "by_status": {
+     "M": 3,
+     "A": 17
+    },
+    "modified": [
+     "tests/test_all_findings.py",
+     "tests/test_audit_calendar_2027.py",
+     "tests/test_gold_trading.py"
+    ]
+   }
+  },
+  "4250967..d99018e": {
+   "frozen_and_research_docs": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "ephemeris": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "gold_trading": {
+    "changed": 1,
+    "by_status": {
+     "M": 1
+    },
+    "modified": [
+     "gold_trading/README.md"
+    ]
+   },
+   "nitya_yoga": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "data": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "reference_materials": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "config": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "prices": {
+    "changed": 8,
+    "by_status": {
+     "M": 8
+    },
+    "modified": [
+     "build/pdfref/backtest/gold_GC_F_daily.csv",
+     "build/pdfref/backtest/gold_GC_F_daily_2000.csv",
+     "build/pdfref/backtest/nasdaq_IXIC_daily_2000.csv",
+     "build/pdfref/backtest/sensex_BSESN_daily_2000.csv",
+     "build/pdfref/backtest/silver_SI_F_daily.csv",
+     "build/pdfref/backtest/silver_SI_F_daily_2000.csv",
+     "build/pdfref/backtest/spx_GSPC_daily_1928.csv",
+     "build/pdfref/backtest/spx_GSPC_daily_2000.csv"
+    ]
+   },
+   "analysis_log": {
+    "changed": 1,
+    "by_status": {
+     "M": 1
+    },
+    "modified": [
+     "build/pdfref/analysis_log.json"
+    ]
+   },
+   "call_files_2027": {
+    "changed": 12,
+    "by_status": {
+     "M": 12
+    },
+    "modified": [
+     "build/pdfref/april_2027_calls_ET.json",
+     "build/pdfref/august_2027_calls_ET.json",
+     "build/pdfref/december_2027_calls_ET.json",
+     "build/pdfref/february_2027_calls_ET.json",
+     "build/pdfref/january_2027_calls_ET.json",
+     "build/pdfref/july_2027_calls_ET.json",
+     "build/pdfref/june_2027_calls_ET.json",
+     "build/pdfref/march_2027_calls_ET.json",
+     "build/pdfref/may_2027_calls_ET.json",
+     "build/pdfref/november_2027_calls_ET.json",
+     "build/pdfref/october_2027_calls_ET.json",
+     "build/pdfref/september_2027_calls_ET.json"
+    ]
+   },
+   "reports": {
+    "changed": 3,
+    "by_status": {
+     "M": 3
+    },
+    "modified": [
+     "reports/calendar_2026-11-24_to_2026-12-31_ET.html",
+     "reports/calendar_2027_NY_master.html",
+     "reports/calendar_2027_NY_master.ics"
+    ]
+   },
+   "finastro": {
+    "changed": 0,
+    "by_status": {},
+    "modified": []
+   },
+   "tools": {
+    "changed": 3,
+    "by_status": {
+     "M": 2,
+     "A": 1
+    },
+    "modified": [
+     "tools/calendar_2026.py",
+     "tools/refresh_all.py"
+    ]
+   },
+   "tests": {
+    "changed": 1,
+    "by_status": {
+     "M": 1
+    },
+    "modified": [
+     "tests/test_gold_trading.py"
+    ]
+   }
+  }
+ },
+ "analysis_log": {
+  "before": 112,
+  "after": 114,
+  "prefix_identical": true,
+  "appended": [
+   "{'date': '2026-12-15', 'pr': '96', 'topic': 'Where the calls went wrong: gold and silver misses of 10-14 Dec 2026 against every sky state, in our rules or not',",
+   "{'date': '2026-12-15', 'pr': '96', 'topic': 'Full refresh after PR #94; gold labels rebuilt with K-B1; gold trading test rerun', 'analysis': \"tools/refresh_all."
+  ]
+ },
+ "prices": {
+  "gold_GC_F_daily.csv": {
+   "rows_before": 1497,
+   "rows_after": 1499,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "revised": [
+    "2026-12-14"
+   ]
+  },
+  "gold_GC_F_daily_2000.csv": {
+   "rows_before": 6598,
+   "rows_after": 6600,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "revised": [
+    "2026-12-14"
+   ]
+  },
+  "gold_monthly_1833.csv": {
+   "rows_before": 2326,
+   "rows_after": 2326,
+   "removed": 0,
+   "added": [],
+   "revised": []
+  },
+  "nasdaq_IXIC_daily_2000.csv": {
+   "rows_before": 7030,
+   "rows_after": 7032,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "revised": [
+    "2026-12-14"
+   ]
+  },
+  "sensex_BSESN_daily_2000.csv": {
+   "rows_before": 6888,
+   "rows_after": 6891,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17"
+   ],
+   "revised": [
+    "2026-12-14"
+   ]
+  },
+  "silver_SI_F_daily.csv": {
+   "rows_before": 1496,
+   "rows_after": 1498,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "revised": [
+    "2026-12-14"
+   ]
+  },
+  "silver_SI_F_daily_2000.csv": {
+   "rows_before": 6599,
+   "rows_after": 6601,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "revised": [
+    "2026-12-14"
+   ]
+  },
+  "spx_GSPC_daily_1928.csv": {
+   "rows_before": 24856,
+   "rows_after": 24858,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "revised": []
+  },
+  "spx_GSPC_daily_2000.csv": {
+   "rows_before": 7030,
+   "rows_after": 7032,
+   "removed": 0,
+   "added": [
+    "2026-12-15",
+    "2026-12-16"
+   ],
+   "revised": []
+  }
+ },
+ "calls_2027": {
+  "files": {
+   "april_2027_calls_ET.json": {
+    "market_days": 120,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 25,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "august_2027_calls_ET.json": {
+    "market_days": 124,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 6,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "december_2027_calls_ET.json": {
+    "market_days": 124,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 33,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "february_2027_calls_ET.json": {
+    "market_days": 112,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 28,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "january_2027_calls_ET.json": {
+    "market_days": 124,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 34,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "july_2027_calls_ET.json": {
+    "market_days": 124,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 24,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "june_2027_calls_ET.json": {
+    "market_days": 120,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 29,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "march_2027_calls_ET.json": {
+    "market_days": 124,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 28,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "may_2027_calls_ET.json": {
+    "market_days": 124,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 23,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "november_2027_calls_ET.json": {
+    "market_days": 120,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 23,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "october_2027_calls_ET.json": {
+    "market_days": 124,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 26,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   },
+   "september_2027_calls_ET.json": {
+    "market_days": 120,
+    "same_days": true,
+    "sig_strength_changes_vs_pre_phase_committed": 29,
+    "sig_strength_changes_vs_pr98_merge": 0,
+    "frozen_at_before": "2026-11-28 20:24 ET",
+    "frozen_at_after": "2026-12-17 09:36 ET"
+   }
+  },
+  "totals": {
+   "market_days": 1460,
+   "vs_pre_phase": 308,
+   "vs_pr98": 0
+  },
+  "changes_vs_pre_phase_by_market": {
+   "Gold": 285,
+   "S&P 500": 21,
+   "BSE Sensex": 2
+  },
+  "changes_vs_pre_phase_cause": {
+   "karaka rule newly cited": 273,
+   "other": 35
+  },
+  "attribution": "17 Dec (previous container, scratch not retained): rebuilds of the pre-phase code 78a23a3 (int_base) and of the PR #98 code f053e89 (int_final) with the same inputs gave 0 signal/strength differences between them, and the committed 78a23a3 files differed from the 78a23a3 rebuild on the same 308 market-days: the committed 29 Nov files predate rules added 1-15 Dec (karaka rules, 9 Dec) and were never rebuilt until the PR #98 pin update."
+ }
+}
