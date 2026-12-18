@@ -33,3 +33,6 @@ Onset timestamps of the gold research events move by 0 to −28 s (the 30 s grid
 - K-B2 (`user_k_b2_sun_aspected_by_benefic`): n 488 → 489, one flat added; verdict unchanged. Broader source wording on eligible benefics is not authenticated.
 
 No earlier conclusion that failed to show an edge is changed by this phase, and no new edge is claimed.
+
+## Closure update — 18 Dec 2026
+The Phase 3A A10 aspect-only generator (122 segments, 55/106) and the matched-control code (seed 34010) were searched for in every ref, PR branch, CI artifact and the Phase 3B evidence ZIP, and in this session's history. **They are not recoverable.** The limitation stands (R-6 in [Phase 3B.2 closure audit](Phase3B2_Closure.md)). Combined-probability parameters, kept layers and weights are identical across the pre-phase, PR #98 and main code.

@@ -169,7 +169,38 @@ def test_direct_tools_do_not_call_swisseph_unchecked():
     root = pathlib.Path(__file__).resolve().parents[1]
     allowed = {"phase3b2_swe_audit_hook.py", "phase3b2_metal_capture_compare.py",
                "phase3b2_d9_roots.py", "phase3b2_kb2_roots.py",
-               "phase3b2_detector_screen.py"}  # independent checkers: own path, pinned hashes, flag checks
+               "phase3b2_detector_screen.py", "phase3b2_closure_screens.py"}  # independent checkers: own path, pinned hashes, flag checks
     offenders = [p.name for p in sorted((root / "tools").glob("*.py"))
                  if p.name not in allowed and re.search(r"\bswe\.calc_ut\(", p.read_text(encoding="utf-8"))]
     assert offenders == [], offenders
+    # The package itself: only finastro/ephem.py (the checked wrappers) may call it.
+    pkg = [str(p.relative_to(root)) for p in sorted((root / "finastro").rglob("*.py"))
+           if p.name != "ephem.py" and re.search(r"\bswe\.calc_ut\(", p.read_text(encoding="utf-8"))]
+    assert pkg == [], pkg
+
+
+def test_shadbala_chart_refuses_a_swiss_path_changed_after_init():
+    """Closure audit: build_chart used unchecked calc_ut, so a Swiss path changed in-process
+    after ephem.init() returned Moshier positions silently. It must raise instead."""
+    from finastro.pdfref import shadbala as SB
+    E.init()
+    try:
+        swe.set_ephe_path("/nonexistent_finastro_ephe")
+        with pytest.raises(RuntimeError, match="backend fallback"):
+            SB.build_chart(dt.datetime(2027, 1, 4, 12, tzinfo=dt.timezone.utc), 40.7, -74.0)
+    finally:
+        swe.set_ephe_path(E._CONFIGURED_PATH)
+    _, returned = swe.calc_ut(swe.julday(2027, 1, 4, 12), swe.SUN, swe.FLG_SWIEPH)
+    assert returned & swe.FLG_SWIEPH
+
+
+def test_shadbala_raman_chart_does_not_leak_its_ayanamsa():
+    """build_chart(ayanamsa=Raman) for the book's worked example must not leave the
+    process in Raman mode for later Lahiri calculations."""
+    from finastro.pdfref import shadbala as SB
+    jd = swe.julday(2027, 1, 4, 12)
+    E.init()
+    lahiri = swe.get_ayanamsa_ut(jd)
+    SB.build_chart(dt.datetime(1918, 10, 16, 8, 52, 16, tzinfo=dt.timezone.utc), 13.0, 77 + 35 / 60,
+                   ayanamsa=swe.SIDM_RAMAN)
+    assert swe.get_ayanamsa_ut(jd) == lahiri

@@ -17,3 +17,6 @@ Direct GitHub verification: baseline historical capture success and artifact 170
 
 ## Review — 6782ba3
 Verified D9 run 49892956584 success and artifact listing. Work reports 11/11 candidate starts match sampled entry bracket right endpoints, original premature 191–2026s, committed comparator reproduces calendar counts. Reviewer has not independently replayed artifact contents this turn. Enhanced interval, K-B2, original probes, historical candidate and ambiguity remain blocked.
+
+## Work note — closure audit, 18 Dec 2026 (implementation self-assessment, NOT a reviewer decision)
+Written by Work, the agent that implemented Phase 3B.2; no separate reviewer took part. Earlier reviews above are unchanged and still stand. For the reviewer: PR #98 and PR #99 are merged (main `d99018e`). The self-assessed final matrix is `docs/Phase3B2_Closure.md` §9. It contains no FAIL; A4 and E2 are ACCEPTED BY DECISION; K1 is an owner decision (main is unprotected); M2 stays BLOCKED until a reviewer updates this file. Corrections are on the unmerged branch `phase3b2/closure-audit`.

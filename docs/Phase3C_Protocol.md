@@ -13,14 +13,15 @@ The primary endpoint is excess hit probability at the fifth observed session. Co
 
 ## 2. Preconditions that Phase 3B.2 must deliver before freezing
 
-| Precondition | Evidence so far (16 Dec 2026) | Status |
+| Precondition | Evidence (updated 18 Dec 2026, closure audit) | Status |
 |---|---|---|
-| Contact and phase boundaries match independent roots | Candidate production solar windows ≤1.00 s from independent Swiss roots (1,261 windows); all new metal-capture boundaries ≤1 s; K-B2 2006 full-Moon end matches the independent elongation root | Scoped PASS (self-assessed) |
-| No reversible crossings hidden inside a grid step | All 500 original flagged probes are resolved by the candidate engine; the baseline missed all 500. The full re-enumeration of 7,018 probes is not done | BLOCKED |
-| Ephemeris backend and files pinned and checked | Three SHA-256 values pinned; actual returned flags checked | Scoped PASS |
-| Deterministic caches and outputs across processes | Partial | BLOCKED |
-| Frozen 2027 outputs and prior research unchanged or explained | Phase 3B statistics byte-identical, baseline vs candidate; integration comparison in progress | BLOCKED |
+| Contact and phase boundaries match independent roots | Swiss-to-Swiss roots: production solar windows and new metal boundaries ≤1 s; K-B2 2006 end on the elongation root. Independent-ephemeris screen (astropy) over 1999–2027: sunrise/sunset ≤1.2 s, Moon-based primitives ≤30 s (model-limited), outer planets identity only, Pluto unchecked | Scoped PASS (self-assessed) |
+| No reversible crossings hidden inside a grid step | 7,016 re-enumerated probes (the 2 extra of 7,018 flag nothing): candidate omits 0 of 513 flagged states; 13 hidden vedha states fixed; single-primitive ends may be up to 30 s late by the accepted policy | PASS (scoped; 30-s policy accepted by the user) |
+| Ephemeris backend and files pinned and checked | Hashes pinned; returned flags checked in all production tools and, on the closure branch, in shadbala/bs41 | PASS once the closure PR is merged |
+| Deterministic caches and outputs across processes | Market events (3 cold builds), label history and verdict caches byte-identical; sidecars include the Swiss library version (closure branch) | Scoped PASS; untracked astronomy layers and per-refresh caches without sidecars (R-1, R-2) |
+| Frozen 2027 outputs and prior research unchanged or explained | No 2027 month frozen yet; Phase 3B.2 changed 0 signals; 308 changes against the 29 Nov files come from rules added before Phase 3B.2; prior conclusions unchanged; the A10 aspect-only generator is unrecoverable | PASS (explained), with limitation R-6 |
 | Independent reviewer acceptance of Phase 3B.2 | none | BLOCKED |
+| Required CI checks on `main` | none configured (branch not protected) | Owner decision before freezing |
 
 ## 3. What gets frozen, in one immutable commit, before any outcome is seen
 
@@ -55,3 +56,4 @@ The primary endpoint is excess hit probability at the fifth observed session. Co
 | Date | Change | Reason |
 |---|---|---|
 | 2026-12-16 | Protocol checklist created from the reviewed draft; preconditions table added from Phase 3B.2 evidence | Workstream L |
+| 2026-12-18 | Preconditions updated from the closure audit; CI precondition added. No Phase 3C outcome inspected or computed | Closure audit (self-assessed) |

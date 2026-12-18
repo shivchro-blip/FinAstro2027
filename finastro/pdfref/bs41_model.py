@@ -55,6 +55,7 @@ from zoneinfo import ZoneInfo
 
 import swisseph as swe
 
+from .. import ephem as E
 from . import shadbala as SB
 
 NY = ZoneInfo("America/New_York")
@@ -99,7 +100,7 @@ def evaluate(day: dt.date, commodity="gold"):
     sb = SB.shadbala(c, "bphs")
     bav, sav = SB.ashtakavarga(c)
     ben = SB.benefic_flags(c)
-    rahu = swe.calc_ut(SB.jd_of(c.when), swe.MEAN_NODE, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
+    rahu = E.calc_ut_checked(SB.jd_of(c.when), swe.MEAN_NODE, swe.FLG_SWIEPH | swe.FLG_SIDEREAL)[0][0]
     psign = {p: SB.sign(c.sid[p]) for p in SB.PLANETS}
     psign["Rahu"], psign["Ketu"] = SB.sign(rahu), SB.sign(rahu + 180)
     w = {p: strength_weight(sb[p]["ratio"]) for p in SB.PLANETS}

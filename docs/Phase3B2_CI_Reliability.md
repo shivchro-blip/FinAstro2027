@@ -25,3 +25,6 @@
 
 - Which checks are required on `main` (an admin can read branch protection).
 - Whether option 2, 3 or 4 may be enabled for PR #98.
+
+## Closure update — 18 Dec 2026
+`GET /repos/.../branches/main` returns `protected: false`, `required_status_checks.enforcement_level: off`; `GET /rulesets` and `/rules/branches/main` return `[]`. **No check is required on main**, and no workflow runs on pushes to main. The generation-heavy workflows trigger only when their own workflow file changes, or on dispatch, so ordinary PRs do not start them. No workflow, trigger or check was changed. The settings for the owner are in [Phase 3B.2 closure audit](Phase3B2_Closure.md) §8.

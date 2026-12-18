@@ -1,6 +1,6 @@
 # FinAstro2027 — Phase 3B.2 Astronomical Integrity: Final Report
 
-**Status: implementation self-assessment, not independent acceptance.** Draft PR #98 (`phase3b2/astronomical-integrity`) stays draft and unmerged. Baseline main 78a23a3. Code revision assessed: f053e89 (later commits add only the A2/A6 evidence tool, its tests and documents). Evidence is from local container runs on 16–17 Dec 2026 UTC unless a GitHub Actions run is cited. Reviewer-owned files (TASKS, REVIEW, ACCEPTANCE) are not edited; this matrix does not replace their findings.
+**Status: implementation self-assessment, not independent acceptance.** PR #98 was merged on 17 Dec 2026 (`4250967`) and the post-merge refresh followed as PR #99 (`d99018e`, the current main). The [Phase 3B.2 closure audit](Phase3B2_Closure.md) of 17–18 Dec supersedes the status column of §3 (its §9 is the final self-assessed matrix) and corrects three latent defects on branch `phase3b2/closure-audit` (unmerged). What follows is the record as of PR #98. Baseline main 78a23a3. Code revision assessed: f053e89 (later commits add only the A2/A6 evidence tool, its tests and documents). Evidence is from local container runs on 16–17 Dec 2026 UTC unless a GitHub Actions run is cited. Reviewer-owned files (TASKS, REVIEW, ACCEPTANCE) are not edited; this matrix does not replace their findings.
 
 ## 1. Summary
 
@@ -62,6 +62,8 @@ PASS = supported by actual applicable evidence; FAIL = demonstrated defect or un
 | M2 | Independent final review | BLOCKED | — | — | — | no separate reviewer in this session | reviewer to update ACCEPTANCE.md |
 
 **Phase 3B.2 is not complete**: no row is FAIL; K1 and M2 are BLOCKED. K1 needs the repository owner to confirm required checks; M2 needs an independent reviewer.
+
+**Closure update, 18 Dec 2026** ([Phase 3B.2 closure audit](Phase3B2_Closure.md) §9): C2, D1 and the open items of A6 are closed on the closure branch, and J1 is now measured under control (detector 2.09×, historical backtest 1.98×). A4 and E2 are recorded as ACCEPTED BY DECISION rather than verified. The I1 evidence "`int_*.sha256` in evidence ZIP" was never committed and is lost with its container; I1 now rests on the git-level comparison `phase3b2_closure_protected.json`. The H1 / §4 statement "0 signal or strength changes" holds against a baseline *rebuild*; against the 29 Nov committed call files there are 308, all from rules added before Phase 3B.2. K1: main has no branch protection and no required checks, so it is an owner decision. M2 is still BLOCKED.
 
 ## 4. Final-revision refresh (f053e89)
 

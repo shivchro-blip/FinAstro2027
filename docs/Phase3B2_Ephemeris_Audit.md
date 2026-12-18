@@ -50,3 +50,6 @@ Sampled candidate boundaries (gold capture, 106 with a sign or nakshatra root) a
 
 
 **Final-revision refresh, 17 Dec.** In the end-to-end refresh of f053e89 the direct-caller fix shows one effect the isolated before/after run did not: `doc_dec2026_compare_ET.json` now gives Jupiter's entry into Magha as 2026-10-31 12:03 IST instead of 12:02 (printed source: 12:02). An independent Swiss root puts the ingress at 12:02:43 IST (Moshier 12:02:10); the tool reports the first whole minute after the root, so 12:03 is the correct Swiss value at its stated resolution and the one-minute "difference" from the printed document is a rounding convention. All other effects match the list above. Evidence: `phase3b2_final_refresh.json`.
+
+## Closure update — 18 Dec 2026
+`finastro/pdfref/shadbala.py` and `bs41_model.py` now use `ephem.calc_ut_checked` (branch `phase3b2/closure-audit`, `8a0e001`). Over 2000–2027, 470,442 calls came from the pinned files. With the Swiss path changed in-process, the old code returned Moshier silently; the new code raises. Outputs are bit-identical (sha256 `d22efa88…`). A Raman chart no longer leaks its ayanamsa. The remaining calls that cannot report a backend (`rise_trans`, `houses_ex`, eclipses) are listed in [Phase 3B.2 closure audit](Phase3B2_Closure.md) §5 (R-4).
