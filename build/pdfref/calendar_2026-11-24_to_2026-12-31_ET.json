@@ -1,7 +1,7 @@
 {
  "start": "2026-11-24",
  "end": "2026-12-31",
- "generated": "18 Dec 2026 01:02 ET",
+ "generated": "19 Dec 2026 08:56 ET",
  "checks": [
   {
    "name": "Deep dive: every week's double checks pass (event times, counts, independent recount, coverage)",
@@ -122,6 +122,11 @@
    "name": "All findings: yoga follow-ups and the five traditional timing rules loaded",
    "ok": true,
    "detail": "6 of 6 follow-up studies; timing rules: 42 tests, 15 dated events"
+  },
+  {
+   "name": "Deep rule review loaded with its frozen weeks",
+   "ok": true,
+   "detail": "1 week file(s), 120 timed events"
   },
   {
    "name": "Every day present",

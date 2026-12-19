@@ -90,6 +90,7 @@ STEPS = [
     ["tools/tithi_study.py"],                          # every tithi on the S&P and Sensex, tithi spans and sunrise tithis (read by the 2026 calendar)
     ["tools/western_timing_rules.py"],                 # the five traditional timing rules (outside forecast; read by the 2026 calendar)
     ["tools/gold_karaka_rules.py"],
+    ["tools/deep_rule_review.py"],                     # every rule and research feature timed exactly, 5-session move (read by the 2026 calendar)
     ["tools/calendar_2026.py"],
     ["tools/week_deep_dive.py", "dec"],              # consume the freshly built December probabilities
     ["tools/calendar_2026.py"],                        # include the corrected December weeks

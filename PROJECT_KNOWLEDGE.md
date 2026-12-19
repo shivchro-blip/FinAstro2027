@@ -2259,6 +2259,7 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
   - Moon in Shravana: silver up over 5 sessions 61–63% vs 54% (about 300 cases, both halves positive, q 0.41–0.52). Shravana is a Moon nakshatra, but the daily test of Moon nakshatras (V1) flipped sign.
 - **Next week (21–24 Dec 2026, Christmas closed, 24 Dec early close 13:45 ET per pandas_market_calendars):** 112 research and outside events plus 8 sourced events beginning, frozen in `week_events_2026-12-21_ET.json`.
   - None has a passing record.
+  - Shown in the 2026 calendar (19 Dec 2026, user request): a *Deep review* section (`#deep`) with the summary and every timed event, a *Timed events* line in each day card, a row in *Every method and claim tested*, and the notable events in *Every dated item*. `tools/refresh_all.py` reruns the review before the calendar; week files stay frozen.
   - Second-pass times (astropy builtin): Moon events within 50 s. Slow pairs differ by minutes up to 86 min (Saturn–Rahu), which comes from the builtin ephemeris's accuracy; Swiss bisection repeats pass 1 to 2 s.
 
 ## 8. Open items
