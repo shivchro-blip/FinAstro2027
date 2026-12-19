@@ -1638,6 +1638,22 @@
     "PROJECT_KNOWLEDGE.md",
     "HELP.md"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "pr": "-",
+   "topic": "Deep rule review: all sourced rules, nakshatra/pada/sign entries, tithi, Tajika aspects, drishti, stations and outside ideas, timed exactly, 5-session move, 2000-2026; walk-forward vote; next week's event calendar",
+   "analysis": "New tools/deep_rule_review.py (choices from the user: sourced + research pool, outside separate; 5-session move; screen then walk-forward; COMEX ET). Sourced events from the 26-year backtests split by tone; 1,000+ research and outside types computed on an hourly grid with interpolated exact times. Entry = last close before the event, 5-session move, FLAT < 0.5%, same Nov-Nov year base, events of a type 5 sessions apart; sourced one-sided, research two-sided with the 2013-2026 half as replication; BH per metal over the main pool, outside separate. Walk-forward vote Nov 2013 - Nov 2026 with rules picked from earlier years only. tools/deep_rule_week.py lists 20-27 Dec 2026 events with second-pass times and CME sessions, frozen.",
+   "result": "Nothing passes on gold or silver (lowest q 0.69 gold, 0.41 silver); p < 0.05 counts match chance (gold 25 vs 28 expected, silver 30 vs 29); nothing replicates on 2013-2026. Walk-forward at chance: gold 53.5% vs 52.2% (p 0.30), silver 53.4% vs 51.4% (p 0.19). Strongest unproven: Saturn 10th-house drishti on the Sun and 3rd on Mercury beginning (both metals about 80-86% vs 53-59%, n 21-30), Mercury entering Mula (silver 83% vs 54%), Moon in Shravana (silver 61-63% vs 54%, n about 300). Next week: 112 research/outside events and 8 sourced events, none with a passing record; frozen for scoring after 4 Jan 2027.",
+   "files": [
+    "tools/deep_rule_review.py",
+    "tools/deep_rule_week.py",
+    "build/pdfref/deep_rule_review_ET.json",
+    "build/pdfref/week_events_2026-12-21_ET.json",
+    "tests/test_deep_rule_review.py",
+    "PROJECT_KNOWLEDGE.md",
+    "HELP.md"
+   ]
   }
  ]
 }

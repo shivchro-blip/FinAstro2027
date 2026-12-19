@@ -1,0 +1,6277 @@
+{
+ "made": "2026-12-19 08:25 ET",
+ "week": "Sun 20 Dec 2026 18:00 ET to Sun 27 Dec 2026 18:00 ET",
+ "sessions": [
+  {
+   "date": "2026-12-21",
+   "open_ET": "Sun 20 Dec 18:00",
+   "close_ET": "Mon 21 Dec 17:00"
+  },
+  {
+   "date": "2026-12-22",
+   "open_ET": "Mon 21 Dec 18:00",
+   "close_ET": "Tue 22 Dec 17:00"
+  },
+  {
+   "date": "2026-12-23",
+   "open_ET": "Tue 22 Dec 18:00",
+   "close_ET": "Wed 23 Dec 17:00"
+  },
+  {
+   "date": "2026-12-24",
+   "open_ET": "Wed 23 Dec 18:00",
+   "close_ET": "Thu 24 Dec 13:45"
+  },
+  {
+   "date": "2026-12-28",
+   "open_ET": "Sun 27 Dec 18:00",
+   "close_ET": "Mon 28 Dec 17:00"
+  }
+ ],
+ "session_source": "pandas_market_calendars CMEGlobex_Metals (secondary; CME's page not reachable from here)",
+ "counts": {
+  "research_and_outside_events": 112,
+  "sourced_events_beginning": 8,
+  "sourced_rules_running": 18,
+  "with_passing_record": []
+ },
+ "pass2": {
+  "checked": 97,
+  "max_abs_diff_s": 5171.1,
+  "note": "astropy builtin minus the Swiss Lahiri ayanamsa; Pluto, stations and sign-formation events not re-timed. The builtin ephemeris is good to arcseconds (Moon) or up to about an arcminute (slow planets), so a pair that closes slowly (Saturn-Rahu, Mars-Saturn) can differ by minutes to over an hour; Swiss bisection reproduces pass 1 to 2 s. Treat |pass2_diff_s| as that event's timing uncertainty."
+ },
+ "scoring": "After the week: for each event, the 5-session move from entry_close to exit_close (|move| < 0.5% FLAT), against the record's direction where it passes, else recorded only.",
+ "events": [
+  {
+   "time_ET": "Sun 20 Dec 2026 19:36:22 EST",
+   "time_UTC": "2026-12-21 00:36:22",
+   "type": "Moon-Neptune semi-square exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": 7.1,
+   "record": {
+    "gold": {
+     "n": 440,
+     "rate": 56.6,
+     "base": 56.8,
+     "diff": -0.2,
+     "p": 0.94103,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      0.2,
+      -0.7
+     ]
+    },
+    "silver": {
+     "n": 483,
+     "rate": 54.0,
+     "base": 53.6,
+     "diff": 0.4,
+     "p": 0.84902,
+     "q": 0.9467,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.2,
+      -1.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 20 Dec 2026 21:09:32 EST",
+   "time_UTC": "2026-12-21 02:09:32",
+   "type": "Moon enters pada Bharani 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": -0.5,
+   "record": {
+    "gold": {
+     "n": 280,
+     "rate": 54.6,
+     "base": 56.1,
+     "diff": -1.5,
+     "p": 0.61146,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -5.3,
+      -2.0
+     ]
+    },
+    "silver": {
+     "n": 310,
+     "rate": 51.9,
+     "base": 53.4,
+     "diff": -1.5,
+     "p": 0.59256,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -7.0,
+      -4.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 20 Dec 2026 23:13:07 EST",
+   "time_UTC": "2026-12-21 04:13:07",
+   "type": "Mars-Saturn quincunx exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": 2201.8,
+   "record": {
+    "gold": {
+     "n": 18,
+     "rate": 72.2,
+     "base": 59.4,
+     "diff": 12.9,
+     "p": 0.26349,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      20.6,
+      3.2
+     ]
+    },
+    "silver": {
+     "n": 21,
+     "rate": 42.9,
+     "base": 52.9,
+     "diff": -10.0,
+     "p": 0.34853,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      1.8,
+      -29.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 02:39:01 EST",
+   "time_UTC": "2026-12-21 07:39:01",
+   "type": "Moon enters Krittika",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": 0.2,
+   "record": {
+    "gold": {
+     "n": 282,
+     "rate": 54.3,
+     "base": 56.2,
+     "diff": -2.0,
+     "p": 0.49775,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -5.0,
+      -0.7
+     ]
+    },
+    "silver": {
+     "n": 308,
+     "rate": 50.6,
+     "base": 53.5,
+     "diff": -2.9,
+     "p": 0.30885,
+     "q": 0.9326,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -7.0,
+      -1.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 06:08:12 EST",
+   "time_UTC": "2026-12-21 11:08:12",
+   "type": "Moon-Saturn semi-square exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": 27.9,
+   "record": {
+    "gold": {
+     "n": 479,
+     "rate": 57.2,
+     "base": 56.8,
+     "diff": 0.4,
+     "p": 0.86025,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      2.1,
+      -1.5
+     ]
+    },
+    "silver": {
+     "n": 520,
+     "rate": 54.6,
+     "base": 53.7,
+     "diff": 1.0,
+     "p": 0.65639,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      2.1,
+      -0.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 06:33:11 EST",
+   "time_UTC": "2026-12-21 11:33:11",
+   "type": "Moon-Mercury quincunx exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": 0.8,
+   "record": {
+    "gold": {
+     "n": 281,
+     "rate": 57.3,
+     "base": 56.5,
+     "diff": 0.8,
+     "p": 0.78821,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.6,
+      -2.1
+     ]
+    },
+    "silver": {
+     "n": 305,
+     "rate": 52.8,
+     "base": 53.9,
+     "diff": -1.1,
+     "p": 0.70367,
+     "q": 0.9298,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -1.5,
+      0.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 06:44:22 EST",
+   "time_UTC": "2026-12-21 11:44:22",
+   "type": "Moon-Rahu square exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": -0.2,
+   "record": {
+    "gold": {
+     "n": 558,
+     "rate": 57.3,
+     "base": 56.5,
+     "diff": 0.8,
+     "p": 0.68939,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.8,
+      -1.3
+     ]
+    },
+    "silver": {
+     "n": 621,
+     "rate": 56.2,
+     "base": 53.6,
+     "diff": 2.6,
+     "p": 0.18675,
+     "q": 0.905,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      5.8,
+      -0.6
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 07:06:52 EST",
+   "time_UTC": "2026-12-21 12:06:52",
+   "type": "Tithi 13 (Shukla 13) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": -0.5,
+   "record": {
+    "gold": {
+     "n": 259,
+     "rate": 57.1,
+     "base": 56.7,
+     "diff": 0.5,
+     "p": 0.87972,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.8,
+      -4.3
+     ]
+    },
+    "silver": {
+     "n": 284,
+     "rate": 51.4,
+     "base": 53.6,
+     "diff": -2.2,
+     "p": 0.45095,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.6,
+      3.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 08:06:15 EST",
+   "time_UTC": "2026-12-21 13:06:15",
+   "type": "Moon enters pada Krittika 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": -0.8,
+   "record": {
+    "gold": {
+     "n": 280,
+     "rate": 54.6,
+     "base": 56.3,
+     "diff": -1.6,
+     "p": 0.57684,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -4.8,
+      -1.4
+     ]
+    },
+    "silver": {
+     "n": 301,
+     "rate": 50.5,
+     "base": 53.6,
+     "diff": -3.1,
+     "p": 0.27589,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -5.7,
+      0.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 08:06:15 EST",
+   "time_UTC": "2026-12-21 13:06:15",
+   "type": "Moon enters Taurus",
+   "family": "research",
+   "group": "Moon sign entry",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": -0.8,
+   "record": {
+    "gold": {
+     "n": 280,
+     "rate": 54.6,
+     "base": 56.3,
+     "diff": -1.6,
+     "p": 0.57684,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -4.8,
+      -1.4
+     ]
+    },
+    "silver": {
+     "n": 301,
+     "rate": 50.5,
+     "base": 53.6,
+     "diff": -3.1,
+     "p": 0.27589,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -5.7,
+      0.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 08:06:15 EST",
+   "time_UTC": "2026-12-21 13:06:15",
+   "type": "Moon and Mercury 7th from each other (samasaptaka) begins",
+   "family": "research",
+   "group": "samasaptaka begins",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 262,
+     "rate": 56.1,
+     "base": 56.4,
+     "diff": -0.3,
+     "p": 0.91804,
+     "q": 0.9941,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.7,
+      -2.4
+     ]
+    },
+    "silver": {
+     "n": 283,
+     "rate": 52.7,
+     "base": 53.7,
+     "diff": -1.0,
+     "p": 0.72621,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.9,
+      1.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 08:06:15 EST",
+   "time_UTC": "2026-12-21 13:06:15",
+   "type": "Saturn 3rd-house drishti on Moon begins",
+   "family": "research",
+   "group": "special drishti begins",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 276,
+     "rate": 55.8,
+     "base": 56.8,
+     "diff": -1.0,
+     "p": 0.74422,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.5,
+      -3.8
+     ]
+    },
+    "silver": {
+     "n": 304,
+     "rate": 56.9,
+     "base": 53.7,
+     "diff": 3.2,
+     "p": 0.25168,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      5.5,
+      1.0
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 08:15:18 EST",
+   "time_UTC": "2026-12-21 13:15:18",
+   "type": "Mercury-Rahu sextile exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": -3.1,
+   "record": {
+    "gold": {
+     "n": 40,
+     "rate": 70.0,
+     "base": 57.1,
+     "diff": 12.9,
+     "p": 0.09546,
+     "q": 0.9646,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      12.4,
+      13.7
+     ]
+    },
+    "silver": {
+     "n": 45,
+     "rate": 62.2,
+     "base": 53.1,
+     "diff": 9.1,
+     "p": 0.21283,
+     "q": 0.905,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      6.6,
+      12.0
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 12:26:16 EST",
+   "time_UTC": "2026-12-21 17:26:16",
+   "type": "Moon-Jupiter square exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": -40.4,
+   "record": {
+    "gold": {
+     "n": 564,
+     "rate": 59.8,
+     "base": 56.6,
+     "diff": 3.2,
+     "p": 0.12423,
+     "q": 0.9646,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      5.3,
+      0.8
+     ]
+    },
+    "silver": {
+     "n": 616,
+     "rate": 56.0,
+     "base": 53.7,
+     "diff": 2.3,
+     "p": 0.23959,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.5,
+      1.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 13:31:20 EST",
+   "time_UTC": "2026-12-21 18:31:20",
+   "type": "Moon enters pada Krittika 3",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Mon 21 Dec session",
+   "entry_close": "2026-12-18",
+   "exit_close": "2026-12-28",
+   "pass2_diff_s": 0.2,
+   "record": {
+    "gold": {
+     "n": 280,
+     "rate": 56.8,
+     "base": 56.2,
+     "diff": 0.6,
+     "p": 0.8466,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.6,
+      -1.7
+     ]
+    },
+    "silver": {
+     "n": 301,
+     "rate": 51.2,
+     "base": 53.5,
+     "diff": -2.3,
+     "p": 0.41174,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -3.4,
+      1.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 17:34:12 EST",
+   "time_UTC": "2026-12-21 22:34:12",
+   "type": "Sun-Moon quincunx exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 1.2,
+   "record": {
+    "gold": {
+     "n": 279,
+     "rate": 59.5,
+     "base": 56.6,
+     "diff": 2.8,
+     "p": 0.33131,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      7.5,
+      -2.2
+     ]
+    },
+    "silver": {
+     "n": 299,
+     "rate": 52.2,
+     "base": 53.9,
+     "diff": -1.7,
+     "p": 0.5456,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -2.2,
+      1.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 18:54:28 EST",
+   "time_UTC": "2026-12-21 23:54:28",
+   "type": "Moon enters pada Krittika 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 0.8,
+   "record": {
+    "gold": {
+     "n": 283,
+     "rate": 56.2,
+     "base": 56.5,
+     "diff": -0.3,
+     "p": 0.90943,
+     "q": 0.9932,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -1.5,
+      -0.8
+     ]
+    },
+    "silver": {
+     "n": 302,
+     "rate": 51.0,
+     "base": 53.4,
+     "diff": -2.4,
+     "p": 0.39019,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -4.3,
+      0.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 20:05:21 EST",
+   "time_UTC": "2026-12-22 01:05:21",
+   "type": "Moon-Neptune sextile exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 7.1,
+   "record": {
+    "gold": {
+     "n": 563,
+     "rate": 54.9,
+     "base": 56.7,
+     "diff": -1.8,
+     "p": 0.38934,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -3.9,
+      -0.5
+     ]
+    },
+    "silver": {
+     "n": 588,
+     "rate": 53.1,
+     "base": 53.7,
+     "diff": -0.6,
+     "p": 0.76589,
+     "q": 0.9342,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -3.6,
+      -2.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 21:09:42 EST",
+   "time_UTC": "2026-12-22 02:09:42",
+   "type": "Mercury enters Mula",
+   "family": "research",
+   "group": "Mercury nak entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": -5.8,
+   "record": {
+    "gold": {
+     "n": 30,
+     "rate": 76.7,
+     "base": 56.8,
+     "diff": 19.8,
+     "p": 0.02652,
+     "q": 0.9356,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      23.5,
+      15.1
+     ]
+    },
+    "silver": {
+     "n": 30,
+     "rate": 83.3,
+     "base": 54.1,
+     "diff": 29.2,
+     "p": 0.00113,
+     "q": 0.4082,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      37.4,
+      21.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 21:09:42 EST",
+   "time_UTC": "2026-12-22 02:09:42",
+   "type": "Mercury enters Sagittarius",
+   "family": "research",
+   "group": "Mercury sign entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": -5.8,
+   "record": {
+    "gold": {
+     "n": 30,
+     "rate": 76.7,
+     "base": 56.2,
+     "diff": 20.4,
+     "p": 0.0226,
+     "q": 0.9072,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      23.7,
+      16.1
+     ]
+    },
+    "silver": {
+     "n": 30,
+     "rate": 76.7,
+     "base": 53.7,
+     "diff": 23.0,
+     "p": 0.01069,
+     "q": 0.7575,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      31.9,
+      12.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 21:09:42 EST",
+   "time_UTC": "2026-12-22 02:09:42",
+   "type": "Sun and Mercury in one sign (yuti) begins",
+   "family": "research",
+   "group": "yuti begins",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 288,
+     "rate": 59.4,
+     "base": 56.4,
+     "diff": 3.0,
+     "p": 0.30403,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.6,
+      4.4
+     ]
+    },
+    "silver": {
+     "n": 315,
+     "rate": 58.4,
+     "base": 53.5,
+     "diff": 4.9,
+     "p": 0.07927,
+     "q": 0.7986,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.7,
+      6.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 21:09:42 EST",
+   "time_UTC": "2026-12-22 02:09:42",
+   "type": "Jupiter 5th-house drishti on Mercury begins",
+   "family": "research",
+   "group": "special drishti begins",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 28,
+     "rate": 60.7,
+     "base": 57.7,
+     "diff": 3.1,
+     "p": 0.74052,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -14.8,
+      -21.0
+     ]
+    },
+    "silver": {
+     "n": 27,
+     "rate": 59.3,
+     "base": 54.5,
+     "diff": 4.8,
+     "p": 0.61462,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -11.7,
+      -28.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 21:09:42 EST",
+   "time_UTC": "2026-12-22 02:09:42",
+   "type": "Saturn 10th-house drishti on Mercury begins",
+   "family": "research",
+   "group": "special drishti begins",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 23,
+     "rate": 34.8,
+     "base": 56.1,
+     "diff": -21.3,
+     "p": 0.0381,
+     "q": 0.9646,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -27.9,
+      16.2
+     ]
+    },
+    "silver": {
+     "n": 26,
+     "rate": 42.3,
+     "base": 53.8,
+     "diff": -11.5,
+     "p": 0.23237,
+     "q": 0.9263,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -17.7,
+      5.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Mon 21 Dec 2026 21:41:12 EST",
+   "time_UTC": "2026-12-22 02:41:12",
+   "type": "Moon-Uranus conjunction exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": -7.4,
+   "record": {
+    "gold": {
+     "n": 290,
+     "rate": 56.2,
+     "base": 56.6,
+     "diff": -0.4,
+     "p": 0.89602,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.5,
+      -4.4
+     ]
+    },
+    "silver": {
+     "n": 301,
+     "rate": 56.1,
+     "base": 53.6,
+     "diff": 2.5,
+     "p": 0.37044,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      6.4,
+      -1.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 00:00:01 EST",
+   "time_UTC": "2026-12-22 05:00:01",
+   "type": "Moon-Pluto trine exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 572,
+     "rate": 55.4,
+     "base": 56.6,
+     "diff": -1.2,
+     "p": 0.5739,
+     "q": 0.93,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -3.2,
+      -1.0
+     ]
+    },
+    "silver": {
+     "n": 598,
+     "rate": 52.2,
+     "base": 53.8,
+     "diff": -1.6,
+     "p": 0.4264,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -3.8,
+      -0.6
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 00:15:49 EST",
+   "time_UTC": "2026-12-22 05:15:49",
+   "type": "Moon enters Rohini",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 1.2,
+   "record": {
+    "gold": {
+     "n": 290,
+     "rate": 54.5,
+     "base": 56.4,
+     "diff": -1.9,
+     "p": 0.50772,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -3.3,
+      0.5
+     ]
+    },
+    "silver": {
+     "n": 304,
+     "rate": 50.3,
+     "base": 53.5,
+     "diff": -3.2,
+     "p": 0.25711,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -4.1,
+      2.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 03:24:20 EST",
+   "time_UTC": "2026-12-22 08:24:20",
+   "type": "Venus enters Vishakha",
+   "family": "research",
+   "group": "Venus nak entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": -8.7,
+   "record": {
+    "gold": {
+     "n": 20,
+     "rate": 60.0,
+     "base": 57.8,
+     "diff": 2.2,
+     "p": 0.84093,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      14.8,
+      -13.2
+     ]
+    },
+    "silver": {
+     "n": 21,
+     "rate": 52.4,
+     "base": 54.8,
+     "diff": -2.5,
+     "p": 0.81892,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      8.5,
+      -14.6
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 03:54:13 EST",
+   "time_UTC": "2026-12-22 08:54:13",
+   "type": "Tithi 14 (Shukla 14) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 1.5,
+   "record": {
+    "gold": {
+     "n": 255,
+     "rate": 61.2,
+     "base": 56.5,
+     "diff": 4.7,
+     "p": 0.12425,
+     "q": 0.9646,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      9.0,
+      0.0
+     ]
+    },
+    "silver": {
+     "n": 288,
+     "rate": 53.8,
+     "base": 53.8,
+     "diff": 0.0,
+     "p": 0.98808,
+     "q": 0.9967,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.7,
+      -0.6
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 05:35:32 EST",
+   "time_UTC": "2026-12-22 10:35:32",
+   "type": "Moon enters pada Rohini 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 2.1,
+   "record": {
+    "gold": {
+     "n": 294,
+     "rate": 55.1,
+     "base": 56.3,
+     "diff": -1.2,
+     "p": 0.68467,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.8,
+      1.5
+     ]
+    },
+    "silver": {
+     "n": 305,
+     "rate": 52.1,
+     "base": 53.6,
+     "diff": -1.4,
+     "p": 0.61175,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -2.3,
+      0.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 06:21:37 EST",
+   "time_UTC": "2026-12-22 11:21:37",
+   "type": "Moon-Saturn sextile exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 30.5,
+   "record": {
+    "gold": {
+     "n": 555,
+     "rate": 57.3,
+     "base": 56.5,
+     "diff": 0.8,
+     "p": 0.69576,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.8,
+      0.8
+     ]
+    },
+    "silver": {
+     "n": 591,
+     "rate": 56.0,
+     "base": 53.6,
+     "diff": 2.4,
+     "p": 0.2443,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.1,
+      4.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 06:46:23 EST",
+   "time_UTC": "2026-12-22 11:46:23",
+   "type": "Moon-Mars square exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 0.5,
+   "record": {
+    "gold": {
+     "n": 537,
+     "rate": 54.6,
+     "base": 56.7,
+     "diff": -2.1,
+     "p": 0.31899,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -2.0,
+      2.2
+     ]
+    },
+    "silver": {
+     "n": 591,
+     "rate": 54.0,
+     "base": 53.7,
+     "diff": 0.3,
+     "p": 0.8732,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.4,
+      -1.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 10:53:49 EST",
+   "time_UTC": "2026-12-22 15:53:49",
+   "type": "Moon enters pada Rohini 3",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 2.8,
+   "record": {
+    "gold": {
+     "n": 294,
+     "rate": 55.8,
+     "base": 56.4,
+     "diff": -0.6,
+     "p": 0.82519,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.0,
+      -2.2
+     ]
+    },
+    "silver": {
+     "n": 306,
+     "rate": 53.9,
+     "base": 53.5,
+     "diff": 0.4,
+     "p": 0.87598,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.2,
+      0.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 13:07:58 EST",
+   "time_UTC": "2026-12-22 18:07:58",
+   "type": "Sun enters pada Mula 3",
+   "family": "research",
+   "group": "Sun pada entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": -0.2,
+   "record": {
+    "gold": {
+     "n": 20,
+     "rate": 65.0,
+     "base": 56.0,
+     "diff": 9.0,
+     "p": 0.41258,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      15.4,
+      1.1
+     ]
+    },
+    "silver": {
+     "n": 21,
+     "rate": 66.7,
+     "base": 54.3,
+     "diff": 12.4,
+     "p": 0.24966,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      20.0,
+      6.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 16:10:49 EST",
+   "time_UTC": "2026-12-22 21:10:49",
+   "type": "Moon enters pada Rohini 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29",
+   "pass2_diff_s": 4.4,
+   "record": {
+    "gold": {
+     "n": 295,
+     "rate": 55.6,
+     "base": 56.3,
+     "diff": -0.7,
+     "p": 0.80504,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.4,
+      -2.8
+     ]
+    },
+    "silver": {
+     "n": 306,
+     "rate": 52.9,
+     "base": 53.5,
+     "diff": -0.5,
+     "p": 0.85218,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.4,
+      0.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 17:00:03 EST",
+   "time_UTC": "2026-12-22 22:00:03",
+   "type": "Moon-Venus quincunx exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 4.8,
+   "record": {
+    "gold": {
+     "n": 274,
+     "rate": 58.0,
+     "base": 56.8,
+     "diff": 1.2,
+     "p": 0.68809,
+     "q": 0.9679,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      1.4,
+      1.0
+     ]
+    },
+    "silver": {
+     "n": 308,
+     "rate": 54.5,
+     "base": 53.8,
+     "diff": 0.8,
+     "p": 0.78707,
+     "q": 0.9342,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.2,
+      -1.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 21:26:44 EST",
+   "time_UTC": "2026-12-23 02:26:44",
+   "type": "Moon enters Mrigashira",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 6.1,
+   "record": {
+    "gold": {
+     "n": 294,
+     "rate": 54.8,
+     "base": 56.4,
+     "diff": -1.6,
+     "p": 0.56615,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.5,
+      -5.7
+     ]
+    },
+    "silver": {
+     "n": 306,
+     "rate": 51.6,
+     "base": 53.6,
+     "diff": -1.9,
+     "p": 0.49392,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.1,
+      3.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Tue 22 Dec 2026 23:51:24 EST",
+   "time_UTC": "2026-12-23 04:51:24",
+   "type": "Moon-Pluto sesquiquadrate exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 486,
+     "rate": 54.7,
+     "base": 56.6,
+     "diff": -1.8,
+     "p": 0.41176,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -4.0,
+      -0.3
+     ]
+    },
+    "silver": {
+     "n": 530,
+     "rate": 49.8,
+     "base": 53.8,
+     "diff": -4.0,
+     "p": 0.06344,
+     "q": 0.6707,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -5.2,
+      2.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 00:17:35 EST",
+   "time_UTC": "2026-12-23 05:17:35",
+   "type": "Tithi 15 (Purnima) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 7.1,
+   "record": {
+    "gold": {
+     "n": 247,
+     "rate": 59.1,
+     "base": 56.5,
+     "diff": 2.6,
+     "p": 0.4091,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.5,
+      0.6
+     ]
+    },
+    "silver": {
+     "n": 282,
+     "rate": 53.5,
+     "base": 53.7,
+     "diff": -0.2,
+     "p": 0.94696,
+     "q": 0.9953,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -1.0,
+      -0.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 02:41:46 EST",
+   "time_UTC": "2026-12-23 07:41:46",
+   "type": "Moon enters pada Mrigashira 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 6.4,
+   "record": {
+    "gold": {
+     "n": 290,
+     "rate": 55.2,
+     "base": 56.5,
+     "diff": -1.3,
+     "p": 0.65561,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.1,
+      -4.7
+     ]
+    },
+    "silver": {
+     "n": 300,
+     "rate": 51.0,
+     "base": 53.7,
+     "diff": -2.7,
+     "p": 0.34371,
+     "q": 0.9674,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.5,
+      4.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 06:27:21 EST",
+   "time_UTC": "2026-12-23 11:27:21",
+   "type": "Moon-Rahu trine exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 7.7,
+   "record": {
+    "gold": {
+     "n": 547,
+     "rate": 58.5,
+     "base": 56.7,
+     "diff": 1.8,
+     "p": 0.39558,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.5,
+      2.1
+     ]
+    },
+    "silver": {
+     "n": 592,
+     "rate": 54.4,
+     "base": 54.0,
+     "diff": 0.4,
+     "p": 0.84472,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.2,
+      -1.0
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 06:37:14 EST",
+   "time_UTC": "2026-12-23 11:37:14",
+   "type": "Sun-Neptune square exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 97.1,
+   "record": {
+    "gold": {
+     "n": 43,
+     "rate": 53.5,
+     "base": 56.6,
+     "diff": -3.1,
+     "p": 0.67827,
+     "q": 0.9679,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      5.0,
+      -11.6
+     ]
+    },
+    "silver": {
+     "n": 43,
+     "rate": 51.2,
+     "base": 53.3,
+     "diff": -2.1,
+     "p": 0.77914,
+     "q": 0.9342,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -3.0,
+      1.3
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 07:56:04 EST",
+   "time_UTC": "2026-12-23 12:56:04",
+   "type": "Moon enters pada Mrigashira 3",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 8.1,
+   "record": {
+    "gold": {
+     "n": 292,
+     "rate": 55.8,
+     "base": 56.4,
+     "diff": -0.6,
+     "p": 0.83731,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.0,
+      -4.1
+     ]
+    },
+    "silver": {
+     "n": 301,
+     "rate": 51.2,
+     "base": 53.9,
+     "diff": -2.7,
+     "p": 0.34166,
+     "q": 0.9674,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.5,
+      4.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 07:56:04 EST",
+   "time_UTC": "2026-12-23 12:56:04",
+   "type": "Moon enters Gemini",
+   "family": "research",
+   "group": "Moon sign entry",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 8.1,
+   "record": {
+    "gold": {
+     "n": 292,
+     "rate": 55.8,
+     "base": 56.4,
+     "diff": -0.6,
+     "p": 0.83731,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.0,
+      -4.1
+     ]
+    },
+    "silver": {
+     "n": 301,
+     "rate": 51.2,
+     "base": 53.9,
+     "diff": -2.7,
+     "p": 0.34166,
+     "q": 0.9674,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.5,
+      4.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 07:56:04 EST",
+   "time_UTC": "2026-12-23 12:56:04",
+   "type": "Sun and Moon 7th from each other (samasaptaka) begins",
+   "family": "research",
+   "group": "samasaptaka begins",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 258,
+     "rate": 58.9,
+     "base": 56.5,
+     "diff": 2.4,
+     "p": 0.43452,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.6,
+      0.1
+     ]
+    },
+    "silver": {
+     "n": 291,
+     "rate": 54.3,
+     "base": 53.9,
+     "diff": 0.4,
+     "p": 0.8848,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.5,
+      0.3
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 07:56:04 EST",
+   "time_UTC": "2026-12-23 12:56:04",
+   "type": "Moon and Mercury 7th from each other (samasaptaka) begins",
+   "family": "research",
+   "group": "samasaptaka begins",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 262,
+     "rate": 56.1,
+     "base": 56.4,
+     "diff": -0.3,
+     "p": 0.91804,
+     "q": 0.9941,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.7,
+      -2.4
+     ]
+    },
+    "silver": {
+     "n": 283,
+     "rate": 52.7,
+     "base": 53.7,
+     "diff": -1.0,
+     "p": 0.72621,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.9,
+      1.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 11:53:48 EST",
+   "time_UTC": "2026-12-23 16:53:48",
+   "type": "Moon-Mercury opposition exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 9.4,
+   "record": {
+    "gold": {
+     "n": 268,
+     "rate": 58.2,
+     "base": 56.6,
+     "diff": 1.6,
+     "p": 0.58259,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.1,
+      1.1
+     ]
+    },
+    "silver": {
+     "n": 282,
+     "rate": 53.5,
+     "base": 53.7,
+     "diff": -0.1,
+     "p": 0.96408,
+     "q": 0.9967,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.9,
+      -0.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 12:01:02 EST",
+   "time_UTC": "2026-12-23 17:01:02",
+   "type": "Moon-Jupiter sextile exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": -31.1,
+   "record": {
+    "gold": {
+     "n": 548,
+     "rate": 58.6,
+     "base": 56.6,
+     "diff": 1.9,
+     "p": 0.35225,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.0,
+      0.8
+     ]
+    },
+    "silver": {
+     "n": 594,
+     "rate": 53.5,
+     "base": 53.8,
+     "diff": -0.3,
+     "p": 0.89309,
+     "q": 0.9822,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.5,
+      0.0
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 13:03:05 EST",
+   "time_UTC": "2026-12-23 18:03:05",
+   "type": "Mercury-Jupiter trine exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": -380.5,
+   "record": {
+    "gold": {
+     "n": 52,
+     "rate": 55.8,
+     "base": 56.6,
+     "diff": -0.8,
+     "p": 0.90786,
+     "q": 0.9932,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -5.0,
+      -2.8
+     ]
+    },
+    "silver": {
+     "n": 57,
+     "rate": 56.1,
+     "base": 53.5,
+     "diff": 2.6,
+     "p": 0.6874,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -2.0,
+      -5.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 13:09:51 EST",
+   "time_UTC": "2026-12-23 18:09:51",
+   "type": "Moon enters pada Mrigashira 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30",
+   "pass2_diff_s": 8.7,
+   "record": {
+    "gold": {
+     "n": 290,
+     "rate": 55.9,
+     "base": 56.3,
+     "diff": -0.5,
+     "p": 0.86687,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.5,
+      -4.6
+     ]
+    },
+    "silver": {
+     "n": 298,
+     "rate": 51.0,
+     "base": 53.9,
+     "diff": -2.9,
+     "p": 0.31148,
+     "q": 0.9326,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.1,
+      -6.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 18:06:14 EST",
+   "time_UTC": "2026-12-23 23:06:14",
+   "type": "Moon-Venus sesquiquadrate exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 10.4,
+   "record": {
+    "gold": {
+     "n": 467,
+     "rate": 58.7,
+     "base": 56.6,
+     "diff": 2.1,
+     "p": 0.35802,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.8,
+      0.4
+     ]
+    },
+    "silver": {
+     "n": 510,
+     "rate": 54.5,
+     "base": 54.0,
+     "diff": 0.6,
+     "p": 0.79849,
+     "q": 0.9342,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      0.4,
+      0.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 18:23:17 EST",
+   "time_UTC": "2026-12-23 23:23:17",
+   "type": "Moon enters Ardra",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 9.4,
+   "record": {
+    "gold": {
+     "n": 289,
+     "rate": 57.1,
+     "base": 56.4,
+     "diff": 0.7,
+     "p": 0.80595,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.8,
+      -3.5
+     ]
+    },
+    "silver": {
+     "n": 296,
+     "rate": 50.7,
+     "base": 53.6,
+     "diff": -3.0,
+     "p": 0.302,
+     "q": 0.9318,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.0,
+      -6.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 19:33:20 EST",
+   "time_UTC": "2026-12-24 00:33:20",
+   "type": "Moon-Neptune square exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 15.3,
+   "record": {
+    "gold": {
+     "n": 567,
+     "rate": 54.3,
+     "base": 56.3,
+     "diff": -2.0,
+     "p": 0.32913,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -4.0,
+      -0.0
+     ]
+    },
+    "silver": {
+     "n": 626,
+     "rate": 51.3,
+     "base": 53.8,
+     "diff": -2.5,
+     "p": 0.20442,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -4.5,
+      0.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 20:28:14 EST",
+   "time_UTC": "2026-12-24 01:28:14",
+   "type": "Tithi 16 (Krishna 1) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 10.1,
+   "record": {
+    "gold": {
+     "n": 264,
+     "rate": 58.3,
+     "base": 56.3,
+     "diff": 2.0,
+     "p": 0.50769,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.4,
+      1.6
+     ]
+    },
+    "silver": {
+     "n": 288,
+     "rate": 54.5,
+     "base": 53.6,
+     "diff": 0.9,
+     "p": 0.76387,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -3.1,
+      -4.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 20:28:14 EST",
+   "time_UTC": "2026-12-24 01:28:14",
+   "type": "Sun-Moon opposition exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 10.1,
+   "record": {
+    "gold": {
+     "n": 264,
+     "rate": 58.3,
+     "base": 56.3,
+     "diff": 2.0,
+     "p": 0.50769,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.4,
+      1.6
+     ]
+    },
+    "silver": {
+     "n": 288,
+     "rate": 54.5,
+     "base": 53.6,
+     "diff": 0.9,
+     "p": 0.76387,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -3.1,
+      -4.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 20:59:05 EST",
+   "time_UTC": "2026-12-24 01:59:05",
+   "type": "Moon-Uranus semi-sextile exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 1.5,
+   "record": {
+    "gold": {
+     "n": 308,
+     "rate": 58.4,
+     "base": 56.4,
+     "diff": 2.0,
+     "p": 0.46509,
+     "q": 0.9153,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.1,
+      1.0
+     ]
+    },
+    "silver": {
+     "n": 332,
+     "rate": 59.3,
+     "base": 53.7,
+     "diff": 5.6,
+     "p": 0.03769,
+     "q": 0.6349,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      6.7,
+      4.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 23:26:15 EST",
+   "time_UTC": "2026-12-24 04:26:15",
+   "type": "Moon-Pluto quincunx exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 304,
+     "rate": 53.3,
+     "base": 56.2,
+     "diff": -2.9,
+     "p": 0.30324,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -3.1,
+      2.7
+     ]
+    },
+    "silver": {
+     "n": 335,
+     "rate": 49.6,
+     "base": 53.5,
+     "diff": -4.0,
+     "p": 0.13963,
+     "q": 0.8542,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -5.0,
+      2.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Wed 23 Dec 2026 23:36:34 EST",
+   "time_UTC": "2026-12-24 04:36:34",
+   "type": "Moon enters pada Ardra 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 9.7,
+   "record": {
+    "gold": {
+     "n": 284,
+     "rate": 58.5,
+     "base": 56.4,
+     "diff": 2.0,
+     "p": 0.48551,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      6.0,
+      -2.0
+     ]
+    },
+    "silver": {
+     "n": 300,
+     "rate": 51.7,
+     "base": 53.6,
+     "diff": -1.9,
+     "p": 0.50136,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.9,
+      -5.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 03:58:14 EST",
+   "time_UTC": "2026-12-24 08:58:14",
+   "type": "Sun-Uranus quincunx exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": -121.1,
+   "record": {
+    "gold": {
+     "n": 44,
+     "rate": 56.8,
+     "base": 57.0,
+     "diff": -0.2,
+     "p": 0.97519,
+     "q": 0.9805,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      0.1,
+      -0.7
+     ]
+    },
+    "silver": {
+     "n": 46,
+     "rate": 54.3,
+     "base": 53.5,
+     "diff": 0.8,
+     "p": 0.90991,
+     "q": 0.9695,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -1.3,
+      -3.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 04:49:52 EST",
+   "time_UTC": "2026-12-24 09:49:52",
+   "type": "Moon enters pada Ardra 3",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 10.1,
+   "record": {
+    "gold": {
+     "n": 285,
+     "rate": 60.0,
+     "base": 56.5,
+     "diff": 3.5,
+     "p": 0.22578,
+     "q": 0.9843,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      7.2,
+      -0.3
+     ]
+    },
+    "silver": {
+     "n": 299,
+     "rate": 52.8,
+     "base": 53.7,
+     "diff": -0.8,
+     "p": 0.77138,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.3,
+      -4.0
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 05:39:22 EST",
+   "time_UTC": "2026-12-24 10:39:22",
+   "type": "Moon-Saturn square exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 37.1,
+   "record": {
+    "gold": {
+     "n": 567,
+     "rate": 58.2,
+     "base": 56.5,
+     "diff": 1.7,
+     "p": 0.40134,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.8,
+      2.6
+     ]
+    },
+    "silver": {
+     "n": 610,
+     "rate": 55.7,
+     "base": 54.0,
+     "diff": 1.8,
+     "p": 0.37589,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.6,
+      2.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 05:53:11 EST",
+   "time_UTC": "2026-12-24 10:53:11",
+   "type": "Moon-Rahu sesquiquadrate exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 9.7,
+   "record": {
+    "gold": {
+     "n": 473,
+     "rate": 60.0,
+     "base": 56.7,
+     "diff": 3.3,
+     "p": 0.13707,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.9,
+      -7.8
+     ]
+    },
+    "silver": {
+     "n": 507,
+     "rate": 55.4,
+     "base": 54.0,
+     "diff": 1.4,
+     "p": 0.51208,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -2.3,
+      -5.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 06:37:15 EST",
+   "time_UTC": "2026-12-24 11:37:15",
+   "type": "Moon-Mars sextile exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 7.7,
+   "record": {
+    "gold": {
+     "n": 532,
+     "rate": 56.6,
+     "base": 56.4,
+     "diff": 0.2,
+     "p": 0.94146,
+     "q": 0.9963,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.4,
+      -2.2
+     ]
+    },
+    "silver": {
+     "n": 588,
+     "rate": 52.2,
+     "base": 53.8,
+     "diff": -1.6,
+     "p": 0.43638,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.6,
+      -3.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 10:03:23 EST",
+   "time_UTC": "2026-12-24 15:03:23",
+   "type": "Moon enters pada Ardra 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": 9.4,
+   "record": {
+    "gold": {
+     "n": 275,
+     "rate": 58.9,
+     "base": 56.4,
+     "diff": 2.6,
+     "p": 0.38826,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      6.6,
+      -1.6
+     ]
+    },
+    "silver": {
+     "n": 299,
+     "rate": 53.8,
+     "base": 53.6,
+     "diff": 0.2,
+     "p": 0.9342,
+     "q": 0.9927,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.0,
+      -2.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 11:28:04 EST",
+   "time_UTC": "2026-12-24 16:28:04",
+   "type": "Moon-Jupiter semi-square exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31",
+   "pass2_diff_s": -30.5,
+   "record": {
+    "gold": {
+     "n": 519,
+     "rate": 57.0,
+     "base": 56.6,
+     "diff": 0.5,
+     "p": 0.82249,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -2.4,
+      -3.5
+     ]
+    },
+    "silver": {
+     "n": 550,
+     "rate": 52.5,
+     "base": 53.7,
+     "diff": -1.1,
+     "p": 0.58541,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -4.0,
+      -1.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 15:17:17 EST",
+   "time_UTC": "2026-12-24 20:17:17",
+   "type": "Moon enters Punarvasu",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 9.1,
+   "record": {
+    "gold": {
+     "n": 274,
+     "rate": 58.8,
+     "base": 56.4,
+     "diff": 2.4,
+     "p": 0.41791,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      5.3,
+      -0.7
+     ]
+    },
+    "silver": {
+     "n": 304,
+     "rate": 54.6,
+     "base": 53.7,
+     "diff": 0.9,
+     "p": 0.75239,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.3,
+      -1.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 16:37:31 EST",
+   "time_UTC": "2026-12-24 21:37:31",
+   "type": "Tithi 17 (Krishna 2) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 9.1,
+   "record": {
+    "gold": {
+     "n": 268,
+     "rate": 57.1,
+     "base": 56.7,
+     "diff": 0.4,
+     "p": 0.8907,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -3.7,
+      -4.7
+     ]
+    },
+    "silver": {
+     "n": 287,
+     "rate": 55.4,
+     "base": 53.6,
+     "diff": 1.8,
+     "p": 0.52559,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.4,
+      -4.3
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 18:03:50 EST",
+   "time_UTC": "2026-12-24 23:03:50",
+   "type": "Venus-Neptune sesquiquadrate exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 94.8,
+   "record": {
+    "gold": {
+     "n": 47,
+     "rate": 46.8,
+     "base": 57.3,
+     "diff": -10.5,
+     "p": 0.14212,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -18.3,
+      1.6
+     ]
+    },
+    "silver": {
+     "n": 46,
+     "rate": 41.3,
+     "base": 54.0,
+     "diff": -12.7,
+     "p": 0.0798,
+     "q": 0.7381,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -16.6,
+      8.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 19:09:22 EST",
+   "time_UTC": "2026-12-25 00:09:22",
+   "type": "Moon-Venus trine exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 10.1,
+   "record": {
+    "gold": {
+     "n": 525,
+     "rate": 58.5,
+     "base": 56.7,
+     "diff": 1.8,
+     "p": 0.40114,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.2,
+      0.4
+     ]
+    },
+    "silver": {
+     "n": 557,
+     "rate": 54.6,
+     "base": 53.8,
+     "diff": 0.8,
+     "p": 0.71244,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.9,
+      -2.4
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 20:27:42 EST",
+   "time_UTC": "2026-12-25 01:27:42",
+   "type": "Moon-Uranus semi-square exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -0.2,
+   "record": {
+    "gold": {
+     "n": 469,
+     "rate": 56.3,
+     "base": 56.5,
+     "diff": -0.2,
+     "p": 0.91557,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      0.9,
+      -1.5
+     ]
+    },
+    "silver": {
+     "n": 507,
+     "rate": 54.4,
+     "base": 53.7,
+     "diff": 0.7,
+     "p": 0.73238,
+     "q": 0.9342,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      0.6,
+      0.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Thu 24 Dec 2026 20:31:45 EST",
+   "time_UTC": "2026-12-25 01:31:45",
+   "type": "Moon enters pada Punarvasu 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 8.1,
+   "record": {
+    "gold": {
+     "n": 276,
+     "rate": 58.0,
+     "base": 56.4,
+     "diff": 1.6,
+     "p": 0.58364,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.6,
+      -1.4
+     ]
+    },
+    "silver": {
+     "n": 302,
+     "rate": 54.3,
+     "base": 53.8,
+     "diff": 0.5,
+     "p": 0.8491,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.0,
+      -2.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 01:46:58 EST",
+   "time_UTC": "2026-12-25 06:46:58",
+   "type": "Moon enters pada Punarvasu 3",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 6.4,
+   "record": {
+    "gold": {
+     "n": 276,
+     "rate": 56.9,
+     "base": 56.2,
+     "diff": 0.7,
+     "p": 0.82082,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.1,
+      -0.7
+     ]
+    },
+    "silver": {
+     "n": 304,
+     "rate": 53.3,
+     "base": 53.7,
+     "diff": -0.4,
+     "p": 0.8962,
+     "q": 0.9822,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.2,
+      -2.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 05:23:51 EST",
+   "time_UTC": "2026-12-25 10:23:51",
+   "type": "Moon-Rahu quincunx exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 6.4,
+   "record": {
+    "gold": {
+     "n": 295,
+     "rate": 57.6,
+     "base": 56.7,
+     "diff": 0.9,
+     "p": 0.74946,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -5.0,
+      -7.2
+     ]
+    },
+    "silver": {
+     "n": 327,
+     "rate": 52.0,
+     "base": 53.9,
+     "diff": -1.9,
+     "p": 0.48985,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -12.1,
+      -8.0
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 06:30:57 EST",
+   "time_UTC": "2026-12-25 11:30:57",
+   "type": "Moon-Mars semi-square exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 3.8,
+   "record": {
+    "gold": {
+     "n": 464,
+     "rate": 55.0,
+     "base": 56.7,
+     "diff": -1.7,
+     "p": 0.45281,
+     "q": 0.9153,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.7,
+      2.8
+     ]
+    },
+    "silver": {
+     "n": 521,
+     "rate": 52.4,
+     "base": 53.8,
+     "diff": -1.4,
+     "p": 0.52265,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.5,
+      2.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 07:03:05 EST",
+   "time_UTC": "2026-12-25 12:03:05",
+   "type": "Moon enters pada Punarvasu 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 5.4,
+   "record": {
+    "gold": {
+     "n": 274,
+     "rate": 57.3,
+     "base": 56.4,
+     "diff": 0.9,
+     "p": 0.75191,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.5,
+      0.4
+     ]
+    },
+    "silver": {
+     "n": 305,
+     "rate": 53.8,
+     "base": 53.7,
+     "diff": 0.1,
+     "p": 0.96731,
+     "q": 0.9967,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.4,
+      -3.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 07:03:05 EST",
+   "time_UTC": "2026-12-25 12:03:05",
+   "type": "Moon enters Cancer",
+   "family": "research",
+   "group": "Moon sign entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 5.4,
+   "record": {
+    "gold": {
+     "n": 274,
+     "rate": 57.3,
+     "base": 56.4,
+     "diff": 0.9,
+     "p": 0.75191,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.5,
+      0.4
+     ]
+    },
+    "silver": {
+     "n": 305,
+     "rate": 53.8,
+     "base": 53.7,
+     "diff": 0.1,
+     "p": 0.96731,
+     "q": 0.9967,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.4,
+      -3.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 07:03:05 EST",
+   "time_UTC": "2026-12-25 12:03:05",
+   "type": "Moon and Ketu in one sign (yuti) begins",
+   "family": "research",
+   "group": "yuti begins",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 272,
+     "rate": 58.1,
+     "base": 56.6,
+     "diff": 1.5,
+     "p": 0.61777,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -3.0,
+      -6.4
+     ]
+    },
+    "silver": {
+     "n": 300,
+     "rate": 52.0,
+     "base": 54.1,
+     "diff": -2.1,
+     "p": 0.4614,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -7.7,
+      -3.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 11:03:30 EST",
+   "time_UTC": "2026-12-25 16:03:30",
+   "type": "Moon-Jupiter semi-sextile exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -35.8,
+   "record": {
+    "gold": {
+     "n": 318,
+     "rate": 57.9,
+     "base": 56.6,
+     "diff": 1.3,
+     "p": 0.64265,
+     "q": 0.9679,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -1.2,
+      -3.8
+     ]
+    },
+    "silver": {
+     "n": 337,
+     "rate": 56.7,
+     "base": 53.6,
+     "diff": 3.1,
+     "p": 0.25194,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -2.1,
+      -8.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 12:20:17 EST",
+   "time_UTC": "2026-12-25 17:20:17",
+   "type": "Moon enters Pushya",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 3.8,
+   "record": {
+    "gold": {
+     "n": 282,
+     "rate": 56.4,
+     "base": 56.2,
+     "diff": 0.2,
+     "p": 0.95719,
+     "q": 0.9967,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.1,
+      0.2
+     ]
+    },
+    "silver": {
+     "n": 306,
+     "rate": 53.6,
+     "base": 53.8,
+     "diff": -0.2,
+     "p": 0.9534,
+     "q": 0.9966,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.2,
+      -3.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 12:56:29 EST",
+   "time_UTC": "2026-12-25 17:56:29",
+   "type": "Tithi 18 (Krishna 3) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 4.4,
+   "record": {
+    "gold": {
+     "n": 264,
+     "rate": 57.6,
+     "base": 56.7,
+     "diff": 0.9,
+     "p": 0.75939,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -1.2,
+      -3.2
+     ]
+    },
+    "silver": {
+     "n": 284,
+     "rate": 56.0,
+     "base": 53.9,
+     "diff": 2.1,
+     "p": 0.4694,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.4,
+      -4.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 16:32:06 EST",
+   "time_UTC": "2026-12-25 21:32:06",
+   "type": "Moon-Mercury quincunx exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 3.1,
+   "record": {
+    "gold": {
+     "n": 281,
+     "rate": 57.3,
+     "base": 56.5,
+     "diff": 0.8,
+     "p": 0.78821,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.6,
+      -2.1
+     ]
+    },
+    "silver": {
+     "n": 305,
+     "rate": 52.8,
+     "base": 53.9,
+     "diff": -1.1,
+     "p": 0.70367,
+     "q": 0.9298,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -1.5,
+      0.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 17:38:43 EST",
+   "time_UTC": "2026-12-25 22:38:43",
+   "type": "Moon enters pada Pushya 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 2.5,
+   "record": {
+    "gold": {
+     "n": 282,
+     "rate": 55.0,
+     "base": 56.3,
+     "diff": -1.3,
+     "p": 0.6583,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.2,
+      2.4
+     ]
+    },
+    "silver": {
+     "n": 305,
+     "rate": 53.1,
+     "base": 53.9,
+     "diff": -0.7,
+     "p": 0.7924,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.4,
+      -3.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 18:17:43 EST",
+   "time_UTC": "2026-12-25 23:17:43",
+   "type": "Sun-Pluto semi-sextile exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 45,
+     "rate": 64.4,
+     "base": 56.4,
+     "diff": 8.1,
+     "p": 0.2684,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      9.5,
+      6.7
+     ]
+    },
+    "silver": {
+     "n": 46,
+     "rate": 69.6,
+     "base": 53.4,
+     "diff": 16.2,
+     "p": 0.02598,
+     "q": 0.6349,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      17.5,
+      14.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 18:51:24 EST",
+   "time_UTC": "2026-12-25 23:51:24",
+   "type": "Moon-Neptune trine exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 8.7,
+   "record": {
+    "gold": {
+     "n": 559,
+     "rate": 58.3,
+     "base": 56.4,
+     "diff": 1.9,
+     "p": 0.35522,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.0,
+      0.8
+     ]
+    },
+    "silver": {
+     "n": 604,
+     "rate": 53.5,
+     "base": 53.7,
+     "diff": -0.2,
+     "p": 0.91272,
+     "q": 0.9695,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      0.8,
+      -1.3
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 19:42:12 EST",
+   "time_UTC": "2026-12-26 00:42:12",
+   "type": "Sun enters pada Mula 4",
+   "family": "research",
+   "group": "Sun pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -0.2,
+   "record": {
+    "gold": {
+     "n": 21,
+     "rate": 85.7,
+     "base": 55.9,
+     "diff": 29.8,
+     "p": 0.00532,
+     "q": 0.6872,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      22.2,
+      36.7
+     ]
+    },
+    "silver": {
+     "n": 24,
+     "rate": 75.0,
+     "base": 53.9,
+     "diff": 21.1,
+     "p": 0.03551,
+     "q": 0.7986,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      28.5,
+      13.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 20:11:06 EST",
+   "time_UTC": "2026-12-26 01:11:06",
+   "type": "Moon-Uranus sextile exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -6.8,
+   "record": {
+    "gold": {
+     "n": 553,
+     "rate": 54.6,
+     "base": 56.5,
+     "diff": -1.9,
+     "p": 0.37035,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -2.4,
+      1.3
+     ]
+    },
+    "silver": {
+     "n": 610,
+     "rate": 53.0,
+     "base": 53.8,
+     "diff": -0.9,
+     "p": 0.65592,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -2.2,
+      -0.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 22:53:20 EST",
+   "time_UTC": "2026-12-26 03:53:20",
+   "type": "Moon-Pluto opposition exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 287,
+     "rate": 56.8,
+     "base": 56.4,
+     "diff": 0.4,
+     "p": 0.89627,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.0,
+      -2.5
+     ]
+    },
+    "silver": {
+     "n": 303,
+     "rate": 53.5,
+     "base": 53.7,
+     "diff": -0.2,
+     "p": 0.9365,
+     "q": 0.9807,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      2.1,
+      -2.6
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 22:58:33 EST",
+   "time_UTC": "2026-12-26 03:58:33",
+   "type": "Moon enters pada Pushya 3",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 0.8,
+   "record": {
+    "gold": {
+     "n": 288,
+     "rate": 54.5,
+     "base": 56.2,
+     "diff": -1.7,
+     "p": 0.55992,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.3,
+      3.1
+     ]
+    },
+    "silver": {
+     "n": 302,
+     "rate": 53.0,
+     "base": 53.9,
+     "diff": -1.0,
+     "p": 0.73364,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.1,
+      -4.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Fri 25 Dec 2026 23:12:54 EST",
+   "time_UTC": "2026-12-26 04:12:54",
+   "type": "Sun-Moon quincunx exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -0.5,
+   "record": {
+    "gold": {
+     "n": 279,
+     "rate": 59.5,
+     "base": 56.6,
+     "diff": 2.8,
+     "p": 0.33131,
+     "q": 0.9085,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      7.5,
+      -2.2
+     ]
+    },
+    "silver": {
+     "n": 299,
+     "rate": 52.2,
+     "base": 53.9,
+     "diff": -1.7,
+     "p": 0.5456,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -2.2,
+      1.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 02:24:23 EST",
+   "time_UTC": "2026-12-26 07:24:23",
+   "type": "Saturn-Rahu semi-square exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -5171.1,
+   "record": {
+    "gold": {
+     "n": 4,
+     "rate": 100.0,
+     "base": 52.6,
+     "diff": 47.4,
+     "p": 0.05521,
+     "q": null,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      44.7,
+      55.6
+     ]
+    },
+    "silver": {
+     "n": 4,
+     "rate": 100.0,
+     "base": 51.1,
+     "diff": 48.9,
+     "p": 0.04856,
+     "q": null,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      50.5,
+      44.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "too few events (4 decided)",
+    "silver": "too few events (4 decided)"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 04:19:57 EST",
+   "time_UTC": "2026-12-26 09:19:57",
+   "type": "Moon enters pada Pushya 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -1.8,
+   "record": {
+    "gold": {
+     "n": 287,
+     "rate": 53.3,
+     "base": 56.4,
+     "diff": -3.1,
+     "p": 0.29005,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.1,
+      6.1
+     ]
+    },
+    "silver": {
+     "n": 303,
+     "rate": 51.8,
+     "base": 54.1,
+     "diff": -2.2,
+     "p": 0.42785,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.5,
+      -6.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 05:15:53 EST",
+   "time_UTC": "2026-12-26 10:15:53",
+   "type": "Moon-Saturn trine exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 26.2,
+   "record": {
+    "gold": {
+     "n": 548,
+     "rate": 55.8,
+     "base": 56.4,
+     "diff": -0.6,
+     "p": 0.78776,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -1.7,
+      -0.6
+     ]
+    },
+    "silver": {
+     "n": 601,
+     "rate": 53.2,
+     "base": 53.7,
+     "diff": -0.5,
+     "p": 0.81546,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.3,
+      -2.3
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 06:45:51 EST",
+   "time_UTC": "2026-12-26 11:45:51",
+   "type": "Moon-Mars semi-sextile exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -4.8,
+   "record": {
+    "gold": {
+     "n": 295,
+     "rate": 59.7,
+     "base": 56.5,
+     "diff": 3.2,
+     "p": 0.26681,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.2,
+      -6.8
+     ]
+    },
+    "silver": {
+     "n": 324,
+     "rate": 51.9,
+     "base": 53.6,
+     "diff": -1.8,
+     "p": 0.51083,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -5.4,
+      -1.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 09:35:31 EST",
+   "time_UTC": "2026-12-26 14:35:31",
+   "type": "Tithi 19 (Krishna 4) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -3.8,
+   "record": {
+    "gold": {
+     "n": 259,
+     "rate": 59.1,
+     "base": 56.5,
+     "diff": 2.6,
+     "p": 0.39773,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.3,
+      4.0
+     ]
+    },
+    "silver": {
+     "n": 288,
+     "rate": 55.6,
+     "base": 53.8,
+     "diff": 1.8,
+     "p": 0.54001,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.2,
+      -0.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 09:43:01 EST",
+   "time_UTC": "2026-12-26 14:43:01",
+   "type": "Moon enters Ashlesha",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -2.8,
+   "record": {
+    "gold": {
+     "n": 288,
+     "rate": 53.1,
+     "base": 56.4,
+     "diff": -3.2,
+     "p": 0.26153,
+     "q": 0.9866,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -0.4,
+      6.1
+     ]
+    },
+    "silver": {
+     "n": 306,
+     "rate": 50.3,
+     "base": 53.9,
+     "diff": -3.6,
+     "p": 0.20174,
+     "q": 0.905,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.3,
+      -7.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 14:46:48 EST",
+   "time_UTC": "2026-12-26 19:46:48",
+   "type": "Mercury-Neptune square exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 57.5,
+   "record": {
+    "gold": {
+     "n": 54,
+     "rate": 55.6,
+     "base": 57.2,
+     "diff": -1.6,
+     "p": 0.80566,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -4.9,
+      -2.5
+     ]
+    },
+    "silver": {
+     "n": 59,
+     "rate": 55.9,
+     "base": 53.9,
+     "diff": 2.1,
+     "p": 0.74564,
+     "q": 0.9342,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.8,
+      -4.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 15:07:56 EST",
+   "time_UTC": "2026-12-26 20:07:56",
+   "type": "Moon enters pada Ashlesha 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -5.1,
+   "record": {
+    "gold": {
+     "n": 290,
+     "rate": 54.8,
+     "base": 56.4,
+     "diff": -1.5,
+     "p": 0.59284,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.3,
+      -4.5
+     ]
+    },
+    "silver": {
+     "n": 308,
+     "rate": 51.9,
+     "base": 54.0,
+     "diff": -2.0,
+     "p": 0.46639,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.6,
+      -6.3
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 19:06:21 EST",
+   "time_UTC": "2026-12-27 00:06:21",
+   "type": "Moon-Neptune sesquiquadrate exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 0.8,
+   "record": {
+    "gold": {
+     "n": 480,
+     "rate": 58.8,
+     "base": 56.3,
+     "diff": 2.5,
+     "p": 0.26436,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      4.8,
+      0.2
+     ]
+    },
+    "silver": {
+     "n": 530,
+     "rate": 52.6,
+     "base": 53.7,
+     "diff": -1.1,
+     "p": 0.61067,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.2,
+      1.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 19:37:31 EST",
+   "time_UTC": "2026-12-27 00:37:31",
+   "type": "Moon-Mercury sesquiquadrate exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -5.4,
+   "record": {
+    "gold": {
+     "n": 451,
+     "rate": 59.0,
+     "base": 56.5,
+     "diff": 2.5,
+     "p": 0.27848,
+     "q": 0.9057,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      4.9,
+      0.1
+     ]
+    },
+    "silver": {
+     "n": 488,
+     "rate": 54.5,
+     "base": 53.7,
+     "diff": 0.8,
+     "p": 0.71317,
+     "q": 0.9329,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      0.9,
+      0.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 20:34:48 EST",
+   "time_UTC": "2026-12-27 01:34:48",
+   "type": "Moon enters pada Ashlesha 3",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -6.4,
+   "record": {
+    "gold": {
+     "n": 291,
+     "rate": 56.0,
+     "base": 56.7,
+     "diff": -0.7,
+     "p": 0.81821,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.5,
+      -3.0
+     ]
+    },
+    "silver": {
+     "n": 307,
+     "rate": 52.4,
+     "base": 54.0,
+     "diff": -1.5,
+     "p": 0.5836,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.9,
+      -5.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sat 26 Dec 2026 22:28:57 EST",
+   "time_UTC": "2026-12-27 03:28:57",
+   "type": "Moon-Venus square exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -6.4,
+   "record": {
+    "gold": {
+     "n": 539,
+     "rate": 56.4,
+     "base": 56.4,
+     "diff": 0.0,
+     "p": 0.9894,
+     "q": 0.9992,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -1.8,
+      -1.9
+     ]
+    },
+    "silver": {
+     "n": 568,
+     "rate": 54.9,
+     "base": 53.7,
+     "diff": 1.2,
+     "p": 0.54682,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.9,
+      1.6
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 01:23:29 EST",
+   "time_UTC": "2026-12-27 06:23:29",
+   "type": "Sun-Moon sesquiquadrate exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -7.4,
+   "record": {
+    "gold": {
+     "n": 461,
+     "rate": 58.1,
+     "base": 56.6,
+     "diff": 1.5,
+     "p": 0.5072,
+     "q": 0.9291,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.7,
+      -0.8
+     ]
+    },
+    "silver": {
+     "n": 501,
+     "rate": 52.9,
+     "base": 53.9,
+     "diff": -1.1,
+     "p": 0.63187,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -0.1,
+      2.0
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 02:03:44 EST",
+   "time_UTC": "2026-12-27 07:03:44",
+   "type": "Moon enters pada Ashlesha 4",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -6.4,
+   "record": {
+    "gold": {
+     "n": 288,
+     "rate": 57.6,
+     "base": 56.7,
+     "diff": 1.0,
+     "p": 0.73473,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.3,
+      -0.4
+     ]
+    },
+    "silver": {
+     "n": 309,
+     "rate": 53.4,
+     "base": 53.9,
+     "diff": -0.5,
+     "p": 0.85803,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.3,
+      -5.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 02:39:47 EST",
+   "time_UTC": "2026-12-27 07:39:47",
+   "type": "Mercury-Uranus quincunx exact",
+   "family": "outside",
+   "group": "outer-planet aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -83.6,
+   "record": {
+    "gold": {
+     "n": 54,
+     "rate": 57.4,
+     "base": 56.7,
+     "diff": 0.7,
+     "p": 0.91395,
+     "q": 0.9733,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -5.2,
+      -7.6
+     ]
+    },
+    "silver": {
+     "n": 55,
+     "rate": 50.9,
+     "base": 54.3,
+     "diff": -3.4,
+     "p": 0.60846,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -9.8,
+      -3.7
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 05:40:12 EST",
+   "time_UTC": "2026-12-27 10:40:12",
+   "type": "Moon-Rahu opposition exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -6.4,
+   "record": {
+    "gold": {
+     "n": 276,
+     "rate": 56.2,
+     "base": 56.4,
+     "diff": -0.3,
+     "p": 0.92999,
+     "q": 0.9963,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -2.6,
+      -2.2
+     ]
+    },
+    "silver": {
+     "n": 307,
+     "rate": 54.7,
+     "base": 53.8,
+     "diff": 0.9,
+     "p": 0.74461,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -4.4,
+      -6.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 05:49:28 EST",
+   "time_UTC": "2026-12-27 10:49:28",
+   "type": "Moon-Saturn sesquiquadrate exact",
+   "family": "outside",
+   "group": "minor-angle aspect",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": 21.6,
+   "record": {
+    "gold": {
+     "n": 478,
+     "rate": 55.0,
+     "base": 56.3,
+     "diff": -1.3,
+     "p": 0.557,
+     "q": 0.9291,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "outside",
+     "halves": [
+      -1.1,
+      1.5
+     ]
+    },
+    "silver": {
+     "n": 513,
+     "rate": 55.9,
+     "base": 53.6,
+     "diff": 2.4,
+     "p": 0.27316,
+     "q": 0.9051,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "outside",
+     "halves": [
+      3.5,
+      1.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 06:43:43 EST",
+   "time_UTC": "2026-12-27 11:43:43",
+   "type": "Tithi 20 (Krishna 5) begins",
+   "family": "research",
+   "group": "tithi start",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -8.1,
+   "record": {
+    "gold": {
+     "n": 259,
+     "rate": 59.1,
+     "base": 56.4,
+     "diff": 2.7,
+     "p": 0.38302,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.4,
+      5.0
+     ]
+    },
+    "silver": {
+     "n": 284,
+     "rate": 54.9,
+     "base": 54.0,
+     "diff": 0.9,
+     "p": 0.746,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      2.3,
+      -0.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 07:34:53 EST",
+   "time_UTC": "2026-12-27 12:34:53",
+   "type": "Moon enters Magha",
+   "family": "research",
+   "group": "Moon nak entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -7.4,
+   "record": {
+    "gold": {
+     "n": 293,
+     "rate": 57.3,
+     "base": 56.6,
+     "diff": 0.7,
+     "p": 0.80493,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.4,
+      -0.0
+     ]
+    },
+    "silver": {
+     "n": 309,
+     "rate": 53.1,
+     "base": 53.9,
+     "diff": -0.8,
+     "p": 0.763,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.2,
+      -5.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 07:34:53 EST",
+   "time_UTC": "2026-12-27 12:34:53",
+   "type": "Moon enters Leo",
+   "family": "research",
+   "group": "Moon sign entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -7.4,
+   "record": {
+    "gold": {
+     "n": 293,
+     "rate": 57.3,
+     "base": 56.6,
+     "diff": 0.7,
+     "p": 0.80493,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.4,
+      -0.0
+     ]
+    },
+    "silver": {
+     "n": 309,
+     "rate": 53.1,
+     "base": 53.9,
+     "diff": -0.8,
+     "p": 0.763,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      4.2,
+      -5.9
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 07:34:53 EST",
+   "time_UTC": "2026-12-27 12:34:53",
+   "type": "Moon and Mars in one sign (yuti) begins",
+   "family": "research",
+   "group": "yuti begins",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 268,
+     "rate": 60.1,
+     "base": 56.4,
+     "diff": 3.7,
+     "p": 0.21507,
+     "q": 0.9748,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      1.0,
+      6.7
+     ]
+    },
+    "silver": {
+     "n": 293,
+     "rate": 53.2,
+     "base": 53.8,
+     "diff": -0.5,
+     "p": 0.85572,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -2.1,
+      -1.1
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 07:34:53 EST",
+   "time_UTC": "2026-12-27 12:34:53",
+   "type": "Moon and Jupiter in one sign (yuti) begins",
+   "family": "research",
+   "group": "yuti begins",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": null,
+   "record": {
+    "gold": {
+     "n": 283,
+     "rate": 56.2,
+     "base": 56.7,
+     "diff": -0.5,
+     "p": 0.85538,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -4.7,
+      -3.6
+     ]
+    },
+    "silver": {
+     "n": 302,
+     "rate": 55.0,
+     "base": 54.0,
+     "diff": 1.0,
+     "p": 0.72881,
+     "q": 0.9812,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -2.5,
+      -4.5
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 11:38:32 EST",
+   "time_UTC": "2026-12-27 16:38:32",
+   "type": "Moon-Jupiter conjunction exact",
+   "family": "research",
+   "group": "Tajika aspect exact",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -49.9,
+   "record": {
+    "gold": {
+     "n": 277,
+     "rate": 54.9,
+     "base": 56.6,
+     "diff": -1.7,
+     "p": 0.56204,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -6.0,
+      -2.3
+     ]
+    },
+    "silver": {
+     "n": 295,
+     "rate": 50.2,
+     "base": 53.7,
+     "diff": -3.5,
+     "p": 0.21594,
+     "q": 0.905,
+     "passes": false,
+     "replicates": false,
+     "direction": -1,
+     "family": "research",
+     "halves": [
+      -3.3,
+      3.8
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  },
+  {
+   "time_ET": "Sun 27 Dec 2026 13:08:19 EST",
+   "time_UTC": "2026-12-27 18:08:19",
+   "type": "Moon enters pada Magha 2",
+   "family": "research",
+   "group": "Moon pada entry",
+   "where": "market closed",
+   "entry_close": "2026-12-24",
+   "exit_close": "2027-01-04",
+   "pass2_diff_s": -7.4,
+   "record": {
+    "gold": {
+     "n": 291,
+     "rate": 57.7,
+     "base": 56.7,
+     "diff": 1.0,
+     "p": 0.72884,
+     "q": 0.9878,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      0.6,
+      1.4
+     ]
+    },
+    "silver": {
+     "n": 306,
+     "rate": 53.6,
+     "base": 53.8,
+     "diff": -0.2,
+     "p": 0.9392,
+     "q": 0.995,
+     "passes": false,
+     "replicates": false,
+     "direction": 1,
+     "family": "research",
+     "halves": [
+      3.7,
+      -4.2
+     ]
+    }
+   },
+   "verdict": {
+    "gold": "chance",
+    "silver": "chance"
+   }
+  }
+ ],
+ "sourced_beginning": [
+  {
+   "metal": "gold",
+   "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+   "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
+   "tone": "Mixed",
+   "facts": {
+    "value": "MALEFIC vedha (Sun->Chitra, Sun->Punarvasu, Ketu->Dhanishta) - Gold Bullish (extreme if more than 1 malefic) - more than one malefic: stronger | BENEFIC vedha (Mercury->Punarvasu) - Gold Bearish (high if more than 1 benefic)"
+   },
+   "start_ET": "Mon 21 Dec 2026 21:09:43 EST",
+   "end_ET": "Tue 22 Dec 2026 03:24:21 EST",
+   "day": null,
+   "record": null,
+   "verdict": "no 26-year record",
+   "family": "sourced",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_u2_mercury",
+   "title": "U2 - Mercury with the Sun",
+   "tone": "Bullish",
+   "facts": {
+    "value": "Mercury conjunct (same sign)"
+   },
+   "start_ET": "Mon 21 Dec 2026 21:09:43 EST",
+   "end_ET": "Sat 09 Jan 2027 14:07:24 EST",
+   "day": null,
+   "record": {
+    "n": 288,
+    "rate": 59.4,
+    "base": 56.4,
+    "diff": 3.0,
+    "p": 0.15202,
+    "q": 0.9646,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     1.6,
+     4.4
+    ]
+   },
+   "verdict": "chance",
+   "family": "sourced",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_sun_state_net",
+   "title": "User Sun model: net rise vs fall signals",
+   "tone": "Bullish",
+   "facts": {
+    "Sun nakshatra": "Mula",
+    "rise": "Mercury with Sun [U2]; Jupiter aspects Sun [U2]",
+    "fall": "Saturn aspects Sun [U4]"
+   },
+   "start_ET": "Mon 21 Dec 2026 21:09:43 EST",
+   "end_ET": "Tue 29 Dec 2026 02:14:22 EST",
+   "day": null,
+   "record": {
+    "n": 486,
+    "rate": 57.4,
+    "base": 56.4,
+    "diff": 1.0,
+    "p": 0.3278,
+    "q": 0.9878,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     -0.4,
+     2.6
+    ]
+   },
+   "verdict": "chance",
+   "family": "sourced",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29"
+  },
+  {
+   "metal": "silver",
+   "rule_id": "ta_s35a17_sun_or_moon_mercury_alone",
+   "title": "Only Sun-Mercury or Moon-Mercury alone in a sign",
+   "tone": "Bullish",
+   "facts": {
+    "Sun": "Sagittarius 15.52 deg, Purva Ashadha pada 1, D9 Leo, D",
+    "Mercury": "Sagittarius 14.77 deg, Purva Ashadha pada 1, D9 Leo, D",
+    "value": "Sagittarius"
+   },
+   "start_ET": "Mon 21 Dec 2026 21:09:43 EST",
+   "end_ET": "Sat 09 Jan 2027 14:07:24 EST",
+   "day": null,
+   "record": {
+    "n": 168,
+    "rate": 57.1,
+    "base": 53.7,
+    "diff": 3.5,
+    "p": 0.1811,
+    "q": 0.905,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     2.1,
+     5.1
+    ]
+   },
+   "verdict": "chance",
+   "family": "sourced",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+   "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
+   "tone": "Mixed",
+   "facts": {
+    "value": "MALEFIC vedha (Sun->Chitra, Sun->Punarvasu, Ketu->Dhanishta) - Gold Bullish (extreme if more than 1 malefic) - more than one malefic: stronger | BENEFIC vedha (Mercury->Punarvasu, Venus->Dhanishta) - Gold Bearish (high if more than 1 benefic) - more than one benefic: stronger"
+   },
+   "start_ET": "Tue 22 Dec 2026 03:24:21 EST",
+   "end_ET": "Tue 29 Dec 2026 02:14:22 EST",
+   "day": null,
+   "record": null,
+   "verdict": "no 26-year record",
+   "family": "sourced",
+   "where": "in the Tue 22 Dec session",
+   "entry_close": "2026-12-21",
+   "exit_close": "2026-12-29"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "facts": {
+    "value": "Jupiter aspects the Sun (5th from Jupiter); waxing Moon aspects the Sun (7th)"
+   },
+   "start_ET": "Wed 23 Dec 2026 07:56:05 EST",
+   "end_ET": "Wed 23 Dec 2026 20:28:15 EST",
+   "day": null,
+   "record": {
+    "n": 299,
+    "rate": 57.5,
+    "base": 56.4,
+    "diff": 1.2,
+    "p": 0.34009,
+    "q": 0.9878,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     2.5,
+     -0.2
+    ]
+   },
+   "verdict": "chance",
+   "family": "sourced",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_u2_waxing_moon",
+   "title": "U2 - waxing Moon with / aspecting the Sun",
+   "tone": "Bullish",
+   "facts": {
+    "value": "waxing Moon aspects (7th)"
+   },
+   "start_ET": "Wed 23 Dec 2026 07:56:05 EST",
+   "end_ET": "Wed 23 Dec 2026 20:28:15 EST",
+   "day": null,
+   "record": {
+    "n": 519,
+    "rate": 56.6,
+    "base": 56.5,
+    "diff": 0.1,
+    "p": 0.47934,
+    "q": 0.9878,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     1.8,
+     -1.6
+    ]
+   },
+   "verdict": "chance",
+   "family": "sourced",
+   "where": "in the Wed 23 Dec session",
+   "entry_close": "2026-12-22",
+   "exit_close": "2026-12-30"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "facts": {
+    "value": "Jupiter aspects the Sun (5th from Jupiter)"
+   },
+   "start_ET": "Wed 23 Dec 2026 20:28:15 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40:26 EST",
+   "day": null,
+   "record": {
+    "n": 299,
+    "rate": 57.5,
+    "base": 56.4,
+    "diff": 1.2,
+    "p": 0.34009,
+    "q": 0.9878,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     2.5,
+     -0.2
+    ]
+   },
+   "verdict": "chance",
+   "family": "sourced",
+   "where": "in the Thu 24 Dec session",
+   "entry_close": "2026-12-23",
+   "exit_close": "2026-12-31"
+  }
+ ],
+ "sourced_running": [
+  {
+   "metal": "gold",
+   "rule_id": "ta_s34_gold_vedha_punarvasu_pushya_chitra_dhanishta",
+   "title": "Vedha of Punarvasu, Pushya, Chitra or Dhanishta (gold)",
+   "tone": "Mixed",
+   "facts": {
+    "value": "MALEFIC vedha (Sun->Chitra, Sun->Punarvasu, Ketu->Dhanishta) - Gold Bullish (extreme if more than 1 malefic) - more than one malefic: stronger | BENEFIC vedha (Mercury->Pushya) - Gold Bearish (high if more than 1 benefic)"
+   },
+   "start_ET": "Tue 15 Dec 2026 23:55:03 EST",
+   "end_ET": "Mon 21 Dec 2026 21:09:43 EST",
+   "day": null,
+   "record": null,
+   "verdict": "no 26-year record"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "kd_111_rahu_in_dhanishta",
+   "title": "Rahu in Dhanishta (market and bullion risk)",
+   "tone": "Bearish",
+   "facts": {
+    "Rahu": "Aquarius 1.84 deg, Dhanishta pada 3, D9 Libra, R",
+    "value": "Dhanishta"
+   },
+   "start_ET": "Sat 01 Aug 2026 17:42:42 EDT",
+   "end_ET": "Sat 30 Jan 2027 19:00:00 EST",
+   "day": null,
+   "record": {
+    "n": 2,
+    "rate": 0.0,
+    "base": 50.3,
+    "diff": -50.3,
+    "p": 0.92272,
+    "q": null,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     -49.5,
+     -51.1
+    ]
+   },
+   "verdict": "too few events (2 decided)"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "bs_10_17_saturn_uttarabhadra_gold",
+   "title": "Saturn in Uttara Bhadrapada (Brihat Samhita 10.17)",
+   "tone": "Bearish",
+   "facts": {
+    "value": "Saturn in Uttara Bhadrapada"
+   },
+   "start_ET": "Fri 09 Oct 2026 11:21:48 EDT",
+   "end_ET": "Sat 30 Jan 2027 19:00:00 EST",
+   "day": null,
+   "record": {
+    "n": 2,
+    "rate": 50.0,
+    "base": 41.9,
+    "diff": 8.1,
+    "p": 0.40666,
+    "q": null,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     null,
+     8.1
+    ]
+   },
+   "verdict": "too few events (2 decided)"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "bs_42_06_sun_leo_store_gold_silver",
+   "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
+   "tone": "Bullish",
+   "facts": {
+    "buy": "Sun enters Simha",
+    "5th_month_begins_utc": "2026-12-16 04:55:03+00:00",
+    "sell_by": "Sun enters Makara (5th month ends)"
+   },
+   "start_ET": "Sun 16 Aug 2026 22:28:46 EDT",
+   "end_ET": "Thu 14 Jan 2027 10:40:26 EST",
+   "day": null,
+   "record": {
+    "n": 20,
+    "rate": 75.0,
+    "base": 56.0,
+    "diff": 19.0,
+    "p": 0.0412,
+    "q": 0.9646,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     12.2,
+     25.9
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_b1_karaka_good_sign",
+   "title": "Sun, Mars or Jupiter in own, exaltation or friendly sign (user note, karakas)",
+   "tone": "Bullish",
+   "facts": {
+    "value": "Sun in Sagittarius (friend); Mars in Leo (friend); Jupiter in Leo (friend)"
+   },
+   "start_ET": "Tue 15 Dec 2026 23:55:03 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40:26 EST",
+   "day": null,
+   "record": {
+    "n": 277,
+    "rate": 58.8,
+    "base": 56.5,
+    "diff": 2.4,
+    "p": 0.2091,
+    "q": 0.9744,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     5.5,
+     -0.6
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_b2_sun_aspected_by_benefic",
+   "title": "Sun aspected by a benefic: Jupiter or the waxing Moon (user note, karakas)",
+   "tone": "Bullish",
+   "facts": {
+    "value": "Jupiter aspects the Sun (5th from Jupiter)"
+   },
+   "start_ET": "Tue 15 Dec 2026 23:55:03 EST",
+   "end_ET": "Wed 23 Dec 2026 07:56:05 EST",
+   "day": null,
+   "record": {
+    "n": 299,
+    "rate": 57.5,
+    "base": 56.4,
+    "diff": 1.2,
+    "p": 0.34009,
+    "q": 0.9878,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     2.5,
+     -0.2
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_b4_mars_saturn_jupiter_retrograde",
+   "title": "Mars, Saturn or Jupiter retrograde (user note, karakas)",
+   "tone": "Bullish",
+   "facts": {
+    "value": "1 retrograde: Jupiter"
+   },
+   "start_ET": "Sat 12 Dec 2026 19:56:41 EST",
+   "end_ET": "Sun 10 Jan 2027 07:59:31 EST",
+   "day": null,
+   "record": {
+    "n": 69,
+    "rate": 50.7,
+    "base": 56.7,
+    "diff": -6.0,
+    "p": 0.844,
+    "q": 0.9878,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     -22.3,
+     9.0
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_b5_rahu_or_saturn_watery",
+   "title": "Rahu or Saturn in a watery sign (user note, karakas)",
+   "tone": "Bullish",
+   "facts": {
+    "value": "Saturn in Pisces"
+   },
+   "start_ET": "Thu 30 Apr 2026 20:00:00 EDT",
+   "end_ET": "Sat 30 Jan 2027 19:00:00 EST",
+   "day": null,
+   "record": {
+    "n": 7,
+    "rate": 71.4,
+    "base": 63.9,
+    "diff": 7.5,
+    "p": 0.33905,
+    "q": null,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     17.4,
+     -17.3
+    ]
+   },
+   "verdict": "too few events (7 decided)"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_s2_karaka_aspected_by_saturn_ketu",
+   "title": "Sun, Mars or Jupiter aspected by Saturn or Ketu (user note, karakas)",
+   "tone": "Bearish",
+   "facts": {
+    "value": "Saturn aspects Sun (10th from Saturn)"
+   },
+   "start_ET": "Tue 15 Dec 2026 23:55:03 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40:26 EST",
+   "day": null,
+   "record": {
+    "n": 195,
+    "rate": 40.5,
+    "base": 43.4,
+    "diff": -2.9,
+    "p": 0.7926,
+    "q": 0.9878,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     -6.4,
+     1.1
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_k_s4_ketu_watery",
+   "title": "Ketu in a watery sign (user note, karakas)",
+   "tone": "Bearish",
+   "facts": {
+    "value": "Ketu in Cancer"
+   },
+   "start_ET": "Sat 05 Dec 2026 12:02:11 EST",
+   "end_ET": "Sat 30 Jan 2027 19:00:00 EST",
+   "day": null,
+   "record": {
+    "n": 2,
+    "rate": 100.0,
+    "base": 44.5,
+    "diff": 55.5,
+    "p": 0.05619,
+    "q": null,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     60.3,
+     50.7
+    ]
+   },
+   "verdict": "too few events (2 decided)"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_u2_jupiter",
+   "title": "U2 - Jupiter with / aspecting the Sun",
+   "tone": "Bullish",
+   "facts": {
+    "value": "Jupiter aspects (5th from Jupiter)"
+   },
+   "start_ET": "Tue 15 Dec 2026 23:55:03 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40:26 EST",
+   "day": null,
+   "record": {
+    "n": 95,
+    "rate": 67.4,
+    "base": 56.2,
+    "diff": 11.1,
+    "p": 0.01345,
+    "q": 0.6872,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     8.0,
+     14.2
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_u4_saturn",
+   "title": "U4 - Saturn with / aspecting the Sun",
+   "tone": "Bearish",
+   "facts": {
+    "value": "Saturn aspects (10th from Saturn)"
+   },
+   "start_ET": "Tue 15 Dec 2026 23:55:03 EST",
+   "end_ET": "Thu 14 Jan 2027 10:40:26 EST",
+   "day": null,
+   "record": {
+    "n": 95,
+    "rate": 34.7,
+    "base": 43.9,
+    "diff": -9.1,
+    "p": 0.96495,
+    "q": 0.9967,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     -11.8,
+     -6.3
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "gold",
+   "rule_id": "user_sun_state_net",
+   "title": "User Sun model: net rise vs fall signals",
+   "tone": "Neutral",
+   "facts": {
+    "Sun nakshatra": "Mula",
+    "rise": "Jupiter aspects Sun [U2]",
+    "fall": "Saturn aspects Sun [U4]"
+   },
+   "start_ET": "Tue 15 Dec 2026 23:55:03 EST",
+   "end_ET": "Mon 21 Dec 2026 21:09:43 EST",
+   "day": null,
+   "record": null,
+   "verdict": "no 26-year record"
+  },
+  {
+   "metal": "silver",
+   "rule_id": "ta_s35b01_venus_leo_libra",
+   "title": "Venus in Leo or Libra",
+   "tone": "Bearish",
+   "facts": {
+    "Venus": "Libra 11.69 deg, Swati pada 2, D9 Capricorn, D",
+    "value": "Libra"
+   },
+   "start_ET": "Sun 22 Nov 2026 06:51:10 EST",
+   "end_ET": "Fri 01 Jan 2027 12:52:54 EST",
+   "day": null,
+   "record": {
+    "n": 47,
+    "rate": 40.4,
+    "base": 47.0,
+    "diff": -6.5,
+    "p": 0.81837,
+    "q": 0.9812,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     -25.2,
+     14.6
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "silver",
+   "rule_id": "ta_s35a01_retro_mercury_or_jupiter",
+   "title": "Retrograde Mercury or Jupiter",
+   "tone": "Bullish",
+   "facts": {
+    "value": "('Jupiter',)"
+   },
+   "start_ET": "Sat 12 Dec 2026 19:56:41 EST",
+   "end_ET": "Sat 30 Jan 2027 19:00:00 EST",
+   "day": null,
+   "record": {
+    "n": 115,
+    "rate": 55.7,
+    "base": 53.3,
+    "diff": 2.3,
+    "p": 0.30671,
+    "q": 0.9326,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     -1.8,
+     6.3
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "silver",
+   "rule_id": "kd_111_rahu_in_dhanishta",
+   "title": "Rahu in Dhanishta (market and bullion risk)",
+   "tone": "Bearish",
+   "facts": {
+    "Rahu": "Aquarius 1.84 deg, Dhanishta pada 3, D9 Libra, R",
+    "value": "Dhanishta"
+   },
+   "start_ET": "Sat 01 Aug 2026 17:42:42 EDT",
+   "end_ET": "Sat 30 Jan 2027 19:00:00 EST",
+   "day": null,
+   "record": {
+    "n": 2,
+    "rate": 0.0,
+    "base": 51.2,
+    "diff": -51.2,
+    "p": 0.92626,
+    "q": null,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     -49.6,
+     -52.8
+    ]
+   },
+   "verdict": "too few events (2 decided)"
+  },
+  {
+   "metal": "silver",
+   "rule_id": "bs_42_06_sun_leo_store_gold_silver",
+   "title": "Sun in Leo: store gold and silver, sell in the 5th month (Brihat Samhita 42.6)",
+   "tone": "Bullish",
+   "facts": {
+    "buy": "Sun enters Simha",
+    "5th_month_begins_utc": "2026-12-16 04:55:03+00:00",
+    "sell_by": "Sun enters Makara (5th month ends)"
+   },
+   "start_ET": "Sun 16 Aug 2026 22:28:46 EDT",
+   "end_ET": "Thu 14 Jan 2027 10:40:26 EST",
+   "day": null,
+   "record": {
+    "n": 25,
+    "rate": 68.0,
+    "base": 54.2,
+    "diff": 13.8,
+    "p": 0.08011,
+    "q": 0.7986,
+    "passes": false,
+    "replicates": false,
+    "direction": 1,
+    "family": "sourced",
+    "halves": [
+     18.2,
+     9.8
+    ]
+   },
+   "verdict": "chance"
+  },
+  {
+   "metal": "silver",
+   "rule_id": "doc26_silver_bear_01_venus_alone_leo_libra",
+   "title": "Venus alone in Leo or Libra",
+   "tone": "Bearish",
+   "facts": {
+    "value": "Libra"
+   },
+   "start_ET": "Wed 02 Dec 2026 06:57:32 EST",
+   "end_ET": "Fri 01 Jan 2027 12:52:54 EST",
+   "day": null,
+   "record": {
+    "n": 35,
+    "rate": 25.7,
+    "base": 45.0,
+    "diff": -19.3,
+    "p": 0.98979,
+    "q": 0.9967,
+    "passes": false,
+    "replicates": false,
+    "direction": -1,
+    "family": "sourced",
+    "halves": [
+     -38.7,
+     6.6
+    ]
+   },
+   "verdict": "chance"
+  }
+ ]
+}
