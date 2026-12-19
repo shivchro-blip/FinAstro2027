@@ -1,0 +1,131 @@
+{
+ "about": "Gate 8 re-check (18 Dec 2026, user's zero-error guardrails) of the gold and silver calls given in chat on 17-18 Dec. Pass 1: Swiss Ephemeris 2.10.03, sidereal Lahiri, geocentric apparent, whole-sign signs, hourly scan + bisection. Pass 2: astropy builtin ephemeris (mean ecliptic of date) minus the Swiss Lahiri ayanamsa, bisection to 0.5 s.",
+ "events": [
+  {
+   "body": "Mercury",
+   "event": "enters Scorpio",
+   "utc": "2026-12-02 11:57:31",
+   "et": "Wed 02 Dec 2026 06:57:31 EST",
+   "ct": "Wed 02 Dec 05:57 CST",
+   "ist": "Wed 02 Dec 17:27 IST",
+   "pass2_astropy_utc": "2026-12-02 11:57:24",
+   "pass2_diff_s": -6.8
+  },
+  {
+   "body": "Saturn",
+   "event": "stations direct",
+   "utc": "2026-12-11 00:30:04",
+   "et": "Thu 10 Dec 2026 19:30:04 EST",
+   "ct": "Thu 10 Dec 18:30 CST",
+   "ist": "Fri 11 Dec 06:00 IST"
+  },
+  {
+   "body": "Jupiter",
+   "event": "stations retrograde",
+   "utc": "2026-12-13 00:30:57",
+   "et": "Sat 12 Dec 2026 19:30:57 EST",
+   "ct": "Sat 12 Dec 18:30 CST",
+   "ist": "Sun 13 Dec 06:00 IST"
+  },
+  {
+   "body": "Neptune",
+   "event": "stations direct",
+   "utc": "2026-12-13 00:45:42",
+   "et": "Sat 12 Dec 2026 19:45:42 EST",
+   "ct": "Sat 12 Dec 18:45 CST",
+   "ist": "Sun 13 Dec 06:15 IST"
+  },
+  {
+   "body": "Sun",
+   "event": "enters Sagittarius",
+   "utc": "2026-12-16 04:55:02",
+   "et": "Tue 15 Dec 2026 23:55:02 EST",
+   "ct": "Tue 15 Dec 22:55 CST",
+   "ist": "Wed 16 Dec 10:25 IST",
+   "pass2_astropy_utc": "2026-12-16 04:55:02",
+   "pass2_diff_s": 0.5
+  },
+  {
+   "body": "Mercury",
+   "event": "enters Sagittarius",
+   "utc": "2026-12-22 02:09:42",
+   "et": "Mon 21 Dec 2026 21:09:42 EST",
+   "ct": "Mon 21 Dec 20:09 CST",
+   "ist": "Tue 22 Dec 07:39 IST",
+   "pass2_astropy_utc": "2026-12-22 02:09:36",
+   "pass2_diff_s": -5.8
+  },
+  {
+   "body": "Venus",
+   "event": "enters Scorpio",
+   "utc": "2027-01-01 17:52:53",
+   "et": "Fri 01 Jan 2027 12:52:53 EST",
+   "ct": "Fri 01 Jan 11:52 CST",
+   "ist": "Fri 01 Jan 23:22 IST"
+  },
+  {
+   "body": "Mercury",
+   "event": "enters Capricorn",
+   "utc": "2027-01-09 19:07:23",
+   "et": "Sat 09 Jan 2027 14:07:23 EST",
+   "ct": "Sat 09 Jan 13:07 CST",
+   "ist": "Sun 10 Jan 00:37 IST",
+   "pass2_astropy_utc": "2027-01-09 19:07:22",
+   "pass2_diff_s": -0.8
+  },
+  {
+   "body": "Mars",
+   "event": "stations retrograde",
+   "utc": "2027-01-10 12:54:28",
+   "et": "Sun 10 Jan 2027 07:54:28 EST",
+   "ct": "Sun 10 Jan 06:54 CST",
+   "ist": "Sun 10 Jan 18:24 IST"
+  },
+  {
+   "body": "Sun",
+   "event": "enters Capricorn",
+   "utc": "2027-01-14 15:40:25",
+   "et": "Thu 14 Jan 2027 10:40:25 EST",
+   "ct": "Thu 14 Jan 09:40 CST",
+   "ist": "Thu 14 Jan 21:10 IST",
+   "pass2_astropy_utc": "2027-01-14 15:40:25",
+   "pass2_diff_s": 0.2
+  },
+  {
+   "body": "Jupiter",
+   "event": "enters Cancer",
+   "utc": "2027-01-24 20:01:28",
+   "et": "Sun 24 Jan 2027 15:01:28 EST",
+   "ct": "Sun 24 Jan 14:01 CST",
+   "ist": "Mon 25 Jan 01:31 IST"
+  },
+  {
+   "body": "Mercury",
+   "event": "enters Aquarius",
+   "utc": "2027-01-27 22:04:04",
+   "et": "Wed 27 Jan 2027 17:04:04 EST",
+   "ct": "Wed 27 Jan 16:04 CST",
+   "ist": "Thu 28 Jan 03:34 IST",
+   "pass2_astropy_utc": "2027-01-27 22:04:06",
+   "pass2_diff_s": 2.1
+  },
+  {
+   "body": "Venus",
+   "event": "enters Sagittarius",
+   "utc": "2027-01-29 13:11:52",
+   "et": "Fri 29 Jan 2027 08:11:52 EST",
+   "ct": "Fri 29 Jan 07:11 CST",
+   "ist": "Fri 29 Jan 18:41 IST"
+  }
+ ],
+ "session_convention": "CME Globex gold session dated d runs 18:00 ET on the previous trading day to 17:00 ET on d (gold_trading/export_signals.py). Labels are per ET calendar date; the tested method acts on the label for d at the 18:00 ET open of the session dated d.",
+ "findings": {
+  "gold_window_start": "U2 (Mercury in the Sun's sign) begins Mon 21 Dec 2026 21:09:42 ET when Mercury enters Sagittarius, inside the session dated Tue 22 Dec (opened Mon 21 Dec 18:00 ET). The session dated Mon 21 Dec (Sun 20 Dec 18:00 to Mon 21 Dec 17:00 ET) has K-B1 only, i.e. Bullish Low. The table labels ET date 21 Dec Moderate because the ingress falls on that ET date; the tested method would therefore enter one session early. Same ET-date vs session-date offset whenever a sign change falls 17:00-24:00 ET (e.g. Sun into Sagittarius Tue 15 Dec 23:55 ET). Not fixed: changing the labels needs user approval and a rerun of gold_trading/run_test.py.",
+  "gold_window_end": "Mercury enters Capricorn Sat 9 Jan 2027 14:07 ET (market closed); the last session with both conditions is the one dated Fri 8 Jan, closing 17:00 ET. Confirmed.",
+  "silver_window": "Earlier chat answer '15-31 Dec' was wrong: the table shows Bullish High for sessions 14 Dec 2026 to 13 Jan 2027, then Moderate 14-22 Jan. 'Jupiter/Saturn aspect the Sun' only from the session dated 16 Dec (Sun in Scorpio until 15 Dec 23:55 ET). Silver labels failed the trading test; table strength High is not a confidence; confidence Low.",
+  "prices": "Yahoo chart API (COMEX): GC=F 3725.1 and SI=F 43.44 at Thu 17 Dec 20:28 ET. The 17 Dec daily bars are internally inconsistent (open below low, close missing) and the SI=F 16 Dec bar looks partial; not used as levels.",
+  "sizing": "10000 / (0.261 x 3725.1) = 10.29 oz (earlier 10.4 oz used 3689.6); with a recomputed EWMA(0.94) vol of 28.0%: 9.59 oz. About one 10-oz micro contract per $100k.",
+  "gate1": "CME holiday/expiry pages refuse automated access (CME Data Terms of Use, HTTP 403) even with the host allowed; holidays taken from pandas_market_calendars 5.7.2 CMEGlobex_Gold (secondary): no sessions dated 25 Dec or 1 Jan, early close Thu 24 Dec 13:45 ET. FOMC calendar (federalreserve.gov, updated 9 Dec 2026): meeting 8-9 Dec held, next 26-27 Jan 2027 (after the window); December minutes date not yet listed. BLS release schedule refused automated access: the jobs report date (expected Fri 8 Jan 08:30 ET) is unverified.",
+  "evidence": "K-B1 194/336 (58% vs base 57%); U2 176/291 (60% vs 57%, z ~1.2, one-sided p ~0.12); silver 'Retrograde Mercury or Jupiter' 78/126 (62% vs 55%, z ~1.56, p ~0.06 before multiple-comparison correction). Gold Moderate/High labels passed the trading test (beat 96% of 300 look-alikes) but were chosen on the same history: confidence Low."
+ }
+}

@@ -101,6 +101,11 @@ python -m pytest -q tests/
 | `python tools/gold_tracker.py --metal silver` | Silver tracker (`build/pdfref/SILVER_TRACKER.md`) |
 | `python tools/gold_signal_table.py 2026-11-22 2027-12-31` | Rebuild the gold call windows that `next_calls.py` reads |
 | `python tools/miss_tracker.py` | Where the calls went wrong: every miss and the planetary states behind it, tested since 2000 (calendar section *Where the calls went wrong*) |
+| `python tools/nakshatra_pada_study.py [--no-fetch]` | Nakshatra and pada study: Moon/Sun nakshatra and pada states and change moments, tara bala, on daily, hourly and 5-minute gold and silver; also keeps the hourly price files (`build/pdfref/nakshatra_pada_study_ET.json`) |
+| `python tools/week_aspect_scan.py [out.json]` | One-week aspect scan (14–18 Dec 2026): every degree aspect, graha drishti and yuti per COMEX session against gold and silver moves, with a check of how many features match the week's other possible up/down patterns; for narrowing only (`build/pdfref/week_aspects_2026-12-14_to_18_ET.json`) |
+| `python tools/aspect_shortlist_26y.py` | The week scan's shortlist (six aspect counts and tithi parity) tested on every gold and silver session Nov 2000 – 11 Dec 2026, by half, with BH (`build/pdfref/aspect_shortlist_26y_ET.json`) |
+| `python tools/deep_rule_review.py` | Deep rule review: every sourced rule, research feature (nakshatra, pada, sign entries, tithi, Tajika aspects, drishti, stations) and outside idea, timed to the second, scored on the 5-session move over 2000–2026 with BH and a walk-forward vote (`build/pdfref/deep_rule_review_ET.json`) |
+| `python tools/deep_rule_review.py --week 2026-12-21` | One week's events (Monday given, ET) with exact times, second-pass check, CME sessions and each event's 26-year record; frozen once the week starts (`build/pdfref/week_events_<monday>_ET.json`) |
 | `python -m nitya_yoga configs` | Nitya Yoga engine; see `nitya_yoga/documentation/README.md` |
 
 ## Where things are explained

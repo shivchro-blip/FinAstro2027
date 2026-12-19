@@ -566,17 +566,17 @@ There are no TA S34 A9 windows between now and 31 Dec 2027.
   - NYSE, 10:00 LMT: Cancer rising, Sun Taurus 6°, Saturn debilitated in Aries in the 10th.
   - USA, Sibly 17:10 LMT: Scorpio rising, Sun Gemini 22°, Moon Aquarius 6°.
 - **Transits now:** Mars, Jupiter and Ketu in Leo fall in the USA's 10th house, with Mars and Jupiter opposite the USA Moon. Transit Rahu is in the NYSE's 8th house. These are descriptive; no rule has been tested.
-- **Open forecast** (check on 19 Dec 2026): S&P net decline from 7,320 smaller than 4.8% over 19 Nov – 18 Dec.
+- **Forecast checked 19 Dec 2026:** S&P 7,324 (18 Nov close, the last before the 19 Nov 10:10 EST solar return) → 7,301 (18 Dec close), −0.3%. This is right by the forecast's own terms (a smaller decline than −4.8%), but inside the 0.5% flat band, so "further weakness" did not really come. The lowest close was 6,893 on 15 Dec (−5.9%). One month is not evidence; the 98-year test above is the evidence, and it fails.
 
 **Solar return: transit method and forecasts** (shared 24 Nov 2026), in `author_forecasts_ET.html`. Its months start on the 18th or 19th (monthly NYSE solar returns), and it reads transits with degree aspects (square, sextile, conjunction).
-- **Forecast scorecard, as of 27 Nov 2026** (week of 23 Nov scored on 28 Nov by the scheduled check):
+- **Forecast scorecard, as of 19 Dec 2026** (week of 23 Nov scored on 28 Nov and the solar month to 18 Dec on 19 Dec, by the scheduled checks):
 
 | Period | Solar return call | Result |
 |---|---|---|
 | 20 Oct – 18 Nov | Bearish | **Right** (−4.8%) |
 | Week of 16 Nov | Lower Mon–Thu, Friday recovery | **4 of 5 days right by sign** (at 0.5%: 3 right, 1 wrong; Wednesday −0.23% too small; Friday fell 3.7%) |
 | Week of 23 Nov | Pressure Mon–Wed, Friday recovery (Jupiter–Venus sextile) | **3 of 4 days by sign, but only 1 right and 1 wrong by the 0.5% rule.** Monday +4.73% went the wrong way. Tuesday −0.50% (−0.499) and Wednesday −0.25% were too small to count. Friday +1.60% was right. Mon–Wed together rose 3.9%, so the "pressure" did not come |
-| 19 Nov – 18 Dec | Smaller decline than −4.8% | Open (−0.4% so far, to 27 Nov) |
+| 19 Nov – 18 Dec | Smaller decline than −4.8% | **Right by its own terms, but flat:** 7,324 (18 Nov close) → 7,301 (18 Dec close), −0.3%, inside the 0.5% flat band. On the way the S&P fell to 6,893 on 15 Dec (−5.9%, below the previous month's decline) before recovering |
 | Oct 2026 – Oct 2027 | Weak to spring 2027, bottom Mar–May, strong second half | Open |
 
 - **The Solar return transit statements, checked:**
@@ -2200,18 +2200,81 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
 - The model leans bullish on 67% of days by construction.
 - Use it as classical context, not as a timing tool.
 
+**Nakshatra and pada study (18 Dec 2026)** (`tools/nakshatra_pada_study.py`, `nakshatra_pada_study_ET.json`, `tests/test_nakshatra_pada_study.py`; hourly bars kept in `build/pdfref/backtest/*_hourly.csv`)
+- **Why:** the user asked, after a zig-zag week, for a deep look at nakshatra and pada changes ("we should fail and correct again"). Hypotheses were fixed in the tool's docstring before results were seen.
+- **Iteration 1 (106 tests, one BH family):** no test passes (lowest p 0.027, lowest q 0.9997).
+  - States per COMEX session, 2000–2026: Moon nakshatra, Moon pada, Moon navamsa sign, pada number, Sun nakshatra and Sun pada (season). No category split repeats: in-sample winners (for example Moon in Hasta 1, 67% up) do not carry from 2000–2013 to 2013–2026 (split-half rho −0.51 to +0.60, every permutation p ≥ 0.14).
+  - Change moments: Moon nakshatra changes (568 in hourly bars) and Moon pada changes (2,255), against the same hour of the week, show no reversal, direction, volatility or swing-point effect. The same holds on daily data for Sun nakshatra changes (702), Sun pada changes (2,771), and Mercury, Venus and Mars nakshatra changes (865, 734, 399).
+  - A majority pada of a 23-hour session is a weak measure (a pada lasts about 6 hours). The hourly event tests are the fair test for padas.
+- **Iteration 2 (refinements chosen on the first half, scored once on the second):** every pick failed out of sample.
+  - Gandanta crossings, the lord of the nakshatra entered, changes inside pit hours, nakshatra nature classes, and vargottama padas.
+  - Example: silver "entering a soft nakshatra" reversed 26.5% vs 49.5% in training (p 0.007), then 42.9% vs 48.9% on test (p 0.47).
+- **Iteration 3:**
+  - **Tara bala of the Moon from each gold karaka.** Taras from the Sun's nakshatra held in 2000–2013 on both metals: gold good 55.0% vs bad 51.3% up (p 0.024). They faded in 2013–2026: gold 52.9% vs 51.7% (p 0.27, q 0.40). Mars and Jupiter taras were at chance throughout.
+  - **5-minute bars (last 60 days):** at chance, except one uncorrected lead: silver fell in the 60 minutes after Moon pada changes (up 35.9% of 153 vs 45.3%, p 0.017).
+- **This week's zig-zag:** the tara from the Sun gives 3 of 5 sessions. Nothing studied explains it.
+- **A bug was found and fixed during the study:** a 46-sample session majority could tie and pick the earlier value. Sampling now uses 69 samples, so ties cannot occur; the verdicts did not change.
+- **Forward checks** were written down before later data existed (in the output's `forward_checks`): the silver 5-minute lead, around mid-February 2027, and the tara-from-Sun lead, on 2027 sessions. Neither is a rule.
+- **Silver on its own (user, 18 Dec 2026: "check the same nakshatra pattern for silver separately"; `silver_focus` in the output).** Silver-specific checks V1–V5 were taken from the TA rulership tables (silver: Moon, Jupiter, Cancer) for research only, not as rules, and were fixed before the run. All are at chance; the lowest test-half q is 0.29.
+  - V1 Moon in its own nakshatras (Rohini, Hasta, Shravana): silver up 49.7% vs 54.3% in 2000–2013, then 54.3% vs 51.6% in 2013–2026. The sign flips.
+  - V2 Moon in Cancer: 53.5% vs 54.4%, then 48.4% vs 51.6%. Below base, the opposite of the idea.
+  - V3 Moon in Jupiter's nakshatras: 55.6% vs 54.3%, then 51.1% vs 51.6%.
+  - V4 Moon's tara from Jupiter's nakshatra: good 52.6% vs bad 50.4% in 2013–2026 (p 0.13).
+  - V5 hourly, Moon entering its own or Jupiter's nakshatras (about 60 entries): silver at chance at 1–6 hours. Gold showed two uncorrected blips (p 0.03 and 0.045) among 16 hourly tests.
+  - **Silver's 27-nakshatra table by half:** 14 of 27 stay on the same side, which is chance. Six are at least 3 points from base, on the same side, in both halves: Uttara Bhadrapada (+9.1, +4.9) and Chitra (+4.5, +4.7) above; Pushya, Jyeshtha, Mrigashira and Hasta below.
+    - A binomial null expects 3.5 such nakshatras (p 0.13), so this is not significant. Gold has 2 (p 0.89).
+    - Hasta (a Moon nakshatra) and Pushya (Cancer) fall on the down side, against the rulership idea.
+    - The six are registered as a third forward check, to judge in Dec 2028 (about 55 such sessions a year).
+
+**One-week aspect scan and its 26-year test (18 Dec 2026)** (`tools/week_aspect_scan.py`, `tools/aspect_shortlist_26y.py`, `week_aspects_2026-12-14_to_18_ET.json`, `aspect_shortlist_26y_ET.json`)
+- **Why:** the user asked for every aspect checked on the week of 14–18 Dec 2026 (gold and silver both down, up, down, up, down), to narrow candidates before a long run.
+- **The week:** none of 92 features (every aspect angle from 0 to 180° in 30°/45° steps, graha drishti, yuti) matches the week; other up/down patterns of the week are matched by 5.6 on average. Six grouped counts of exact aspects separate the days, against 4.6 for the other patterns (chance).
+- **26 years (6,500 sessions per metal, Nov 2000 – 11 Dec 2026; the selection week excluded):** the six counts and tithi parity were tested with thresholds fixed from the week. Nothing passes; every BH q is 0.97.
+  - The week's best splitters point the wrong way over 26 years. Three or more Moon minor aspects (30°/150°) in a session: gold up 51.3% vs base 53.2%, silver 50.7% vs 53.2%. Three or more minor aspects of any planet: gold 51.7% vs 53.2%, silver 51.8% vs 53.1%.
+  - Moon aspects to Uranus, Neptune or Pluto: at base. Soft aspects: gold +0.9 points (p 0.15). Tithi parity: −0.3 and +0.6 points.
+- **Post hoc, not a finding:** sessions with exactly two Moon minor aspects rose 55.6% (gold) and 56.7% (silver) against about 53%, above base in both halves on both metals (p 0.005–0.23). It was noticed among 78 count-level cells, and 1 and 3 both sit below base, so there is no dose-response. It is registered as a forward check only.
+
+**Deep rule review, all rules with exact times (19 Dec 2026)** (`tools/deep_rule_review.py`, `deep_rule_review_ET.json`; week files from `tools/deep_rule_week.py`, `week_events_<monday>_ET.json`; `tests/test_deep_rule_review.py`)
+- **Why and choices (user, 19 Dec 2026):** "a fresh deep analysis of all our rules and the one we recently did for Nakshatras and zodiac signs … combine all the rules and exact time of those", and the same check on next week's calendar.
+  - Choices: main pool = sourced rules plus research features, with outside ideas in their own table; outcome = 5-session move only; combining = single-rule screen, then a walk-forward vote; venue = COMEX, times in ET.
+- **Method (fixed in the tool's docstring before the run):**
+  - Every event is timed to the second (hourly grid with interpolation; matches earlier checked times to within 2 s).
+  - Entry is the last close before the event; outcome is the 5-session move (FLAT under 0.5%), against the same Nov–Nov year's base. Events of one type must be 5 sessions apart. Events entering 20 Nov 2000 – 20 Nov 2026.
+  - Sourced rules come from the 26-year backtests, split by tone. Research features have no stated direction: two-sided test, direction taken from 2000–2013 and checked on 2013–2026.
+  - Pools per metal: sourced 59 (gold) / 53 (silver) types; research 656; outside 323.
+- **Result: nothing passes on either metal.**
+  - Gold: 37 sourced and 525 research types tested (lowest q 0.69); 25 have p < 0.05 where 28 are expected by chance.
+  - Silver: 28 sourced and 549 research types tested (lowest q 0.41); 30 have p < 0.05 where 29 are expected.
+  - Outside ideas: no pass. Gold has 10 below p 0.05 of 222 (11 expected); silver 15 (11 expected).
+  - No rule replicates on 2013–2026 after correction.
+- **Walk-forward vote** (rules picked only from earlier years, test years Nov 2013 – Nov 2026): at chance on both metals.
+  - Gold right 53.5% of 389 calls vs 52.2% chance (p 0.30); z-weighted 54.5% vs 52.0% (p 0.16).
+  - Silver right 53.4% of 470 vs 51.4% (p 0.19).
+  - Year to year it swings from 37% to 69%.
+- **Strongest records, none significant after correction** (most are once-a-year events with about 20–30 cases):
+  - Saturn's 10th-house drishti on the Sun beginning: gold 85.7% vs 56.7%, silver 81.5% vs 53.1%.
+  - Saturn's 3rd-house drishti on Mercury beginning: gold 82.8% vs 58.7%, silver 80.0% vs 55.2%.
+  - Mercury entering Mula/Sagittarius: silver 83.3% vs 54.1% (p 0.001, q 0.41).
+  - Sun entering Mula pada 4: gold 85.7% vs 55.9%.
+  - Moon in Shravana: silver up over 5 sessions 61–63% vs 54% (about 300 cases, both halves positive, q 0.41–0.52). Shravana is a Moon nakshatra, but the daily test of Moon nakshatras (V1) flipped sign.
+- **Next week (21–24 Dec 2026, Christmas closed, 24 Dec early close 13:45 ET per pandas_market_calendars):** 112 research and outside events plus 8 sourced events beginning, frozen in `week_events_2026-12-21_ET.json`.
+  - None has a passing record.
+  - Shown in the 2026 calendar (19 Dec 2026, user request): a *Deep review* section (`#deep`) with the summary and every timed event, a *Timed events* line in each day card, a row in *Every method and claim tested*, and the notable events in *Every dated item*. `tools/refresh_all.py` reruns the review before the calendar; week files stay frozen.
+  - Second-pass times (astropy builtin): Moon events within 50 s. Slow pairs differ by minutes up to 86 min (Saturn–Rahu), which comes from the builtin ephemeris's accuracy; Swiss bisection repeats pass 1 to 2 s.
+
 ## 8. Open items
 
-- **External forecasts are tracked in `tools/author_forecasts.py`**: the week of 23–27 Nov (check 28 Nov), the solar month to 18 Dec (check 19 Dec), and the Oct 2026 – Oct 2027 path.
-- **External forecast to check on 19 Dec 2026:** Solar return expects a smaller net S&P decline over 19 Nov – 18 Dec 2026 than the previous month's −4.8% (from 7,320).
+- **External forecasts are tracked in `tools/author_forecasts.py`**: the Oct 2026 – Oct 2027 path is still open (the weeks of 16 and 23 Nov and the solar months to 18 Nov and 18 Dec are scored).
 
 - Brihat Samhita 41.12 has a translation ambiguity: Sastri reads "fetch good price and have great demand", another translation reads moderate prices and easy availability. Kept visible; V is not a stand-alone signal.
 - A rule for a stellium on the Sun (the January 2026 gap) has no source yet.
 - **Outside repos to implement next** (user, 13 Dec 2026: "keep the recommendations, will implement next"). Found by a GitHub search on 13 Dec; none has shown an astrology edge.
   - Accuracy cross-check: **northtara/jyotishganit** (MIT; panchang, Shadbala, dashas, D1–D60, NASA JPL DE421) as an independent reference for our tithi, Bhadra, yoga and Shadbala numbers. Alternatives: **chethandvg/vedic-astrology-toolkit** (AGPL: run as a separate checker, do not copy code; P.V.R. Narasimha Rao's book, Shadbala, Ashtakavarga, 170 yogas, Tajika, JPL-checked) and **jyotisham/jyotisha** (MIT, panchang and festivals).
-  - New rules to test (as outside forecasts): **sonimaharshi1999/JyotishTrader** (Hora, Rahu Kaal, Muhurta rules; never backtested; test on the hourly gold data) and **rajmohan-mfos/Astro-app** (KP rules, Gann aspect calendar, Vikas and Saptarsh rules on Nifty and COMEX gold/silver; its own result: no edge, 0 of 31 rules survive Bonferroni).
+  - New rules to test (as outside forecasts): **sonimaharshi1999/JyotishTrader** (Hora, Rahu Kaal, Muhurta rules; hora and Rahu Kaal tested on 18 Dec 2026 on 13,745 GC=F hourly bars, Jul 2024 – Dec 2026, New York and Mumbai: at chance, BUY horas up 50.9–51.3% vs 51.3%, Rahu Kaal volatility 0.98–1.06× the same clock hour; `build/pdfref/gold_daytrade_check_2026-12-18_ET.json`; Muhurta scores not tested) and **rajmohan-mfos/Astro-app** (KP rules, Gann aspect calendar, Vikas and Saptarsh rules on Nifty and COMEX gold/silver; its own result: no edge, 0 of 31 rules survive Bonferroni).
   - Trading: Astro-app's price-only volatility model (recent high-low ranges, no astrology; about 60% right on wider/narrower sessions out of sample) is the one component anyone found to work.
   - Not used: financial-astrology-research/* (Western, out of scope), VedAstro.Python (needs their online API), ludmila-abd/astrology-vs-alpha (a teaching notebook). quant-trading-math was added on 12 Dec and removed on 13 Dec at the user's request.
+- **Score the frozen week file `week_events_2026-12-21_ET.json`** after the close of Mon 4 Jan 2027 (its last exit): each event's 5-session move, recorded only, since no event had a passing record.
+- **Forward checks from the nakshatra and pada study** (`tools/nakshatra_pada_study.py`, `forward_checks`): silver after Moon pada changes on 5-minute bars (about mid-February 2027, once 150 new changes have accumulated), the Moon's tara from the Sun on 2027 sessions, silver's six same-side nakshatras (judge in Dec 2028), and sessions with exactly two Moon minor aspects (`tools/aspect_shortlist_26y.py`, about 23% of sessions; judge on sessions from 14 Dec 2026, in Dec 2028). Score each only on data after 18 Dec 2026.
 - 26-year backtests are done (`*_backtest_2000-11-20_to_2026-11-20_ET.*`). The astronomy layers for 2000–2024 are git-ignored and rebuilt on demand, which takes about 10 s per year.
 
 ## 9. Rebuild

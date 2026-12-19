@@ -148,6 +148,8 @@ def gather(a, b):
     wp = OUT / "western_timing_rules_ET.json"                    # five traditional timing rules (tools/western_timing_rules.py), an outside forecast
     sr["wt"] = json.load(open(wp)) if wp.exists() else None
     sr["yf"] = {k: json.load(open(OUT / f"yoga_{k}_ET.json")) for k in YF_KEYS if (OUT / f"yoga_{k}_ET.json").exists()}   # yoga claim follow-ups
+    sr["deep"] = deep_load()                                     # deep rule review (tools/deep_rule_review.py)
+    sr["weeks"] = [json.load(open(f)) for f in sorted(OUT.glob("week_events_*_ET.json"))]   # frozen weeks of timed events (tools/deep_rule_week.py)
     sr["engine"] = json.load(open(OUT / "solar_return_engine_ET.json"))
     sr["gjc"] = json.load(open(OUT / "gold_jupiter_crash_ET.json"))
     sr["turns"] = json.load(open(OUT / "gold_turns_ET.json"))
@@ -296,6 +298,10 @@ def verify(res, sr, a, b):
         add("All findings: yoga follow-ups and the five traditional timing rules loaded", not miss and bool(sr.get("wt")),
             f"{len(sr.get('yf', {}))} of {len(YF_KEYS)} follow-up studies" + (f" (missing {', '.join(miss)})" if miss else "")
             + (f"; timing rules: {sr['wt']['family']['tests']} tests, {len(sr['wt']['sky_now'])} dated events" if sr.get("wt") else "; timing rules missing"))
+    if sr.get("deep"):
+        nw = sum(len(w["events"]) + len(w["sourced_beginning"]) for w in sr.get("weeks", []))
+        add("Deep rule review loaded with its frozen weeks", bool(sr["deep"]["metals"].get("gold")) and bool(sr.get("weeks")),
+            f"{len(sr.get('weeks', []))} week file(s), {nw} timed events")
     add("Every day present", ds == [a + dt.timedelta(days=i) for i in range((b - a).days + 1)], f"{len(ds)} days, {ds[0]} – {ds[-1]}")
     bad = []
     for x in days:
@@ -761,7 +767,7 @@ def page(res, sr, track, checks, a, b, generated):
     o.append("<div class='top'><nav><b>FinAstro calendar</b><div class='links'><a href='#all'>All findings</a><a href='#read'>Read first</a><a href='#nov'>November review</a><a href='#decsofar'>December so far</a><a href='#golddec'>Gold December</a><a href='#keys'>Key dates</a><a href='#grid'>Calendar</a>"
              "<a href='#spans'>Signal spans</a><a href='#sr'>Solar return</a><a href='#goldk'>Gold karakas</a><a href='#goldtrade'>Gold trading test</a><a href='#ns'>New sources</a><a href='#dd'>Deep dive</a>"
              + ("<a href='#yoga'>Yoga claim</a>" if sr.get("yoga") else "")
-             + ("<a href='#tithi'>Tithi &amp; Bhadra</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "")
+             + ("<a href='#tithi'>Tithi &amp; Bhadra</a>" if sr.get("tithi") else "") + ("<a href='#yf'>Yoga follow-ups</a>" if sr.get("yf") else "") + ("<a href='#wt'>Timing rules</a>" if sr.get("wt") else "") + ("<a href='#deep'>Deep review</a>" if sr.get("deep") else "")
              + ("<a href='#doccmp'>December table</a>" if sr.get("cmp") else "") + ("<a href='#doc26all'>2026 document</a>" if sr.get("cov") else "") + "<a href='#jan'>January 2027</a><a href='#days'>Day by day</a><a href='#trust'>Track record</a><a href='#checks'>Checks</a>"
              "</div><button onclick='theme()' title='Switch light / dark'>Light / dark</button></nav></div><button id='totop' title='Back to top'>↑</button><main>")
     o.append(f"<div class='hero'><h1>Market astrology calendar, {a:%d %b} – {b:%d %b %Y}</h1>"
@@ -963,6 +969,8 @@ def page(res, sr, track, checks, a, b, generated):
         o.append(yf_html(sr["yf"], sr.get("yoga")))
     if sr.get("wt"):
         o.append(wt_html(sr["wt"]))
+    if sr.get("deep"):
+        o.append(deep_html(sr))
     o.append(doc_html(sr["doc"]))
     if sr.get("cmp"):
         o.append(cmp_html(sr["cmp"]))
@@ -1110,6 +1118,9 @@ def day_html(x, sr, res):
     wl = wt_line(sr.get("wt"), d)
     if wl:
         sr_lines.append(wl)
+    dl = dw_line(sr, d)
+    if dl:
+        sr_lines.append(dl)
     o.append("<h3>Tithi, Bhadra, Solar return and outside forecasts</h3><ul>" + "".join(f"<li>{s}</li>" for s in sr_lines) + "</ul>")
     # sky
     rows = "".join(f"<tr><td>{E(p['planet'])}</td><td>{E(p['sign'])} {E(p['deg'])}</td><td>{E(p['nakshatra'])}</td><td>{E(navamsa_of(p))}</td><td>{'R' if p['retro'] else ''}</td>"
@@ -2801,7 +2812,120 @@ def watch_rows(days, sr, today, b):
                 continue
             add(max(s_, today) if x["end"] else s_, f"{x['text']}" + (f" ({wt_when(x)})" if x["end"] else f" {dt.datetime.fromisoformat(x['at']):%H:%M ET}"),
                 "Traditional timing rules", wt_record(w, x["rule"]), "Scored, not used")
+    for when, r, kind in dw_events(sr):
+        if kind == "sourced" or dw_notable(r):
+            rec = dw_rec_both(r, kind)
+            add(when.date(), (f"{r['title']} [{r['tone']}, {r['metal']}]" if kind == "sourced" else r["type"]) + f" {when:%H:%M:%S ET}",
+                "Deep rule review (timed event)", rec, "PASSES" if "PASSES" in rec else "Information (no passing record)")
     return sorted(rows, key=lambda r: r[0])
+
+
+def deep_load():
+    p = OUT / "deep_rule_review_ET.json"
+    if not p.exists():
+        return None
+    R = json.load(open(p))
+    out = dict(made=R["made"], metals={})
+    for m, M in R["metals"].items():
+        top = [dict(type=r["type"], family=r["family"], p=r["p"], q=r["q"], all=r["all"], h1=r["2000-2013"], h2=r["2013-2026"])
+               for r in M["rules"] if r["family"] != "outside" and r["q"] is not None][:6]
+        out["metals"][m] = dict(summary=M["summary"], wf=M["walk_forward"]["overall"], top=top)
+    return out
+
+
+def dw_events(sr):
+    """(ET datetime, row, kind) for every event in the frozen week files."""
+    for w in sr.get("weeks", []):
+        for r in w["events"]:
+            yield dt.datetime.fromisoformat(r["time_UTC"]).replace(tzinfo=dt.timezone.utc).astimezone(ET), r, r["family"]
+        for r in w["sourced_beginning"]:
+            t = dt.datetime.strptime(r["start_ET"][4:24], "%d %b %Y %H:%M:%S").replace(tzinfo=ET)
+            yield t, r, "sourced"
+
+
+def dw_notable(r):
+    k = r["type"]
+    if " pada " in k:
+        return False
+    return "Moon" not in k or k.startswith("Tithi 15") or k.startswith("Sun-Moon opposition")
+
+
+def dw_rec(rec, sourced=False):
+    if not rec:
+        return "no 26-year record"
+    if rec["q"] is None:
+        return f"too few cases ({rec['n']})"
+    return (f"{'right' if sourced else 'up'} {rec['rate']}% vs {rec['base']}%, q {rec['q']:.2f}") + (" PASSES" if rec["passes"] else "")
+
+
+def dw_rec_both(r, kind):
+    if kind == "sourced":
+        return f"{r['metal']}: " + dw_rec(r["record"], True)
+    return "; ".join(f"{m} {dw_rec(r['record'][m])}" for m in ("gold", "silver"))
+
+
+def dw_line(sr, d):
+    ev = [(t, r, k) for t, r, k in dw_events(sr) if t.date() == d]
+    if not ev:
+        return ""
+    keep = [(t, r, k) for t, r, k in ev if k == "sourced" or dw_notable(r)]
+    bits = [f"{E((r['title'] + ' [' + r['tone'] + ', ' + r['metal'] + ']') if k == 'sourced' else r['type'])} {t:%H:%M:%S} "
+            f"<span class='s'>({E(dw_rec_both(r, k))})</span>" for t, r, k in keep]
+    npass = sum("PASSES" in dw_rec_both(r, k) for t, r, k in ev)
+    return (f"<b>Timed events</b> ({len(ev)} today, {'none' if not npass else npass} with a passing 26-year record): " + "; ".join(bits)
+            + " <span class='s'>(Moon pada and Moon aspect times in <a href='#deep'>the deep review</a>)</span>")
+
+
+def deep_html(sr):
+    dp = sr["deep"]
+    o = ["<h2 id='deep'>Deep rule review: every rule, timed exactly (19 Dec 2026)</h2>",
+         "<p class='s'>Your request: every rule we have and the nakshatra and zodiac-sign work, combined, with exact times. Pool: every sourced rule (TA, KD, the 2026 document, "
+         "Brihat Samhita, your notes U1–U4 and karaka rules K-B1–K-S5) plus research features: the Moon, Sun, Mercury, Venus and Mars entering each nakshatra, pada and sign; "
+         "Jupiter, Saturn and Rahu entering each sign; each tithi's start; exact Tajika aspects (0/60/90/120/180°); yuti, samasaptaka and the special drishti of Mars, Jupiter "
+         "and Saturn as they begin; stations. Outside ideas (minor angles, Uranus, Neptune, Pluto) are scored in their own family. Each event is timed to the second; the "
+         "outcome is the 5-session move from the last close before it (FLAT under 0.5%), against the same Nov–Nov year's rate, 20 Nov 2000 – 20 Nov 2026, with "
+         "Benjamini–Hochberg correction. Built by tools/deep_rule_review.py.</p>",
+         "<div class='wrap'><table><thead><tr><th>Metal</th><th>Family</th><th class='n'>Tested</th><th class='n'>Pass</th><th class='n'>p &lt; 0.05</th>"
+         "<th class='n'>Chance gives</th><th class='n'>Lowest q</th></tr></thead><tbody>"]
+    for m, x in dp["metals"].items():
+        for fam in ("sourced", "research", "outside"):
+            s_ = x["summary"][fam]
+            o.append(f"<tr><td>{m.title()}</td><td>{fam}</td><td class='n'>{s_['tested']}</td><td class='n'>{len(s_['passing'])}</td><td class='n'>{s_['p_below_05']}</td>"
+                     f"<td class='n'>{s_['expected_by_chance']}</td><td class='n'>{s_['min_q']}</td></tr>")
+        wf = x["wf"]
+        o.append(f"<tr><td>{m.title()}</td><td>walk-forward vote, Nov 2013 – Nov 2026</td><td class='n' colspan='5'>{wf['eq']['calls']} calls, right {wf['eq']['right']}% "
+                 f"vs {wf['eq']['chance']}% chance (p {wf['eq']['p_one']}); z-weighted {wf['zw']['right']}% vs {wf['zw']['chance']}%</td></tr>")
+    o.append("</tbody></table></div><div class='callout'><b>Reading:</b> nothing passes on either metal, the count below p 0.05 is what chance gives, and rules picked "
+             "from earlier years do not beat chance later. Strongest records (not significant after correction): "
+             + "; ".join(f"{m}: " + ", ".join(f"{E(r['type'])} ({r['all']['rate']}% vs {r['all']['base']}%, {r['all']['n']} cases, q {r['q']:.2f})" for r in x["top"][:4])
+                         for m, x in dp["metals"].items()) + ".</div>")
+    for w in sr.get("weeks", []):
+        o.append(f"<h3>Timed events, {E(w['week'])} (frozen {E(w['made'])})</h3><p class='s'>Sessions (CME, {E(w['session_source'])}): "
+                 + ", ".join(f"{E(s_['date'])} {E(s_['open_ET'])} – {E(s_['close_ET'])}" for s_ in w["sessions"])
+                 + f". None of these events has a passing record. Scored after the last exit close: {E(max((r['exit_close'] or '') for r in w['events']))}. "
+                 f"Time check: {E(w['pass2']['note'])}</p>")
+        o.append("<div class='wrap'><table><thead><tr><th>ET</th><th>Event</th><th>Kind</th><th>Where</th><th>Counts from close → 5 sessions</th>"
+                 "<th>Gold, 26 years</th><th>Silver, 26 years</th><th class='n'>Time check</th></tr></thead><tbody>")
+        moon = []
+        for r in w["events"]:
+            t = dt.datetime.fromisoformat(r["time_UTC"]).replace(tzinfo=dt.timezone.utc).astimezone(ET)
+            d2 = r["pass2_diff_s"]
+            row_ = (f"<tr><td class='n'>{t:%a %d %b %H:%M:%S}</td><td>{E(r['type'])}</td><td class='s'>{E(r['family'])}</td><td class='s'>{E(r['where'])}</td>"
+                    f"<td class='s'>{E(r['entry_close'] or '–')} → {E(r['exit_close'] or '–')}</td><td class='s'>{E(dw_rec(r['record']['gold']))}</td>"
+                    f"<td class='s'>{E(dw_rec(r['record']['silver']))}</td><td class='n'>{'–' if d2 is None else (f'±{abs(d2) / 60:.0f} min' if abs(d2) >= 60 else f'{abs(d2):.0f} s')}</td></tr>")
+            (o if dw_notable(r) else moon).append(row_)
+        o.append("</tbody></table></div>")
+        o.append(f"<details class='sub'><summary>Moon entries (nakshatra, pada, sign) and Moon aspects ({len(moon)})</summary><div class='wrap'><table><thead><tr><th>ET</th><th>Event</th><th>Kind</th>"
+                 "<th>Where</th><th>Counts from close → 5 sessions</th><th>Gold, 26 years</th><th>Silver, 26 years</th><th class='n'>Time check</th></tr></thead><tbody>"
+                 + "".join(moon) + "</tbody></table></div></details>")
+        o.append("<div class='wrap'><table><thead><tr><th>Begins (ET)</th><th>Sourced rule</th><th>Metal</th><th>Tone</th><th>Counts from close → 5 sessions</th><th>26-year record</th></tr></thead><tbody>")
+        for r in w["sourced_beginning"]:
+            o.append(f"<tr><td class='n'>{E(r['start_ET'][:24])}</td><td>{E(r['title'])}</td><td>{E(r['metal'])}</td><td>{E(r['tone'])}</td>"
+                     f"<td class='s'>{E(r.get('entry_close') or '–')} → {E(r.get('exit_close') or '–')}</td><td class='s'>{E(dw_rec(r['record'], True))}</td></tr>")
+        o.append("</tbody></table></div><p class='s'>Already running into the week: "
+                 + "; ".join(f"{E(r['title'])} [{E(r['tone'])}, {E(r['metal'])}] ({E(r['verdict'])})" for r in w["sourced_running"])
+                 + ". Built by tools/deep_rule_week.py; the file is not rewritten once its week starts.</p>")
+    return "".join(o)
 
 
 def findings_html(sr, track, days, today, b):
@@ -2896,6 +3020,17 @@ def findings_html(sr, track, days, today, b):
     if w:
         row("Five traditional timing rules (lunar cycle, Mercury retrograde, Mars hard aspects, stations and ingresses)", "Outside (Western-style)",
             f"{w['family']['tests']} tests, lowest BH q {w['family']['lowest'][0]['bh_q']}; Mars–Saturn/Uranus came with quieter markets", "Scored, not used", "wt")
+    dp = sr.get("deep")
+    if dp:
+        g, sv = dp["metals"]["gold"], dp["metals"]["silver"]
+        row("Deep rule review: every sourced rule and research feature (nakshatra, pada, sign entries, tithi, Tajika aspects, drishti, stations), timed exactly",
+            "Our rules + research (outside ideas separate)",
+            "; ".join(f"{m}: {x['summary']['sourced']['tested'] + x['summary']['research']['tested']} tested, "
+                      f"{len(x['summary']['sourced']['passing']) + len(x['summary']['research']['passing'])} pass "
+                      f"(p &lt; 0.05: {x['summary']['sourced']['p_below_05'] + x['summary']['research']['p_below_05']} vs "
+                      f"{x['summary']['sourced']['expected_by_chance'] + x['summary']['research']['expected_by_chance']:.0f} by chance); walk-forward vote "
+                      f"{x['wf']['eq']['right']}% vs {x['wf']['eq']['chance']}% chance" for m, x in (("gold", g), ("silver", sv))),
+            "Information; each week's timed events listed", "deep")
     row("Nitya Yoga Research Engine (gold)", "Our engine testing the yoga claim on gold",
         "GC=F daily 2015–2026: 48.8% of 850 vs 49.3% chance (test period 46.6%); hourly 2024–2026: 46–48% at every horizon; lowest BH q 0.86; spot XAUUSD minute data unreachable here",
         "Dashboard only (reports/nitya_yoga_dashboard.html)", None)

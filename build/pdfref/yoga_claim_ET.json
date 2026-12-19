@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 09:36 ET",
+ "generated": "2026-12-18 00:37 ET",
  "claim": {
   "source": "FinAstrology11",
   "handle": "@FinAstrology11",
@@ -31,7 +31,7 @@
   "markets": "the post is about the Nifty 50: the BSE Sensex stands in for it and the S&P 500 for the NYSE"
  },
  "prices_to": {
-  "spx": "2026-12-16",
+  "spx": "2026-12-17",
   "sensex": "2026-12-17"
  },
  "marked": [],
@@ -4419,7 +4419,11 @@
      "india": {
       "yoga": "Siddhi",
       "call": "Bearish"
-     }
+     },
+     "move": 3.19,
+     "close": 7196.6,
+     "result": "\u2013",
+     "result_rule": "\u2013"
     },
     "sensex": {
      "yoga": "Siddhi",
@@ -5614,7 +5618,7 @@
      "hit": 0.0,
      "chance": 50.0,
      "edge": -50.0,
-     "p": 0.1235,
+     "p": 0.12,
      "up_calls": 2,
      "down_calls": 2
     },
@@ -5624,7 +5628,7 @@
      "hit": 0.0,
      "chance": 50.0,
      "edge": -50.0,
-     "p": 0.4688,
+     "p": 0.4938,
      "up_calls": 1,
      "down_calls": 1
     }
