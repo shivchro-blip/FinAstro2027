@@ -1654,6 +1654,20 @@
     "PROJECT_KNOWLEDGE.md",
     "HELP.md"
    ]
+  },
+  {
+   "date": "2026-12-19",
+   "pr": "-",
+   "topic": "Solar return (NYSE monthly solar return) forecast for 19 Nov - 18 Dec 2026 scored (scheduled check)",
+   "analysis": "Prices fetched to the 18 Dec 2026 close (tools/fetch_prices.py). S&P from the last close before the 19 Nov 2026 10:10 EST solar return (18 Nov) to the 18 Dec close; forecast 'further weakness, but a smaller net decline than the previous month's -4.8%'. Scored in tools/author_forecasts.py (range rule: -4.8% < move < 0) and now computed in tools/nyse_charts.py (forecast_status) with the 0.5% flat band shown beside it.",
+   "result": "7,324 -> 7,301 (-0.3%): right by the forecast's own terms, but inside the 0.5% flat band, so 'further weakness' did not really come. The S&P's lowest close was 6,893 on 15 Dec (-5.9%) before a recovery. One month is not evidence; the 98-year test of the method's monthly indications still fails.",
+   "files": [
+    "tools/nyse_charts.py",
+    "build/pdfref/author_forecasts_ET.json",
+    "build/pdfref/nyse_usa_charts_ET.json",
+    "PROJECT_KNOWLEDGE.md",
+    "build/pdfref/backtest/"
+   ]
   }
  ]
 }

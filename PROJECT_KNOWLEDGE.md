@@ -566,17 +566,17 @@ There are no TA S34 A9 windows between now and 31 Dec 2027.
   - NYSE, 10:00 LMT: Cancer rising, Sun Taurus 6°, Saturn debilitated in Aries in the 10th.
   - USA, Sibly 17:10 LMT: Scorpio rising, Sun Gemini 22°, Moon Aquarius 6°.
 - **Transits now:** Mars, Jupiter and Ketu in Leo fall in the USA's 10th house, with Mars and Jupiter opposite the USA Moon. Transit Rahu is in the NYSE's 8th house. These are descriptive; no rule has been tested.
-- **Open forecast** (check on 19 Dec 2026): S&P net decline from 7,320 smaller than 4.8% over 19 Nov – 18 Dec.
+- **Forecast checked 19 Dec 2026:** S&P 7,324 (18 Nov close, the last before the 19 Nov 10:10 EST solar return) → 7,301 (18 Dec close), −0.3%. This is right by the forecast's own terms (a smaller decline than −4.8%), but inside the 0.5% flat band, so "further weakness" did not really come. The lowest close was 6,893 on 15 Dec (−5.9%). One month is not evidence; the 98-year test above is the evidence, and it fails.
 
 **Solar return: transit method and forecasts** (shared 24 Nov 2026), in `author_forecasts_ET.html`. Its months start on the 18th or 19th (monthly NYSE solar returns), and it reads transits with degree aspects (square, sextile, conjunction).
-- **Forecast scorecard, as of 27 Nov 2026** (week of 23 Nov scored on 28 Nov by the scheduled check):
+- **Forecast scorecard, as of 19 Dec 2026** (week of 23 Nov scored on 28 Nov and the solar month to 18 Dec on 19 Dec, by the scheduled checks):
 
 | Period | Solar return call | Result |
 |---|---|---|
 | 20 Oct – 18 Nov | Bearish | **Right** (−4.8%) |
 | Week of 16 Nov | Lower Mon–Thu, Friday recovery | **4 of 5 days right by sign** (at 0.5%: 3 right, 1 wrong; Wednesday −0.23% too small; Friday fell 3.7%) |
 | Week of 23 Nov | Pressure Mon–Wed, Friday recovery (Jupiter–Venus sextile) | **3 of 4 days by sign, but only 1 right and 1 wrong by the 0.5% rule.** Monday +4.73% went the wrong way. Tuesday −0.50% (−0.499) and Wednesday −0.25% were too small to count. Friday +1.60% was right. Mon–Wed together rose 3.9%, so the "pressure" did not come |
-| 19 Nov – 18 Dec | Smaller decline than −4.8% | Open (−0.4% so far, to 27 Nov) |
+| 19 Nov – 18 Dec | Smaller decline than −4.8% | **Right by its own terms, but flat:** 7,324 (18 Nov close) → 7,301 (18 Dec close), −0.3%, inside the 0.5% flat band. On the way the S&P fell to 6,893 on 15 Dec (−5.9%, below the previous month's decline) before recovering |
 | Oct 2026 – Oct 2027 | Weak to spring 2027, bottom Mar–May, strong second half | Open |
 
 - **The Solar return transit statements, checked:**
@@ -2264,8 +2264,7 @@ An outside, Western-style rule set the user pasted (tropical signs, Ptolemaic as
 
 ## 8. Open items
 
-- **External forecasts are tracked in `tools/author_forecasts.py`**: the week of 23–27 Nov (check 28 Nov), the solar month to 18 Dec (check 19 Dec), and the Oct 2026 – Oct 2027 path.
-- **External forecast to check on 19 Dec 2026:** Solar return expects a smaller net S&P decline over 19 Nov – 18 Dec 2026 than the previous month's −4.8% (from 7,320).
+- **External forecasts are tracked in `tools/author_forecasts.py`**: the Oct 2026 – Oct 2027 path is still open (the weeks of 16 and 23 Nov and the solar months to 18 Nov and 18 Dec are scored).
 
 - Brihat Samhita 41.12 has a translation ambiguity: Sastri reads "fetch good price and have great demand", another translation reads moderate prices and easy availability. Kept visible; V is not a stand-alone signal.
 - A rule for a stellium on the Sun (the January 2026 gap) has no source yet.

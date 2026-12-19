@@ -166,6 +166,23 @@ def backtest(version):
     return res, months
 
 
+def forecast_status():
+    """Score the 19 Nov - 18 Dec 2026 forecast: last close before the solar return (19 Nov 2026 10:10 EST) to the 18 Dec close.
+    Right by its own terms if the move is a decline smaller than 4.8%; the project's 0.5% flat band is reported beside it."""
+    D, C = spx()
+    end = dt.date(2026, 12, 18)
+    if D[-1] < end:
+        return f"open; check on 19 Dec 2026 (prices to {D[-1]})"
+    i = close_before(D, C, dt.datetime(2026, 11, 19, 10, 10, tzinfo=ET))
+    j = D.index(end)
+    mv = (C[j] / C[i] - 1) * 100
+    lo = min(range(i, j + 1), key=lambda k: C[k])
+    ok = -4.8 < mv < 0
+    return (f"{'right' if ok else 'wrong'} by its own terms (checked 19 Dec 2026): {C[i]:,.0f} on {D[i]} to {C[j]:,.0f} on {end} ({mv:+.1f}%)"
+            + (", inside the 0.5% flat band, so as a call of further weakness it is flat" if abs(mv) < 0.5 else "")
+            + f"; lowest close {C[lo]:,.0f} on {D[lo]} ({(C[lo] / C[i] - 1) * 100:+.1f}%)")
+
+
 def describe(c, sid):
     rows = []
     for b in ("Sun", "Moon", "Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Rahu", "Ketu", "Uranus", "Neptune", "Pluto"):
@@ -216,7 +233,7 @@ def main():
             hits.append(f"transit {tb} in natal house {h}")
         out["transits"][name] = hits
     out["forecast"] = dict(source="astrologer's NYSE solar return, shared 24 Nov 2026", month="19 Nov - 18 Dec 2026", start_level=7320,
-                           text="Further weakness, but a smaller net monthly decline than the preceding month (-4.8%)", status="open; check on 19 Dec 2026")
+                           text="Further weakness, but a smaller net monthly decline than the preceding month (-4.8%)", status=forecast_status())
     json.dump(out, open(OUT / "nyse_usa_charts_ET.json", "w"), indent=1, default=str)
     write(out)
     for k, v in out["transits"].items():
